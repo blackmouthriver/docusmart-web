@@ -318,6 +318,7 @@ p { margin: 0; }
 .tools-search { position: relative; display: block; margin-top: 16px; }
 .tools-search svg { position: absolute; left: 16px; top: 50%; width: 20px; height: 20px; translate: 0 -50%; color: var(--ink-faint); pointer-events: none; }
 .tools-search .input { width: 100%; height: 52px; padding-left: 46px; border-radius: 999px; font-size: 16px; }
+.tools-results { margin-top: 20px; }
 .tools-jump { position: sticky; top: 0; z-index: 5; overflow: hidden; margin: 12px -4px 0; padding: 10px 4px; background: color-mix(in srgb, var(--paper) 90%, transparent); backdrop-filter: blur(10px); }
 /* Las categorías entran y salen difuminadas: la máscara va en el contenedor fijo, no en la tira que
    se mueve (así el borde nunca se ve cortado). */
