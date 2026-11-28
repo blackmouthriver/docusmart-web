@@ -106,7 +106,8 @@ export function Converter({ sub }: { sub?: string }) {
               <button key={x.id} type="button" className="tool-card" onClick={() => go('convertir', x.id)} style={{ flexDirection: 'column', gap: 12 }}>
                 <Pair conv={x} />
                 <span>
-                  <b>{x.from === 'IMG' ? tr('conv.image') : x.from} → {x.to === 'IMG' ? tr('conv.image') : x.to}</b>
+                  {/* El mismo nombre que en el catálogo y el sitio («Imagen a PDF»), no «Imagen → PDF» (W-154 h). */}
+                  <b>{tr(`conv.name.${x.id}` as MessageKey)}</b>
                   <small>{tr(x.desc)}</small>
                 </span>
               </button>
@@ -328,7 +329,7 @@ export function ConvertJob({ conv, embedded = false }: { conv: Conv; embedded?: 
     return { ...ex, pages, texts, images: dropPageScans(ex.images, pages, done) }
   }
 
-  const title = `${conv.from === 'IMG' ? tr('conv.image') : conv.from} → ${conv.to === 'IMG' ? tr('conv.image') : conv.to}`
+  const title = tr(`conv.name.${conv.id}` as MessageKey)
   return (
     <>
       {!embedded && (

@@ -77,7 +77,7 @@ test('PDF a imagen a 300 ppp en PNG', async ({ page }) => {
   await expect(page.locator('.assistant-plan')).toContainText('Resolución: 300 ppp')
   await page.getByRole('button', { name: 'Hacer' }).click()
   await expect(page).toHaveURL(/#\/convertir\/pdf-img$/)
-  await toolReady(page, 'PDF → Imagen')
+  await toolReady(page, 'PDF a imagen')
   await upload(page, [{ name: 'informe.pdf', mimeType: 'application/pdf', buffer: makePdf(2) }])
   await expect(page.getByRole('button', { name: '300 ppp (imprimir)' })).toHaveAttribute('aria-pressed', 'true')
 })
