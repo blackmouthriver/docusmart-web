@@ -1,8 +1,8 @@
 import { describe, expect, it } from 'vitest'
-import { CATALOG, CATEGORIES, countByCategory, groupTools } from '../../../../src/features/tools/core/catalog'
+import { CATALOG, CATEGORIES, FEATURED, countByCategory, groupTools } from '../../../../src/features/tools/core/catalog'
 import { es } from '../../../../src/shared/i18n/messages/es'
 import en from '../../../../src/shared/i18n/messages/en'
-import { CATEGORIES as SITE_CATEGORIES, pages } from '../../../../tools/pages.mjs'
+import { CATEGORIES as SITE_CATEGORIES, FEATURED as PAGES_FEATURED, pages } from '../../../../tools/pages.mjs'
 import type { MessageKey } from '../../../../src/shared/i18n/messages/es'
 
 const tEs = (k: MessageKey) => es[k]
@@ -66,12 +66,24 @@ describe('catálogo de la app', () => {
 })
 
 describe('groupTools', () => {
-  it('agrupa en el orden de las categorías y ordena alfabéticamente según el idioma', () => {
+  it('agrupa en el orden de las categorías: primero las más usadas y después por nombre (W-154 i)', () => {
     const groups = groupTools(tEs, 'es')
     expect(groups.map((g) => g.id)).toEqual(CATEGORIES.map((c) => c.id))
-    expect(groups[0].tools.map((x) => es[x.name])).toEqual(['Dividir PDF', 'Numerar páginas', 'Reordenar páginas', 'Rotar páginas', 'Unir PDFs'])
+    expect(groups[0].tools.map((x) => es[x.name])).toEqual(['Unir PDF', 'Dividir PDF', 'Numerar páginas', 'Ordenar páginas', 'Rotar PDF'])
     const convertEn = groupTools(tEn, 'en').find((g) => g.id === 'convertir')!
-    expect(convertEn.tools.map((x) => en[x.name]).slice(0, 3)).toEqual(['CSV to Excel', 'Excel to CSV', 'Excel to PDF'])
+    expect(convertEn.tools.map((x) => en[x.name]).slice(0, 4)).toEqual(['PDF to Word', 'Word to PDF', 'Image to PDF', 'PDF to image'])
+    // Después de las destacadas, por abecedario.
+    const rest = convertEn.tools.filter((x) => !FEATURED.includes(x.key)).map((x) => en[x.name])
+    expect(rest.slice(0, 3)).toEqual(['CSV to Excel', 'Excel to CSV', 'HEIC to JPG'])
+  })
+
+  it('la app y /herramientas destacan las mismas herramientas en el mismo orden', () => {
+    const KIND: Record<string, string> = { pdf: 'pdf', convertir: 'conv', imagen: 'img', multimedia: 'media', texto: 'text', documentos: 'doc', archivos: 'archive' }
+    const slugOf = (key: string) => {
+      const [section, sub] = key.split('/')
+      return pages.find((p) => p.tool.kind === KIND[section] && p.tool.id === sub)?.slug
+    }
+    expect(FEATURED.map(slugOf)).toEqual(PAGES_FEATURED)
   })
   it('filtra por nombre, descripción o categoría y oculta las categorías vacías', () => {
     const word = groupTools(tEs, 'es', 'word')

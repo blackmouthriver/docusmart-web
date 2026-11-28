@@ -36,4 +36,6 @@ export const PAGES_UPDATED: string
 export const PRIVACY_UPDATED: string
 /** Categorías de herramientas (W-76), en orden de presentación; el nombre está en ui.cats de cada idioma. */
 export const CATEGORIES: Array<{ id: CategoryId; icon: string }>
+/** Las más usadas, primero en su categoría (W-154 i). */
+export const FEATURED: string[]
 export const pages: ToolPage[]

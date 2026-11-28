@@ -165,11 +165,32 @@ export const inCategory = (x: CatalogTool, id: CategoryId) => x.category === id 
  * Al buscar, cada herramienta aparece una sola vez (en su categoría principal).
  * Las categorías sin resultados no aparecen.
  */
+/**
+ * Las más usadas van primero en su categoría, en este orden (W-154 i: Unir PDF salía de última por el
+ * abecedario); el resto sigue por nombre. Debe coincidir con FEATURED de tools/pages.mjs (una prueba lo
+ * verifica), así la app y /herramientas muestran el mismo orden.
+ */
+export const FEATURED: readonly string[] = [
+  'pdf/unir', 'pdf/dividir', 'pdf/editar', 'pdf/firmar', 'pdf/proteger', 'pdf/desbloquear', 'pdf/comprimir',
+  'convertir/pdf-word', 'convertir/word-pdf', 'convertir/img-pdf', 'convertir/pdf-img', 'convertir/pdf-excel', 'convertir/excel-pdf',
+  'imagen/comprimir', 'imagen/fondo', 'imagen/redimensionar', 'multimedia/comprimir', 'multimedia/audio', 'multimedia/texto',
+  'pdf/escanear', 'pdf/ocr', 'archivos/extraer', 'archivos/crear', 'documentos/cv', 'texto/contar',
+]
+const rank = (key: string) => {
+  const i = FEATURED.indexOf(key)
+  return i < 0 ? FEATURED.length : i
+}
+/** Primero las más usadas (FEATURED) y después por nombre en el idioma. */
+export const sortTools = (tools: readonly CatalogTool[], name: (x: CatalogTool) => string, lang: string): CatalogTool[] => {
+  const byName = sortByName(tools, name, lang)
+  return byName.map((x, i) => ({ x, i })).sort((a, b) => rank(a.x.key) - rank(b.x.key) || a.i - b.i).map(({ x }) => x)
+}
+
 export function groupTools(t: (key: MessageKey) => string, lang: string, query = '', catalog: readonly CatalogTool[] = CATALOG): CategoryGroup[] {
   return CATEGORIES.map((c) => {
     const catName = t(`cat.${c.id}` as MessageKey)
     const tools = catalog.filter((x) => (query.trim() ? x.category === c.id : inCategory(x, c.id)) && matchesQuery(`${t(x.name)} ${t(x.desc)} ${catName}`, query))
-    return { ...c, tools: sortByName(tools, (x) => t(x.name), lang) }
+    return { ...c, tools: sortTools(tools, (x) => t(x.name), lang) }
   }).filter((g) => g.tools.length > 0)
 }
 
