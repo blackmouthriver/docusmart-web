@@ -312,20 +312,48 @@
   </section>
 </main>
 
-<footer class="tp-foot">
-  <div class="tp-wrap tp-foot-inner">
-    <span>© DocuSmart</span>
-    <nav aria-label="フッター">
-      <a href="/ja/">ホーム</a>
-      <a href="/app/">DocuSmart Web</a>
-      <a href="/ja/guides">ガイド</a>
-      <a href="/privacidad">プライバシーポリシー</a>
-      <a href="https://www.facebook.com/profile.php?id=61596626852763" target="_blank" rel="noopener">Facebook</a>
-      <a href="https://www.instagram.com/supportdocusmart/" target="_blank" rel="noopener">Instagram</a>
-      <a href="https://www.tiktok.com/@docusmartsupport" target="_blank" rel="noopener">TikTok</a>
-      <button type="button" class="link-btn" data-consent-open hidden>アナリティクスの設定</button>
+<footer class="site-foot">
+  <div class="sf-inner">
+    <div class="sf-brand">
+      <a class="sf-logo" href="/ja/"><img src="/img/icon.svg" alt="" width="32" height="32">DocuSmart</a>
+      <p>ファイルをアップロードせず、ブラウザで使える書類のためのツール。</p>
+      <p class="sf-social">
+        <a href="https://www.facebook.com/profile.php?id=61596626852763" target="_blank" rel="noopener" data-track="facebook_footer">Facebook</a>
+        <a href="https://www.instagram.com/supportdocusmart/" target="_blank" rel="noopener" data-track="instagram_footer">Instagram</a>
+        <a href="https://www.tiktok.com/@docusmartsupport" target="_blank" rel="noopener" data-track="tiktok_footer">TikTok</a>
+      </p>
+    </div>
+    <nav class="sf-col" aria-label="ツール">
+      <h2 class="sf-title">ツール</h2>
+      <ul>
+        <li><a href="/ja/merge-pdf">PDFを結合</a></li>
+        <li><a href="/ja/compress-pdf">PDFを圧縮</a></li>
+        <li><a href="/ja/pdf-to-word">PDFをWordに</a></li>
+        <li><a href="/ja/image-to-pdf">画像をPDFに</a></li>
+        <li><a href="/ja/sign-pdf">PDFに署名</a></li>
+        <li><a href="/ja/tools">すべてのツール</a></li>
+      </ul>
+    </nav>
+    <nav class="sf-col" aria-label="リソース">
+      <h2 class="sf-title">リソース</h2>
+      <ul>
+        <li><a href="/ja/guides" data-track="guides_footer">ガイド</a></li>
+        <li><a href="/app/" data-track="web_app_footer">DocuSmart Web</a></li>
+        <li><a href="https://play.google.com/store/apps/details?id=com.docsmart" target="_blank" rel="noopener" data-track="play_store_footer">Android アプリ</a></li>
+        <li><a href="/acerca-de">DocuSmart について</a></li>
+      </ul>
+    </nav>
+    <nav class="sf-col" aria-label="規約とお問い合わせ">
+      <h2 class="sf-title">規約とお問い合わせ</h2>
+      <ul>
+        <li><a href="/privacidad">プライバシーポリシー</a></li>
+        <li><a href="/contacto">お問い合わせ</a></li>
+        <li><a href="mailto:supportdocusmart@docusmart.online">supportdocusmart@docusmart.online</a></li>
+        <li><button type="button" class="sf-link" data-consent-open hidden>Cookie の設定</button></li>
+      </ul>
     </nav>
   </div>
+  <p class="sf-bottom">© DocuSmart · docusmart.online</p>
 </footer>
 <script type="module" src="../../src/entries/tool-page.tsx"></script>
 </body>

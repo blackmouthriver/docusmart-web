@@ -1,0 +1,33 @@
+/* Pie de página común de las páginas estáticas (W-157): portada, herramientas, listado, guías,
+   privacidad, acerca de y contacto. Lo arma siteFoot() en scripts/generate-tool-pages.mjs. */
+.site-foot {
+  margin-top: 72px; padding: 48px 0 28px; border-top: 1px solid var(--line);
+  color: var(--ink-soft); font-size: 14.5px; line-height: 1.5; background: transparent;
+}
+.sf-inner {
+  width: min(1120px, calc(100% - 32px)); margin: 0 auto;
+  display: grid; grid-template-columns: minmax(220px, 1.4fr) repeat(3, minmax(150px, 1fr)); gap: 32px 40px;
+}
+.sf-logo { display: inline-flex; align-items: center; gap: 10px; color: var(--ink); font-weight: 800; font-size: 18px; text-decoration: none; }
+.sf-logo img { width: 32px; height: 32px; border-radius: 9px; }
+.sf-brand p { margin: 12px 0 0; max-width: 320px; }
+.sf-social { display: flex; flex-wrap: wrap; gap: 6px 16px; }
+.sf-title { margin: 0 0 12px; color: var(--ink); font-size: 13px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; }
+.sf-col ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 4px; }
+.site-foot a, .sf-link { display: inline-flex; align-items: center; min-height: 32px; color: inherit; text-decoration: none; overflow-wrap: anywhere; }
+.sf-link { padding: 0; border: 0; background: none; font: inherit; cursor: pointer; text-align: left; }
+.site-foot a:focus-visible, .sf-link:focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; border-radius: 4px; }
+@media (hover: hover) and (pointer: fine) { .site-foot a:hover, .sf-link:hover { color: var(--blue); text-decoration: underline; } }
+.sf-bottom { width: min(1120px, calc(100% - 32px)); margin: 32px auto 0; padding-top: 20px; border-top: 1px solid var(--line); color: var(--ink-faint); font-size: 13px; }
+
+@media (max-width: 860px) { .sf-inner { grid-template-columns: repeat(2, minmax(0, 1fr)); } .sf-brand { grid-column: 1 / -1; } }
+@media (max-width: 480px) {
+  .sf-inner { gap: 24px 20px; }
+  /* En el celular, enlaces de 44 px (W-154 j), en dos columnas para que el pie no quede tan largo. */
+  .site-foot a, .sf-link { min-height: 44px; }
+  .sf-col ul { gap: 0; }
+  /* Lo legal, a todo el ancho: así el correo cabe en un renglón. */
+  .sf-col:last-child { grid-column: 1 / -1; }
+}
+@media (max-width: 340px) { .sf-inner { grid-template-columns: 1fr; } }
+@media print { .site-foot { display: none; } }

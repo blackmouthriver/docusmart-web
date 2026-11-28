@@ -320,20 +320,48 @@
   </section>
 </main>
 
-<footer class="tp-foot">
-  <div class="tp-wrap tp-foot-inner">
-    <span>© DocuSmart</span>
-    <nav aria-label="Fußzeile">
-      <a href="/de/">Startseite</a>
-      <a href="/app/">DocuSmart Web</a>
-      <a href="/de/anleitungen">Anleitungen</a>
-      <a href="/privacidad">Datenschutzerklärung</a>
-      <a href="https://www.facebook.com/profile.php?id=61596626852763" target="_blank" rel="noopener">Facebook</a>
-      <a href="https://www.instagram.com/supportdocusmart/" target="_blank" rel="noopener">Instagram</a>
-      <a href="https://www.tiktok.com/@docusmartsupport" target="_blank" rel="noopener">TikTok</a>
-      <button type="button" class="link-btn" data-consent-open hidden>Analyse-Einstellungen</button>
+<footer class="site-foot">
+  <div class="sf-inner">
+    <div class="sf-brand">
+      <a class="sf-logo" href="/de/"><img src="/img/icon.svg" alt="" width="32" height="32">DocuSmart</a>
+      <p>Werkzeuge für deine Dokumente, die im Browser laufen – ohne deine Dateien hochzuladen.</p>
+      <p class="sf-social">
+        <a href="https://www.facebook.com/profile.php?id=61596626852763" target="_blank" rel="noopener" data-track="facebook_footer">Facebook</a>
+        <a href="https://www.instagram.com/supportdocusmart/" target="_blank" rel="noopener" data-track="instagram_footer">Instagram</a>
+        <a href="https://www.tiktok.com/@docusmartsupport" target="_blank" rel="noopener" data-track="tiktok_footer">TikTok</a>
+      </p>
+    </div>
+    <nav class="sf-col" aria-label="Werkzeuge">
+      <h2 class="sf-title">Werkzeuge</h2>
+      <ul>
+        <li><a href="/de/pdf-zusammenfuegen">PDF zusammenfügen</a></li>
+        <li><a href="/de/pdf-komprimieren">PDF komprimieren</a></li>
+        <li><a href="/de/pdf-in-word">PDF in Word</a></li>
+        <li><a href="/de/bild-in-pdf">Bild in PDF</a></li>
+        <li><a href="/de/pdf-unterschreiben">PDF unterschreiben</a></li>
+        <li><a href="/de/werkzeuge">Alle Werkzeuge</a></li>
+      </ul>
+    </nav>
+    <nav class="sf-col" aria-label="Ressourcen">
+      <h2 class="sf-title">Ressourcen</h2>
+      <ul>
+        <li><a href="/de/anleitungen" data-track="guides_footer">Anleitungen</a></li>
+        <li><a href="/app/" data-track="web_app_footer">DocuSmart Web</a></li>
+        <li><a href="https://play.google.com/store/apps/details?id=com.docsmart" target="_blank" rel="noopener" data-track="play_store_footer">Android-App</a></li>
+        <li><a href="/acerca-de">Über DocuSmart</a></li>
+      </ul>
+    </nav>
+    <nav class="sf-col" aria-label="Rechtliches und Kontakt">
+      <h2 class="sf-title">Rechtliches und Kontakt</h2>
+      <ul>
+        <li><a href="/privacidad">Datenschutzerklärung</a></li>
+        <li><a href="/contacto">Kontakt</a></li>
+        <li><a href="mailto:supportdocusmart@docusmart.online">supportdocusmart@docusmart.online</a></li>
+        <li><button type="button" class="sf-link" data-consent-open hidden>Cookie-Einstellungen</button></li>
+      </ul>
     </nav>
   </div>
+  <p class="sf-bottom">© DocuSmart · docusmart.online</p>
 </footer>
 <script type="module" src="../../src/entries/tool-page.tsx"></script>
 </body>

@@ -123,10 +123,6 @@
 .tp-cta h2 { color: #fff; margin-bottom: 8px; }
 .tp-cta p { max-width: 520px; color: var(--on-night-soft); }
 
-.tp-foot { margin-top: 64px; padding: 28px 0 40px; border-top: 1px solid var(--line); color: var(--ink-faint); font-size: 14px; }
-.tp-foot-inner { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px 24px; }
-.tp-foot nav { display: flex; flex-wrap: wrap; gap: 8px 20px; }
-.tp-foot a { color: inherit; }
 .tool-page .toast-wrap { bottom: 24px; }
 
 /* Modo oscuro: el azul de acento se aclara, así que el texto encima va oscuro (como los botones de la app). */

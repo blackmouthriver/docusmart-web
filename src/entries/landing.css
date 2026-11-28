@@ -569,13 +569,6 @@ details[open] .answer { grid-template-rows: 1fr; }
 .cta-card .cta-icon { position: absolute; z-index: -1; right: -60px; top: -60px; width: 300px; opacity: .14; transform: rotate(12deg); }
 @media (max-width: 760px) { .cta-card { grid-template-columns: 1fr; } .cta-card .actions { justify-content: flex-start; } }
 
-footer { border-top: 1px solid var(--line); padding: 40px 0 48px; color: var(--ink-soft); font-size: 14px; }
-.foot { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 20px; }
-.foot nav { display: flex; flex-wrap: wrap; gap: 8px 24px; }
-.foot-link { padding: 0; border: 0; background: none; font: inherit; color: inherit; cursor: pointer; }
-@media (hover: hover) and (pointer: fine) { .foot nav a:hover, .foot-link:hover { color: var(--ink); } }
-.foot .brand { color: var(--ink); font-size: 17px; }
-.foot .brand img { width: 28px; height: 28px; }
 
 /* ── Animaciones de entrada ──────────────────────── */
 .js .reveal { opacity: 0; transform: translateY(16px); filter: blur(6px); transition: opacity 700ms var(--ease-out), transform 700ms var(--ease-out), filter 700ms var(--ease-out); transition-delay: var(--d, 0ms); }
