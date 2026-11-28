@@ -56,7 +56,8 @@ function CategoryView({ id }: { id: CategoryId }) {
         <BackButton label={t('nav.tools')} onClick={() => go('herramientas')} />
       </div>
       <SearchBox value={query} onChange={setQuery} t={t} />
-      <div aria-live="polite">
+      {/* Separada de la búsqueda (sin el carrusel de categorías en medio, las tarjetas quedaban pegadas). */}
+      <div className="tools-results" aria-live="polite">
         {tools.length === 0 ? <Notice kind="plain">{t('tools.empty')}</Notice> : <ToolGrid tools={tools} t={t} />}
       </div>
     </>
