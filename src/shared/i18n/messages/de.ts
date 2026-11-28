@@ -2271,6 +2271,7 @@ const de: Messages = {
   'txt.top': "Häufigste Wörter",
   'txt.topEmpty': "Gib einen Text ein, um seine häufigsten Wörter zu sehen.",
   'txt.times': "{n}-mal",
+  'txt.timesOne': "1-mal",
   'txt.original': "Originaltext",
   'txt.changed': "Geänderter Text",
   'txt.by': "Vergleichen",

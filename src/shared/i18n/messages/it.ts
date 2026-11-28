@@ -2271,6 +2271,7 @@ const it: Messages = {
   'txt.top': "Parole più ripetute",
   'txt.topEmpty': "Scrivi un testo per vedere le sue parole più ripetute.",
   'txt.times': "{n} volte",
+  'txt.timesOne': "1 volta",
   'txt.original': "Testo originale",
   'txt.changed': "Testo modificato",
   'txt.by': "Confronta",

@@ -2271,6 +2271,7 @@ const ko: Messages = {
   'txt.top': "가장 많이 반복된 단어",
   'txt.topEmpty': "텍스트를 입력하면 가장 많이 반복된 단어가 표시됩니다.",
   'txt.times': "{n}회",
+  'txt.timesOne': "1회",
   'txt.original': "원본 텍스트",
   'txt.changed': "수정된 텍스트",
   'txt.by': "비교 기준",

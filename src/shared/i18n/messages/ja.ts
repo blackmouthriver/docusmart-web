@@ -2271,6 +2271,7 @@ const ja: Messages = {
   'txt.top': "よく使われている単語",
   'txt.topEmpty': "テキストを入力すると、よく使われている単語が表示されます。",
   'txt.times': "{n}回",
+  'txt.timesOne': "1回",
   'txt.original': "元のテキスト",
   'txt.changed': "変更後のテキスト",
   'txt.by': "比較方法",
