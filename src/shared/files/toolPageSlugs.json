@@ -856,5 +856,70 @@
     "ja": "image-to-webp",
     "ko": "image-to-webp",
     "zh": "image-to-webp"
+  },
+  "girar-video": {
+    "en": "rotate-video",
+    "pt": "girar-video",
+    "fr": "pivoter-video",
+    "it": "ruotare-video",
+    "de": "video-drehen",
+    "ca": "girar-video",
+    "eu": "bideoa-biratu",
+    "ru": "rotate-video",
+    "ja": "rotate-video",
+    "ko": "rotate-video",
+    "zh": "rotate-video"
+  },
+  "video-a-gif": {
+    "en": "video-to-gif",
+    "pt": "video-para-gif",
+    "fr": "video-en-gif",
+    "it": "video-in-gif",
+    "de": "video-in-gif",
+    "ca": "video-a-gif",
+    "eu": "bideotik-gifera",
+    "ru": "video-to-gif",
+    "ja": "video-to-gif",
+    "ko": "video-to-gif",
+    "zh": "video-to-gif"
+  },
+  "unir-videos": {
+    "en": "merge-videos",
+    "pt": "juntar-videos",
+    "fr": "fusionner-videos",
+    "it": "unire-video",
+    "de": "videos-zusammenfuegen",
+    "ca": "unir-videos",
+    "eu": "bideoak-elkartu",
+    "ru": "merge-videos",
+    "ja": "merge-videos",
+    "ko": "merge-videos",
+    "zh": "merge-videos"
+  },
+  "renombrar-archivos": {
+    "en": "rename-files",
+    "pt": "renomear-arquivos",
+    "fr": "renommer-fichiers",
+    "it": "rinominare-file",
+    "de": "dateien-umbenennen",
+    "ca": "canviar-nom-fitxers",
+    "eu": "fitxategiak-berrizendatu",
+    "ru": "rename-files",
+    "ja": "rename-files",
+    "ko": "rename-files",
+    "zh": "rename-files"
+  },
+  "imagen-a-bmp": {
+    "en": "image-to-bmp",
+    "pt": "imagem-para-bmp",
+    "fr": "image-en-bmp",
+    "it": "immagine-in-bmp",
+    "de": "bild-in-bmp",
+    "ca": "imatge-a-bmp",
+    "eu": "iruditik-bmpra",
+    "ru": "image-to-bmp",
+    "ja": "image-to-bmp",
+    "ko": "image-to-bmp",
+    "zh": "image-to-bmp"
   }
 }
