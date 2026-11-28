@@ -11,7 +11,7 @@
 // CI verifica que estén al día (`npm run pages:check`).
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { dirname, join } from 'node:path'
-import { CATEGORIES, FACEBOOK_URL, INSTAGRAM_URL, PAGES_UPDATED, PRIVACY_UPDATED, SITE, TIKTOK_URL, pages } from '../tools/pages.mjs'
+import { CATEGORIES, FEATURED, FACEBOOK_URL, INSTAGRAM_URL, PAGES_UPDATED, PRIVACY_UPDATED, SITE, TIKTOK_URL, pages } from '../tools/pages.mjs'
 import { KB_OWN, buildKb, kbJson } from '../tools/assistant/build.mjs'
 import { GUIDES_UPDATED } from '../tools/guides.mjs'
 import { GUIDE_IMAGES, ogShot } from '../tools/guide-images.mjs'
@@ -347,13 +347,15 @@ for (const loc of LANGS) for (const page of pages) emit(`${SITE_DIR}/${filePath(
 // ── Página "Todas las herramientas" (W-78) ──────────────────────────────────
 /** Herramientas de una categoría, en orden alfabético según el idioma. */
 /** ¿La página se lista en la categoría? (la suya o una de alsoIn, W-119). */
+/** Las más usadas primero en su categoría (W-154 i). */
+const featuredRank = (p) => (FEATURED.includes(p.slug) ? FEATURED.indexOf(p.slug) : FEATURED.length)
 const inCategory = (p, id) => p.category === id || (p.alsoIn ?? []).includes(id)
 function toolsIn(cat, loc) {
   const collator = new Intl.Collator(loc.lang, { sensitivity: 'base', numeric: true })
   return pages
     .filter((p) => inCategory(p, cat.id))
     .map((p) => ({ page: p, l: localized(p, loc) }))
-    .sort((a, b) => collator.compare(a.l.h1, b.l.h1))
+    .sort((a, b) => featuredRank(a.page) - featuredRank(b.page) || collator.compare(a.l.h1, b.l.h1))
 }
 
 function renderHub(loc) {

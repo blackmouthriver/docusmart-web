@@ -37,7 +37,7 @@ test('la barra lateral muestra las herramientas por categoría, busca y cambia d
   // La categoría de la herramienta abierta se despliega sola, con la herramienta marcada.
   const organize = nav.getByRole('button', { name: /Organizar PDF/ })
   await expect(organize).toHaveAttribute('aria-expanded', 'true')
-  await expect(nav.getByRole('link', { name: 'Unir PDFs' })).toHaveAttribute('aria-current', 'page')
+  await expect(nav.getByRole('link', { name: 'Unir PDF' })).toHaveAttribute('aria-current', 'page')
   // Tocar otra categoría despliega sus herramientas y lleva a su vista general (como "Todas las
   // herramientas", pero solo esa categoría).
   const security = nav.getByRole('button', { name: /Seguridad/ })
@@ -52,7 +52,7 @@ test('la barra lateral muestra las herramientas por categoría, busca y cambia d
   const screen = page.locator('.screen')
   await expect(screen.getByRole('heading', { level: 1 })).toHaveText('Seguridad')
   await expect(screen.getByRole('button', { name: /Proteger PDF/ })).toBeVisible()
-  await expect(screen.getByRole('button', { name: /Unir PDFs/ })).toHaveCount(0)
+  await expect(screen.getByRole('button', { name: /Unir PDF/ })).toHaveCount(0)
   await expect(screen.locator('.tools-jump')).toHaveCount(0)
   await nav.getByRole('link', { name: 'Proteger PDF' }).click()
   await expect(page).toHaveURL(/#\/pdf\/proteger/)
@@ -94,7 +94,7 @@ test('la barra lateral muestra las herramientas por categoría, busca y cambia d
   // El buscador filtra la barra y Esc lo limpia.
   const search = nav.getByRole('searchbox', { name: 'Buscar herramienta' })
   await search.fill('unir')
-  await expect(nav.getByRole('link', { name: 'Unir PDFs' })).toBeVisible()
+  await expect(nav.getByRole('link', { name: 'Unir PDF' })).toBeVisible()
   await expect(nav.getByRole('link', { name: 'Inicio' })).toHaveCount(0)
   await search.fill('zzzz')
   await expect(nav.getByText('Ninguna herramienta coincide')).toBeVisible()
@@ -127,12 +127,12 @@ test('la vista de una categoría: solo sus herramientas, buscar dentro y volver 
   const screen = page.locator('.screen')
   await expect(screen.getByRole('heading', { level: 1 })).toHaveText('Organizar PDF')
   await expect(page).toHaveTitle(/^Organizar PDF · /)
-  await expect(screen.getByRole('button', { name: /Unir PDFs/ })).toBeVisible()
+  await expect(screen.getByRole('button', { name: /Unir PDF/ })).toBeVisible()
   await expect(screen.getByRole('button', { name: /Proteger PDF/ })).toHaveCount(0)
   // El buscador filtra dentro de la categoría.
   await screen.getByRole('searchbox').fill('rotar')
   await expect(screen.locator('.quick')).toHaveCount(1)
-  await expect(screen.getByRole('button', { name: /Rotar páginas/ })).toBeVisible()
+  await expect(screen.getByRole('button', { name: /Rotar PDF/ })).toBeVisible()
   await screen.getByRole('searchbox').fill('zzz')
   await expect(screen.getByText('Ninguna herramienta coincide con tu búsqueda.')).toBeVisible()
   // "Todas las herramientas" vuelve a la lista completa con su carrusel.
