@@ -1,5 +1,5 @@
-// Publicidad (W-90): solo con consentimiento, en los 3 lugares acordados y nunca en la portada,
-// la política de privacidad ni el Visor. El script de AdSense se simula: no sale nada a la red.
+// Publicidad (W-90): solo con consentimiento, en páginas con contenido propio (herramientas, guías y
+// /herramientas) y nunca en la portada, la política de privacidad ni la app web. El script de AdSense se simula: no sale nada a la red.
 import type { Page } from '@playwright/test'
 import { expect, test } from './helpers'
 
@@ -57,16 +57,29 @@ test('en /herramientas va después de la tercera categoría', async ({ page }) =
   await expect(slot.locator('ins')).toHaveAttribute('data-ad-slot', '5485156078')
 })
 
-test('en la app va al pie de la pantalla y nunca en el Visor', async ({ page }) => {
+test('en las guías va antes de las preguntas frecuentes; el índice no lleva', async ({ page }) => {
   const requested = await fakeAdSense(page)
   await decide(page, 'granted')
-  await page.goto('/app/#/convertir')
-  const slot = page.locator('.ad-slot[data-ad="app"]')
-  await expect(slot.locator('ins')).toHaveAttribute('data-ad-slot', '3739783383')
+  await page.goto('/guias/unir-pdf-en-el-celular')
+  const slot = page.locator('.ad-slot[data-ad="guide"]')
+  await expect(slot).toHaveCount(1)
+  expect(await slot.evaluate((el) => !!el.nextElementSibling?.querySelector('.tp-faq'))).toBe(true)
   await slot.scrollIntoViewIfNeeded()
   await expect.poll(() => requested.length).toBeGreaterThan(0)
-  await page.goto('/app/#/ver')
+  await page.goto('/guias')
+  await page.waitForLoadState('networkidle')
   await expect(page.locator('.ad-slot')).toHaveCount(0)
+})
+
+test('la app web no tiene anuncios: sus pantallas son la herramienta (política de AdSense)', async ({ page }) => {
+  const requested = await fakeAdSense(page)
+  await decide(page, 'granted')
+  for (const hash of ['#/convertir', '#/herramientas', '#/pdf/unir']) {
+    await page.goto('/app/' + hash)
+    await page.waitForLoadState('networkidle')
+    await expect(page.locator('.ad-slot'), hash).toHaveCount(0)
+  }
+  expect(requested).toEqual([])
 })
 
 test('nunca hay anuncios en la portada ni en la política de privacidad', async ({ page }) => {

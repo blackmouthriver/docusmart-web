@@ -4,7 +4,6 @@ import { withViewTransition } from '../shared/platform/motion'
 import { ScreenSkeleton } from '../shared/ui/ui'
 import { Icon, type IconName } from '../shared/ui/Icon'
 import { consentNeeded, track, trackScreen } from '../shared/platform/analytics'
-import { AdSlot } from '../shared/ui/AdSlot'
 import { PLAY_URL } from '../shared/files/share'
 import { AppContext, parseHash, type Route } from './state'
 import { useT } from '../shared/i18n/I18n'
@@ -339,7 +338,6 @@ export function App() {
               <Suspense fallback={<ScreenSkeleton label={t('common.loading')} />}>{screen}</Suspense>
             </div>
             {/* Publicidad al pie (W-90), nunca en el Visor ni en la lectura; apagada sin IDs ni consentimiento. */}
-            {route.section !== 'ver' && !(route.section === 'estudio' && route.sub === 'lectura') && <AdSlot place="app" />}
           </div>
         </main>
 

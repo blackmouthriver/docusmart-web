@@ -12,8 +12,8 @@ const csp: string = firebase.hosting.headers
   .headers.find((h: { key: string }) => h.key === 'Content-Security-Policy').value
 const directive = (name: string) => csp.split(';').map((d) => d.trim()).find((d) => d.startsWith(name + ' ')) ?? ''
 
-const FILLED = { tool: '1234567890', hub: '', app: '' }
-const EMPTY = { tool: '', hub: '', app: '' }
+const FILLED = { tool: '1234567890', hub: '', guide: '' }
+const EMPTY = { tool: '', hub: '', guide: '' }
 
 describe('anuncios (W-90)', () => {
   it('los IDs de bloque están vacíos o tienen el formato de AdSense (10 dígitos)', () => {

@@ -18,7 +18,9 @@ La base ya está en el código y está **apagada**. Mientras `AD_SLOTS` (en
 |---|---|---|
 | Páginas de herramientas (`/unir-pdf`, `/en/merge-pdf`…) | Antes de las preguntas frecuentes, debajo de "Cómo… en 3 pasos" | Herramienta – entre pasos y preguntas |
 | `/herramientas` | Después de la tercera categoría | Herramientas – entre categorías |
-| App web (`/app/`) | Al pie de cada pantalla. Nunca en el Visor ni en la lectura | App web – pie de pantalla |
+| Guías (`/guias/<guía>`, `/en/guides/<guide>`…) | Antes de las preguntas frecuentes (el índice de guías no lleva) | Usa el bloque de herramientas hasta crear uno propio |
+
+La **app web** (`/app/`) ya no lleva anuncios desde el 2026-11-28: AdSense rechazó el sitio por «infracciones de las políticas» y sus pantallas son la herramienta sin contenido del editor (política «Valor del inventario»). El bloque «App web – pie de pantalla» queda sin usar.
 
 En la portada y en la política de privacidad nunca hay anuncios.
 
@@ -47,4 +49,4 @@ Reglas del espacio:
 
 ### Texto para la política de privacidad (borrador)
 
-> **Publicidad (Google AdSense).** Las páginas de herramientas, el listado de herramientas y la app web muestran anuncios de Google AdSense, que mantienen DocuSmart gratis. Solo se cargan si aceptas en el aviso de cookies. En el Espacio Económico Europeo, el Reino Unido y Suiza, Google te pedirá además tu consentimiento con su propio mensaje. Google y sus socios pueden usar cookies e identificadores para mostrar y medir anuncios, según su política: https://policies.google.com/technologies/ads. Puedes cambiar tu decisión en cualquier momento desde "Preferencias de analítica" o configurar los anuncios personalizados en https://adssettings.google.com. **Tus archivos nunca salen de tu navegador:** ni Google ni DocuSmart ven los documentos que procesas.
+> **Publicidad (Google AdSense).** Las páginas de herramientas, el listado de herramientas y las guías muestran anuncios de Google AdSense, que mantienen DocuSmart gratis. Solo se cargan si aceptas en el aviso de cookies. En el Espacio Económico Europeo, el Reino Unido y Suiza, Google te pedirá además tu consentimiento con su propio mensaje. Google y sus socios pueden usar cookies e identificadores para mostrar y medir anuncios, según su política: https://policies.google.com/technologies/ads. Puedes cambiar tu decisión en cualquier momento desde "Preferencias de analítica" o configurar los anuncios personalizados en https://adssettings.google.com. **Tus archivos nunca salen de tu navegador:** ni Google ni DocuSmart ven los documentos que procesas.
