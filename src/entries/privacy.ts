@@ -3,6 +3,7 @@
 import '../shared/platform/trustedTypes'
 import { registerServiceWorker } from '../shared/platform/pwa'
 import '../shared/platform/fonts'
+import './site-foot.css'
 import { applyAppearance, loadAppearance, watchSystemTheme } from '../app/appearance'
 import { initMotion, scrollBehavior } from '../shared/platform/motion'
 import { mountAssistantLauncher } from '../features/assistant/ui/launcher'

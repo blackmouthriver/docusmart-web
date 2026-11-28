@@ -20,6 +20,7 @@ import { mountAssistantLauncher } from '../features/assistant/ui/launcher'
 import { applyAppearance, loadAppearance, watchSystemTheme } from '../app/appearance'
 import '../shared/ui/motion.css'
 import './tool-page.css'
+import './site-foot.css'
 
 const PdfTool = lazy(() =>
   import('../features/pdf/ui/PdfTools').then((m) => ({

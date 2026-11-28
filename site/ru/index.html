@@ -506,23 +506,51 @@
   </section>
 </main>
 
-<footer>
-  <div class="wrap foot">
-    <a class="brand" href="#top"><img src="/img/icon.svg" alt="" width="28" height="28">DocuSmart</a>
-    <nav aria-label="Нижний колонтитул">
-      <a href="/privacidad">Политика конфиденциальности (на испанском)</a>
-      <button type="button" class="foot-link" data-consent-open hidden>Настройки аналитики</button>
-      <a href="/app/" data-track="web_app_footer">DocuSmart Web</a>
-      <a href="/ru/rukovodstva" data-track="guides_footer">Руководства</a>
-      <a href="mailto:supportdocusmart@docusmart.online">Контакты</a>
-      <a href="https://play.google.com/store/apps/details?id=com.docsmart" target="_blank" rel="noopener" data-track="play_store_6">Google Play</a>
-      <a href="https://www.facebook.com/profile.php?id=61596626852763" target="_blank" rel="noopener" data-track="facebook_footer">Facebook</a>
-      <a href="https://www.instagram.com/supportdocusmart/" target="_blank" rel="noopener" data-track="instagram_footer">Instagram</a>
-      <a href="https://www.tiktok.com/@docusmartsupport" target="_blank" rel="noopener" data-track="tiktok_footer">TikTok</a>
+<!-- footer:start -->
+<footer class="site-foot">
+  <div class="sf-inner">
+    <div class="sf-brand">
+      <a class="sf-logo" href="/ru/"><img src="/img/icon.svg" alt="" width="32" height="32">DocuSmart</a>
+      <p>Инструменты для ваших документов, которые работают в браузере, без загрузки файлов.</p>
+      <p class="sf-social">
+        <a href="https://www.facebook.com/profile.php?id=61596626852763" target="_blank" rel="noopener" data-track="facebook_footer">Facebook</a>
+        <a href="https://www.instagram.com/supportdocusmart/" target="_blank" rel="noopener" data-track="instagram_footer">Instagram</a>
+        <a href="https://www.tiktok.com/@docusmartsupport" target="_blank" rel="noopener" data-track="tiktok_footer">TikTok</a>
+      </p>
+    </div>
+    <nav class="sf-col" aria-label="Инструменты">
+      <h2 class="sf-title">Инструменты</h2>
+      <ul>
+        <li><a href="/ru/merge-pdf">Объединить PDF</a></li>
+        <li><a href="/ru/compress-pdf">Сжать PDF</a></li>
+        <li><a href="/ru/pdf-to-word">PDF в Word</a></li>
+        <li><a href="/ru/image-to-pdf">Изображение в PDF</a></li>
+        <li><a href="/ru/sign-pdf">Подписать PDF</a></li>
+        <li><a href="/ru/instrumenty">Все инструменты</a></li>
+      </ul>
     </nav>
-    <span>© <span id="year">2026</span> DocuSmart</span>
+    <nav class="sf-col" aria-label="Полезное">
+      <h2 class="sf-title">Полезное</h2>
+      <ul>
+        <li><a href="/ru/rukovodstva" data-track="guides_footer">Руководства</a></li>
+        <li><a href="/app/" data-track="web_app_footer">DocuSmart Web</a></li>
+        <li><a href="https://play.google.com/store/apps/details?id=com.docsmart" target="_blank" rel="noopener" data-track="play_store_footer">Приложение для Android</a></li>
+        <li><a href="/acerca-de">О DocuSmart</a></li>
+      </ul>
+    </nav>
+    <nav class="sf-col" aria-label="Правовая информация и контакты">
+      <h2 class="sf-title">Правовая информация и контакты</h2>
+      <ul>
+        <li><a href="/privacidad">Политика конфиденциальности</a></li>
+        <li><a href="/contacto">Контакты</a></li>
+        <li><a href="mailto:supportdocusmart@docusmart.online">supportdocusmart@docusmart.online</a></li>
+        <li><button type="button" class="sf-link" data-consent-open hidden>Настройки cookie</button></li>
+      </ul>
+    </nav>
   </div>
+  <p class="sf-bottom">© DocuSmart · docusmart.online</p>
 </footer>
+<!-- footer:end -->
 
 <script type="module" src="../../src/entries/landing.ts"></script>
 </body>
