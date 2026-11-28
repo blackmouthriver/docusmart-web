@@ -5,6 +5,7 @@
 // una vez por visita; al abrirlo por primera vez, halo y destellos pasan a un modo tranquilo.
 import './assistant.css'
 import { TEASER_DELAY_MS, TEASER_VISIBLE_MS, attentionState, launcherText, markSeen } from '../core/launcher'
+import { TUCK_DELTA, TUCK_IDLE_MS, TUCK_TOP, nextTucked } from '../core/tuck'
 import { mountSmarthy } from './smarthy'
 
 /** Trazos de los íconos (los mismos de src/shared/ui/Icon.tsx). */
@@ -139,9 +140,24 @@ export function mountAssistantLauncher(opts: LauncherOptions): () => void {
   sync()
   addEventListener('hashchange', sync)
 
+  // Al bajar por la página se aparta hacia el borde para no tapar opciones (W-154 k; el CSS lo aplica
+  // solo en pantallas angostas). Vuelve al subir o al detenerse.
+  let lastY = scrollY
+  let idle = 0
+  const onScroll = () => {
+    const tucked = !open && nextTucked(root.classList.contains('is-tucked'), lastY, scrollY)
+    if (Math.abs(scrollY - lastY) >= TUCK_DELTA || scrollY <= TUCK_TOP) lastY = scrollY
+    root.classList.toggle('is-tucked', tucked)
+    clearTimeout(idle)
+    idle = window.setTimeout(() => root.classList.remove('is-tucked'), TUCK_IDLE_MS)
+  }
+  addEventListener('scroll', onScroll, { passive: true })
+
   return () => {
     smarthy()
     timers.forEach(clearTimeout)
+    clearTimeout(idle)
+    removeEventListener('scroll', onScroll)
     removeEventListener('hashchange', sync)
     unmountPanel?.()
     root.remove()

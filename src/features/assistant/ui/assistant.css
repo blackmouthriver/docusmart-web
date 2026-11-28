@@ -184,3 +184,11 @@ button.as-action { border: 0; font: inherit; font-size: 13.5px; font-weight: 600
   .fab-halo, .fab-spark { display: none; }
   .fab-icon { transition: none; }
 }
+
+/* W-154 (k): en pantallas angostas, al bajar por la página el botón se aparta hacia el borde para no tapar
+   opciones; vuelve al subir o al detenerse (launcher.ts pone .is-tucked). */
+@media (max-width: 860px) {
+  .assistant-root { transition: transform 260ms var(--as-ease), opacity 260ms ease; }
+  .assistant-root.is-tucked { transform: translateX(calc(100% + 24px)); opacity: 0; pointer-events: none; }
+}
+@media (prefers-reduced-motion: reduce) { .assistant-root { transition: none; } }

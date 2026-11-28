@@ -901,7 +901,9 @@ function toolCountTexts(html, loc, file) {
     if (!re.test(out)) throw new Error(`${file} no tiene data-tool-count="${kind}"`)
     out = out.replace(re, (_, head) => head + esc(tpl.replace('{n}', String(pages.length))))
   }
-  return out
+  // «N formas de convertir» de la portada: las herramientas de la categoría Convertir (W-154).
+  if (!/<div class="conv-count">\d+<\/div>/.test(out)) throw new Error(`${file} no tiene conv-count`)
+  return out.replace(/<div class="conv-count">\d+<\/div>/, `<div class="conv-count">${pages.filter((p) => inCategory(p, 'convertir')).length}</div>`)
 }
 
 function landingBlocks(html, loc, file) {

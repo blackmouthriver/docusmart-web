@@ -213,6 +213,143 @@ async function contractPdf(version) {
   return Buffer.from(await doc.save())
 }
 
+/**
+ * Video de muestra (W-101 lote 4): un atardecer con un sol que sube y un tono de audio, grabado en el
+ * navegador (canvas + MediaRecorder). MP4 si el navegador lo graba; si no, WebM.
+ */
+async function sampleVideo(page, seconds) {
+  const out = await page.evaluate(async (secs) => {
+    const c = document.createElement('canvas')
+    c.width = 960
+    c.height = 540
+    const g = c.getContext('2d')
+    const stream = c.captureStream(30)
+    const ac = new AudioContext()
+    await ac.resume()
+    const osc = ac.createOscillator()
+    osc.frequency.value = 330
+    const gain = ac.createGain()
+    gain.gain.value = 0.2
+    const dst = ac.createMediaStreamDestination()
+    osc.connect(gain).connect(dst)
+    osc.start()
+    stream.addTrack(dst.stream.getAudioTracks()[0])
+    const type = MediaRecorder.isTypeSupported('video/mp4;codecs=avc1,mp4a.40.2') ? 'video/mp4;codecs=avc1,mp4a.40.2' : 'video/webm;codecs=vp8,opus'
+    const rec = new MediaRecorder(stream, { mimeType: type, videoBitsPerSecond: 4_000_000 })
+    const chunks = []
+    rec.ondataavailable = (e) => chunks.push(e.data)
+    rec.start(250)
+    const t0 = performance.now()
+    await new Promise((done) => {
+      const timer = setInterval(() => {
+        const t = (performance.now() - t0) / 1000
+        const sky = g.createLinearGradient(0, 0, 0, 540)
+        sky.addColorStop(0, '#1e3a8a')
+        sky.addColorStop(0.6, '#f97316')
+        sky.addColorStop(1, '#fde68a')
+        g.fillStyle = sky
+        g.fillRect(0, 0, 960, 540)
+        g.fillStyle = '#fef3c7'
+        g.beginPath()
+        g.arc(480, 420 - t * 14, 70, 0, Math.PI * 2)
+        g.fill()
+        g.fillStyle = '#0f172a'
+        g.beginPath()
+        g.moveTo(0, 540)
+        for (let x = 0; x <= 960; x += 40) g.lineTo(x, 430 + Math.sin(x / 90) * 30)
+        g.lineTo(960, 540)
+        g.fill()
+        if (t >= secs) {
+          clearInterval(timer)
+          done()
+        }
+      }, 33)
+    })
+    rec.requestData()
+    rec.stop()
+    await new Promise((r) => (rec.onstop = r))
+    osc.stop()
+    await ac.close()
+    const bytes = new Uint8Array(await new Blob(chunks).arrayBuffer())
+    let s = ''
+    for (let i = 0; i < bytes.length; i += 0x8000) s += String.fromCharCode(...bytes.subarray(i, i + 0x8000))
+    return { type: type.split(';')[0], b64: btoa(s) }
+  }, seconds)
+  return { buffer: Buffer.from(out.b64, 'base64'), type: out.type, ext: out.type === 'video/mp4' ? 'mp4' : 'webm' }
+}
+
+/** Foto de producto para Quitar fondo: una taza sobre una mesa, con una pared detrás. */
+async function productPhoto(page) {
+  const b64 = await page.evaluate(() => {
+    const c = document.createElement('canvas')
+    c.width = 1000
+    c.height = 1000
+    const g = c.getContext('2d')
+    const wall = g.createLinearGradient(0, 0, 1000, 700)
+    wall.addColorStop(0, '#d9cbb4')
+    wall.addColorStop(1, '#b9a88e')
+    g.fillStyle = wall
+    g.fillRect(0, 0, 1000, 700)
+    g.fillStyle = '#7a5636'
+    g.fillRect(0, 680, 1000, 320)
+    g.fillStyle = 'rgba(0,0,0,.25)'
+    g.beginPath()
+    g.ellipse(500, 810, 250, 40, 0, 0, Math.PI * 2)
+    g.fill()
+    // Asa
+    g.strokeStyle = '#1d4ed8'
+    g.lineWidth = 46
+    g.beginPath()
+    g.arc(700, 560, 95, -Math.PI / 2.2, Math.PI / 2.2)
+    g.stroke()
+    // Cuerpo
+    const body = g.createLinearGradient(290, 0, 710, 0)
+    body.addColorStop(0, '#1e40af')
+    body.addColorStop(0.45, '#3b82f6')
+    body.addColorStop(1, '#1e3a8a')
+    g.fillStyle = body
+    g.beginPath()
+    g.moveTo(290, 360)
+    g.lineTo(710, 360)
+    g.lineTo(680, 790)
+    g.quadraticCurveTo(500, 830, 320, 790)
+    g.closePath()
+    g.fill()
+    g.fillStyle = '#1e3a8a'
+    g.beginPath()
+    g.ellipse(500, 360, 210, 42, 0, 0, Math.PI * 2)
+    g.fill()
+    g.fillStyle = '#4a2c17'
+    g.beginPath()
+    g.ellipse(500, 366, 185, 30, 0, 0, Math.PI * 2)
+    g.fill()
+    g.fillStyle = '#fbfbf8'
+    g.font = 'bold 64px Arial'
+    g.textAlign = 'center'
+    g.fillText('CAFÉ', 500, 610)
+    return c.toDataURL('image/jpeg', 0.93).split(',')[1]
+  })
+  return Buffer.from(b64, 'base64')
+}
+
+/** CSV de muestra (inventado), con punto y coma y ceros a la izquierda como los exporta Excel en español. */
+const SAMPLE_CSV = [
+  'Código;Producto;Cantidad;Precio;Proveedor',
+  '00125;Cuaderno argollado;40;6.500;Papelería Central',
+  '00126;Lápiz negro N.° 2;120;900;Papelería Central',
+  '00210;Resma carta;15;18.900;Distribuidora Andina',
+  '00211;Carpeta plástica;60;2.300;Distribuidora Andina',
+  '00305;Marcador borrable;35;3.800;Útiles del Norte',
+  '00306;Borrador de nata;80;700;Útiles del Norte',
+].join('\r\n')
+
+/** Texto de muestra para el Contador de palabras (inventado). */
+const SAMPLE_TEXT = [
+  'El agua es el recurso más importante para la vida en el planeta. Sin agua no hay cultivos, no hay animales y no hay ciudades. Por eso cuidar el agua es una tarea de todos.',
+  'En casa podemos ahorrar agua con gestos sencillos: cerrar la llave mientras nos cepillamos, tomar duchas cortas y reparar las fugas a tiempo. En el colegio también podemos ayudar, recogiendo agua lluvia para regar las plantas.',
+  'Si cada familia ahorra un poco de agua cada día, al final del año el ahorro es enorme. El agua que no gastamos hoy es el agua que tendremos mañana.',
+].join('\n\n')
+
 /* ───────────── Servidor y navegador ───────────── */
 
 function startPreview() {
@@ -295,7 +432,9 @@ function readManifest() {
 const manifest = readManifest()
 const server = await startPreview()
 // En CI, el Chromium de Playwright; en un equipo, el Chrome instalado (como las pruebas).
-const browser = await chromium.launch(process.env.CI ? {} : { channel: 'chrome' })
+// El audio del video de muestra arranca sin que nadie toque la página.
+const args = ['--autoplay-policy=no-user-gesture-required']
+const browser = await chromium.launch(process.env.CI ? { args } : { channel: 'chrome', args })
 let failures = 0
 try {
   const helper = await browser.newPage()
@@ -310,6 +449,13 @@ try {
     broken: await brokenPdf(),
   }
   files.textScan = await photoPdf(files.textPhoto)
+  // Lote 4: video, voz, presentación, CSV, texto y foto de producto (todo de muestra).
+  files.video = await sampleVideo(helper, 8)
+  files.voice = readFileSync(join(root, 'tests', 'fixtures', 'audio', 'voz-es.wav'))
+  files.pptx = readFileSync(join(root, 'tests', 'fixtures', 'office', 'presentacion.pptx'))
+  files.csv = Buffer.from(SAMPLE_CSV, 'utf8')
+  files.text = SAMPLE_TEXT
+  files.product = await productPhoto(helper)
   // Una foto de celular con cámara, fecha y GPS (para Quitar metadatos): datos inventados.
   files.metaPhoto = Buffer.from(jpegWithMeta(photos[0], buildExif({ make: 'Apple', model: 'iPhone 15', date: '2026:11:20 09:41:00', gps: [4.6097, -74.0817] }), false))
   for (const [w, width] of Object.entries(SHOT_WIDTHS)) {
@@ -336,7 +482,8 @@ try {
           await page.goto(BASE + pagePath(tool, loc))
           await page.addStyleTag({ content: HIDE })
           const host = page.locator('#tool')
-          await host.locator('input[type=file]').first().waitFor({ state: 'attached' })
+          // La herramienta ya cargó (el Generador de contraseñas no tiene selector de archivos).
+          await host.locator('input[type=file], .pw-out').first().waitFor({ state: 'attached' })
           // Cada paso de la herramienta, en orden; se captura el que corresponde.
           for (const step of shot.steps) {
             await step.run({ page, host, files, lang: loc.lang })
