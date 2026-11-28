@@ -1515,3 +1515,13 @@ html[data-anim-bg="off"] .anim-bg { display: none; }
   .hero-card:has(+ .back) .hero-settings { top: 50%; transform: translateY(-50%); }
   .hero-card:has(+ .back)::before, .hero-card:has(+ .back)::after { display: none; }
 }
+
+/* W-154 (j, l): en el celular, controles de al menos 44 px de alto (lo que recomiendan Android y Apple) y
+   grupos de opciones que llenan cada fila parejo en vez de dejar una opción sola en otro renglón. */
+@media (max-width: 640px) {
+  .segmented { display: flex; width: 100%; }
+  .segmented button { flex: 1 1 auto; min-height: 44px; }
+  .back { min-height: 44px; }
+  .hero-settings { height: 44px; }
+  .qr-kind { height: 44px; }
+}
