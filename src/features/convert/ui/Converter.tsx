@@ -101,7 +101,7 @@ export function Converter({ sub }: { sub?: string }) {
             <span className={'ico ' + g.cls}><Icon name={g.icon} /></span>
             {g.title}
           </h3>
-          <div className="tool-grid">
+          <div className="tool-grid conv-grid">
             {g.list.map((x) => (
               <button key={x.id} type="button" className="tool-card" onClick={() => go('convertir', x.id)} style={{ flexDirection: 'column', gap: 12 }}>
                 <Pair conv={x} />

@@ -2,9 +2,9 @@
 // borrador se guarda como archivo .json que la persona descarga (nada queda en el navegador).
 // W-147.10: comparar con una oferta y carta de presentación con los mismos datos.
 import { useEffect, useMemo, useRef, useState, type ReactNode } from 'react'
-import { useApp } from '../../../app/state'
+import { useApp, go } from '../../../app/state'
 import { Icon } from '../../../shared/ui/Icon'
-import { BusyButton, HeroCard, Notice, Progress, Segmented, errorMessage } from '../../../shared/ui/ui'
+import { BackButton, BusyButton, HeroCard, Notice, Progress, Segmented, errorMessage } from '../../../shared/ui/ui'
 import { useT } from '../../../shared/i18n/I18n'
 import { cvText, matchOffer, type Keyword } from '../core/cvMatch'
 import { coverLetterText, letterPdfBlocks, letterWordDoc, type LetterTexts } from '../core/coverLetter'
@@ -81,6 +81,8 @@ export function CvScreen() {
   return (
     <>
       <HeroCard title={tr('tools.cv')} subtitle={tr('tools.cv.desc')} />
+      {/* Volver a «Crear documentos», como en las demás herramientas (W-154 p). */}
+      <BackButton label={tr('cat.documentos')} onClick={() => go('herramientas', 'documentos')} />
       <CvTool />
     </>
   )

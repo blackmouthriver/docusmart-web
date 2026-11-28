@@ -1,9 +1,9 @@
 // Cuentas de cobro, cotizaciones y recibos (W-130): un formulario que arma el PDF en el navegador.
 // Los datos de quien cobra (y los de pago) se pueden recordar en este navegador; nada se sube.
 import { lazy, Suspense, useEffect, useMemo, useState } from 'react'
-import { useApp } from '../../../app/state'
+import { useApp, go } from '../../../app/state'
 import { Icon } from '../../../shared/ui/Icon'
-import { BusyButton, HeroCard, Notice, Segmented, errorMessage } from '../../../shared/ui/ui'
+import { BackButton, BusyButton, HeroCard, Notice, Segmented, errorMessage } from '../../../shared/ui/ui'
 import { DocPreview, SaveOptions } from '../../../shared/ui/DocPreview'
 import { track } from '../../../shared/platform/analytics'
 import { tr } from '../../../shared/i18n/translate'
@@ -120,6 +120,8 @@ export function BillingScreen() {
   return (
     <>
       <HeroCard title={tr('tools.billing')} subtitle={tr('tools.billing.desc')} />
+      {/* Volver a «Crear documentos», como en las demás herramientas (W-154 p). */}
+      <BackButton label={tr('cat.documentos')} onClick={() => go('herramientas', 'documentos')} />
       <BillingTool />
     </>
   )
