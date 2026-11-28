@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest'
 import { durationParts, minWordLength, textStats, topWords, wordsOf } from '../../../../../src/features/text/core/stats'
+import { detectLanguage, stopwordsFor } from '../../../../../src/features/study/core/summarize'
 import { DEFAULT_DIFF, diffReport, diffTexts } from '../../../../../src/features/text/core/textDiff'
 import { DEFAULT_PASSWORD, MAX_LENGTH, MIN_LENGTH, clampLength, entropyBits, generatePassword, pools, randomInt, strength, type Rng } from '../../../../../src/features/text/core/password'
 
@@ -53,6 +54,16 @@ describe('topWords', () => {
     expect(top.map((t) => t.word)).not.toContain('el')
     expect(top.map((t) => t.word)).not.toContain('100')
     expect(topWords('', 'es')).toEqual([])
+  })
+
+  it('se salta las palabras vacías del idioma del texto (W-154)', () => {
+    const text = 'Las plantas necesitan agua para crecer, y las flores que tenemos para regalar también necesitan agua.'
+    const plain = topWords(text, 'es', 10).map((t) => t.word)
+    expect(plain).toEqual(expect.arrayContaining(['las', 'para']))
+    const top = topWords(text, 'es', 10, 3, stopwordsFor(detectLanguage(text))).map((t) => t.word)
+    expect(top.slice(0, 2)).toEqual(['agua', 'necesitan'])
+    for (const w of ['las', 'para', 'que']) expect(top).not.toContain(w)
+    expect(stopwordsFor('xx').size).toBe(0)
   })
   it('largo mínimo por idioma', () => {
     expect(minWordLength('ja')).toBe(2)

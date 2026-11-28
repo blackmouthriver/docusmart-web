@@ -43,6 +43,9 @@ const qrCard = (host) => host.locator('input[type=url]').first().locator('xpath=
 
 const pdfButton = (host, name) => host.getByRole('button', { name, exact: true })
 
+/** La tarjeta «Listo» de audio y video (la del resultado, con su reproductor). */
+const mediaResult = (host) => host.locator('.card[aria-live=polite]').filter({ has: host.page().locator('.media-player') }).last()
+
 export const SHOTS = [
   {
     tool: 'unir-pdf',
@@ -590,4 +593,159 @@ export const SHOTS = [
       },
     ],
   },
+  // Lote 4 (W-101): audio y video, quitar fondo, transcripción, PowerPoint, CSV y texto.
+  {
+    tool: 'video-a-mp3',
+    steps: [
+      { id: 'opciones', run: async ({ host, files }) => pickVideo(host, files), maxHeight: { escritorio: 900, movil: 1000 } },
+      { id: 'resultado', run: async ({ host }) => runMedia(host), target: mediaResult, maxHeight: { escritorio: 700, movil: 800 } },
+    ],
+  },
+  {
+    tool: 'comprimir-video',
+    steps: [
+      {
+        id: 'opciones',
+        run: async ({ host, files }) => {
+          await pickVideo(host, files)
+          // «Tamaño máximo»: WhatsApp (sin límite, Discord, WhatsApp, correo, otro).
+          await host.locator('.segmented').first().locator('button').nth(2).click()
+          await host.page().waitForTimeout(300)
+        },
+        maxHeight: { escritorio: 900, movil: 1100 },
+      },
+      { id: 'resultado', run: async ({ host }) => runMedia(host), target: mediaResult, maxHeight: { escritorio: 800, movil: 900 } },
+    ],
+  },
+  {
+    tool: 'recortar-audio-video',
+    steps: [
+      {
+        id: 'tramo',
+        run: async ({ host, files }) => {
+          await pickVideo(host, files)
+          const times = host.locator('.media-trim input')
+          await times.nth(0).fill('0:02')
+          await times.nth(1).fill('0:06')
+          await host.page().waitForTimeout(300)
+        },
+        maxHeight: { escritorio: 1000, movil: 1100 },
+      },
+    ],
+  },
+  {
+    tool: 'quitar-fondo',
+    steps: [
+      {
+        id: 'resultado',
+        run: async ({ host, files }) => {
+          await upload(host, [jpg('taza.jpg', files.product)])
+          await host.page().waitForTimeout(800)
+          await primary(host).click()
+          await host.locator('.compare-panel').last().locator('img, canvas').last().waitFor({ timeout: 240_000 })
+          await host.getByRole('button', { name: /Descargar|Download/ }).first().waitFor({ timeout: 240_000 })
+          await host.page().waitForTimeout(1000)
+        },
+        target: (host) => host.locator('.compare-panel').last(),
+        maxHeight: { escritorio: 760, movil: 900 },
+      },
+    ],
+  },
+  {
+    tool: 'audio-a-texto',
+    steps: [
+      {
+        id: 'texto',
+        run: async ({ host, files }) => {
+          await upload(host, [{ name: 'nota-de-voz.wav', mimeType: 'audio/wav', buffer: files.voice }])
+          await host.page().waitForTimeout(500)
+          await primary(host).click()
+          await host.locator('textarea').first().waitFor({ timeout: 300_000 })
+          await host.page().waitForTimeout(800)
+        },
+        target: (host) => host.locator('textarea').first().locator('xpath=ancestor::*[contains(@class,"card")][1]'),
+        maxHeight: { escritorio: 900, movil: 1000 },
+      },
+    ],
+  },
+  {
+    tool: 'powerpoint-a-pdf',
+    steps: [
+      {
+        id: 'resultado',
+        run: async ({ host, files }) => {
+          await upload(host, [{ name: 'presentacion.pptx', mimeType: 'application/vnd.openxmlformats-officedocument.presentationml.presentation', buffer: files.pptx }])
+          await host.page().waitForTimeout(1000)
+          await runAndWait(host)
+        },
+        target: panel,
+        maxHeight: { escritorio: 600, movil: 760 },
+      },
+    ],
+  },
+  {
+    tool: 'csv-a-excel',
+    steps: [
+      {
+        id: 'resultado',
+        run: async ({ host, files }) => {
+          await upload(host, [{ name: 'inventario.csv', mimeType: 'text/csv', buffer: files.csv }])
+          await host.page().waitForTimeout(1000)
+          await runAndWait(host)
+        },
+        target: panel,
+        maxHeight: { escritorio: 800, movil: 900 },
+      },
+    ],
+  },
+  {
+    tool: 'contador-de-palabras',
+    steps: [
+      {
+        id: 'conteo',
+        run: async ({ host, files }) => {
+          await host.locator('textarea').first().fill(files.text)
+          await host.page().waitForTimeout(500)
+        },
+        target: (host) => host.locator('textarea').first().locator('xpath=ancestor::*[contains(@class,"card")][1]'),
+        maxHeight: { escritorio: 800, movil: 1100 },
+      },
+      {
+        id: 'lectura',
+        run: async () => {},
+        target: (host) => host.locator('[data-testid=readability]').locator('xpath=ancestor::*[contains(@class,"card")][1]'),
+        maxHeight: { escritorio: 700, movil: 900 },
+      },
+    ],
+  },
+  {
+    tool: 'generador-de-contrasenas',
+    steps: [
+      {
+        id: 'contrasena',
+        run: async ({ host }) => {
+          // 20 caracteres y sin los que se confunden (0 y O, 1 y l).
+          const range = host.locator('input[type=range]').first()
+          await range.fill('20')
+          await host.locator('.check input[type=checkbox]').nth(4).check()
+          await host.page().waitForTimeout(300)
+        },
+        target: (host) => host.locator('.pw-out').locator('xpath=ancestor::*[contains(@class,"card")][1]'),
+        maxHeight: { escritorio: 900, movil: 1000 },
+      },
+    ],
+  },
 ]
+
+/** Elige el video de muestra y espera a que se vea (ya leyó su duración). */
+async function pickVideo(host, files) {
+  await upload(host, [{ name: `vacaciones.${files.video.ext}`, mimeType: files.video.type, buffer: files.video.buffer }])
+  await host.locator('.media-player').first().waitFor({ timeout: 30_000 })
+  await host.page().waitForTimeout(800)
+}
+/** Pulsa el botón principal y espera la tarjeta «Listo». */
+async function runMedia(host) {
+  await primary(host).click()
+  await mediaResult(host).waitFor({ timeout: 120_000 })
+  await host.page().waitForTimeout(800)
+}

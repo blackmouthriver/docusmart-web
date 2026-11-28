@@ -318,6 +318,7 @@ p { margin: 0; }
 .tools-search { position: relative; display: block; margin-top: 16px; }
 .tools-search svg { position: absolute; left: 16px; top: 50%; width: 20px; height: 20px; translate: 0 -50%; color: var(--ink-faint); pointer-events: none; }
 .tools-search .input { width: 100%; height: 52px; padding-left: 46px; border-radius: 999px; font-size: 16px; }
+.tools-results { margin-top: 20px; }
 .tools-jump { position: sticky; top: 0; z-index: 5; overflow: hidden; margin: 12px -4px 0; padding: 10px 4px; background: color-mix(in srgb, var(--paper) 90%, transparent); backdrop-filter: blur(10px); }
 /* Las categorías entran y salen difuminadas: la máscara va en el contenedor fijo, no en la tira que
    se mueve (así el borde nunca se ve cortado). */
@@ -1331,7 +1332,7 @@ html[data-anim-bg="off"] .anim-bg { display: none; }
 .nav-cat { min-width: 0; }
 /* Nombres largos ("Optimizar y archivar") en dos líneas en vez de cortarse */
 .shell:not(.is-collapsed):not(.is-opening):not(.is-closing) .side-nav > .nav-item, .shell:not(.is-collapsed):not(.is-opening):not(.is-closing) .nav-cat-btn, .shell:not(.is-collapsed):not(.is-opening):not(.is-closing) .nav-sub { height: auto; min-height: 44px; padding-block: 7px; gap: 10px; }
-.shell:not(.is-collapsed):not(.is-opening):not(.is-closing) .side-nav > .nav-item .nav-label, .shell:not(.is-collapsed):not(.is-opening):not(.is-closing) .nav-cat-btn .nav-label, .shell:not(.is-collapsed):not(.is-opening):not(.is-closing) .nav-sub .nav-label { white-space: normal; line-height: 1.25; overflow-wrap: anywhere; }
+.shell:not(.is-collapsed):not(.is-opening):not(.is-closing) .side-nav > .nav-item .nav-label, .shell:not(.is-collapsed):not(.is-opening):not(.is-closing) .nav-cat-btn .nav-label, .shell:not(.is-collapsed):not(.is-opening):not(.is-closing) .nav-sub .nav-label { white-space: normal; line-height: 1.25; overflow-wrap: break-word; }
 .shell:not(.is-collapsed):not(.is-opening):not(.is-closing) .nav-sub { min-height: 38px; padding-block: 6px; }
 .nav-cat-btn { width: 100%; border: 0; background: none; font: inherit; font-weight: 600; cursor: pointer; text-align: left; }
 .nav-cat-btn:disabled { cursor: default; }

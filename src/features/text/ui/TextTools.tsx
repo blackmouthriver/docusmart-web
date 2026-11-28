@@ -11,7 +11,7 @@ import type { MessageKey } from '../../../shared/i18n/messages/es'
 import { CHAR_LIMITS, durationParts, minWordLength, readability, textStats, topWords } from '../core/stats'
 import { DEFAULT_DIFF, diffReport, diffTexts, refineParts, sideBySide, type DiffOptions, type DiffPart } from '../core/textDiff'
 import { DEFAULT_PASSPHRASE, DEFAULT_PASSWORD, MAX_LENGTH, MAX_WORDS, MIN_LENGTH, MIN_WORDS, SEPARATORS, entropyBits, generatePassphrase, generatePassword, passphraseBits, passphraseLang, pools, strength, type PassphraseOptions, type PasswordOptions } from '../core/password'
-import { detectLanguage } from '../../study/core/summarize'
+import { detectLanguage, stopwordsFor } from '../../study/core/summarize'
 
 export type TextToolId = 'contar' | 'comparar' | 'contrasena' | 'resumir'
 export const TEXT_TOOLS: readonly TextToolId[] = ['contar', 'comparar', 'contrasena', 'resumir']
@@ -100,7 +100,8 @@ function WordCounter() {
   const { lang } = useT()
   const [text, setText] = useState('')
   const stats = useMemo(() => textStats(text, lang), [text, lang])
-  const top = useMemo(() => topWords(text, lang, 10, minWordLength(lang)), [text, lang])
+  // Sin artículos ni preposiciones («las», «para», «que»), según el idioma del texto.
+  const top = useMemo(() => topWords(text, lang, 10, minWordLength(lang), stopwordsFor(detectLanguage(text))), [text, lang])
   // El nivel de lectura usa el idioma del texto (no el de la web).
   const level = useMemo(() => (text.trim() ? readability(text, detectLanguage(text)) : null), [text])
   const time = (min: number) => {
@@ -176,7 +177,7 @@ function WordCounter() {
             {top.map((w) => (
               <li key={w.word}>
                 <b>{w.word}</b>
-                <span className="faint">{tr('txt.times', { n: w.count })} · {nf.format(w.percent)} %</span>
+                <span className="faint">{w.count === 1 ? tr('txt.timesOne') : tr('txt.times', { n: w.count })} · {nf.format(w.percent)} %</span>
               </li>
             ))}
           </ol>

@@ -34,6 +34,9 @@ const STOPWORDS: Record<string, Set<string>> = {
   ko: new Set(words('그리고 그러나 하지만 그래서 또는 및 등 이 그 저 것 수 있다 있는 없는 하는 하고 한다 했다 에서 으로 에게 의 를 을 는 은 가 이다 입니다 합니다 됩니다 그것 이것 저것 때문에 위해 대한 통해')),
 }
 
+/** Palabras vacías del idioma (artículos, preposiciones…), o ninguna si no hay lista. */
+export const stopwordsFor = (lang: string): ReadonlySet<string> => STOPWORDS[lang] ?? new Set()
+
 /** Idioma del texto: por la escritura (chino, japonés, coreano, ruso) o, si es latino, por sus palabras vacías. */
 export function detectLanguage(text: string): string {
   const sample = text.slice(0, 4000)
