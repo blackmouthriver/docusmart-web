@@ -125,3 +125,6 @@ code { font-size: .88em; padding: 1px 6px; border-radius: 6px; background: var(-
   .pv-ico { display: none; }
   body { background: #fff; color: #000; }
 }
+
+/* W-154 (j): en el celular, el índice con objetivos táctiles de 44 px. */
+@media (max-width: 900px) { .pv-toc a { min-height: 44px; display: flex; align-items: center; } }

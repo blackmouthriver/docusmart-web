@@ -5,6 +5,8 @@
 // una vez por visita; al abrirlo por primera vez, halo y destellos pasan a un modo tranquilo.
 import './assistant.css'
 import { TEASER_DELAY_MS, TEASER_VISIBLE_MS, attentionState, launcherText, markSeen } from '../core/launcher'
+import { TUCK_DELTA, TUCK_IDLE_MS, TUCK_TOP, nextTucked } from '../core/tuck'
+import { mountSmarthy } from './smarthy'
 
 /** Trazos de los íconos (los mismos de src/shared/ui/Icon.tsx). */
 const CHAT = 'M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z'
@@ -64,6 +66,8 @@ export function mountAssistantLauncher(opts: LauncherOptions): () => void {
   fab.setAttribute('aria-expanded', 'false')
   fab.title = text.label
   fab.append(el('span', 'fab-halo'), el('span', 'fab-halo fab-halo-2'), icon(CHAT, 'fab-icon fab-chat'), icon(CLOSE, 'fab-icon fab-close'), el('i', 'fab-spark s1'), el('i', 'fab-spark s2'), el('i', 'fab-spark s3'))
+  // W-153: Smarthy reemplaza el ícono de chat (si sus imágenes no cargan, vuelve el ícono).
+  const smarthy = mountSmarthy(fab, { tool: () => opts.context ?? (opts.inApp ? location.hash : '') })
 
   // Burbuja de bienvenida (una vez por visita).
   const teaser = el('div', 'assistant-teaser')
@@ -136,8 +140,24 @@ export function mountAssistantLauncher(opts: LauncherOptions): () => void {
   sync()
   addEventListener('hashchange', sync)
 
+  // Al bajar por la página se aparta hacia el borde para no tapar opciones (W-154 k; el CSS lo aplica
+  // solo en pantallas angostas). Vuelve al subir o al detenerse.
+  let lastY = scrollY
+  let idle = 0
+  const onScroll = () => {
+    const tucked = !open && nextTucked(root.classList.contains('is-tucked'), lastY, scrollY)
+    if (Math.abs(scrollY - lastY) >= TUCK_DELTA || scrollY <= TUCK_TOP) lastY = scrollY
+    root.classList.toggle('is-tucked', tucked)
+    clearTimeout(idle)
+    idle = window.setTimeout(() => root.classList.remove('is-tucked'), TUCK_IDLE_MS)
+  }
+  addEventListener('scroll', onScroll, { passive: true })
+
   return () => {
+    smarthy()
     timers.forEach(clearTimeout)
+    clearTimeout(idle)
+    removeEventListener('scroll', onScroll)
     removeEventListener('hashchange', sync)
     unmountPanel?.()
     root.remove()

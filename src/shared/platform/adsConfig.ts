@@ -11,8 +11,11 @@ export const ADS_CLIENT = 'ca-pub-1109506701099935'
 export const ADS_ORIGIN = 'https://pagead2.googlesyndication.com'
 export const ADS_SCRIPT = `${ADS_ORIGIN}/pagead/js/adsbygoogle.js?client=${ADS_CLIENT}`
 
-/** Dónde puede ir un anuncio. Nunca en la portada ni en la política de privacidad. */
-export type AdPlace = 'tool' | 'hub' | 'app'
+/**
+ * Dónde puede ir un anuncio: solo en páginas con contenido propio (W-154/AdSense, 2026-11-28). Nunca en la
+ * portada, la política de privacidad ni la app web (sus pantallas son la herramienta, sin texto del editor).
+ */
+export type AdPlace = 'tool' | 'hub' | 'guide'
 
 /** `data-ad-slot` de cada bloque Display adaptable creado en AdSense. */
 export const AD_SLOTS: Record<AdPlace, string> = {
@@ -20,8 +23,8 @@ export const AD_SLOTS: Record<AdPlace, string> = {
   tool: '2392088871',
   /** "Herramientas – entre categorías" */
   hub: '5485156078',
-  /** "App web – pie de pantalla" */
-  app: '3739783383',
+  /** Guías: antes de las preguntas frecuentes. Usa el mismo bloque que las herramientas hasta crear uno propio. */
+  guide: '2392088871',
 }
 
 export function adsEnabled(slots: Record<AdPlace, string> = AD_SLOTS): boolean {

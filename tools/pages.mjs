@@ -20,7 +20,7 @@ export const TIKTOK_URL = 'https://www.tiktok.com/@docusmartsupport'
 /** Última revisión del contenido de portada, /herramientas y páginas de herramienta (<lastmod> del sitemap). Actualizar al cambiar sus textos. */
 export const PAGES_UPDATED = '2026-11-20'
 /** Fecha de la versión vigente de /privacidad (<lastmod> del sitemap). */
-export const PRIVACY_UPDATED = '2026-11-12'
+export const PRIVACY_UPDATED = '2026-11-28'
 
 /** Categorías de herramientas (W-76), en el orden en que se muestran. Nombres en tools/locales (ui.cats). */
 export const CATEGORIES = [
@@ -1455,6 +1455,93 @@ export const pages = [
       ["¿Conserva la transparencia?", "Sí. A diferencia de JPG, WebP mantiene las zonas transparentes de tus PNG."],
       ["¿Puedo convertir varias imágenes a la vez?", "Sí. Elige todas las que quieras: se convierten una por una y se descargan juntas en un ZIP."],
       ["¿Mis imágenes se suben a internet?", "No. La conversión se hace en tu navegador; tus imágenes no salen de tu equipo."],
+    ],
+  },
+  // Herramientas de la app que no tenían página pública (W-154 e).
+  {
+    slug: 'girar-video',
+    category: 'multimedia',
+    tool: { kind: 'media', id: 'girar' },
+    title: "Girar video online gratis, sin perder calidad | DocuSmart",
+    description: "Endereza un video grabado de lado o al revés: gíralo 90° o voltéalo como un espejo, sin recomprimirlo. Gratis y sin subir el video.",
+    h1: "Girar video",
+    howTo: "Cómo girar un video en 3 pasos",
+    lead: "¿Grabaste con el celular de lado y el video se ve acostado? Gíralo en segundos, sin perder calidad y sin instalar nada.",
+    short: "Endereza o voltea un video",
+    steps: ["Elige el video que quieres girar.", "Pulsa \"Izquierda\" o \"Derecha\" hasta que se vea derecho, o \"Voltear horizontal\" para reflejarlo como un espejo.", "Pulsa \"Girar video\" y descarga el resultado."],
+    faq: [
+      ["¿Pierde calidad?", "No. El giro se guarda en el video sin volver a comprimirlo, así que queda igual que el original y el proceso es casi instantáneo."],
+      ["¿Sirve con videos del iPhone y de Android?", "Sí. Funciona con MP4, MOV y WebM, los formatos que graban los celulares."],
+      ["¿Mis videos se suben a internet?", "No. Todo se hace en tu navegador: el video nunca sale de tu dispositivo."],
+    ],
+  },
+  {
+    slug: 'video-a-gif',
+    category: 'multimedia',
+    tool: { kind: 'media', id: 'gif' },
+    title: "Convertir video a GIF animado online gratis | DocuSmart",
+    description: "Convierte un tramo de un video en un GIF animado: elige el inicio, el final, el ancho y la fluidez. Gratis, sin marcas de agua y sin subir el video.",
+    h1: "Video a GIF",
+    howTo: "Cómo convertir un video en GIF en 3 pasos",
+    lead: "Haz un GIF con el mejor momento de un video para compartirlo en un chat, un correo o una presentación, sin instalar programas.",
+    short: "Un tramo del video como GIF",
+    steps: ["Elige el video.", "Marca el inicio y el final del tramo y elige el ancho (320, 480 o 640 px) y la fluidez.", "Pulsa \"Crear GIF\" y descarga el GIF animado."],
+    faq: [
+      ["¿Cuánto puede durar el GIF?", "Hasta 30 segundos. Un GIF más largo pesaría demasiado; para eso es mejor compartir el video."],
+      ["¿Pone marca de agua?", "No. El GIF sale limpio, sin marcas ni logotipos."],
+      ["¿Mis videos se suben a internet?", "No. El GIF se crea en tu navegador; el video nunca sale de tu dispositivo."],
+    ],
+  },
+  {
+    slug: 'unir-videos',
+    category: 'multimedia',
+    tool: { kind: 'media', id: 'unir' },
+    title: "Unir videos online gratis, en el orden que quieras | DocuSmart",
+    description: "Junta dos o más videos en uno solo y ordénalos con las flechas, hasta 20 a la vez. Gratis, sin marcas de agua y sin subir tus videos a ningún servidor.",
+    h1: "Unir videos",
+    howTo: "Cómo unir videos en 3 pasos",
+    lead: "Junta los clips de un viaje, las partes de una grabación o varias tomas en un solo video, directamente en el navegador.",
+    short: "Varios videos en uno solo",
+    steps: ["Elige dos o más videos.", "Ordénalos con las flechas: el primero de la lista es el comienzo.", "Pulsa \"Unir videos\" y descarga el video completo."],
+    faq: [
+      ["¿Cuántos videos puedo unir?", "Hasta 20 a la vez."],
+      ["¿Se desincroniza el sonido?", "No. Cada video conserva su sonido en su lugar, uno después del otro."],
+      ["¿Mis videos se suben a internet?", "No. Se unen en tu navegador; tus videos nunca salen de tu dispositivo."],
+    ],
+  },
+  {
+    slug: 'renombrar-archivos',
+    category: 'archivos',
+    tool: { kind: 'archive', id: 'renombrar' },
+    title: "Renombrar varios archivos a la vez, online gratis | DocuSmart",
+    description: "Cambia el nombre de muchos archivos de una vez: buscar y reemplazar, texto al inicio o al final, numeración y mayúsculas. Gratis y sin subirlos.",
+    h1: "Renombrar archivos",
+    howTo: "Cómo renombrar varios archivos en 3 pasos",
+    lead: "Ordena las fotos de un viaje, los documentos de un trámite o las facturas del mes con nombres claros, sin cambiarlos uno por uno.",
+    short: "Cambia el nombre de muchos archivos",
+    steps: ["Elige los archivos, de cualquier tipo.", "Escribe un nombre nuevo, busca y reemplaza, agrega texto al inicio o al final o numéralos (1, 2, 3…), y mira cómo quedarán.", "Pulsa \"Renombrar y descargar ZIP\"."],
+    faq: [
+      ["¿Se modifican los archivos?", "No. Solo cambia el nombre; el contenido queda exactamente igual."],
+      ["¿Por qué se descargan en un ZIP?", "Porque el navegador no puede cambiar el nombre de los archivos de tu equipo: te entrega copias con el nombre nuevo, todas juntas en un ZIP."],
+      ["¿Mis archivos se suben a internet?", "No. Todo se hace en tu navegador."],
+    ],
+  },
+  {
+    slug: 'imagen-a-bmp',
+    category: 'convertir',
+    alsoIn: ['imagen'],
+    tool: { kind: 'conv', id: 'img-bmp' },
+    title: "Convertir imagen a BMP online gratis | DocuSmart",
+    description: "Convierte imágenes JPG, PNG o WebP a BMP, el mapa de bits sin compresión que piden algunos programas y equipos. Varias a la vez, gratis y sin subirlas.",
+    h1: "Imagen a BMP",
+    howTo: "Cómo convertir una imagen a BMP en 3 pasos",
+    lead: "Algunos programas antiguos, bordadoras, máquinas de corte o pantallas solo aceptan BMP. Convierte tus imágenes en segundos.",
+    short: "Mapa de bits sin compresión",
+    steps: ["Elige o arrastra una o varias imágenes (JPG, PNG, WebP…).", "Pulsa \"Convertir\".", "Descarga el BMP; si convertiste varias, vienen juntas en un ZIP."],
+    faq: [
+      ["¿Por qué el BMP pesa tanto?", "Porque no se comprime: guarda cada píxel tal cual. Por eso conviene solo cuando un programa o un equipo lo pide."],
+      ["¿Conserva la transparencia?", "No. El BMP no tiene transparencia: las zonas transparentes quedan en blanco."],
+      ["¿Mis imágenes se suben a internet?", "No. La conversión se hace en tu navegador."],
     ],
   },
 ]
