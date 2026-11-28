@@ -3,8 +3,8 @@
  *  - Solo si hay ID para ese lugar (adsConfig.ts) y el visitante aceptó en el
  *    aviso de cookies. Sin las dos cosas no se descarga nada de Google.
  *  - Nunca encima de la herramienta, del resultado ni del visor: en las páginas
- *    de herramientas va antes de las preguntas frecuentes; en /herramientas,
- *    después de la tercera categoría; en la app, al pie de la pantalla.
+ *    de herramientas y en las guías va antes de las preguntas frecuentes; en
+ *    /herramientas, después de la tercera categoría. En la app web no hay anuncios.
  *  - Carga diferida: el bloque se pide cuando está por entrar en pantalla.
  *  - Si el visitante retira el consentimiento, los espacios desaparecen.
  */
@@ -68,7 +68,7 @@ export function createAdSlot(place: AdPlace, lang = document.documentElement.lan
 
 /** Dónde va el anuncio en las páginas estáticas: antes de las preguntas o tras la 3.ª categoría. */
 function anchorFor(place: AdPlace): { node: Element; before: boolean } | null {
-  if (place === 'tool') {
+  if (place === 'tool' || place === 'guide') {
     const faq = document.querySelector('.tp-faq')?.closest('section')
     return faq ? { node: faq, before: true } : null
   }
@@ -79,8 +79,8 @@ function anchorFor(place: AdPlace): { node: Element; before: boolean } | null {
   return null
 }
 
-/** Páginas de herramientas y /herramientas: coloca el espacio y lo sigue según el consentimiento. */
-export function mountPageAd(place: 'tool' | 'hub') {
+/** Páginas de herramientas, guías y /herramientas: coloca el espacio y lo sigue según el consentimiento. */
+export function mountPageAd(place: AdPlace) {
   if (AD_SLOTS[place].trim() === '') return
   const sync = () => {
     const current = document.querySelector(`.ad-slot[data-ad="${place}"]`)

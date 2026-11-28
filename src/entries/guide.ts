@@ -13,6 +13,7 @@ import { initMotion } from '../shared/platform/motion'
 import { rememberLangChoice } from '../shared/platform/langChoice'
 import { applyAppearance, loadAppearance, watchSystemTheme } from '../app/appearance'
 import { mountAssistantLauncher } from '../features/assistant/ui/launcher'
+import { mountPageAd } from '../shared/platform/ads'
 
 initAnalytics()
 mountConsentBanner()
@@ -23,4 +24,6 @@ watchSystemTheme(loadAppearance)
 // Índice (/guias, /en/guides…) o una guía (/guias/<slug>, /en/guides/<slug>…).
 trackScreen(/^(\/[a-z]{2})?\/[a-z]+$/.test(location.pathname) ? 'Guides' : 'Guide')
 mountAssistantLauncher({ lang: document.documentElement.lang })
+// Publicidad (W-90): en cada guía, antes de las preguntas frecuentes (el índice no tiene preguntas: no lleva).
+mountPageAd('guide')
 registerServiceWorker()
