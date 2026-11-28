@@ -3,6 +3,7 @@
 
 import { TOOL_GUIDES_2 } from './guides-herramientas-2.mjs'
 import { TOOL_GUIDES_3 } from './guides-herramientas-3.mjs'
+import { TOOL_GUIDES_4 } from './guides-herramientas-4.mjs'
 
 const UPDATED = '2026-11-25'
 
@@ -528,3 +529,5 @@ export const TOOL_GUIDES = [
 TOOL_GUIDES.push(...TOOL_GUIDES_2)
 // Lote 3 (tools/guides-herramientas-3.mjs).
 TOOL_GUIDES.push(...TOOL_GUIDES_3)
+// Lote 4 (tools/guides-herramientas-4.mjs).
+TOOL_GUIDES.push(...TOOL_GUIDES_4)

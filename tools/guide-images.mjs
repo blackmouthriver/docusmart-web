@@ -730,6 +730,121 @@ export const GUIDE_IMAGES = {
       },
     },
   ],
+  // Lote 4 (W-101): primero en español; los demás idiomas se suman al traducir.
+  'sacar-el-audio-de-un-video': [
+    {
+      section: 1,
+      after: 1,
+      shot: 'video-a-mp3/opciones',
+      alt: {
+        es: 'Video a MP3 con el video vacaciones.mp4 cargado (852 KB, 8 segundos, 960 × 540), su reproductor, las opciones de formato MP3, M4A, WAV y OGG, la calidad Normal o Alta y el botón Extraer audio.',
+      },
+    },
+    {
+      section: 1,
+      after: 2,
+      shot: 'video-a-mp3/resultado',
+      alt: {
+        es: 'Audio listo: reproductor del MP3 extraído, el nombre del archivo y los botones Descargar, Compartir, Google Drive y Dropbox.',
+      },
+    },
+  ],
+  'comprimir-un-video-para-whatsapp': [
+    {
+      section: 1,
+      after: 0,
+      shot: 'comprimir-video/opciones',
+      alt: {
+        es: 'Comprimir video con el video vacaciones.mp4 cargado y la opción Tamaño máximo en WhatsApp (16 MB), junto a Por calidad, Discord (10 MB), Correo (25 MB) y Otro, y el botón Comprimir video.',
+      },
+    },
+    {
+      section: 1,
+      after: 1,
+      shot: 'comprimir-video/resultado',
+      alt: {
+        es: 'Video comprimido listo: pasó de 845 KB a 482 KB (43 % menos), con un reproductor para revisarlo, el nombre vacaciones-comprimido.mp4 y el botón Descargar.',
+      },
+    },
+  ],
+  'recortar-un-video-o-un-audio': [
+    {
+      section: 0,
+      after: 1,
+      shot: 'recortar-audio-video/tramo',
+      alt: {
+        es: 'Recortar audio o video con el video cargado, Inicio en 0:02 y Final en 0:06, los botones Marcar inicio aquí y Marcar final aquí, la duración del recorte (0:04) y el botón Recortar.',
+      },
+    },
+  ],
+  'quitar-el-fondo-de-una-foto': [
+    {
+      section: 0,
+      after: 2,
+      shot: 'quitar-fondo/resultado',
+      alt: {
+        es: 'Quitar fondo: la foto de una taza azul sobre una mesa, antes con la pared y la mesa de fondo y después sola, con el fondo transparente.',
+      },
+    },
+  ],
+  'pasar-un-audio-a-texto': [
+    {
+      section: 0,
+      after: 2,
+      shot: 'audio-a-texto/texto',
+      alt: {
+        es: 'Transcripción de una nota de voz en español, con el idioma detectado, el texto editable y los botones Copiar, .txt, Word (.docx), .srt y .vtt.',
+      },
+    },
+  ],
+  'convertir-un-powerpoint-a-pdf': [
+    {
+      section: 1,
+      after: 1,
+      shot: 'powerpoint-a-pdf/resultado',
+      alt: {
+        es: 'PowerPoint a PDF: a la izquierda la presentación .pptx de 41 KB y a la derecha el PDF de 3 páginas con la portada «Informe trimestral», el nombre del archivo y el botón Descargar.',
+      },
+    },
+  ],
+  'abrir-un-csv-en-excel': [
+    {
+      section: 1,
+      after: 1,
+      shot: 'csv-a-excel/resultado',
+      alt: {
+        es: 'CSV a Excel: el archivo inventario.csv convertido en una hoja con las columnas Código, Producto, Cantidad, Precio y Proveedor, los códigos con sus ceros a la izquierda y el aviso de 7 filas en 1 hoja.',
+      },
+    },
+  ],
+  'contar-las-palabras-de-un-texto': [
+    {
+      section: 0,
+      after: 1,
+      shot: 'contador-de-palabras/conteo',
+      alt: {
+        es: 'Contador de palabras con un texto sobre el agua: 101 palabras, 548 caracteres, 446 sin espacios, 7 frases, 3 párrafos, 5 líneas y tiempos de lectura y en voz alta.',
+      },
+    },
+    {
+      section: 2,
+      after: 0,
+      shot: 'contador-de-palabras/lectura',
+      alt: {
+        es: 'Nivel de lectura del texto: 89 de 100, fácil, con una barra verde y la fórmula de Fernández Huerta usada para el español.',
+      },
+    },
+  ],
+  'crear-una-contrasena-segura': [
+    {
+      section: 1,
+      after: 1,
+      shot: 'generador-de-contrasenas/contrasena',
+      alt: {
+        es: 'Generador de contraseñas con una contraseña de 20 caracteres, fuerza muy fuerte, los botones Copiar y Generar otra, y las opciones de minúsculas, mayúsculas, números, símbolos y evitar caracteres que se confunden.',
+      },
+    },
+  ],
 }
 
 /**
