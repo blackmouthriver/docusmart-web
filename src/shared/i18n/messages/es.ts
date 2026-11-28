@@ -2275,6 +2275,7 @@ export const es = {
   'txt.top': "Palabras más repetidas",
   'txt.topEmpty': "Escribe un texto para ver sus palabras más repetidas.",
   'txt.times': "{n} veces",
+  'txt.timesOne': "1 vez",
   'txt.original': "Texto original",
   'txt.changed': "Texto modificado",
   'txt.by': "Comparar",

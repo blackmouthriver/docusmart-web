@@ -154,13 +154,13 @@ export type WordCount = { word: string; count: number; percent: number }
  * Las palabras que más se repiten (densidad de palabras clave), en minúsculas. Se omiten las
  * muy cortas (artículos y preposiciones) y los números.
  */
-export function topWords(text: string, locale = 'es', limit = 10, minLength = 3): WordCount[] {
+export function topWords(text: string, locale = 'es', limit = 10, minLength = 3, skip: ReadonlySet<string> = new Set()): WordCount[] {
   const words = wordsOf(text, locale)
   if (!words.length) return []
   const counts = new Map<string, number>()
   for (const w of words) {
     const k = w.toLocaleLowerCase(locale)
-    if (Array.from(k).length < minLength || /^\p{N}+$/u.test(k) || isLink(w)) continue
+    if (Array.from(k).length < minLength || /^\p{N}+$/u.test(k) || isLink(w) || skip.has(k)) continue
     counts.set(k, (counts.get(k) ?? 0) + 1)
   }
   return [...counts.entries()]

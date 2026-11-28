@@ -2271,6 +2271,7 @@ const en: Messages = {
   'txt.top': "Most repeated words",
   'txt.topEmpty': "Type some text to see its most repeated words.",
   'txt.times': "{n} times",
+  'txt.timesOne': "1 time",
   'txt.original': "Original text",
   'txt.changed': "Changed text",
   'txt.by': "Compare",

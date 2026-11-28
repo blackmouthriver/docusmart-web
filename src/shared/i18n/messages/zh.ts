@@ -2271,6 +2271,7 @@ const zh: Messages = {
   'txt.top': "最常出现的词",
   'txt.topEmpty': "输入文本即可查看最常出现的词。",
   'txt.times': "{n} 次",
+  'txt.timesOne': "1 次",
   'txt.original': "原始文本",
   'txt.changed': "修改后的文本",
   'txt.by': "对比方式",

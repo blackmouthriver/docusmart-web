@@ -28,7 +28,7 @@ export function HeroCard({ title, subtitle, privacySeal = true }: { title: strin
           <img src="/img/icon.svg" alt="" />
         </span>
         <span>
-          <b>Docu</b> Smart
+          <b>Docu</b>Smart
         </span>
       </div>
       <h1>{title}</h1>

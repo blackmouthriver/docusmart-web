@@ -2271,6 +2271,7 @@ const ru: Messages = {
   'txt.top': "Самые частые слова",
   'txt.topEmpty': "Введите текст, чтобы увидеть самые частые слова.",
   'txt.times': "{n} раз",
+  'txt.timesOne': "1 раз",
   'txt.original': "Исходный текст",
   'txt.changed': "Изменённый текст",
   'txt.by': "Сравнивать",

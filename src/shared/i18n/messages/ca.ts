@@ -2271,6 +2271,7 @@ const ca: Messages = {
   'txt.top': "Paraules més repetides",
   'txt.topEmpty': "Escriu un text per veure'n les paraules més repetides.",
   'txt.times': "{n} vegades",
+  'txt.timesOne': "1 vegada",
   'txt.original': "Text original",
   'txt.changed': "Text modificat",
   'txt.by': "Comparar",

@@ -2271,6 +2271,7 @@ const eu: Messages = {
   'txt.top': "Gehien errepikatzen diren hitzak",
   'txt.topEmpty': "Idatzi testu bat gehien errepikatzen diren hitzak ikusteko.",
   'txt.times': "{n} aldiz",
+  'txt.timesOne': "behin",
   'txt.original': "Jatorrizko testua",
   'txt.changed': "Aldatutako testua",
   'txt.by': "Alderatu",
