@@ -1505,3 +1505,13 @@ html[data-anim-bg="off"] .anim-bg { display: none; }
 .form-new.is-active { box-shadow: 0 0 0 2px #F59E0B inset; }
 .form-new legend { display: flex; align-items: center; gap: 6px; font-weight: 700; }
 .form-new legend svg { width: 16px; height: 16px; }
+
+/* W-154 (g): dentro de una herramienta, en el celular, el encabezado se vuelve una barra con el nombre de
+   la sección (la herramienta queda a la vista sin desplazarse). En inicio y categorías sigue grande. */
+@media (max-width: 640px) {
+  .hero-card:has(+ .back) { padding: 14px 112px 14px 18px; border-radius: 20px; }
+  .hero-card:has(+ .back) > :not(h1):not(.hero-settings):not(.hero-shine) { display: none; }
+  .hero-card:has(+ .back) h1 { margin-top: 0; font-size: 19px; line-height: 1.25; }
+  .hero-card:has(+ .back) .hero-settings { top: 50%; transform: translateY(-50%); }
+  .hero-card:has(+ .back)::before, .hero-card:has(+ .back)::after { display: none; }
+}

@@ -204,6 +204,21 @@
     },
     "resumir-pdf": {
       "app": "evaluar"
+    },
+    "girar-video": {
+      "app": "evaluar"
+    },
+    "video-a-gif": {
+      "app": "evaluar"
+    },
+    "unir-videos": {
+      "app": "evaluar"
+    },
+    "renombrar-archivos": {
+      "app": "evaluar"
+    },
+    "imagen-a-bmp": {
+      "app": "evaluar"
     }
   }
 }
