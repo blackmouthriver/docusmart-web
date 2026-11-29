@@ -12,7 +12,7 @@ export default {
     sections: [
       ['本条款的适用范围', [
         '本条款适用于 docusmart.online 网站、DocuSmart Web（docusmart.online/app）以及 Android 版 DocuSmart 应用（包名 com.docsmart）的使用。使用 DocuSmart 即表示你接受本条款；如不同意，请勿使用。',
-        '有关数据的处理方式，请参阅<a href="{privacy}">隐私政策（西班牙语）</a>。Android 应用还须遵守 Google Play 的条款。',
+        '有关数据的处理方式，请参阅<a href="{privacy}">隐私政策</a>。Android 应用还须遵守 Google Play 的条款。',
       ]],
       ['什么是 DocuSmart', [
         'DocuSmart 提供查看、转换、编辑、保护和整理文档、图片、音频和视频的工具。文件在你自己的设备上处理，不会上传到我们的服务器。无需创建账户。',
@@ -78,7 +78,7 @@ export default {
       ]],
       ['你的文件不会被上传', [
         '几乎所有工具都在你的浏览器或手机中处理文件：你的文档不会为了转换、压缩或签署而传送到他人的服务器。因此你可以放心地用 DocuSmart 处理合同、发票或身份证件。',
-        '人工智能功能（例如去除背景或将音频转为文字）只需从 docusmart.online 下载一次模型，之后同样在你的设备上运行。使用哪些数据及其用途，详见<a href="{privacy}">隐私政策（西班牙语）</a>。',
+        '人工智能功能（例如去除背景或将音频转为文字）只需从 docusmart.online 下载一次模型，之后同样在你的设备上运行。使用哪些数据及其用途，详见<a href="{privacy}">隐私政策</a>。',
       ]],
       ['无需账户，免费使用', [
         '使用 DocuSmart 无需创建账户，也无需提供姓名、邮箱或电话。网站免费，靠 Google AdSense 广告维持运营；只有当你在 Cookie 提示中同意后才会加载广告，并且绝不会遮挡工具或结果。Android 应用还提供可选的 Premium 功能。',
@@ -109,7 +109,7 @@ export default {
         '<strong>请勿附上私人文件</strong>（身份证件、合同、银行对账单）：如果需要文件来重现问题，请使用不含个人数据的测试文件。',
       ]],
       ['你的数据', [
-        '如需了解我们保存了哪些关于你使用应用或网站的数据，或要求删除这些数据，请发送邮件至同一邮箱。<a href="{privacy}">隐私政策（西班牙语）</a>说明了收集和不收集的内容。',
+        '如需了解我们保存了哪些关于你使用应用或网站的数据，或要求删除这些数据，请发送邮件至同一邮箱。<a href="{privacy}">隐私政策</a>说明了收集和不收集的内容。',
       ]],
       ['社交媒体与帮助', [
         '你也可以在 <a href="{facebook}" target="_blank" rel="noopener">Facebook</a>、<a href="{instagram}" target="_blank" rel="noopener">Instagram</a> 和 <a href="{tiktok}" target="_blank" rel="noopener">TikTok</a> 上找到我们。写信之前，也许<a href="{guides}">分步指南</a>或屏幕角落的助手中已有答案。',

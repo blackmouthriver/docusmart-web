@@ -12,7 +12,7 @@ export default {
     sections: [
       ['Was diese Bedingungen abdecken', [
         'Diese Bedingungen gelten für die Nutzung der Website docusmart.online, von DocuSmart Web (docusmart.online/app) und der DocuSmart-App für Android (Paket com.docsmart). Mit der Nutzung von DocuSmart akzeptierst du sie; wenn du nicht einverstanden bist, nutze DocuSmart bitte nicht.',
-        'Wie mit deinen Daten umgegangen wird, steht in der <a href="{privacy}">Datenschutzerklärung (auf Spanisch)</a>. Für die Android-App gelten außerdem die Bedingungen von Google Play.',
+        'Wie mit deinen Daten umgegangen wird, steht in der <a href="{privacy}">Datenschutzerklärung</a>. Für die Android-App gelten außerdem die Bedingungen von Google Play.',
       ]],
       ['Was DocuSmart ist', [
         'DocuSmart bietet Werkzeuge zum Ansehen, Umwandeln, Bearbeiten, Schützen und Ordnen von Dokumenten, Bildern, Audio und Video. Die Dateien werden auf deinem eigenen Gerät verarbeitet: Sie werden nicht auf unsere Server hochgeladen. Ein Konto ist nicht nötig.',
@@ -78,7 +78,7 @@ export default {
       ]],
       ['Deine Dateien werden nicht hochgeladen', [
         'Fast alle Werkzeuge verarbeiten die Dateien in deinem Browser oder auf deinem Handy: Deine Dokumente gelangen nicht auf fremde Server, um umgewandelt, komprimiert oder unterschrieben zu werden. So kannst du DocuSmart unbesorgt mit Verträgen, Rechnungen oder Ausweisdokumenten nutzen.',
-        'KI-Funktionen wie Hintergrund entfernen oder Audio in Text umwandeln laden ihr Modell nur einmal von docusmart.online herunter und arbeiten danach ebenfalls auf deinem Gerät. Welche Daten wofür verwendet werden, steht in der <a href="{privacy}">Datenschutzerklärung (auf Spanisch)</a>.',
+        'KI-Funktionen wie Hintergrund entfernen oder Audio in Text umwandeln laden ihr Modell nur einmal von docusmart.online herunter und arbeiten danach ebenfalls auf deinem Gerät. Welche Daten wofür verwendet werden, steht in der <a href="{privacy}">Datenschutzerklärung</a>.',
       ]],
       ['Ohne Konto und kostenlos', [
         'Für DocuSmart brauchst du kein Konto und musst weder Namen noch E-Mail oder Telefonnummer angeben. Die Website ist kostenlos und finanziert sich durch Google-AdSense-Werbung, die nur geladen wird, wenn du sie im Cookie-Hinweis akzeptierst, und nie ein Werkzeug oder sein Ergebnis verdeckt. Die Android-App bietet außerdem optionale Premium-Funktionen.',
@@ -109,7 +109,7 @@ export default {
         '<strong>Hänge keine privaten Dokumente an</strong> (Ausweise, Verträge, Kontoauszüge): Wenn eine Datei nötig ist, um das Problem nachzustellen, nimm eine Testdatei ohne persönliche Daten.',
       ]],
       ['Deine Daten', [
-        'Wenn du wissen möchtest, welche Daten über deine Nutzung der App oder der Website gespeichert werden, oder deren Löschung wünschst, schreib an dieselbe Adresse. In der <a href="{privacy}">Datenschutzerklärung (auf Spanisch)</a> steht, was erfasst wird und was nicht.',
+        'Wenn du wissen möchtest, welche Daten über deine Nutzung der App oder der Website gespeichert werden, oder deren Löschung wünschst, schreib an dieselbe Adresse. In der <a href="{privacy}">Datenschutzerklärung</a> steht, was erfasst wird und was nicht.',
       ]],
       ['Soziale Netzwerke und Hilfe', [
         'Du findest uns auch auf <a href="{facebook}" target="_blank" rel="noopener">Facebook</a>, <a href="{instagram}" target="_blank" rel="noopener">Instagram</a> und <a href="{tiktok}" target="_blank" rel="noopener">TikTok</a>. Vielleicht findest du die Antwort schon in den <a href="{guides}">Schritt-für-Schritt-Anleitungen</a> oder beim Assistenten in der Ecke des Bildschirms.',

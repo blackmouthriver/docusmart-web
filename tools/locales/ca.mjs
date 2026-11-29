@@ -17,7 +17,7 @@ export default {
     privacyTitle: 'Els teus fitxers no surten del teu equip',
     privacyText:
       'A diferència d’altres eines en línia, DocuSmart no puja els teus documents a cap servidor: tot es processa dins del teu navegador. La pots fer servir amb contractes, factures o documents d’identitat amb total tranquil·litat.',
-    privacyLink: 'Llegeix la nostra política de privacitat (en castellà)',
+    privacyLink: 'Llegeix la nostra política de privacitat',
     faqTitle: 'Preguntes freqüents',
     moreTools: 'Més eines gratis',
     allTools: 'Totes les eines',
@@ -1432,7 +1432,7 @@ export default {
     ],
     ['Ordena tus documentos hoy.', 'Endreça els teus documents avui.'],
     ["Úsalo gratis en tu navegador o descarga la app para Android.", "Fes-lo servir gratis al navegador o baixa l’app per a Android."],
-    ['>Política de privacidad<', '>Política de privacitat (en castellà)<'],
+    ['>Política de privacidad<', '>Política de privacitat<'],
     ['>Contacto<', '>Contacte<'],
     // Bloque "Lo nuevo en DocuSmart" (W-103)
     ['Lo nuevo en DocuSmart', 'Novetats de DocuSmart'],

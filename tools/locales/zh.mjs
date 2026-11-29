@@ -20,7 +20,7 @@ export default {
     howTo: '{tool}：3 个步骤',
     privacyTitle: '你的文件不会离开你的设备',
     privacyText: '与其他在线工具不同，DocuSmart 不会把你的文档上传到任何服务器：一切都在浏览器中处理。处理合同、发票或身份证件也能完全放心。',
-    privacyLink: '阅读我们的隐私政策（西班牙语）',
+    privacyLink: '阅读我们的隐私政策',
     faqTitle: '常见问题',
     moreTools: '更多免费工具',
     allTools: '全部工具',
@@ -1382,7 +1382,7 @@ export default {
     ],
     ['Ordena tus documentos hoy.', '今天就整理好你的文档。'],
     ["Úsalo gratis en tu navegador o descarga la app para Android.", "在浏览器中免费使用，或下载 Android 应用。"],
-    ['>Política de privacidad<', '>隐私政策（西班牙语）<'],
+    ['>Política de privacidad<', '>隐私政策<'],
     ['>Contacto<', '>联系我们<'],
     // Bloque "Lo nuevo en DocuSmart" (W-103)
     ['Lo nuevo en DocuSmart', 'DocuSmart 新功能'],
