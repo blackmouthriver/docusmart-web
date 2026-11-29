@@ -12,7 +12,7 @@ export default {
     sections: [
       ['O que estes termos abrangem', [
         'Estes termos se aplicam ao uso do site docusmart.online, do DocuSmart Web (docusmart.online/app) e do app DocuSmart para Android (pacote com.docsmart). Ao usar o DocuSmart, você os aceita; se não concordar, não o use.',
-        'O tratamento dos seus dados está na <a href="{privacy}">política de privacidade (em espanhol)</a>. O app para Android também está sujeito às condições do Google Play.',
+        'O tratamento dos seus dados está na <a href="{privacy}">política de privacidade</a>. O app para Android também está sujeito às condições do Google Play.',
       ]],
       ['O que é o DocuSmart', [
         'O DocuSmart oferece ferramentas para ver, converter, editar, proteger e organizar documentos, imagens, áudio e vídeo. Os arquivos são processados no seu próprio dispositivo: não são enviados aos nossos servidores. Não é preciso criar uma conta.',
@@ -78,7 +78,7 @@ export default {
       ]],
       ['Seus arquivos não são enviados', [
         'Quase todas as ferramentas processam os arquivos dentro do seu navegador ou celular: seus documentos não viajam a um servidor alheio para serem convertidos, comprimidos ou assinados. Assim você pode usar o DocuSmart com contratos, faturas ou documentos de identidade com tranquilidade.',
-        'As funções com inteligência artificial, como remover o fundo ou transformar áudio em texto, baixam o modelo uma única vez de docusmart.online e depois também trabalham no seu dispositivo. Os detalhes de quais dados são usados e para quê estão na <a href="{privacy}">política de privacidade (em espanhol)</a>.',
+        'As funções com inteligência artificial, como remover o fundo ou transformar áudio em texto, baixam o modelo uma única vez de docusmart.online e depois também trabalham no seu dispositivo. Os detalhes de quais dados são usados e para quê estão na <a href="{privacy}">política de privacidade</a>.',
       ]],
       ['Sem conta e grátis', [
         'Não é preciso criar uma conta nem informar nome, e-mail ou telefone para usar o DocuSmart. O site é gratuito e se mantém com anúncios do Google AdSense, que só carregam se você os aceitar no aviso de cookies e nunca cobrem uma ferramenta nem o resultado. O app para Android também tem funções Premium opcionais.',
@@ -109,7 +109,7 @@ export default {
         '<strong>Não anexe documentos privados</strong> (identidade, contratos, extratos): se for preciso um arquivo para reproduzir o problema, use um de teste sem dados pessoais.',
       ]],
       ['Seus dados', [
-        'Para perguntar que dados são guardados sobre o seu uso do app ou do site, ou pedir que sejam apagados, escreva para o mesmo e-mail. A <a href="{privacy}">política de privacidade (em espanhol)</a> diz o que é coletado e o que não é.',
+        'Para perguntar que dados são guardados sobre o seu uso do app ou do site, ou pedir que sejam apagados, escreva para o mesmo e-mail. A <a href="{privacy}">política de privacidade</a> diz o que é coletado e o que não é.',
       ]],
       ['Redes sociais e ajuda', [
         'Também estamos no <a href="{facebook}" target="_blank" rel="noopener">Facebook</a>, no <a href="{instagram}" target="_blank" rel="noopener">Instagram</a> e no <a href="{tiktok}" target="_blank" rel="noopener">TikTok</a>. Antes de escrever, talvez a resposta já esteja nos <a href="{guides}">guias passo a passo</a> ou no assistente, no canto da tela.',

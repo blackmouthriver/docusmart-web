@@ -17,7 +17,7 @@ export default {
     privacyTitle: 'Zure fitxategiak ez dira zure gailutik irteten',
     privacyText:
       'Lineako beste tresna batzuek ez bezala, DocuSmartek ez ditu zure dokumentuak inongo zerbitzarira igotzen: dena zure nabigatzailean prozesatzen da. Lasai erabil dezakezu kontratu, faktura edo nortasun-agiriekin.',
-    privacyLink: 'Irakurri gure pribatutasun-politika (gaztelaniaz)',
+    privacyLink: 'Irakurri gure pribatutasun-politika',
     faqTitle: 'Ohiko galderak',
     moreTools: 'Doako tresna gehiago',
     allTools: 'Tresna guztiak',
@@ -1439,7 +1439,7 @@ export default {
     ],
     ['Ordena tus documentos hoy.', 'Antolatu zure dokumentuak gaur.'],
     ["Úsalo gratis en tu navegador o descarga la app para Android.", "Erabili doan nabigatzailean edo deskargatu Android aplikazioa."],
-    ['>Política de privacidad<', '>Pribatutasun-politika (gaztelaniaz)<'],
+    ['>Política de privacidad<', '>Pribatutasun-politika<'],
     ['>Contacto<', '>Harremanetarako<'],
     // Bloque "Lo nuevo en DocuSmart" (W-103)
     ['Lo nuevo en DocuSmart', 'DocuSmart-en berritasunak'],

@@ -17,7 +17,7 @@ export default {
     privacyTitle: 'Deine Dateien verlassen dein Gerät nicht',
     privacyText:
       'Anders als andere Online-Werkzeuge lädt DocuSmart deine Dokumente auf keinen Server hoch: Alles wird in deinem Browser verarbeitet. Du kannst es bedenkenlos mit Verträgen, Rechnungen oder Ausweisdokumenten nutzen.',
-    privacyLink: 'Unsere Datenschutzerklärung lesen (auf Spanisch)',
+    privacyLink: 'Unsere Datenschutzerklärung lesen',
     faqTitle: 'Häufige Fragen',
     moreTools: 'Weitere kostenlose Werkzeuge',
     allTools: 'Alle Werkzeuge',
@@ -1431,7 +1431,7 @@ export default {
     ],
     ['Ordena tus documentos hoy.', 'Bring heute Ordnung in deine Dokumente.'],
     ["Úsalo gratis en tu navegador o descarga la app para Android.", "Nutze es kostenlos im Browser oder lade die Android-App herunter."],
-    ['>Política de privacidad<', '>Datenschutzerklärung (auf Spanisch)<'],
+    ['>Política de privacidad<', '>Datenschutzerklärung<'],
     ['>Contacto<', '>Kontakt<'],
     // Bloque "Lo nuevo en DocuSmart" (W-103)
     ['Lo nuevo en DocuSmart', 'Neu in DocuSmart'],

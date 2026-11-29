@@ -44,7 +44,7 @@ code { font-size: .88em; padding: 1px 6px; border-radius: 6px; background: var(-
 .pv-back-ico { width: 16px; height: 16px; }
 .pv-brand { display: flex; align-items: center; gap: 10px; margin-top: 36px; font-family: var(--font-display); font-weight: 700; font-size: 18px; opacity: .95; }
 .pv-brand img { border-radius: 12px; box-shadow: 0 10px 30px -10px rgba(0, 0, 0, .5); }
-.pv-title { margin: 14px 0 0; max-width: 18ch; font-family: var(--font-display); font-size: clamp(34px, 6vw, 60px); line-height: 1.02; letter-spacing: -0.035em; }
+.pv-title { overflow-wrap: break-word; margin: 14px 0 0; max-width: 18ch; font-family: var(--font-display); font-size: clamp(34px, 6vw, 60px); line-height: 1.02; letter-spacing: -0.035em; }
 .pv-updated { margin: 14px 0 0; color: rgba(255, 255, 255, .7); font-size: 14px; }
 .pv-lead { margin: 18px 0 0; max-width: 46ch; font-size: clamp(16px, 2vw, 19px); color: rgba(255, 255, 255, .9); }
 

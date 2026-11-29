@@ -12,7 +12,7 @@ export default {
     sections: [
       ['Què cobreixen aquestes condicions', [
         'Aquestes condicions s’apliquen a l’ús del lloc docusmart.online, de DocuSmart Web (docusmart.online/app) i de l’app DocuSmart per a Android (paquet com.docsmart). En fer servir DocuSmart les acceptes; si no hi estàs d’acord, no el facis servir.',
-        'Com es tracten les teves dades és a la <a href="{privacy}">política de privacitat (en castellà)</a>. L’app per a Android també es regeix per les condicions de Google Play.',
+        'Com es tracten les teves dades és a la <a href="{privacy}">política de privacitat</a>. L’app per a Android també es regeix per les condicions de Google Play.',
       ]],
       ['Què és DocuSmart', [
         'DocuSmart ofereix eines per veure, convertir, editar, protegir i organitzar documents, imatges, àudio i vídeo. Els fitxers es processen al teu propi equip: no es pugen als nostres servidors. No cal crear cap compte.',
@@ -78,7 +78,7 @@ export default {
       ]],
       ['Els teus fitxers no es pugen', [
         'Gairebé totes les eines processen els fitxers dins del teu navegador o del teu mòbil: els teus documents no viatgen a un servidor aliè per convertir-se, comprimir-se o signar-se. Així pots fer servir DocuSmart amb contractes, factures o documents d’identitat amb tranquil·litat.',
-        'Les funcions amb intel·ligència artificial, com treure el fons o passar un àudio a text, descarreguen el seu model una sola vegada des de docusmart.online i després també treballen al teu equip. El detall de quines dades es fan servir i per a què és a la <a href="{privacy}">política de privacitat (en castellà)</a>.',
+        'Les funcions amb intel·ligència artificial, com treure el fons o passar un àudio a text, descarreguen el seu model una sola vegada des de docusmart.online i després també treballen al teu equip. El detall de quines dades es fan servir i per a què és a la <a href="{privacy}">política de privacitat</a>.',
       ]],
       ['Sense compte i gratis', [
         'No cal crear cap compte ni donar el nom, el correu o el telèfon per fer servir DocuSmart. El web és gratuït i es manté amb anuncis de Google AdSense, que només es carreguen si els acceptes a l’avís de galetes i mai tapen una eina ni el seu resultat. L’app per a Android té, a més, funcions Premium opcionals.',
@@ -109,7 +109,7 @@ export default {
         '<strong>No adjuntis documents privats</strong> (documents d’identitat, contractes, extractes): si cal un fitxer per reproduir el problema, fes-ne servir un de prova sense dades personals.',
       ]],
       ['Les teves dades', [
-        'Per preguntar quines dades es guarden sobre el teu ús de l’app o del lloc, o demanar que s’esborrin, escriu al mateix correu. A la <a href="{privacy}">política de privacitat (en castellà)</a> hi ha què es recull i què no.',
+        'Per preguntar quines dades es guarden sobre el teu ús de l’app o del lloc, o demanar que s’esborrin, escriu al mateix correu. A la <a href="{privacy}">política de privacitat</a> hi ha què es recull i què no.',
       ]],
       ['Xarxes socials i ajuda', [
         'També som a <a href="{facebook}" target="_blank" rel="noopener">Facebook</a>, <a href="{instagram}" target="_blank" rel="noopener">Instagram</a> i <a href="{tiktok}" target="_blank" rel="noopener">TikTok</a>. Abans d’escriure, potser la resposta ja és a les <a href="{guides}">guies pas a pas</a> o a l’assistent, al racó de la pantalla.',

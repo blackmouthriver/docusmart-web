@@ -21,7 +21,7 @@ export default {
     privacyTitle: '파일이 내 기기 밖으로 나가지 않습니다',
     privacyText:
       '다른 온라인 도구와 달리 DocuSmart는 문서를 어떤 서버에도 올리지 않습니다. 모든 처리는 브라우저 안에서 이루어집니다. 계약서, 청구서, 신분증도 안심하고 다룰 수 있습니다.',
-    privacyLink: '개인정보 처리방침 보기(스페인어)',
+    privacyLink: '개인정보 처리방침 보기',
     faqTitle: '자주 묻는 질문',
     moreTools: '다른 무료 도구',
     allTools: '모든 도구',
@@ -1424,7 +1424,7 @@ export default {
     ],
     ['Ordena tus documentos hoy.', '오늘 문서를 정리하세요.'],
     ["Úsalo gratis en tu navegador o descarga la app para Android.", "브라우저에서 무료로 쓰거나 Android 앱을 내려받으세요."],
-    ['>Política de privacidad<', '>개인정보 처리방침(스페인어)<'],
+    ['>Política de privacidad<', '>개인정보 처리방침<'],
     ['>Contacto<', '>문의<'],
     // Bloque "Lo nuevo en DocuSmart" (W-103)
     ['Lo nuevo en DocuSmart', 'DocuSmart의 새로운 기능'],

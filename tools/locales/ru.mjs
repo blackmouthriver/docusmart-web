@@ -21,7 +21,7 @@ export default {
     privacyTitle: 'Ваши файлы не покидают устройство',
     privacyText:
       'В отличие от других онлайн-сервисов, DocuSmart не загружает документы ни на какой сервер: всё обрабатывается в вашем браузере. Можно спокойно работать с договорами, счетами и документами, удостоверяющими личность.',
-    privacyLink: 'Политика конфиденциальности (на испанском)',
+    privacyLink: 'Политика конфиденциальности',
     faqTitle: 'Частые вопросы',
     moreTools: 'Другие бесплатные инструменты',
     allTools: 'Все инструменты',
@@ -1444,7 +1444,7 @@ export default {
     ],
     ['Ordena tus documentos hoy.', 'Наведите порядок в документах уже сегодня.'],
     ["Úsalo gratis en tu navegador o descarga la app para Android.", "Пользуйтесь бесплатно в браузере или скачайте приложение для Android."],
-    ['>Política de privacidad<', '>Политика конфиденциальности (на испанском)<'],
+    ['>Política de privacidad<', '>Политика конфиденциальности<'],
     ['>Contacto<', '>Контакты<'],
     // Bloque "Lo nuevo en DocuSmart" (W-103)
     ['Lo nuevo en DocuSmart', 'Что нового в DocuSmart'],
