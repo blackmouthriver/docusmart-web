@@ -51,6 +51,7 @@ export const ES_UI = {
   footResources: "Recursos",
   footLegal: "Legal y contacto",
   footAbout: "Acerca de DocuSmart",
+  footTerms: "Términos de uso",
   footContact: "Contacto",
   footAndroid: "App para Android",
   os: 'Windows, macOS, Linux, ChromeOS, Android, iOS',

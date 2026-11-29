@@ -118,6 +118,8 @@ function langMenu(current, pathFor, cls, indent) {
 /** Las herramientas más usadas, en el pie de todas las páginas. */
 const FOOT_TOOLS = ['unir-pdf', 'comprimir-pdf', 'pdf-a-word', 'imagen-a-pdf', 'firmar-pdf']
 const PLAY_URL = 'https://play.google.com/store/apps/details?id=com.docsmart'
+/** Fecha de los Términos de uso (<lastmod>): la misma que muestra la página. */
+const TERMS_UPDATED = '2026-11-29'
 /** Fecha de las páginas Acerca de y Contacto (<lastmod> del sitemap). */
 const INFO_UPDATED = '2026-11-28'
 export const CONTACT_EMAIL = 'supportdocusmart@docusmart.online'
@@ -163,6 +165,7 @@ ${guides}        <li><a href="/app/" data-track="web_app_footer">DocuSmart Web</
       <h2 class="sf-title">${esc(ui.footLegal)}</h2>
       <ul>
         <li><a href="/privacidad">${esc(ui.footPrivacy)}</a></li>
+        <li><a href="/terminos">${esc(ui.footTerms)}</a></li>
         <li><a href="/contacto">${esc(ui.footContact)}</a></li>
         <li><a href="mailto:${CONTACT_EMAIL}">${CONTACT_EMAIL}</a></li>
         <li><button type="button" class="sf-link" data-consent-open hidden>${esc(ui.footConsent)}</button></li>
@@ -939,8 +942,8 @@ ${cards}
   return out
 }
 
-// Páginas solo en español con el pie común: privacidad, acerca de y contacto (W-157).
-for (const name of ['privacidad', 'acerca-de', 'contacto']) {
+// Páginas solo en español con el pie común: privacidad, términos (W-156), acerca de y contacto (W-157).
+for (const name of ['privacidad', 'terminos', 'acerca-de', 'contacto']) {
   const file = `${SITE_DIR}/${name}.html`
   emit(file, block(readFileSync(join(root, file), 'utf-8'), 'footer', siteFoot(ES), file))
 }
@@ -1008,6 +1011,7 @@ ${pages.map((p) => entry((l) => pagePath(p, l), 'monthly', '0.9')).join('\n')}
 ${guideEntries()}
   <url><loc>${SITE}/app/</loc><lastmod>${PAGES_UPDATED}</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>${SITE}/privacidad</loc><lastmod>${PRIVACY_UPDATED}</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url><loc>${SITE}/terminos</loc><lastmod>${TERMS_UPDATED}</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
   <url><loc>${SITE}/acerca-de</loc><lastmod>${INFO_UPDATED}</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
   <url><loc>${SITE}/contacto</loc><lastmod>${INFO_UPDATED}</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
 </urlset>

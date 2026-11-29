@@ -37,6 +37,7 @@ export default {
     footResources: "资源",
     footLegal: "法律与联系",
     footAbout: "关于 DocuSmart",
+    footTerms: "使用条款",
     footContact: "联系我们",
     footAndroid: "Android 应用",
     os: 'Windows, macOS, Linux, ChromeOS, Android, iOS',

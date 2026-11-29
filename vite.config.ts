@@ -156,6 +156,7 @@ export default defineConfig({
       input: {
         landing: resolve(SITE, 'index.html'),
         privacidad: resolve(SITE, 'privacidad.html'),
+        terminos: resolve(SITE, 'terminos.html'),
         'acerca-de': resolve(SITE, 'acerca-de.html'),
         contacto: resolve(SITE, 'contacto.html'),
         app: resolve(SITE, 'app/index.html'),

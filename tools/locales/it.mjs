@@ -35,6 +35,7 @@ export default {
     footResources: "Risorse",
     footLegal: "Note legali e contatti",
     footAbout: "Chi siamo",
+    footTerms: "Condizioni d'uso",
     footContact: "Contatti",
     footAndroid: "App per Android",
     os: 'Windows, macOS, Linux, ChromeOS, Android, iOS',

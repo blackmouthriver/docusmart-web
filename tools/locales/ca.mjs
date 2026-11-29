@@ -35,6 +35,7 @@ export default {
     footResources: "Recursos",
     footLegal: "Legal i contacte",
     footAbout: "Sobre DocuSmart",
+    footTerms: "Condicions d'ús",
     footContact: "Contacte",
     footAndroid: "App per a Android",
     os: 'Windows, macOS, Linux, ChromeOS, Android, iOS',

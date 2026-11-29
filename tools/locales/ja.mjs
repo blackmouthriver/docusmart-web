@@ -38,6 +38,7 @@ export default {
     footResources: "リソース",
     footLegal: "規約とお問い合わせ",
     footAbout: "DocuSmart について",
+    footTerms: "利用規約",
     footContact: "お問い合わせ",
     footAndroid: "Android アプリ",
     os: 'Windows, macOS, Linux, ChromeOS, Android, iOS',
