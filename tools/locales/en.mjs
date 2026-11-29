@@ -1280,6 +1280,10 @@ export default {
   },
   // Portada: [texto exacto en index.html, traducción]. Se reemplazan todas las apariciones.
   landing: [
+    ["¿Funciona en el computador o en el iPhone?", "Does it work on a computer or an iPhone?"],
+    ["Sí. DocuSmart Web funciona en el navegador de cualquier computador, tableta o celular, también en Mac y iPhone. La app que se instala es para Android.", "Yes. DocuSmart Web works in the browser of any computer, tablet or phone, including Mac and iPhone. The installable app is for Android."],
+    ["¿Por qué hay anuncios?", "Why are there ads?"],
+    ["Los anuncios mantienen DocuSmart gratis. En la web solo se cargan si los aceptas en el aviso de cookies y nunca tapan una herramienta ni su resultado. En la app, Premium los quita.", "Ads keep DocuSmart free. On the web they only load if you accept them in the cookie notice and they never cover a tool or its result. In the app, Premium removes them."],
     ["Instálala en Windows, Mac o Linux desde Chrome, Edge o Safari: se abre en su propia ventana, como un programa más, y funciona sin conexión.", "Install it on Windows, Mac or Linux from Chrome, Edge or Safari: it opens in its own window, like any other program, and works offline."],
     ["Instalar DocuSmart Desktop", "Install DocuSmart Desktop"],
     ['DocuSmart — Tus documentos en un solo lugar', 'DocuSmart — All your documents in one place'],
@@ -1288,7 +1292,7 @@ export default {
       "Une, comprime, convierte y firma PDF gratis en el navegador o escanea con la app Android. Sin registro y sin subir archivos: todo se procesa en tu equipo.",
       "Merge, compress, convert and sign PDFs for free in your browser, or scan with the Android app. No sign-up and no uploads: everything runs on your device.",
     ],
-    ['Escanea, convierte y protege tus documentos sin que salgan de tu teléfono.', 'Scan, convert and protect your documents without them leaving your phone.'],
+    ["Convierte, firma y organiza tus documentos en el navegador o en tu celular, sin que salgan de tu dispositivo.", "Convert, sign and organize your documents in your browser or on your phone, without them leaving your device."],
     ['aria-label="DocuSmart, inicio"', 'aria-label="DocuSmart, home"'],
     ['>Funciones<', '>Features<'],
     ['>Privacidad<', '>Privacy<'],
@@ -1299,7 +1303,7 @@ export default {
     ['>Descargar<', '>Download<'],
     ['aria-label="Abrir menú"', 'aria-label="Open menu"'],
     ['data-open-label="Abrir menú" data-close-label="Cerrar menú"', 'data-open-label="Open menu" data-close-label="Close menu"'],
-    ['<b>Android</b> Escanea, convierte y protege', '<b>Android</b> Scan, convert and protect'],
+    ['<b>Web · Android</b> Escanea, convierte y protege', '<b>Web · Android</b> Scan, convert and protect'],
     [
       `<h1 aria-label="Tus documentos, en un solo lugar.">
           <span class="word">Tus</span>
@@ -1320,14 +1324,11 @@ export default {
           <span class="word"><em>place.</em></span>
         </h1>`,
     ],
-    [
-      'Abre, convierte y organiza PDFs, Word, Excel, PowerPoint e imágenes desde tu teléfono. Tus archivos se procesan ahí mismo, sin subirlos a ningún servidor.',
-      'Open, convert and organize PDFs, Word, Excel, PowerPoint and images from your phone. Your files are processed right there, without uploading them to any server.',
-    ],
+    ["Abre, convierte y organiza PDFs, Word, Excel, PowerPoint, imágenes, audios y videos en tu navegador o en tu celular. Tus archivos se procesan en tu dispositivo, sin subirlos a ningún servidor.", "Open, convert and organize PDFs, Word, Excel, PowerPoint, images, audio and video in your browser or on your phone. Your files are processed on your device, without uploading them to any server."],
     ['<small>Disponible en</small>', '<small>Get it on</small>'],
-    ['Probar en el navegador', 'Try it in your browser'],
+    ["Usar gratis en el navegador", "Use it free in your browser"],
     ['Sin crear cuenta', 'No account needed'],
-    ['3 días de Premium gratis', '3 days of Premium free'],
+    ["Sin marcas de agua", "No watermarks"],
     ['12 idiomas</span>', '12 languages</span>'],
     [
       'Pantalla de inicio de DocuSmart con accesos rápidos a Escanear, Imagen a PDF, Seguridad, Lectura, Notas, Pomodoro y QR',
@@ -1363,10 +1364,7 @@ export default {
     ],
     ['>Seguridad<', '>Security<'],
     ['Una carpeta segura para lo que nadie más debe ver.', 'A secure folder for what nobody else should see.'],
-    [
-      'Mueve tus archivos sensibles a un espacio bloqueado con PIN y genera códigos QR cifrados con contraseña.',
-      'Move your sensitive files to a PIN-locked space and create password-encrypted QR codes.',
-    ],
+    ["En la app Android, guarda tus archivos sensibles en un espacio bloqueado con PIN. En la web y en la app, crea códigos QR cifrados con contraseña.", "In the Android app, keep your sensitive files in a PIN-locked space. On the web and in the app, create password-encrypted QR codes."],
     ['<b>PIN</b>Bloqueo de la carpeta', '<b>PIN</b>Folder lock'],
     ['<b>AES-256</b>Cifrado de QR protegidos', '<b>AES-256</b>Protected QR encryption'],
     ['>Modo Estudio<', '>Study Mode<'],
@@ -1376,29 +1374,20 @@ export default {
     ['Lee y crea QR, también protegidos.', 'Read and create QR codes, protected ones too.'],
     ['>Idiomas<', '>Languages<'],
     ['idiomas, se adapta al de tu teléfono.', "languages, matches your phone's."],
-    ['Tus documentos no salen de tu teléfono. <span>Punto.</span>', "Your documents don't leave your phone. <span>Period.</span>"],
+    ["Tus documentos no salen de tu dispositivo. <span>Punto.</span>", "Your documents don't leave your device. <span>Period.</span>"],
     ['Procesamiento local', 'Local processing'],
     [
       'Las conversiones, el escaneo y las herramientas PDF corren en tu dispositivo. No subimos tus archivos a la nube para trabajar con ellos.',
       "Conversions, scanning and PDF tools run on your device. We don't upload your files to the cloud to work with them.",
     ],
     ['>Sin cuenta<', '>No account<'],
-    [
-      'Abres la app y empiezas. No te pedimos correo, contraseña ni registro para usar DocuSmart.',
-      "Open the app and start. We don't ask for an email, password or registration to use DocuSmart.",
-    ],
+    ["Abres la web o la app y empiezas. No te pedimos correo, contraseña ni registro para usar DocuSmart.", "Open the website or the app and start. We don’t ask for an email, a password or sign-up to use DocuSmart."],
     ['Bajo llave', 'Under lock and key'],
-    [
-      'Lo más delicado va a la carpeta segura con PIN, y los QR protegidos se cifran con AES-256.',
-      'The most sensitive things go into the PIN-protected secure folder, and protected QR codes are encrypted with AES-256.',
-    ],
+    ["En la app Android, lo más delicado va a la carpeta segura con PIN; y los QR protegidos se cifran con AES-256.", "In the Android app, the most sensitive files go into the PIN-protected secure folder; and protected QR codes are encrypted with AES-256."],
     ['Empieza gratis. Pasa a Premium cuando lo necesites.', 'Start for free. Move to Premium when you need it.'],
-    [
-      'Al instalar tienes 3 días de Premium completo, sin tarjeta. Después decides si sigues con la versión gratuita o te suscribes.',
-      "When you install it you get 3 days of full Premium, no card needed. Then you decide whether to stay on the free version or subscribe.",
-    ],
+    ["La web es gratis y se mantiene con anuncios. En la app Android, al instalar tienes 3 días de Premium completo, sin tarjeta; después decides si sigues con la versión gratuita o te suscribes.", "The website is free and supported by ads. In the Android app you get 3 days of full Premium when you install it, no card needed; then you decide whether to stay on the free version or subscribe."],
     ['>Gratis<', '>Free<'],
-    ['Para el uso de todos los días', 'For everyday use'],
+    ["App Android, para el uso de todos los días", "Android app, for everyday use"],
     ['Visor de documentos y biblioteca', 'Document viewer and library'],
     ['5 conversiones al día', '5 conversions a day'],
     ['3 usos de herramientas PDF al día', '3 PDF tool uses a day'],
@@ -1426,32 +1415,23 @@ export default {
     ['Preguntas frecuentes', 'Frequently asked questions'],
     ['Lo que suelen preguntarnos.', 'What people usually ask us.'],
     ['¿Mis archivos se suben a algún servidor?', 'Are my files uploaded to a server?'],
-    [
-      'No. DocuSmart convierte, escanea y edita tus documentos en el propio teléfono. Tus archivos se quedan en tu dispositivo.',
-      'No. DocuSmart converts, scans and edits your documents on the phone itself. Your files stay on your device.',
-    ],
+    ["No. En la web y en la app, DocuSmart convierte, escanea y edita tus documentos en tu propio dispositivo: en el navegador o en el teléfono. Tus archivos no se suben.", "No. On the web and in the app, DocuSmart converts, scans and edits your documents on your own device: in the browser or on your phone. Your files are not uploaded."],
     ['¿Necesito internet para usarla?', 'Do I need internet to use it?'],
-    [
-      'Para abrir, convertir y editar documentos no. Solo se usa conexión para cosas como comprar o restaurar Premium a través de Google Play.',
-      'Not to open, convert and edit documents. A connection is only used for things like buying or restoring Premium through Google Play.',
-    ],
+    ["En la app, para abrir, convertir y editar documentos no. En la web, la página se abre con internet y las herramientas que ya usaste siguen funcionando sin conexión; las de inteligencia artificial descargan su modelo la primera vez.", "In the app, you don’t need it to open, convert and edit documents. On the web, the page opens with internet and the tools you have already used keep working offline; the AI tools download their model the first time."],
     ['¿Qué incluye la prueba de Premium?', 'What does the Premium trial include?'],
     [
       'Al instalar la app tienes 3 días con todas las funciones Premium, sin pedirte tarjeta. Al terminar, sigues con la versión gratuita a menos que decidas suscribirte.',
       "When you install the app you get 3 days with all Premium features, without being asked for a card. When it ends, you continue with the free version unless you decide to subscribe.",
     ],
     ['¿Qué formatos puedo convertir?', 'Which formats can I convert?'],
-    [
-      'Imágenes a PDF, JPG, PNG, WebP y BMP; PDF a imagen, TXT, Word y HTML; Word a PDF, TXT y HTML; Excel a PDF, CSV y HTML; y PowerPoint a PDF y TXT. En total, 17 combinaciones.',
-      'Images to PDF, JPG, PNG, WebP and BMP; PDF to image, TXT, Word and HTML; Word to PDF, TXT and HTML; Excel to PDF, CSV and HTML; and PowerPoint to PDF and TXT. 17 combinations in total.',
-    ],
+    ["Más de 20: imágenes (JPG, PNG, WebP, HEIC, SVG, TIFF y más) a PDF y entre sí; PDF a imagen, texto, Word, Excel y PowerPoint; Word, Excel y PowerPoint a PDF; y CSV y Excel. La lista completa está en Todas las herramientas.", "More than 20: images (JPG, PNG, WebP, HEIC, SVG, TIFF and more) to PDF and between formats; PDF to image, text, Word, Excel and PowerPoint; Word, Excel and PowerPoint to PDF; and CSV and Excel. The full list is in All tools."],
     ['¿Cómo cancelo la suscripción?', 'How do I cancel the subscription?'],
     [
       'Desde Google Play, en Pagos y suscripciones, o desde Ajustes → Premium dentro de la app, con el botón "Administrar suscripción".',
       'From Google Play, under Payments & subscriptions, or from Settings → Premium inside the app, with the "Manage subscription" button.',
     ],
     ['Ordena tus documentos hoy.', 'Get your documents in order today.'],
-    ['Descarga DocuSmart gratis y prueba Premium durante 3 días.', 'Download DocuSmart for free and try Premium for 3 days.'],
+    ["Úsalo gratis en tu navegador o descarga la app para Android.", "Use it free in your browser or download the Android app."],
     ['>Política de privacidad<', '>Privacy policy (in Spanish)<'],
     ['>Contacto<', '>Contact<'],
     // Bloque "Lo nuevo en DocuSmart" (W-103)
