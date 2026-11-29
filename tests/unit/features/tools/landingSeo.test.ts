@@ -42,6 +42,16 @@ describe('SEO de la portada', () => {
     expect(sitemap).toContain(`/privacidad</loc><lastmod>${PRIVACY_UPDATED}</lastmod>`)
   })
 
+  it('Términos de uso: la fecha visible es la del sitemap y el pie los enlaza', () => {
+    const iso = /\/terminos<\/loc><lastmod>(\d{4})-(\d{2})-(\d{2})</.exec(read('public/sitemap.xml'))
+    expect(iso).not.toBeNull()
+    const [, y, m, d] = iso ?? []
+    const month = new Date(Number(y), Number(m) - 1, 1).toLocaleDateString('es', { month: 'long' })
+    expect(read('site/terminos.html')).toContain(`Última actualización: ${Number(d)} de ${month} de ${y}`)
+    expect(read('site/index.html')).toContain('<a href="/terminos">Términos de uso</a>')
+    expect(read('site/en/index.html')).toContain('<a href="/terminos">Terms of use</a>')
+  })
+
   it.each(LANGS.map((l) => l.lang))('portada %s: dice cuántas herramientas hay (el número real)', (lang) => {
     const html = read(landingFile(lang))
     const n = String(pages.length)

@@ -38,6 +38,7 @@ export default {
     footResources: "자료",
     footLegal: "법적 고지 및 문의",
     footAbout: "DocuSmart 소개",
+    footTerms: "이용약관",
     footContact: "문의",
     footAndroid: "Android 앱",
     os: 'Windows, macOS, Linux, ChromeOS, Android, iOS',
