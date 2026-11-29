@@ -71,7 +71,7 @@ const eu: Messages = {
   'side.privacy': "Zure fitxategiak nabigatzaile honetan prozesatzen dira. Ez dira inongo zerbitzarira igotzen.",
   'side.playOn': "Eskuragarri",
   'side.getApp': "Funtzio gehiago? Deskargatu aplikazioa →",
-  'side.analytics': "Analitika hobespenak",
+  'side.analytics': "Cookie-hobespenak",
   'common.loading': "Kargatzen…",
   'settings.open': "Hizkuntza eta itxura",
   'settings.title': "Ezarpenak",

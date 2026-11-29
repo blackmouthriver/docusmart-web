@@ -71,7 +71,7 @@ const ja: Messages = {
   'side.privacy': "ファイルはこのブラウザ内で処理され、どのサーバーにもアップロードされません。",
   'side.playOn': "ダウンロード",
   'side.getApp': "もっと機能が必要？アプリをダウンロード →",
-  'side.analytics': "アナリティクスの設定",
+  'side.analytics': "Cookie の設定",
   'common.loading': "読み込み中…",
   'settings.open': "言語と外観",
   'settings.title': "設定",

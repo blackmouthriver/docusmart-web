@@ -71,7 +71,7 @@ const ca: Messages = {
   'side.privacy': "Els teus fitxers es processen en aquest navegador. No es pugen a cap servidor.",
   'side.playOn': "Disponible a",
   'side.getApp': "Més funcions? Descarrega l’app →",
-  'side.analytics': "Preferències d’analítica",
+  'side.analytics': "Preferències de galetes",
   'common.loading': "Carregant…",
   'settings.open': "Idioma i aparença",
   'settings.title': "Configuració",
