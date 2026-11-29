@@ -1,7 +1,7 @@
 /**
  * Banner de consentimiento de analítica, compartido por la landing y la app
  * web. Aparece solo si Firebase está configurado: la primera vez que el
- * visitante entra, o cuando pulsa "Preferencias de analítica" para cambiar
+ * visitante entra, o cuando pulsa "Preferencias de cookies" para cambiar
  * su decisión. "Rechazar" tiene el mismo peso visual que "Aceptar".
  */
 import { consentNeeded, getConsent, setConsent } from './analytics'
@@ -72,7 +72,7 @@ function buildBanner() {
 }
 
 export function mountConsentBanner() {
-  // Los enlaces "Preferencias de analítica" ([data-consent-open]) reabren el banner;
+  // Los enlaces "Preferencias de cookies" ([data-consent-open]) reabren el banner;
   // si la analítica no está configurada no hay nada que elegir y se ocultan.
   document.querySelectorAll<HTMLElement>('[data-consent-open]').forEach((el) => {
     el.hidden = !consentNeeded

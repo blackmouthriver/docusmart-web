@@ -71,7 +71,7 @@ const pt: Messages = {
   'side.privacy': "Seus arquivos são processados neste navegador. Nunca são enviados para nenhum servidor.",
   'side.playOn': "Disponível no",
   'side.getApp': "Mais funções? Baixe o app →",
-  'side.analytics': "Preferências de análise",
+  'side.analytics': "Preferências de cookies",
   'common.loading': "Carregando…",
   'settings.open': "Idioma e aparência",
   'settings.title': "Ajustes",

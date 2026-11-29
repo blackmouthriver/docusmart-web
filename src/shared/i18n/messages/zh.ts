@@ -71,7 +71,7 @@ const zh: Messages = {
   'side.privacy': "你的文件在此浏览器中处理，不会上传到任何服务器。",
   'side.playOn': "下载于",
   'side.getApp': "需要更多功能？下载应用 →",
-  'side.analytics': "分析偏好设置",
+  'side.analytics': "Cookie 偏好设置",
   'common.loading': "加载中…",
   'settings.open': "语言和外观",
   'settings.title': "设置",

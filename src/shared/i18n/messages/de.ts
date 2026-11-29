@@ -71,7 +71,7 @@ const de: Messages = {
   'side.privacy': "Deine Dateien werden in diesem Browser verarbeitet. Sie werden auf keinen Server hochgeladen.",
   'side.playOn': "Jetzt bei",
   'side.getApp': "Mehr Funktionen? Hol dir die App →",
-  'side.analytics': "Analyse-Einstellungen",
+  'side.analytics': "Cookie-Einstellungen",
   'common.loading': "Wird geladen…",
   'settings.open': "Sprache und Darstellung",
   'settings.title': "Einstellungen",

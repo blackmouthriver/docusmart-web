@@ -71,7 +71,7 @@ const ru: Messages = {
   'side.privacy': "Файлы обрабатываются в этом браузере. Они никуда не загружаются.",
   'side.playOn': "Доступно в",
   'side.getApp': "Больше функций? Скачайте приложение →",
-  'side.analytics': "Настройки аналитики",
+  'side.analytics': "Настройки cookie",
   'common.loading': "Загрузка…",
   'settings.open': "Язык и оформление",
   'settings.title': "Настройки",
