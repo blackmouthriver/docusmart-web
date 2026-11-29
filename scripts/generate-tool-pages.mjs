@@ -17,6 +17,7 @@ import { GUIDES_UPDATED } from '../tools/guides.mjs'
 import { GUIDE_IMAGES, ogShot } from '../tools/guide-images.mjs'
 import { SHOT_WIDTHS } from '../tools/guide-shots.mjs'
 import { GUIDE_LANGS, guideFile, guideLangs, guidePath, guideUi, guides, guidesIn, guidesIndexFile, guidesIndexPath, hasGuideIn, hasGuides, localizedGuide } from '../tools/guides/index.mjs'
+import { INFO_PAGES, INFO_UPDATED, infoFile, infoIn, infoPath } from '../tools/info/index.mjs'
 import { ES, LANGS, LOCALES, filePath, homePath, hubFile, hubPath, localized, pagePath, toolCount } from '../tools/locales/index.mjs'
 
 const root = join(import.meta.dirname, '..')
@@ -118,10 +119,6 @@ function langMenu(current, pathFor, cls, indent) {
 /** Las herramientas más usadas, en el pie de todas las páginas. */
 const FOOT_TOOLS = ['unir-pdf', 'comprimir-pdf', 'pdf-a-word', 'imagen-a-pdf', 'firmar-pdf']
 const PLAY_URL = 'https://play.google.com/store/apps/details?id=com.docsmart'
-/** Fecha de los Términos de uso (<lastmod>): la misma que muestra la página. */
-const TERMS_UPDATED = '2026-11-29'
-/** Fecha de las páginas Acerca de y Contacto (<lastmod> del sitemap). */
-const INFO_UPDATED = '2026-11-28'
 export const CONTACT_EMAIL = 'supportdocusmart@docusmart.online'
 /**
  * Pie común de las páginas estáticas (portada, herramientas, listado, guías, privacidad, acerca de y
@@ -158,15 +155,15 @@ ${tools}
       <ul>
 ${guides}        <li><a href="/app/" data-track="web_app_footer">DocuSmart Web</a></li>
         <li><a href="${PLAY_URL}" target="_blank" rel="noopener" data-track="play_store_footer">${esc(ui.footAndroid)}</a></li>
-        <li><a href="/acerca-de">${esc(ui.footAbout)}</a></li>
+        <li><a href="${infoPath('about', loc.lang)}">${esc(ui.footAbout)}</a></li>
       </ul>
     </nav>
     <nav class="sf-col" aria-label="${esc(ui.footLegal)}">
       <h2 class="sf-title">${esc(ui.footLegal)}</h2>
       <ul>
         <li><a href="/privacidad">${esc(ui.footPrivacy)}</a></li>
-        <li><a href="/terminos">${esc(ui.footTerms)}</a></li>
-        <li><a href="/contacto">${esc(ui.footContact)}</a></li>
+        <li><a href="${infoPath('terms', loc.lang)}">${esc(ui.footTerms)}</a></li>
+        <li><a href="${infoPath('contact', loc.lang)}">${esc(ui.footContact)}</a></li>
         <li><a href="mailto:${CONTACT_EMAIL}">${CONTACT_EMAIL}</a></li>
         <li><button type="button" class="sf-link" data-consent-open hidden>${esc(ui.footConsent)}</button></li>
       </ul>
@@ -942,11 +939,87 @@ ${cards}
   return out
 }
 
-// Páginas solo en español con el pie común: privacidad, términos (W-156), acerca de y contacto (W-157).
-for (const name of ['privacidad', 'terminos', 'acerca-de', 'contacto']) {
-  const file = `${SITE_DIR}/${name}.html`
+// La privacidad se mantiene a mano, solo en español, con el pie común.
+{
+  const file = `${SITE_DIR}/privacidad.html`
   emit(file, block(readFileSync(join(root, file), 'utf-8'), 'footer', siteFoot(ES), file))
 }
+
+// ── Términos, Acerca de y Contacto en los 12 idiomas (W-156) ────────────────
+const BACK_ICON = '<svg class="pv-svg pv-back-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>'
+const longDate = (iso, lang) => new Date(`${iso}T12:00:00Z`).toLocaleDateString(lang, { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' })
+function renderInfo(id, loc) {
+  const info = infoIn(loc.lang)
+  const p = info[id]
+  const file = `${SITE_DIR}/${infoFile(id, loc.lang)}`
+  const up = '../'.repeat(infoFile(id, loc.lang).split('/').length)
+  const urls = {
+    home: homePath(loc), tools: hubPath(loc), guides: guidesIndexPath(loc.lang), privacy: '/privacidad', play: PLAY_URL, mail: CONTACT_EMAIL,
+    terms: infoPath('terms', loc.lang), contact: infoPath('contact', loc.lang), original: infoPath('terms', 'es'),
+    facebook: FACEBOOK_URL, instagram: INSTAGRAM_URL, tiktok: TIKTOK_URL,
+  }
+  const fillUrls = (s) => s.replace(/\{([a-z]+)\}/g, (_, k) => {
+    if (!urls[k]) throw new Error(`${file}: marca desconocida {${k}}`)
+    return urls[k]
+  })
+  const block1 = (b) => {
+    if (b === '{mailbox}') return `    <p class="contact"><a href="mailto:${CONTACT_EMAIL}">${CONTACT_EMAIL}</a></p>`
+    if (Array.isArray(b)) return `    <ul>\n${b.map((x) => `      <li>${fillUrls(x)}</li>`).join('\n')}\n    </ul>`
+    return `    <p>${fillUrls(b)}</p>`
+  }
+  const sections = p.sections
+    .map(([h, blocks], i) => `  <section class="pv-card reveal" aria-labelledby="i${i + 1}">
+    <div class="pv-card-head"><h2 id="i${i + 1}">${id === 'terms' ? `${i + 1}. ` : ''}${esc(h)}</h2></div>
+${blocks.map(block1).join('\n')}
+  </section>`)
+    .join('\n\n')
+  const date = id === 'terms' ? `\n    <p class="pv-updated">${esc(info.updated.replace('{date}', longDate(INFO_UPDATED.terms, loc.lang)))}</p>` : ''
+  // La traducción de los Términos es una ayuda: vale el original en español.
+  const notice = id === 'terms' && loc.lang !== 'es' ? `  <p class="pv-notice">${fillUrls(info.notice)}</p>\n\n` : ''
+  const langs = LANGS.map((l) => `      <li><a href="${infoPath(id, l.lang)}" hreflang="${l.lang}" lang="${l.lang}" data-set-lang="${l.lang}"${l.lang === loc.lang ? ' aria-current="page"' : ''}>${esc(l.label)}</a></li>`).join('\n')
+  return `<!DOCTYPE html>
+<!-- Generado por scripts/generate-tool-pages.mjs desde tools/info/. No editar a mano. -->
+<html lang="${loc.lang}">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>${esc(p.title)}</title>
+<meta name="description" content="${esc(p.description)}">
+<link rel="canonical" href="${SITE}${infoPath(id, loc.lang)}">
+${alternates((l) => infoPath(id, l.lang))}
+<link rel="icon" href="/img/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="${up}src/shared/ui/motion.css">
+<link rel="stylesheet" href="${up}src/entries/privacy.css">
+</head>
+<body>
+<header class="pv-hero">
+  <div class="pv-hero-inner">
+    <a class="pv-back" href="${homePath(loc)}">${BACK_ICON} ${esc(info.back)}</a>
+    <div class="pv-brand"><img src="/img/icon.svg" alt="" width="44" height="44"> DocuSmart</div>
+    <h1 class="pv-title">${esc(p.h1)}</h1>${date}
+    <p class="pv-lead">${esc(p.lead)}</p>
+  </div>
+</header>
+
+<main class="pv-main pv-solo">
+${notice}${sections}
+
+  <nav class="pv-langs" aria-label="${esc(loc.ui.langMenu)}">
+    <ul>
+${langs}
+    </ul>
+  </nav>
+</main>
+
+<!-- footer:start -->
+${siteFoot(loc)}
+<!-- footer:end -->
+<script type="module" src="${up}src/entries/privacy.ts"></script>
+</body>
+</html>
+`
+}
+for (const id of INFO_PAGES) for (const loc of LANGS) emit(`${SITE_DIR}/${infoFile(id, loc.lang)}`, renderInfo(id, loc))
 
 const landingEs = landingBlocks(readFileSync(join(root, SITE_DIR, 'index.html'), 'utf-8'), ES, `${SITE_DIR}/index.html`)
 emit(`${SITE_DIR}/index.html`, landingEs)
@@ -984,11 +1057,11 @@ for (const loc of LOCALES) {
 }
 
 // ── sitemap.xml con las versiones de cada página ─────────────────────────────
-const entry = (pathFor, freq, prio) => {
+const entry = (pathFor, freq, prio, lastmod = PAGES_UPDATED) => {
   const links = [...LANGS.map((l) => [l.lang, pathFor(l)]), ['x-default', pathFor(ES)]]
     .map(([hl, p]) => `    <xhtml:link rel="alternate" hreflang="${hl}" href="${SITE}${p}"/>`)
     .join('\n')
-  return LANGS.map((l) => `  <url>\n    <loc>${SITE}${pathFor(l)}</loc>\n${links}\n    <lastmod>${PAGES_UPDATED}</lastmod>\n    <changefreq>${freq}</changefreq>\n    <priority>${prio}</priority>\n  </url>`).join('\n')
+  return LANGS.map((l) => `  <url>\n    <loc>${SITE}${pathFor(l)}</loc>\n${links}\n    <lastmod>${lastmod}</lastmod>\n    <changefreq>${freq}</changefreq>\n    <priority>${prio}</priority>\n  </url>`).join('\n')
 }
 /** Guías en el sitemap: una <url> por idioma, con sus alternativas. */
 function guideEntries() {
@@ -1011,9 +1084,7 @@ ${pages.map((p) => entry((l) => pagePath(p, l), 'monthly', '0.9')).join('\n')}
 ${guideEntries()}
   <url><loc>${SITE}/app/</loc><lastmod>${PAGES_UPDATED}</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>${SITE}/privacidad</loc><lastmod>${PRIVACY_UPDATED}</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
-  <url><loc>${SITE}/terminos</loc><lastmod>${TERMS_UPDATED}</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
-  <url><loc>${SITE}/acerca-de</loc><lastmod>${INFO_UPDATED}</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
-  <url><loc>${SITE}/contacto</loc><lastmod>${INFO_UPDATED}</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
+${INFO_PAGES.map((id) => entry((l) => infoPath(id, l.lang), 'yearly', '0.3', INFO_UPDATED[id])).join('\n')}
 </urlset>
 `
 emit('public/sitemap.xml', sitemap)

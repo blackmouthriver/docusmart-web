@@ -102,3 +102,15 @@ test('si se rechaza, no hay espacios ni se carga nada', async ({ page }) => {
   }
   expect(requested).toEqual([])
 })
+
+// W-156: en estas páginas el botón se veía, pero no abría nada.
+for (const path of ['/privacidad', '/terminos', '/en/contact'])
+  test(`en ${path}, «Preferencias de cookies» del pie abre el aviso`, async ({ page }) => {
+    const requested = await fakeAdSense(page)
+    await decide(page, 'denied')
+    await page.goto(path)
+    await expect(page.locator('.ds-consent')).toHaveCount(0)
+    await page.locator('.site-foot [data-consent-open]').click()
+    await expect(page.locator('.ds-consent')).toBeVisible()
+    expect(requested).toEqual([])
+  })

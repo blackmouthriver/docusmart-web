@@ -156,9 +156,6 @@ export default defineConfig({
       input: {
         landing: resolve(SITE, 'index.html'),
         privacidad: resolve(SITE, 'privacidad.html'),
-        terminos: resolve(SITE, 'terminos.html'),
-        'acerca-de': resolve(SITE, 'acerca-de.html'),
-        contacto: resolve(SITE, 'contacto.html'),
         app: resolve(SITE, 'app/index.html'),
         // Páginas generadas: herramientas en cada idioma y portadas traducidas (/en/…).
         ...Object.fromEntries(generatedHtml().map((f) => [f.replace(/\.html$/, ''), resolve(SITE, f)])),

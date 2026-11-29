@@ -131,3 +131,11 @@ code { font-size: .88em; padding: 1px 6px; border-radius: 6px; background: var(-
 /* Acerca de y Contacto (W-157): el mismo diseño, en una sola columna y sin índice. */
 .pv-solo { max-width: calc(820px + 2 * var(--gutter)); margin: 32px auto 0; padding: 0 var(--gutter); display: grid; gap: 16px; }
 .pv-solo ul { padding-left: 1.2em; }
+
+/* ── Aviso de traducción e idiomas de Términos, Acerca de y Contacto (W-156) ── */
+.pv-notice { margin: 0; max-width: calc(75ch * 16 / 14.5); padding: 12px 18px; border-radius: 16px; background: var(--blue-soft); color: var(--ink-soft); font-size: 14.5px; }
+.pv-langs ul { list-style: none; margin: 8px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 4px 6px; max-width: 75ch; }
+.pv-langs a { display: inline-flex; align-items: center; min-height: 36px; padding: 0 12px; border-radius: 99px; color: var(--ink-soft); text-decoration: none; font-size: 14px; }
+.pv-langs a[aria-current] { background: var(--blue-soft); color: var(--ink); font-weight: 700; }
+@media (hover: hover) and (pointer: fine) { .pv-langs a:hover { text-decoration: underline; } }
+@media (max-width: 760px) { .pv-langs a { min-height: 44px; } }

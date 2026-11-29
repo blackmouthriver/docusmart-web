@@ -23787,7 +23787,688 @@
   </url>
   <url><loc>https://docusmart.online/app/</loc><lastmod>2026-11-20</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://docusmart.online/privacidad</loc><lastmod>2026-11-29</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
-  <url><loc>https://docusmart.online/terminos</loc><lastmod>2026-11-29</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
-  <url><loc>https://docusmart.online/acerca-de</loc><lastmod>2026-11-28</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
-  <url><loc>https://docusmart.online/contacto</loc><lastmod>2026-11-28</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url>
+    <loc>https://docusmart.online/terminos</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://docusmart.online/terminos"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://docusmart.online/en/terms"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://docusmart.online/pt/termos"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://docusmart.online/fr/conditions"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://docusmart.online/it/condizioni"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://docusmart.online/de/nutzungsbedingungen"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://docusmart.online/ca/condicions"/>
+    <xhtml:link rel="alternate" hreflang="eu" href="https://docusmart.online/eu/baldintzak"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://docusmart.online/ru/terms"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://docusmart.online/ja/terms"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://docusmart.online/ko/terms"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://docusmart.online/zh/terms"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://docusmart.online/terminos"/>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://docusmart.online/en/terms</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://docusmart.online/terminos"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://docusmart.online/en/terms"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://docusmart.online/pt/termos"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://docusmart.online/fr/conditions"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://docusmart.online/it/condizioni"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://docusmart.online/de/nutzungsbedingungen"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://docusmart.online/ca/condicions"/>
+    <xhtml:link rel="alternate" hreflang="eu" href="https://docusmart.online/eu/baldintzak"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://docusmart.online/ru/terms"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://docusmart.online/ja/terms"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://docusmart.online/ko/terms"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://docusmart.online/zh/terms"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://docusmart.online/terminos"/>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://docusmart.online/pt/termos</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://docusmart.online/terminos"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://docusmart.online/en/terms"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://docusmart.online/pt/termos"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://docusmart.online/fr/conditions"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://docusmart.online/it/condizioni"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://docusmart.online/de/nutzungsbedingungen"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://docusmart.online/ca/condicions"/>
+    <xhtml:link rel="alternate" hreflang="eu" href="https://docusmart.online/eu/baldintzak"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://docusmart.online/ru/terms"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://docusmart.online/ja/terms"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://docusmart.online/ko/terms"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://docusmart.online/zh/terms"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://docusmart.online/terminos"/>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://docusmart.online/fr/conditions</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://docusmart.online/terminos"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://docusmart.online/en/terms"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://docusmart.online/pt/termos"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://docusmart.online/fr/conditions"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://docusmart.online/it/condizioni"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://docusmart.online/de/nutzungsbedingungen"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://docusmart.online/ca/condicions"/>
+    <xhtml:link rel="alternate" hreflang="eu" href="https://docusmart.online/eu/baldintzak"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://docusmart.online/ru/terms"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://docusmart.online/ja/terms"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://docusmart.online/ko/terms"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://docusmart.online/zh/terms"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://docusmart.online/terminos"/>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://docusmart.online/it/condizioni</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://docusmart.online/terminos"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://docusmart.online/en/terms"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://docusmart.online/pt/termos"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://docusmart.online/fr/conditions"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://docusmart.online/it/condizioni"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://docusmart.online/de/nutzungsbedingungen"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://docusmart.online/ca/condicions"/>
+    <xhtml:link rel="alternate" hreflang="eu" href="https://docusmart.online/eu/baldintzak"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://docusmart.online/ru/terms"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://docusmart.online/ja/terms"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://docusmart.online/ko/terms"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://docusmart.online/zh/terms"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://docusmart.online/terminos"/>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://docusmart.online/de/nutzungsbedingungen</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://docusmart.online/terminos"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://docusmart.online/en/terms"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://docusmart.online/pt/termos"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://docusmart.online/fr/conditions"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://docusmart.online/it/condizioni"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://docusmart.online/de/nutzungsbedingungen"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://docusmart.online/ca/condicions"/>
+    <xhtml:link rel="alternate" hreflang="eu" href="https://docusmart.online/eu/baldintzak"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://docusmart.online/ru/terms"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://docusmart.online/ja/terms"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://docusmart.online/ko/terms"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://docusmart.online/zh/terms"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://docusmart.online/terminos"/>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://docusmart.online/ca/condicions</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://docusmart.online/terminos"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://docusmart.online/en/terms"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://docusmart.online/pt/termos"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://docusmart.online/fr/conditions"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://docusmart.online/it/condizioni"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://docusmart.online/de/nutzungsbedingungen"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://docusmart.online/ca/condicions"/>
+    <xhtml:link rel="alternate" hreflang="eu" href="https://docusmart.online/eu/baldintzak"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://docusmart.online/ru/terms"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://docusmart.online/ja/terms"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://docusmart.online/ko/terms"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://docusmart.online/zh/terms"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://docusmart.online/terminos"/>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://docusmart.online/eu/baldintzak</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://docusmart.online/terminos"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://docusmart.online/en/terms"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://docusmart.online/pt/termos"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://docusmart.online/fr/conditions"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://docusmart.online/it/condizioni"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://docusmart.online/de/nutzungsbedingungen"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://docusmart.online/ca/condicions"/>
+    <xhtml:link rel="alternate" hreflang="eu" href="https://docusmart.online/eu/baldintzak"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://docusmart.online/ru/terms"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://docusmart.online/ja/terms"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://docusmart.online/ko/terms"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://docusmart.online/zh/terms"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://docusmart.online/terminos"/>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://docusmart.online/ru/terms</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://docusmart.online/terminos"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://docusmart.online/en/terms"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://docusmart.online/pt/termos"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://docusmart.online/fr/conditions"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://docusmart.online/it/condizioni"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://docusmart.online/de/nutzungsbedingungen"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://docusmart.online/ca/condicions"/>
+    <xhtml:link rel="alternate" hreflang="eu" href="https://docusmart.online/eu/baldintzak"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://docusmart.online/ru/terms"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://docusmart.online/ja/terms"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://docusmart.online/ko/terms"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://docusmart.online/zh/terms"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://docusmart.online/terminos"/>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://docusmart.online/ja/terms</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://docusmart.online/terminos"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://docusmart.online/en/terms"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://docusmart.online/pt/termos"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://docusmart.online/fr/conditions"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://docusmart.online/it/condizioni"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://docusmart.online/de/nutzungsbedingungen"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://docusmart.online/ca/condicions"/>
+    <xhtml:link rel="alternate" hreflang="eu" href="https://docusmart.online/eu/baldintzak"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://docusmart.online/ru/terms"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://docusmart.online/ja/terms"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://docusmart.online/ko/terms"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://docusmart.online/zh/terms"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://docusmart.online/terminos"/>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://docusmart.online/ko/terms</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://docusmart.online/terminos"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://docusmart.online/en/terms"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://docusmart.online/pt/termos"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://docusmart.online/fr/conditions"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://docusmart.online/it/condizioni"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://docusmart.online/de/nutzungsbedingungen"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://docusmart.online/ca/condicions"/>
+    <xhtml:link rel="alternate" hreflang="eu" href="https://docusmart.online/eu/baldintzak"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://docusmart.online/ru/terms"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://docusmart.online/ja/terms"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://docusmart.online/ko/terms"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://docusmart.online/zh/terms"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://docusmart.online/terminos"/>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://docusmart.online/zh/terms</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://docusmart.online/terminos"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://docusmart.online/en/terms"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://docusmart.online/pt/termos"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://docusmart.online/fr/conditions"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://docusmart.online/it/condizioni"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://docusmart.online/de/nutzungsbedingungen"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://docusmart.online/ca/condicions"/>
+    <xhtml:link rel="alternate" hreflang="eu" href="https://docusmart.online/eu/baldintzak"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://docusmart.online/ru/terms"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://docusmart.online/ja/terms"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://docusmart.online/ko/terms"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://docusmart.online/zh/terms"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://docusmart.online/terminos"/>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://docusmart.online/acerca-de</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://docusmart.online/acerca-de"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://docusmart.online/en/about"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://docusmart.online/pt/sobre"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://docusmart.online/fr/a-propos"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://docusmart.online/it/chi-siamo"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://docusmart.online/de/ueber-uns"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://docusmart.online/ca/sobre"/>
+    <xhtml:link rel="alternate" hreflang="eu" href="https://docusmart.online/eu/honi-buruz"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://docusmart.online/ru/about"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://docusmart.online/ja/about"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://docusmart.online/ko/about"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://docusmart.online/zh/about"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://docusmart.online/acerca-de"/>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://docusmart.online/en/about</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://docusmart.online/acerca-de"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://docusmart.online/en/about"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://docusmart.online/pt/sobre"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://docusmart.online/fr/a-propos"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://docusmart.online/it/chi-siamo"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://docusmart.online/de/ueber-uns"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://docusmart.online/ca/sobre"/>
+    <xhtml:link rel="alternate" hreflang="eu" href="https://docusmart.online/eu/honi-buruz"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://docusmart.online/ru/about"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://docusmart.online/ja/about"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://docusmart.online/ko/about"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://docusmart.online/zh/about"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://docusmart.online/acerca-de"/>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://docusmart.online/pt/sobre</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://docusmart.online/acerca-de"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://docusmart.online/en/about"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://docusmart.online/pt/sobre"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://docusmart.online/fr/a-propos"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://docusmart.online/it/chi-siamo"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://docusmart.online/de/ueber-uns"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://docusmart.online/ca/sobre"/>
+    <xhtml:link rel="alternate" hreflang="eu" href="https://docusmart.online/eu/honi-buruz"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://docusmart.online/ru/about"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://docusmart.online/ja/about"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://docusmart.online/ko/about"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://docusmart.online/zh/about"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://docusmart.online/acerca-de"/>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://docusmart.online/fr/a-propos</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://docusmart.online/acerca-de"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://docusmart.online/en/about"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://docusmart.online/pt/sobre"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://docusmart.online/fr/a-propos"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://docusmart.online/it/chi-siamo"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://docusmart.online/de/ueber-uns"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://docusmart.online/ca/sobre"/>
+    <xhtml:link rel="alternate" hreflang="eu" href="https://docusmart.online/eu/honi-buruz"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://docusmart.online/ru/about"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://docusmart.online/ja/about"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://docusmart.online/ko/about"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://docusmart.online/zh/about"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://docusmart.online/acerca-de"/>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://docusmart.online/it/chi-siamo</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://docusmart.online/acerca-de"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://docusmart.online/en/about"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://docusmart.online/pt/sobre"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://docusmart.online/fr/a-propos"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://docusmart.online/it/chi-siamo"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://docusmart.online/de/ueber-uns"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://docusmart.online/ca/sobre"/>
+    <xhtml:link rel="alternate" hreflang="eu" href="https://docusmart.online/eu/honi-buruz"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://docusmart.online/ru/about"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://docusmart.online/ja/about"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://docusmart.online/ko/about"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://docusmart.online/zh/about"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://docusmart.online/acerca-de"/>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://docusmart.online/de/ueber-uns</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://docusmart.online/acerca-de"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://docusmart.online/en/about"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://docusmart.online/pt/sobre"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://docusmart.online/fr/a-propos"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://docusmart.online/it/chi-siamo"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://docusmart.online/de/ueber-uns"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://docusmart.online/ca/sobre"/>
+    <xhtml:link rel="alternate" hreflang="eu" href="https://docusmart.online/eu/honi-buruz"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://docusmart.online/ru/about"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://docusmart.online/ja/about"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://docusmart.online/ko/about"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://docusmart.online/zh/about"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://docusmart.online/acerca-de"/>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://docusmart.online/ca/sobre</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://docusmart.online/acerca-de"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://docusmart.online/en/about"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://docusmart.online/pt/sobre"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://docusmart.online/fr/a-propos"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://docusmart.online/it/chi-siamo"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://docusmart.online/de/ueber-uns"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://docusmart.online/ca/sobre"/>
+    <xhtml:link rel="alternate" hreflang="eu" href="https://docusmart.online/eu/honi-buruz"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://docusmart.online/ru/about"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://docusmart.online/ja/about"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://docusmart.online/ko/about"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://docusmart.online/zh/about"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://docusmart.online/acerca-de"/>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://docusmart.online/eu/honi-buruz</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://docusmart.online/acerca-de"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://docusmart.online/en/about"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://docusmart.online/pt/sobre"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://docusmart.online/fr/a-propos"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://docusmart.online/it/chi-siamo"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://docusmart.online/de/ueber-uns"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://docusmart.online/ca/sobre"/>
+    <xhtml:link rel="alternate" hreflang="eu" href="https://docusmart.online/eu/honi-buruz"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://docusmart.online/ru/about"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://docusmart.online/ja/about"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://docusmart.online/ko/about"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://docusmart.online/zh/about"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://docusmart.online/acerca-de"/>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://docusmart.online/ru/about</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://docusmart.online/acerca-de"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://docusmart.online/en/about"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://docusmart.online/pt/sobre"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://docusmart.online/fr/a-propos"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://docusmart.online/it/chi-siamo"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://docusmart.online/de/ueber-uns"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://docusmart.online/ca/sobre"/>
+    <xhtml:link rel="alternate" hreflang="eu" href="https://docusmart.online/eu/honi-buruz"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://docusmart.online/ru/about"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://docusmart.online/ja/about"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://docusmart.online/ko/about"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://docusmart.online/zh/about"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://docusmart.online/acerca-de"/>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://docusmart.online/ja/about</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://docusmart.online/acerca-de"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://docusmart.online/en/about"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://docusmart.online/pt/sobre"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://docusmart.online/fr/a-propos"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://docusmart.online/it/chi-siamo"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://docusmart.online/de/ueber-uns"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://docusmart.online/ca/sobre"/>
+    <xhtml:link rel="alternate" hreflang="eu" href="https://docusmart.online/eu/honi-buruz"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://docusmart.online/ru/about"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://docusmart.online/ja/about"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://docusmart.online/ko/about"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://docusmart.online/zh/about"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://docusmart.online/acerca-de"/>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://docusmart.online/ko/about</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://docusmart.online/acerca-de"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://docusmart.online/en/about"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://docusmart.online/pt/sobre"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://docusmart.online/fr/a-propos"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://docusmart.online/it/chi-siamo"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://docusmart.online/de/ueber-uns"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://docusmart.online/ca/sobre"/>
+    <xhtml:link rel="alternate" hreflang="eu" href="https://docusmart.online/eu/honi-buruz"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://docusmart.online/ru/about"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://docusmart.online/ja/about"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://docusmart.online/ko/about"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://docusmart.online/zh/about"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://docusmart.online/acerca-de"/>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://docusmart.online/zh/about</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://docusmart.online/acerca-de"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://docusmart.online/en/about"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://docusmart.online/pt/sobre"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://docusmart.online/fr/a-propos"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://docusmart.online/it/chi-siamo"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://docusmart.online/de/ueber-uns"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://docusmart.online/ca/sobre"/>
+    <xhtml:link rel="alternate" hreflang="eu" href="https://docusmart.online/eu/honi-buruz"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://docusmart.online/ru/about"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://docusmart.online/ja/about"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://docusmart.online/ko/about"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://docusmart.online/zh/about"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://docusmart.online/acerca-de"/>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://docusmart.online/contacto</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://docusmart.online/contacto"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://docusmart.online/en/contact"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://docusmart.online/pt/contato"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://docusmart.online/fr/contact"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://docusmart.online/it/contatti"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://docusmart.online/de/kontakt"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://docusmart.online/ca/contacte"/>
+    <xhtml:link rel="alternate" hreflang="eu" href="https://docusmart.online/eu/kontaktua"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://docusmart.online/ru/contact"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://docusmart.online/ja/contact"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://docusmart.online/ko/contact"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://docusmart.online/zh/contact"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://docusmart.online/contacto"/>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://docusmart.online/en/contact</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://docusmart.online/contacto"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://docusmart.online/en/contact"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://docusmart.online/pt/contato"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://docusmart.online/fr/contact"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://docusmart.online/it/contatti"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://docusmart.online/de/kontakt"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://docusmart.online/ca/contacte"/>
+    <xhtml:link rel="alternate" hreflang="eu" href="https://docusmart.online/eu/kontaktua"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://docusmart.online/ru/contact"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://docusmart.online/ja/contact"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://docusmart.online/ko/contact"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://docusmart.online/zh/contact"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://docusmart.online/contacto"/>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://docusmart.online/pt/contato</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://docusmart.online/contacto"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://docusmart.online/en/contact"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://docusmart.online/pt/contato"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://docusmart.online/fr/contact"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://docusmart.online/it/contatti"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://docusmart.online/de/kontakt"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://docusmart.online/ca/contacte"/>
+    <xhtml:link rel="alternate" hreflang="eu" href="https://docusmart.online/eu/kontaktua"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://docusmart.online/ru/contact"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://docusmart.online/ja/contact"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://docusmart.online/ko/contact"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://docusmart.online/zh/contact"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://docusmart.online/contacto"/>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://docusmart.online/fr/contact</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://docusmart.online/contacto"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://docusmart.online/en/contact"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://docusmart.online/pt/contato"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://docusmart.online/fr/contact"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://docusmart.online/it/contatti"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://docusmart.online/de/kontakt"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://docusmart.online/ca/contacte"/>
+    <xhtml:link rel="alternate" hreflang="eu" href="https://docusmart.online/eu/kontaktua"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://docusmart.online/ru/contact"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://docusmart.online/ja/contact"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://docusmart.online/ko/contact"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://docusmart.online/zh/contact"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://docusmart.online/contacto"/>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://docusmart.online/it/contatti</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://docusmart.online/contacto"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://docusmart.online/en/contact"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://docusmart.online/pt/contato"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://docusmart.online/fr/contact"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://docusmart.online/it/contatti"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://docusmart.online/de/kontakt"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://docusmart.online/ca/contacte"/>
+    <xhtml:link rel="alternate" hreflang="eu" href="https://docusmart.online/eu/kontaktua"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://docusmart.online/ru/contact"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://docusmart.online/ja/contact"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://docusmart.online/ko/contact"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://docusmart.online/zh/contact"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://docusmart.online/contacto"/>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://docusmart.online/de/kontakt</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://docusmart.online/contacto"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://docusmart.online/en/contact"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://docusmart.online/pt/contato"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://docusmart.online/fr/contact"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://docusmart.online/it/contatti"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://docusmart.online/de/kontakt"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://docusmart.online/ca/contacte"/>
+    <xhtml:link rel="alternate" hreflang="eu" href="https://docusmart.online/eu/kontaktua"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://docusmart.online/ru/contact"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://docusmart.online/ja/contact"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://docusmart.online/ko/contact"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://docusmart.online/zh/contact"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://docusmart.online/contacto"/>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://docusmart.online/ca/contacte</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://docusmart.online/contacto"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://docusmart.online/en/contact"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://docusmart.online/pt/contato"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://docusmart.online/fr/contact"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://docusmart.online/it/contatti"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://docusmart.online/de/kontakt"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://docusmart.online/ca/contacte"/>
+    <xhtml:link rel="alternate" hreflang="eu" href="https://docusmart.online/eu/kontaktua"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://docusmart.online/ru/contact"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://docusmart.online/ja/contact"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://docusmart.online/ko/contact"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://docusmart.online/zh/contact"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://docusmart.online/contacto"/>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://docusmart.online/eu/kontaktua</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://docusmart.online/contacto"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://docusmart.online/en/contact"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://docusmart.online/pt/contato"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://docusmart.online/fr/contact"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://docusmart.online/it/contatti"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://docusmart.online/de/kontakt"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://docusmart.online/ca/contacte"/>
+    <xhtml:link rel="alternate" hreflang="eu" href="https://docusmart.online/eu/kontaktua"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://docusmart.online/ru/contact"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://docusmart.online/ja/contact"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://docusmart.online/ko/contact"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://docusmart.online/zh/contact"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://docusmart.online/contacto"/>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://docusmart.online/ru/contact</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://docusmart.online/contacto"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://docusmart.online/en/contact"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://docusmart.online/pt/contato"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://docusmart.online/fr/contact"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://docusmart.online/it/contatti"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://docusmart.online/de/kontakt"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://docusmart.online/ca/contacte"/>
+    <xhtml:link rel="alternate" hreflang="eu" href="https://docusmart.online/eu/kontaktua"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://docusmart.online/ru/contact"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://docusmart.online/ja/contact"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://docusmart.online/ko/contact"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://docusmart.online/zh/contact"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://docusmart.online/contacto"/>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://docusmart.online/ja/contact</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://docusmart.online/contacto"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://docusmart.online/en/contact"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://docusmart.online/pt/contato"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://docusmart.online/fr/contact"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://docusmart.online/it/contatti"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://docusmart.online/de/kontakt"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://docusmart.online/ca/contacte"/>
+    <xhtml:link rel="alternate" hreflang="eu" href="https://docusmart.online/eu/kontaktua"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://docusmart.online/ru/contact"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://docusmart.online/ja/contact"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://docusmart.online/ko/contact"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://docusmart.online/zh/contact"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://docusmart.online/contacto"/>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://docusmart.online/ko/contact</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://docusmart.online/contacto"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://docusmart.online/en/contact"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://docusmart.online/pt/contato"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://docusmart.online/fr/contact"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://docusmart.online/it/contatti"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://docusmart.online/de/kontakt"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://docusmart.online/ca/contacte"/>
+    <xhtml:link rel="alternate" hreflang="eu" href="https://docusmart.online/eu/kontaktua"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://docusmart.online/ru/contact"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://docusmart.online/ja/contact"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://docusmart.online/ko/contact"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://docusmart.online/zh/contact"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://docusmart.online/contacto"/>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://docusmart.online/zh/contact</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://docusmart.online/contacto"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://docusmart.online/en/contact"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://docusmart.online/pt/contato"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://docusmart.online/fr/contact"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://docusmart.online/it/contatti"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://docusmart.online/de/kontakt"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://docusmart.online/ca/contacte"/>
+    <xhtml:link rel="alternate" hreflang="eu" href="https://docusmart.online/eu/kontaktua"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://docusmart.online/ru/contact"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://docusmart.online/ja/contact"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://docusmart.online/ko/contact"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://docusmart.online/zh/contact"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://docusmart.online/contacto"/>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
 </urlset>
