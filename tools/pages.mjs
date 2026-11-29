@@ -38,6 +38,17 @@ export const CATEGORIES = [
   { id: 'texto', icon: 'text' },
 ]
 
+/**
+ * Las más usadas van primero en su categoría en /herramientas, en este orden (W-154 i); el resto, por
+ * nombre. Es el mismo orden que FEATURED de src/features/tools/core/catalog.ts (una prueba lo verifica).
+ */
+export const FEATURED = [
+  'unir-pdf', 'dividir-pdf', 'editar-pdf', 'firmar-pdf', 'proteger-pdf', 'desbloquear-pdf', 'comprimir-pdf',
+  'pdf-a-word', 'word-a-pdf', 'imagen-a-pdf', 'pdf-a-jpg', 'pdf-a-excel', 'excel-a-pdf',
+  'comprimir-imagen', 'quitar-fondo', 'redimensionar-imagen', 'comprimir-video', 'video-a-mp3', 'audio-a-texto',
+  'escanear-documento', 'ocr-pdf', 'descomprimir-archivos', 'comprimir-archivos', 'hoja-de-vida', 'contador-de-palabras',
+]
+
 export const pages = [
   {
     slug: 'unir-pdf',

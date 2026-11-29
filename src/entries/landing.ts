@@ -1,6 +1,7 @@
 import '../shared/platform/trustedTypes'
 import { registerServiceWorker } from '../shared/platform/pwa'
 import '../shared/platform/fonts'
+import './site-foot.css'
 import { initAnalytics, track } from '../shared/platform/analytics'
 import { mountConsentBanner } from '../shared/platform/consent'
 import { rememberLangChoice } from '../shared/platform/langChoice'

@@ -94,7 +94,6 @@ code { font-size: .88em; padding: 1px 6px; border-radius: 6px; background: var(-
 .pv-top:hover { transform: translateY(-2px); }
 .pv-top .pv-svg { width: 20px; height: 20px; }
 .pv-top[hidden] { display: grid; opacity: 0; pointer-events: none; transform: translateY(12px); }
-.pv-foot { max-width: calc(1100px + 2 * var(--gutter)); margin: 48px auto 0; padding: 24px var(--gutter) 48px; color: var(--ink-faint); font-size: 14px; border-top: 1px solid var(--line); }
 
 /* ── Entrada del encabezado (la aparición al desplazar viene de shared/ui/motion.css) ── */
 .js .pv-title, .js .pv-lead, .js .pv-updated { animation: pv-rise 700ms var(--ease-out) both; }
@@ -128,3 +127,7 @@ code { font-size: .88em; padding: 1px 6px; border-radius: 6px; background: var(-
 
 /* W-154 (j): en el celular, el índice con objetivos táctiles de 44 px. */
 @media (max-width: 900px) { .pv-toc a { min-height: 44px; display: flex; align-items: center; } }
+
+/* Acerca de y Contacto (W-157): el mismo diseño, en una sola columna y sin índice. */
+.pv-solo { max-width: calc(820px + 2 * var(--gutter)); margin: 32px auto 0; padding: 0 var(--gutter); display: grid; gap: 16px; }
+.pv-solo ul { padding-left: 1.2em; }

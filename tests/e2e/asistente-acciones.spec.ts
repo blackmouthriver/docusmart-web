@@ -77,7 +77,7 @@ test('PDF a imagen a 300 ppp en PNG', async ({ page }) => {
   await expect(page.locator('.assistant-plan')).toContainText('Resolución: 300 ppp')
   await page.getByRole('button', { name: 'Hacer' }).click()
   await expect(page).toHaveURL(/#\/convertir\/pdf-img$/)
-  await toolReady(page, 'PDF → Imagen')
+  await toolReady(page, 'PDF a imagen')
   await upload(page, [{ name: 'informe.pdf', mimeType: 'application/pdf', buffer: makePdf(2) }])
   await expect(page.getByRole('button', { name: '300 ppp (imprimir)' })).toHaveAttribute('aria-pressed', 'true')
 })
@@ -156,7 +156,7 @@ test('varios pasos (W-151.8): «une estos pdf y luego giralos 90 grados» se hac
   await page.locator('input[type=file][multiple]').first().waitFor({ state: 'attached' })
   await upload(page, [pdf('a.pdf'), pdf('b.pdf')])
   await page.getByRole('button', { name: 'Unir 2 PDFs' }).click()
-  await expect(page.getByText('Plan del asistente: paso 1 de 2 listo. Sigue: Rotar páginas.')).toBeVisible({ timeout: 30_000 })
+  await expect(page.getByText('Plan del asistente: paso 1 de 2 listo. Sigue: Rotar PDF.')).toBeVisible({ timeout: 30_000 })
   await page.getByRole('button', { name: 'Continuar' }).click()
   // Paso 2: Rotar, con el PDF unido ya cargado y las páginas giradas 90°.
   await expect(page).toHaveURL(/#\/pdf\/rotar$/)

@@ -116,6 +116,11 @@ p { margin: 0; }
 .brand img { width: 32px; height: 32px; border-radius: 9px; }
 .nav-links { display: flex; gap: 4px; list-style: none; margin: 0; padding: 0; }
 .nav-links a { display: block; padding: 8px 14px; border-radius: 999px; font-size: 14px; font-weight: 500; opacity: .78; transition: opacity 150ms ease, background-color 150ms ease; }
+/* W-155: los enlaces del menú no se parten en varios renglones («Usar en la web»). */
+.nav-links a { white-space: nowrap; }
+@media (min-width: 861px) and (max-width: 1180px) { .nav-links a { padding: 8px 8px; font-size: 13.5px; } .nav { gap: 10px; } }
+/* Entre tableta y escritorio no caben los seis enlaces: Planes y Preguntas siguen en la página. */
+@media (min-width: 861px) and (max-width: 1000px) { .nav-links li:nth-child(3), .nav-links li:nth-child(4) { display: none; } }
 @media (hover: hover) and (pointer: fine) { .nav-links a:hover { opacity: 1; background: rgba(127,127,127,.12); } }
 .nav .btn { height: 42px; padding: 0 18px; font-size: 14px; }
 /* Selector de idioma: enlaces a la portada en cada idioma, sin JavaScript. */
@@ -147,8 +152,11 @@ p { margin: 0; }
   .nav-links a { padding: 14px 16px; font-size: 16px; opacity: .9; }
   .nav.is-open .nav-links { opacity: 1; transform: none; pointer-events: auto; }
   .menu-toggle { display: grid; }
-  .nav .nav-cta { display: none; }
+  /* W-154 (m): en el celular también se ve «Descargar», como en el resto de páginas públicas. */
+  .nav .nav-cta { padding: 8px 14px; font-size: 14px; white-space: nowrap; }
 }
+@media (max-width: 420px) { .nav { gap: 8px; } .nav .nav-cta { padding: 8px 10px; font-size: 13px; } }
+@media (max-width: 359px) { .nav .nav-cta { display: none; } }
 
 /* ── Hero ────────────────────────────────────────── */
 .hero {
@@ -569,13 +577,6 @@ details[open] .answer { grid-template-rows: 1fr; }
 .cta-card .cta-icon { position: absolute; z-index: -1; right: -60px; top: -60px; width: 300px; opacity: .14; transform: rotate(12deg); }
 @media (max-width: 760px) { .cta-card { grid-template-columns: 1fr; } .cta-card .actions { justify-content: flex-start; } }
 
-footer { border-top: 1px solid var(--line); padding: 40px 0 48px; color: var(--ink-soft); font-size: 14px; }
-.foot { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 20px; }
-.foot nav { display: flex; flex-wrap: wrap; gap: 8px 24px; }
-.foot-link { padding: 0; border: 0; background: none; font: inherit; color: inherit; cursor: pointer; }
-@media (hover: hover) and (pointer: fine) { .foot nav a:hover, .foot-link:hover { color: var(--ink); } }
-.foot .brand { color: var(--ink); font-size: 17px; }
-.foot .brand img { width: 28px; height: 28px; }
 
 /* ── Animaciones de entrada ──────────────────────── */
 .js .reveal { opacity: 0; transform: translateY(16px); filter: blur(6px); transition: opacity 700ms var(--ease-out), transform 700ms var(--ease-out), filter 700ms var(--ease-out); transition-delay: var(--d, 0ms); }

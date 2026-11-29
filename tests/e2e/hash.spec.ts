@@ -75,7 +75,7 @@ test('comparar dos archivos', async ({ page }) => {
 
 test('la herramienta está en la app web, en Seguridad', async ({ page }) => {
   await page.goto('/app/#/hash/verificar')
-  await expect(page.getByRole('heading', { name: 'Hash e integridad de archivos' })).toBeVisible()
+  await expect(page.getByRole('heading', { name: 'Calcular y verificar hash' })).toBeVisible()
   await expect(page.getByRole('button', { name: 'Verificar', exact: true })).toHaveAttribute('aria-pressed', 'true')
   await page.getByRole('button', { name: 'Comparar', exact: true }).click()
   await expect(page).toHaveURL(/#\/hash\/comparar$/)

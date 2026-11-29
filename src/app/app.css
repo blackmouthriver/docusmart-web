@@ -1525,3 +1525,13 @@ html[data-anim-bg="off"] .anim-bg { display: none; }
   .hero-settings { height: 44px; }
   .qr-kind { height: 44px; }
 }
+
+/* W-154 (o): en el celular, el Convertidor en dos columnas compactas (los formatos ya dicen qué hace cada
+   una), así no hay que desplazarse por más de 20 tarjetas grandes. */
+@media (max-width: 560px) {
+  .conv-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+  .conv-grid .tool-card { padding: 14px; gap: 10px !important; }
+  .conv-grid .tool-card small { display: none; }
+  .conv-grid .tool-card b { font-size: 14px; overflow-wrap: anywhere; }
+}
+

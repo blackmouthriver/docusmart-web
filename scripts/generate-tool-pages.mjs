@@ -11,7 +11,7 @@
 // CI verifica que estén al día (`npm run pages:check`).
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { dirname, join } from 'node:path'
-import { CATEGORIES, FACEBOOK_URL, INSTAGRAM_URL, PAGES_UPDATED, PRIVACY_UPDATED, SITE, TIKTOK_URL, pages } from '../tools/pages.mjs'
+import { CATEGORIES, FEATURED, FACEBOOK_URL, INSTAGRAM_URL, PAGES_UPDATED, PRIVACY_UPDATED, SITE, TIKTOK_URL, pages } from '../tools/pages.mjs'
 import { KB_OWN, buildKb, kbJson } from '../tools/assistant/build.mjs'
 import { GUIDES_UPDATED } from '../tools/guides.mjs'
 import { GUIDE_IMAGES, ogShot } from '../tools/guide-images.mjs'
@@ -114,9 +114,64 @@ function langMenu(current, pathFor, cls, indent) {
 }
 
 // ── Guías relacionadas en las páginas de herramientas (W-19) ──────────────
-/** Enlace a las guías en el pie, en los idiomas que las tienen. */
-const guidesFootLink = (loc) =>
-  hasGuides(loc.lang) ? `      <a href="${guidesIndexPath(loc.lang)}">${esc(guideUi(loc.lang).guides)}</a>\n` : ''
+// ── Pie de página común (W-157) ─────────────────────────────────────────────
+/** Las herramientas más usadas, en el pie de todas las páginas. */
+const FOOT_TOOLS = ['unir-pdf', 'comprimir-pdf', 'pdf-a-word', 'imagen-a-pdf', 'firmar-pdf']
+const PLAY_URL = 'https://play.google.com/store/apps/details?id=com.docsmart'
+/** Fecha de las páginas Acerca de y Contacto (<lastmod> del sitemap). */
+const INFO_UPDATED = '2026-11-28'
+export const CONTACT_EMAIL = 'supportdocusmart@docusmart.online'
+/**
+ * Pie común de las páginas estáticas (portada, herramientas, listado, guías, privacidad, acerca de y
+ * contacto): marca, herramientas más usadas, recursos y lo legal, en el idioma de la página.
+ */
+function siteFoot(loc) {
+  const ui = loc.ui
+  const tools = FOOT_TOOLS.map((slug) => {
+    const page = pages.find((x) => x.slug === slug)
+    if (!page) throw new Error(`pie de página: herramienta desconocida ${slug}`)
+    return `        <li><a href="${pagePath(page, loc)}">${esc(localized(page, loc).h1)}</a></li>`
+  }).join('\n')
+  const guides = hasGuides(loc.lang) ? `        <li><a href="${guidesIndexPath(loc.lang)}" data-track="guides_footer">${esc(guideUi(loc.lang).guides)}</a></li>\n` : ''
+  return `<footer class="site-foot">
+  <div class="sf-inner">
+    <div class="sf-brand">
+      <a class="sf-logo" href="${homePath(loc)}"><img src="/img/icon.svg" alt="" width="32" height="32">DocuSmart</a>
+      <p>${esc(ui.footTagline)}</p>
+      <p class="sf-social">
+        <a href="${FACEBOOK_URL}" target="_blank" rel="noopener" data-track="facebook_footer">Facebook</a>
+        <a href="${INSTAGRAM_URL}" target="_blank" rel="noopener" data-track="instagram_footer">Instagram</a>
+        <a href="${TIKTOK_URL}" target="_blank" rel="noopener" data-track="tiktok_footer">TikTok</a>
+      </p>
+    </div>
+    <nav class="sf-col" aria-label="${esc(ui.footTools)}">
+      <h2 class="sf-title">${esc(ui.footTools)}</h2>
+      <ul>
+${tools}
+        <li><a href="${hubPath(loc)}">${esc(ui.allTools)}</a></li>
+      </ul>
+    </nav>
+    <nav class="sf-col" aria-label="${esc(ui.footResources)}">
+      <h2 class="sf-title">${esc(ui.footResources)}</h2>
+      <ul>
+${guides}        <li><a href="/app/" data-track="web_app_footer">DocuSmart Web</a></li>
+        <li><a href="${PLAY_URL}" target="_blank" rel="noopener" data-track="play_store_footer">${esc(ui.footAndroid)}</a></li>
+        <li><a href="/acerca-de">${esc(ui.footAbout)}</a></li>
+      </ul>
+    </nav>
+    <nav class="sf-col" aria-label="${esc(ui.footLegal)}">
+      <h2 class="sf-title">${esc(ui.footLegal)}</h2>
+      <ul>
+        <li><a href="/privacidad">${esc(ui.footPrivacy)}</a></li>
+        <li><a href="/contacto">${esc(ui.footContact)}</a></li>
+        <li><a href="mailto:${CONTACT_EMAIL}">${CONTACT_EMAIL}</a></li>
+        <li><button type="button" class="sf-link" data-consent-open hidden>${esc(ui.footConsent)}</button></li>
+      </ul>
+    </nav>
+  </div>
+  <p class="sf-bottom">© DocuSmart · docusmart.online</p>
+</footer>`
+}
 
 function relatedGuides(page, loc) {
   if (!hasGuides(loc.lang)) return ''
@@ -280,20 +335,7 @@ ${related.map((r) => `      <li><a href="${pagePath(r, loc)}"><b>${esc(localized
   </section>
 </main>
 
-<footer class="tp-foot">
-  <div class="tp-wrap tp-foot-inner">
-    <span>© DocuSmart</span>
-    <nav aria-label="${esc(ui.footAria)}">
-      <a href="${home}">${esc(ui.footHome)}</a>
-      <a href="/app/">DocuSmart Web</a>
-${guidesFootLink(loc)}      <a href="/privacidad">${esc(ui.footPrivacy)}</a>
-      <a href="${FACEBOOK_URL}" target="_blank" rel="noopener">Facebook</a>
-      <a href="${INSTAGRAM_URL}" target="_blank" rel="noopener">Instagram</a>
-      <a href="${TIKTOK_URL}" target="_blank" rel="noopener">TikTok</a>
-      <button type="button" class="link-btn" data-consent-open hidden>${esc(ui.footConsent)}</button>
-    </nav>
-  </div>
-</footer>
+${siteFoot(loc)}
 <script type="module" src="${entryScript('tool-page.tsx', loc.lang === 'es' ? 0 : 1)}"></script>
 </body>
 </html>
@@ -305,13 +347,15 @@ for (const loc of LANGS) for (const page of pages) emit(`${SITE_DIR}/${filePath(
 // ── Página "Todas las herramientas" (W-78) ──────────────────────────────────
 /** Herramientas de una categoría, en orden alfabético según el idioma. */
 /** ¿La página se lista en la categoría? (la suya o una de alsoIn, W-119). */
+/** Las más usadas primero en su categoría (W-154 i). */
+const featuredRank = (p) => (FEATURED.includes(p.slug) ? FEATURED.indexOf(p.slug) : FEATURED.length)
 const inCategory = (p, id) => p.category === id || (p.alsoIn ?? []).includes(id)
 function toolsIn(cat, loc) {
   const collator = new Intl.Collator(loc.lang, { sensitivity: 'base', numeric: true })
   return pages
     .filter((p) => inCategory(p, cat.id))
     .map((p) => ({ page: p, l: localized(p, loc) }))
-    .sort((a, b) => collator.compare(a.l.h1, b.l.h1))
+    .sort((a, b) => featuredRank(a.page) - featuredRank(b.page) || collator.compare(a.l.h1, b.l.h1))
 }
 
 function renderHub(loc) {
@@ -425,20 +469,7 @@ ${sections}
   </section>
 </main>
 
-<footer class="tp-foot">
-  <div class="tp-wrap tp-foot-inner">
-    <span>© DocuSmart</span>
-    <nav aria-label="${esc(ui.footAria)}">
-      <a href="${home}">${esc(ui.footHome)}</a>
-      <a href="/app/">DocuSmart Web</a>
-${guidesFootLink(loc)}      <a href="/privacidad">${esc(ui.footPrivacy)}</a>
-      <a href="${FACEBOOK_URL}" target="_blank" rel="noopener">Facebook</a>
-      <a href="${INSTAGRAM_URL}" target="_blank" rel="noopener">Instagram</a>
-      <a href="${TIKTOK_URL}" target="_blank" rel="noopener">TikTok</a>
-      <button type="button" class="link-btn" data-consent-open hidden>${esc(ui.footConsent)}</button>
-    </nav>
-  </div>
-</footer>
+${siteFoot(loc)}
 <script type="module" src="${entryScript('tools-hub.ts', loc.lang === 'es' ? 0 : 1)}"></script>
 </body>
 </html>
@@ -605,24 +636,7 @@ ${guideLangMenu(lang, pathFor, langs)}
 }
 
 function guideFoot(lang, depth) {
-  const loc = LOC_BY_LANG[lang]
-  const ui = loc.ui
-  return `<footer class="tp-foot">
-  <div class="tp-wrap tp-foot-inner">
-    <span>© DocuSmart</span>
-    <nav aria-label="${esc(ui.footAria)}">
-      <a href="${homePath(loc)}">${esc(ui.footHome)}</a>
-      <a href="${hubPath(loc)}">${esc(ui.allTools)}</a>
-      <a href="${guidesIndexPath(lang)}">${esc(guideUi(lang).guides)}</a>
-      <a href="/app/">DocuSmart Web</a>
-      <a href="/privacidad">${esc(ui.footPrivacy)}</a>
-      <a href="${FACEBOOK_URL}" target="_blank" rel="noopener">Facebook</a>
-      <a href="${INSTAGRAM_URL}" target="_blank" rel="noopener">Instagram</a>
-      <a href="${TIKTOK_URL}" target="_blank" rel="noopener">TikTok</a>
-      <button type="button" class="link-btn" data-consent-open hidden>${esc(ui.footConsent)}</button>
-    </nav>
-  </div>
-</footer>
+  return `${siteFoot(LOC_BY_LANG[lang])}
 <script type="module" src="${entryScript('guide.ts', depth)}"></script>
 </body>
 </html>
@@ -919,9 +933,16 @@ ${cards}
   let out = block(html, 'tools', items, file)
   out = toolCountTexts(out, loc, file)
   out = block(out, 'ldjson', landingLd(html, loc, file), file)
+  out = block(out, 'footer', siteFoot(loc), file)
   out = block(out, 'hreflang', alternates(homePath), file)
   out = block(out, 'langs', langMenu(loc, homePath, 'lang-menu', '  '), file)
   return out
+}
+
+// Páginas solo en español con el pie común: privacidad, acerca de y contacto (W-157).
+for (const name of ['privacidad', 'acerca-de', 'contacto']) {
+  const file = `${SITE_DIR}/${name}.html`
+  emit(file, block(readFileSync(join(root, file), 'utf-8'), 'footer', siteFoot(ES), file))
 }
 
 const landingEs = landingBlocks(readFileSync(join(root, SITE_DIR, 'index.html'), 'utf-8'), ES, `${SITE_DIR}/index.html`)
@@ -987,6 +1008,8 @@ ${pages.map((p) => entry((l) => pagePath(p, l), 'monthly', '0.9')).join('\n')}
 ${guideEntries()}
   <url><loc>${SITE}/app/</loc><lastmod>${PAGES_UPDATED}</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>${SITE}/privacidad</loc><lastmod>${PRIVACY_UPDATED}</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url><loc>${SITE}/acerca-de</loc><lastmod>${INFO_UPDATED}</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url><loc>${SITE}/contacto</loc><lastmod>${INFO_UPDATED}</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
 </urlset>
 `
 emit('public/sitemap.xml', sitemap)
