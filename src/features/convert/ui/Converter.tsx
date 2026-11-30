@@ -275,7 +275,7 @@ export function ConvertJob({ conv, embedded = false }: { conv: Conv; embedded?: 
         setOut({ result: resultFile(buildPptx(slides, baseName(files[0].name)), `${baseName(files[0].name)}.pptx`, PPTX) })
       } else if (conv.id === 'csv-excel') {
         const [{ parseCsv, csvToSheet, decodeText }, { writeXlsx, summarizeSheets }] = await Promise.all([import('../core/csv'), import('../core/pdfExcel')])
-        const rows = parseCsv(decodeText(new Uint8Array(await files[0].arrayBuffer())))
+        const rows = parseCsv(decodeText(new Uint8Array(await files[0].arrayBuffer()), lang))
         if (!rows.length) throw new Error(tr('conv.csvEmpty'))
         const sheets = [csvToSheet(rows, baseName(files[0].name))]
         setOut({ result: resultFile(writeXlsx(sheets), `${baseName(files[0].name)}.xlsx`, XLSX) })
