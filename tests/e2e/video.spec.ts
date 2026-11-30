@@ -143,7 +143,7 @@ test('comprimir a un tamaño: queda bajo la mitad del original @movil', async ({
   expect(out.bytes.length).toBeLessThanOrEqual(targetMb * 1024 * 1024)
   await expect(page.getByText('No se pudo bajar de', { exact: false })).toHaveCount(0)
   // Los servicios de la lista están a mano.
-  await expect(page.getByRole('group', { name: 'Tamaño máximo' }).getByRole('button', { name: 'WhatsApp (16 MB)' })).toBeVisible()
+  await expect(page.getByRole('group', { name: 'Tamaño máximo' }).getByRole('button', { name: 'WhatsApp (64 MB)' })).toBeVisible()
 })
 
 test('girar video: 90° a la derecha sin recomprimir', async ({ page }) => {

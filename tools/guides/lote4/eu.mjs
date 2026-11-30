@@ -65,7 +65,7 @@ export default {
       slug: 'bideo-bat-whatsapperako-konprimitu',
       title: "Nola konprimitu bideo bat WhatsApp edo postarako, doan | DocuSmart",
       description:
-        "Murriztu bideo baten pisua WhatsAppen (16 MB), postan (25 MB) edo Discorden (10 MB) sar dadin, edo aukeratu konpresio-maila. Doan eta bideoa igo gabe.",
+        "Murriztu bideo baten pisua WhatsAppen (64 MB), postan (25 MB) edo Discorden (20 MB) sar dadin, edo aukeratu konpresio-maila. Doan eta bideoa igo gabe.",
       h1: "Nola konprimitu bideo bat WhatsApperako",
       lead: "Mugikorreko bideoek asko pisatzen dute, eta WhatsAppek, postak edo Discordek muga bat dute. Bideoa konprimitu tresnak muga horren azpitik uzten ditu, bideoa galdu gabe.",
       sections: [
@@ -78,7 +78,7 @@ export default {
         {
           h2: "Urratsez urrats: tamaina jakin batera konprimitu",
           body: [
-            "Ireki [Bideoa konprimitu](/comprimir-video) eta aukeratu bideoa. **Gehienezko tamaina** atalean aukeratu **WhatsApp (16 MB)**, **Posta (25 MB)**, **Discord (10 MB)** edo **Beste bat**, behar dituzun MBak idazteko, irudian bezala. DocuSmart-ek kalitatea eta irudiaren tamaina iraupenaren arabera kalkulatzen ditu, eta emaitza pasatzen bada, berriro saiatzen da.",
+            "Ireki [Bideoa konprimitu](/comprimir-video) eta aukeratu bideoa. **Gehienezko tamaina** atalean aukeratu **WhatsApp (64 MB)**, **Posta (25 MB)**, **Discord (20 MB)** edo **Beste bat**, behar dituzun MBak idazteko, irudian bezala. DocuSmart-ek kalitatea eta irudiaren tamaina iraupenaren arabera kalkulatzen ditu, eta emaitza pasatzen bada, berriro saiatzen da.",
             "Sakatu **Bideoa konprimitu**. Amaitzean, zenbat pisatzen zuen eta orain zenbat pisatzen duen ikusiko duzu, aurreztutako ehunekoarekin, eta erreproduzigailu bat, deskargatu aurretik nola geratu den berrikusteko.",
           ],
         },
@@ -110,14 +110,14 @@ export default {
       ],
       steps: [
         { name: "Ireki Bideoa konprimitu", text: "Ireki docusmart.online/eu/bideoa-konprimitu eta aukeratu bideoa." },
-        { name: "Aukeratu muga", text: "WhatsApp (16 MB), posta (25 MB), Discord (10 MB) edo beste tamaina bat." },
+        { name: "Aukeratu muga", text: "WhatsApp (64 MB), posta (25 MB), Discord (20 MB) edo beste tamaina bat." },
         { name: "Konprimitu", text: "Sakatu «Bideoa konprimitu» eta ikusi zenbat aurreztu den." },
         { name: "Berrikusi eta deskargatu", text: "Erreproduzitu eta deskargatu edo partekatu." },
       ],
       faq: [
-        ["Zenbat pisa dezake bideo batek WhatsAppen?", "Bideo arrunt gisa, gehienez 16 MB. Horregatik da hori «Gehienezko tamaina» ataleko aukeretako bat."],
+        ["Zenbat pisa dezake bideo batek WhatsAppen?", 'Bideo arrunt gisa, gehienez 100 MB konexio onarekin eta 64 MB motelarekin; dokumentu gisa, gehienez 2 GB. Aukerak 64 MB erabiltzen ditu, bi kasuetan balio dezan.'],
         ["Bideoa okerrago ikusten da?", "Zenbat murriztu behar den araberakoa da. Arina edo Gomendatua aukerarekin mugikorrean ia ez da nabaritzen; Indartsuarekin, bai."],
-        ["Zer egin bideo oso luze bat 16 MBtan sartzen ez bada?", "Moztu edo zatitu Audioa edo bideoa moztu tresnarekin; iraupen laburragoa, orduan eta kalitate hobea pisu berarekin."],
+        ["Zer egin bideo oso luze bat 64 MBtan sartzen ez bada?", "Moztu edo zatitu Audioa edo bideoa moztu tresnarekin; iraupen laburragoa, orduan eta kalitate hobea pisu berarekin."],
       ],
     },
     'recortar-un-video-o-un-audio': {
@@ -516,7 +516,7 @@ export default {
       "Audioa prest: ateratako MP3aren erreproduzigailua, fitxategiaren izena eta Deskargatu, Partekatu, Google Drive eta Dropbox botoiak.",
     ],
     'comprimir-un-video-para-whatsapp': [
-      "Bideoa konprimitu, vacaciones.mp4 bideoa kargatuta eta Gehienezko tamaina WhatsApp (16 MB) aukeran, Kalitatearen arabera, Discord (10 MB), Posta (25 MB) eta Beste bat aukeren ondoan, eta «Bideoa konprimitu» botoia.",
+      "Bideoa konprimitu, vacaciones.mp4 bideoa kargatuta eta Gehienezko tamaina WhatsApp (64 MB) aukeran, Kalitatearen arabera, Discord (20 MB), Posta (25 MB) eta Beste bat aukeren ondoan, eta «Bideoa konprimitu» botoia.",
       "Konprimitutako bideoa prest: lehengo eta oraingo pisua aurreztutakoarekin, berrikusteko erreproduzigailu bat, fitxategiaren izena eta Deskargatu botoia.",
     ],
     'recortar-un-video-o-un-audio': [

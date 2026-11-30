@@ -757,7 +757,7 @@ export const GUIDE_IMAGES = {
       after: 0,
       shot: 'comprimir-video/opciones',
       alt: {
-        es: 'Comprimir video con el video vacaciones.mp4 cargado y la opción Tamaño máximo en WhatsApp (16 MB), junto a Por calidad, Discord (10 MB), Correo (25 MB) y Otro, y el botón Comprimir video.',
+        es: 'Comprimir video con el video vacaciones.mp4 cargado y la opción Tamaño máximo en WhatsApp (64 MB), junto a Por calidad, Discord (20 MB), Correo (25 MB) y Otro, y el botón Comprimir video.',
       },
     },
     {
@@ -765,7 +765,7 @@ export const GUIDE_IMAGES = {
       after: 1,
       shot: 'comprimir-video/resultado',
       alt: {
-        es: 'Video comprimido listo: pasó de 845 KB a 482 KB (43 % menos), con un reproductor para revisarlo, el nombre vacaciones-comprimido.mp4 y el botón Descargar.',
+        es: 'Video comprimido listo: cuánto pesaba, cuánto pesa ahora y el porcentaje ahorrado, con un reproductor para revisarlo, el nombre vacaciones-comprimido.mp4 y el botón Descargar.',
       },
     },
   ],
