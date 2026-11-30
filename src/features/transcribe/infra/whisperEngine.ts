@@ -1,12 +1,13 @@
 /**
  * Motor de Whisper (W-133): ejecuta el encoder y el decoder ONNX con onnxruntime-web, ventana de
- * 30 s por ventana, con caché de claves y valores en el decoder y búsqueda voraz. Recibe el
+ * 30 s por ventana, con caché de claves y valores en el decoder; compara varias frases cuando el resultado es dudoso. Recibe el
  * módulo de onnxruntime como parámetro, así corre igual en el worker y en las pruebas en Node.
  * Excluido de la cobertura (necesita el modelo); se prueba de punta a punta.
  */
 import type * as Ort from 'onnxruntime-web'
 import { deflateSync } from 'fflate'
 import {
+  BEAM_SIZE,
   CHUNK_SAMPLES,
   EOT,
   MAX_NEW_TOKENS,
@@ -18,6 +19,7 @@ import {
   TEMPERATURES,
   applyRules,
   attemptScore,
+  beamWins,
   compressionRatio,
   decodeTokens,
   isSilence,
@@ -27,7 +29,9 @@ import {
   logMel,
   prompt,
   tokenLogProb,
+  topLogProbs,
   windowSegments,
+  worthBeam,
   type LanguageCode,
   type Segment,
 } from '../core/whisper'
@@ -129,14 +133,58 @@ async function decodeWindow(e: Engine, hidden: Ort.Tensor, language: LanguageCod
   return { tokens: generated, noSpeech, avgLogProb: logProb / Math.max(1, generated.length + 1), compression: compressionRatio(text, deflateSync), text }
 }
 
+type Beam = { tokens: number[]; logProb: number; logits: Float32Array; cache: Cache }
+
+/** Compara varias frases a la vez y se queda con la más probable por palabra (búsqueda por haces). */
+async function decodeBeams(e: Engine, hidden: Ort.Tensor, language: LanguageCode, translate: boolean, signal?: AbortSignal): Promise<Attempt> {
+  const ids = prompt(language, translate)
+  const first = await step(e, ids, hidden, emptyCache(e), false)
+  const noSpeech = softmaxAt(logitsAt(first.logits, 0), NO_SPEECH)
+  let beams: Beam[] = [{ tokens: [], logProb: 0, logits: logitsAt(first.logits, ids.length - 1), cache: nextCache(first, null) }]
+  const finished: Array<{ tokens: number[]; logProb: number }> = []
+  for (let n = 0; n < MAX_NEW_TOKENS && finished.length < BEAM_SIZE; n++) {
+    const options = beams.flatMap((beam) => {
+      applyRules(beam.logits, beam.tokens)
+      return topLogProbs(beam.logits, BEAM_SIZE + 1).map((t) => ({ beam, id: t.id, logProb: beam.logProb + t.logProb }))
+    })
+    options.sort((a, b) => b.logProb - a.logProb)
+    const next: Beam[] = []
+    for (const o of options) {
+      if (next.length >= BEAM_SIZE) break
+      if (signal?.aborted) throw new DOMException('aborted', 'AbortError')
+      if (o.id === EOT) {
+        finished.push({ tokens: o.beam.tokens, logProb: o.logProb })
+        continue
+      }
+      const out = await step(e, [o.id], hidden, o.beam.cache, true)
+      next.push({ tokens: [...o.beam.tokens, o.id], logProb: o.logProb, logits: logitsAt(out.logits, 0), cache: nextCache(out, o.beam.cache) })
+    }
+    if (!next.length) break
+    beams = next
+  }
+  const perToken = (b: { tokens: number[]; logProb: number }) => b.logProb / (b.tokens.length + 1)
+  const best = (finished.length ? finished : beams).reduce((a, b) => (perToken(b) > perToken(a) ? b : a))
+  const text = decodeTokens(best.tokens, e.vocab).trim()
+  return { tokens: best.tokens, noSpeech, avgLogProb: perToken(best), compression: compressionRatio(text, deflateSync), text }
+}
+
+/** El intento dado o, si es dudoso, el mejor de comparar varias frases. */
+async function improve(e: Engine, hidden: Ort.Tensor, language: LanguageCode, translate: boolean, a: Attempt, signal?: AbortSignal): Promise<Attempt> {
+  if (!worthBeam(a)) return a
+  const beam = await decodeBeams(e, hidden, language, translate, signal)
+  return beamWins(a, a.text.length, beam, beam.text.length) ? beam : a
+}
+
 /**
- * Decodifica la ventana como Whisper de OpenAI: primero sin azar; si el texto se repite en bucle
- * o es poco probable, otra vez con más temperatura. Se queda con el mejor intento.
+ * Decodifica la ventana como Whisper de OpenAI: primero sin azar (comparando varias frases si el
+ * resultado es dudoso); si el texto se repite en bucle o es poco probable, otra vez con más
+ * temperatura. Se queda con el mejor intento.
  */
 async function decodeBest(e: Engine, hidden: Ort.Tensor, language: LanguageCode, translate: boolean, random: () => number, signal?: AbortSignal): Promise<Attempt> {
   let best: Attempt | null = null
   for (const t of TEMPERATURES) {
-    const a = await decodeWindow(e, hidden, language, translate, t, random, signal)
+    const plain = await decodeWindow(e, hidden, language, translate, t, random, signal)
+    const a = t === 0 ? await improve(e, hidden, language, translate, plain, signal) : plain
     if (!best || attemptScore(a, a.text.length) > attemptScore(best, best.text.length)) best = a
     if (!needsFallback(a)) return a
   }
@@ -172,7 +220,7 @@ export async function transcribe(e: Engine, audio: Float32Array, o: TranscribeOp
         if (!best || attemptScore(a, a.text.length) > attemptScore(best.a, best.a.text.length)) best = { lang, a }
       }
       language = best!.lang
-      w = needsFallback(best!.a) ? await decodeBest(e, hidden, language, o.translate, random, signal) : best!.a
+      w = needsFallback(best!.a) || worthBeam(best!.a) ? await decodeBest(e, hidden, language, o.translate, random, signal) : best!.a
       // Una ventana de silencio no decide el idioma: se vuelve a probar en la siguiente.
       decided = !isSilence(w.noSpeech, w.avgLogProb)
     }
