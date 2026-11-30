@@ -1342,7 +1342,7 @@ export default {
       'DocuSmarten hasierako pantaila, Eskaneatu, Iruditik PDFra, Segurtasuna, Irakurketa, Oharrak, Pomodoro eta QR lasterbideekin',
     ],
     ['Pantalla de DocuSmart para unir varios PDF en un solo archivo', 'DocuSmart-en pantaila, hainbat PDF fitxategi bakar batean batzeko'],
-    ['<small>Convertido en tu teléfono</small>', '<small>Mugikorrean bihurtua</small>'],
+    ['<small>Convertido en tu dispositivo</small>', '<small>Zure gailuan bihurtua</small>'],
     ['Carpeta segura<small>Protegida con PIN</small>', 'Karpeta segurua<small>PINarekin babestua</small>'],
     ['aria-label="Formatos compatibles"', 'aria-label="Formatu bateragarriak"'],
     ['Todo lo que haces con papeles, en el bolsillo.', 'Paperekin egiten duzun guztia, poltsikoan.'],
@@ -1360,7 +1360,7 @@ export default {
     ['formas de convertir', 'bihurtzeko modu'],
     ['aria-label="Ejemplos de conversión"', 'aria-label="Bihurketa-adibideak"'],
     ['>Herramientas PDF<', '>PDF tresnak<'],
-    ['Une, divide y comprime sin abrir la computadora.', 'Batu, zatitu eta konprimitu ordenagailua piztu gabe.'],
+    ['Une, divide y comprime sin instalar programas.', 'Batu, zatitu eta konprimitu programarik instalatu gabe.'],
     [
       'Arma un solo archivo para ese trámite, saca las páginas que necesitas o reduce el peso para enviarlo por correo.',
       'Osatu fitxategi bakar bat izapide horretarako, atera behar dituzun orriak edo murriztu pisua posta elektronikoz bidaltzeko.',
@@ -1380,7 +1380,7 @@ export default {
     ['>Códigos QR<', '>QR kodeak<'],
     ['Lee y crea QR, también protegidos.', 'Irakurri eta sortu QRak, babestuak ere bai.'],
     ['>Idiomas<', '>Hizkuntzak<'],
-    ['idiomas, se adapta al de tu teléfono.', 'hizkuntza, zure mugikorrarenera egokitzen da.'],
+    ['idiomas, se adapta al de tu dispositivo.', 'hizkuntza, zure gailukora egokitzen da.'],
     ["Tus documentos no salen de tu dispositivo. <span>Punto.</span>", "Zure dokumentuak ez dira zure gailutik ateratzen. <span>Kito.</span>"],
     ['Procesamiento local', 'Prozesamendu lokala'],
     [

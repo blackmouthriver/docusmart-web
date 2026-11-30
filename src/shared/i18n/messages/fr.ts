@@ -143,6 +143,8 @@ const fr: Messages = {
   'home.onlyAppText': "Le dossier sécurisé avec code PIN, pour garder vos documents les plus sensibles verrouillés, est dans l’app Android.",
   'home.knowApp': "Découvrir l’app",
   'home.privacy': "Politique de confidentialité",
+  'home.terms': "Conditions d'utilisation",
+  'home.contact': "Contact",
   'home.cantOpen': "La version web ouvre les PDF, images et textes. Pour Word et Excel, utilisez le Convertisseur.",
   'quick.imgPdf': "Image en PDF",
   'quick.imgPdf.hint': "Réunir des photos en un PDF",

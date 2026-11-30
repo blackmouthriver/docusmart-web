@@ -1326,7 +1326,7 @@ export default {
       'スキャン、画像をPDFに、セキュリティ、読み上げ、メモ、ポモドーロ、QRへのショートカットがあるDocuSmartのホーム画面',
     ],
     ['Pantalla de DocuSmart para unir varios PDF en un solo archivo', '複数のPDFを1つのファイルに結合するDocuSmartの画面'],
-    ['<small>Convertido en tu teléfono</small>', '<small>スマホの中で変換</small>'],
+    ['<small>Convertido en tu dispositivo</small>', '<small>端末の中で変換</small>'],
     ['Carpeta segura<small>Protegida con PIN</small>', '安全なフォルダー<small>PINで保護</small>'],
     ['aria-label="Formatos compatibles"', 'aria-label="対応形式"'],
     ['Todo lo que haces con papeles, en el bolsillo.', '書類まわりのことが、すべてポケットに。'],
@@ -1344,7 +1344,7 @@ export default {
     ['formas de convertir', '種類の変換'],
     ['aria-label="Ejemplos de conversión"', 'aria-label="変換の例"'],
     ['>Herramientas PDF<', '>PDFツール<'],
-    ['Une, divide y comprime sin abrir la computadora.', 'パソコンを開かずに、結合・分割・圧縮。'],
+    ['Une, divide y comprime sin instalar programas.', 'ソフトを入れずに、結合・分割・圧縮。'],
     [
       'Arma un solo archivo para ese trámite, saca las páginas que necesitas o reduce el peso para enviarlo por correo.',
       '手続き用にファイルを1つにまとめたり、必要なページだけを取り出したり、メールで送れるよう軽くしたり。',
@@ -1364,7 +1364,7 @@ export default {
     ['>Códigos QR<', '>QRコード<'],
     ['Lee y crea QR, también protegidos.', 'QRの読み取りと作成。保護付きにも対応。'],
     ['>Idiomas<', '>言語<'],
-    ['idiomas, se adapta al de tu teléfono.', '言語に対応、スマホの言語に合わせます。'],
+    ['idiomas, se adapta al de tu dispositivo.', '言語に対応、端末の言語に合わせます。'],
     ["Tus documentos no salen de tu dispositivo. <span>Punto.</span>", "書類は端末の外に出ません。<span>以上。</span>"],
     ['Procesamiento local', '端末内で処理'],
     [

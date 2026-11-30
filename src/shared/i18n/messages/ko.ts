@@ -143,6 +143,8 @@ const ko: Messages = {
   'home.onlyAppText': "민감한 문서를 잠가 두는 PIN 보안 폴더는 Android 앱에서 사용할 수 있습니다.",
   'home.knowApp': "앱 알아보기",
   'home.privacy': "개인정보 처리방침",
+  'home.terms': "이용약관",
+  'home.contact': "문의",
   'home.cantOpen': "웹에서는 PDF, 이미지, 텍스트를 열 수 있습니다. Word와 Excel은 변환기를 이용하세요.",
   'quick.imgPdf': "이미지를 PDF로",
   'quick.imgPdf.hint': "사진을 하나의 PDF로",

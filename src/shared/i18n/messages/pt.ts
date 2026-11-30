@@ -143,6 +143,8 @@ const pt: Messages = {
   'home.onlyAppText': "A pasta segura com PIN, para guardar bloqueados seus documentos mais sensíveis, está no app para Android.",
   'home.knowApp': "Conhecer o app",
   'home.privacy': "Política de privacidade",
+  'home.terms': "Termos de uso",
+  'home.contact': "Contato",
   'home.cantOpen': "A web abre PDF, imagens e texto. Para Word e Excel use o Conversor.",
   'quick.imgPdf': "Imagem para PDF",
   'quick.imgPdf.hint': "Junta fotos em um PDF",

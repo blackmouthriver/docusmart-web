@@ -5,7 +5,7 @@ import { Icon, type IconName } from '../../../shared/ui/Icon'
 import { HeroCard } from '../../../shared/ui/ui'
 import { consentNeeded, track } from '../../../shared/platform/analytics'
 import { kindOf } from '../../../shared/files/files'
-import { privacyHref } from '../../../shared/platform/privacyPath'
+import { infoHref, privacyHref } from '../../../shared/platform/privacyPath'
 import { useT } from '../../../shared/i18n/I18n'
 import type { MessageKey } from '../../../shared/i18n/messages/es'
 import { CATEGORIES, countByCategory } from '../../tools/core/catalog'
@@ -127,6 +127,8 @@ export function Home() {
 
       <footer className="home-foot">
         <a href={privacyHref(lang)}>{t('home.privacy')}</a>
+        <a href={infoHref('terms', lang)}>{t('home.terms')}</a>
+        <a href={infoHref('contact', lang)}>{t('home.contact')}</a>
         <a href={FACEBOOK_URL} target="_blank" rel="noopener noreferrer">
           Facebook
         </a>

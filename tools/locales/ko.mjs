@@ -1327,7 +1327,7 @@ export default {
       '스캔, 이미지를 PDF로, 보안, 읽기, 메모, 뽀모도로, QR 바로가기가 있는 DocuSmart 홈 화면',
     ],
     ['Pantalla de DocuSmart para unir varios PDF en un solo archivo', '여러 PDF를 하나의 파일로 병합하는 DocuSmart 화면'],
-    ['<small>Convertido en tu teléfono</small>', '<small>휴대폰에서 변환</small>'],
+    ['<small>Convertido en tu dispositivo</small>', '<small>내 기기에서 변환</small>'],
     ['Carpeta segura<small>Protegida con PIN</small>', '보안 폴더<small>PIN으로 보호</small>'],
     ['aria-label="Formatos compatibles"', 'aria-label="지원 형식"'],
     ['Todo lo que haces con papeles, en el bolsillo.', '서류로 하는 모든 일을 주머니 속에.'],
@@ -1345,7 +1345,7 @@ export default {
     ['formas de convertir', '가지 변환 방식'],
     ['aria-label="Ejemplos de conversión"', 'aria-label="변환 예시"'],
     ['>Herramientas PDF<', '>PDF 도구<'],
-    ['Une, divide y comprime sin abrir la computadora.', '컴퓨터를 켜지 않고 합치기, 나누기, 압축.'],
+    ['Une, divide y comprime sin instalar programas.', '프로그램 설치 없이 합치기, 나누기, 압축.'],
     [
       'Arma un solo archivo para ese trámite, saca las páginas que necesitas o reduce el peso para enviarlo por correo.',
       '서류 제출용 파일을 하나로 만들고, 필요한 페이지만 꺼내고, 이메일로 보낼 수 있게 용량을 줄이세요.',
@@ -1365,7 +1365,7 @@ export default {
     ['>Códigos QR<', '>QR 코드<'],
     ['Lee y crea QR, también protegidos.', 'QR을 읽고 만드세요. 보호된 QR도 됩니다.'],
     ['>Idiomas<', '>언어<'],
-    ['idiomas, se adapta al de tu teléfono.', '개 언어, 휴대폰 언어에 맞춰집니다.'],
+    ['idiomas, se adapta al de tu dispositivo.', '개 언어, 기기 언어에 맞춰집니다.'],
     ["Tus documentos no salen de tu dispositivo. <span>Punto.</span>", "문서는 기기 밖으로 나가지 않습니다. <span>끝.</span>"],
     ['Procesamiento local', '기기 내 처리'],
     [

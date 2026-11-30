@@ -1334,7 +1334,7 @@ export default {
       'Startbildschirm von DocuSmart mit Schnellzugriffen auf Scannen, Bild in PDF, Sicherheit, Lesen, Notizen, Pomodoro und QR',
     ],
     ['Pantalla de DocuSmart para unir varios PDF en un solo archivo', 'DocuSmart-Bildschirm zum Zusammenführen mehrerer PDFs in eine Datei'],
-    ['<small>Convertido en tu teléfono</small>', '<small>Auf dem Handy konvertiert</small>'],
+    ['<small>Convertido en tu dispositivo</small>', '<small>Auf deinem Gerät konvertiert</small>'],
     ['Carpeta segura<small>Protegida con PIN</small>', 'Sicherer Ordner<small>Mit PIN geschützt</small>'],
     ['aria-label="Formatos compatibles"', 'aria-label="Unterstützte Formate"'],
     ['Todo lo que haces con papeles, en el bolsillo.', 'Dein ganzer Papierkram, in der Hosentasche.'],
@@ -1352,7 +1352,7 @@ export default {
     ['formas de convertir', 'Konvertierungsarten'],
     ['aria-label="Ejemplos de conversión"', 'aria-label="Konvertierungsbeispiele"'],
     ['>Herramientas PDF<', '>PDF-Werkzeuge<'],
-    ['Une, divide y comprime sin abrir la computadora.', 'Zusammenfügen, teilen und komprimieren, ohne den Computer zu starten.'],
+    ['Une, divide y comprime sin instalar programas.', 'Zusammenfügen, teilen und komprimieren, ohne Programme zu installieren.'],
     [
       'Arma un solo archivo para ese trámite, saca las páginas que necesitas o reduce el peso para enviarlo por correo.',
       'Stell eine einzige Datei für den Antrag zusammen, nimm die nötigen Seiten heraus oder verkleinere sie für den E-Mail-Versand.',
@@ -1372,7 +1372,7 @@ export default {
     ['>Códigos QR<', '>QR-Codes<'],
     ['Lee y crea QR, también protegidos.', 'QR-Codes lesen und erstellen, auch geschützt.'],
     ['>Idiomas<', '>Sprachen<'],
-    ['idiomas, se adapta al de tu teléfono.', 'Sprachen, passt sich deinem Handy an.'],
+    ['idiomas, se adapta al de tu dispositivo.', 'Sprachen, passt sich deinem Gerät an.'],
     ["Tus documentos no salen de tu dispositivo. <span>Punto.</span>", "Deine Dokumente verlassen dein Gerät nicht. <span>Punkt.</span>"],
     ['Procesamiento local', 'Lokale Verarbeitung'],
     [

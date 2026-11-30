@@ -143,6 +143,8 @@ const ja: Messages = {
   'home.onlyAppText': "大切な書類をロックして保管できるPIN付きセキュアフォルダは、Androidアプリで使えます。",
   'home.knowApp': "アプリを見る",
   'home.privacy': "プライバシーポリシー",
+  'home.terms': "利用規約",
+  'home.contact': "お問い合わせ",
   'home.cantOpen': "Web版ではPDF、画像、テキストを開けます。WordとExcelは変換ツールをご利用ください。",
   'quick.imgPdf': "画像を PDF に",
   'quick.imgPdf.hint': "写真をまとめてPDFに",

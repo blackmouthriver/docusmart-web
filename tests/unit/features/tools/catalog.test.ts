@@ -100,3 +100,9 @@ describe('groupTools', () => {
     expect(groupTools(tEs, 'es', 'IMAGENES').some((g) => g.tools.some((x) => x.sub === 'imagenes'))).toBe(true)
   })
 })
+
+// La portada y el listado cuentan por las páginas; la app, por el catálogo: deben decir lo mismo (W-154).
+it('cada categoría tiene las mismas herramientas en la app y en el sitio', () => {
+  const site = Object.fromEntries(CATEGORIES.map((c) => [c.id, pages.filter((p) => p.category === c.id || p.alsoIn?.includes(c.id)).length]))
+  expect(site).toEqual(countByCategory())
+})

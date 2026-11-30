@@ -1334,7 +1334,7 @@ export default {
       'Écran d’accueil de DocuSmart avec des raccourcis vers Scanner, Image en PDF, Sécurité, Lecture, Notes, Pomodoro et QR',
     ],
     ['Pantalla de DocuSmart para unir varios PDF en un solo archivo', 'Écran de DocuSmart pour fusionner plusieurs PDF en un seul fichier'],
-    ['<small>Convertido en tu teléfono</small>', '<small>Converti sur votre téléphone</small>'],
+    ['<small>Convertido en tu dispositivo</small>', '<small>Converti sur votre appareil</small>'],
     ['Carpeta segura<small>Protegida con PIN</small>', 'Dossier sécurisé<small>Protégé par PIN</small>'],
     ['aria-label="Formatos compatibles"', 'aria-label="Formats compatibles"'],
     ['Todo lo que haces con papeles, en el bolsillo.', 'Toute votre paperasse, dans la poche.'],
@@ -1352,7 +1352,7 @@ export default {
     ['formas de convertir', 'façons de convertir'],
     ['aria-label="Ejemplos de conversión"', 'aria-label="Exemples de conversion"'],
     ['>Herramientas PDF<', '>Outils PDF<'],
-    ['Une, divide y comprime sin abrir la computadora.', 'Fusionnez, divisez et compressez sans allumer l’ordinateur.'],
+    ['Une, divide y comprime sin instalar programas.', 'Fusionnez, divisez et compressez sans installer de logiciel.'],
     [
       'Arma un solo archivo para ese trámite, saca las páginas que necesitas o reduce el peso para enviarlo por correo.',
       'Préparez un seul fichier pour ce dossier, extrayez les pages utiles ou réduisez le poids pour l’envoyer par e-mail.',
@@ -1372,7 +1372,7 @@ export default {
     ['>Códigos QR<', '>Codes QR<'],
     ['Lee y crea QR, también protegidos.', 'Lisez et créez des QR, même protégés.'],
     ['>Idiomas<', '>Langues<'],
-    ['idiomas, se adapta al de tu teléfono.', 'langues, il suit celle de votre téléphone.'],
+    ['idiomas, se adapta al de tu dispositivo.', 'langues, il suit celle de votre appareil.'],
     ["Tus documentos no salen de tu dispositivo. <span>Punto.</span>", "Vos documents ne quittent pas votre appareil. <span>Point.</span>"],
     ['Procesamiento local', 'Traitement local'],
     [

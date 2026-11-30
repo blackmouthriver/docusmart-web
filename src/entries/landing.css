@@ -572,10 +572,11 @@ details[open] .answer { grid-template-rows: 1fr; }
 }
 .cta-card h2 { font-size: clamp(40px, 6vw, 76px); letter-spacing: -0.04em; }
 .cta-card p { margin-top: 18px; color: rgba(255,255,255,.82); font-size: 18px; max-width: 460px; }
-.cta-card .actions { display: flex; justify-content: flex-end; }
+.cta-card .actions { display: grid; gap: 12px; justify-content: end; }
+.cta-card .actions .btn { justify-content: center; }
 .cta-card::before { content: ""; position: absolute; z-index: -1; inset: 0; background-image: linear-gradient(rgba(255,255,255,.08) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.08) 1px, transparent 1px); background-size: 48px 48px; mask-image: linear-gradient(120deg, transparent 30%, #000); -webkit-mask-image: linear-gradient(120deg, transparent 30%, #000); }
 .cta-card .cta-icon { position: absolute; z-index: -1; right: -60px; top: -60px; width: 300px; opacity: .14; transform: rotate(12deg); }
-@media (max-width: 760px) { .cta-card { grid-template-columns: 1fr; } .cta-card .actions { justify-content: flex-start; } }
+@media (max-width: 760px) { .cta-card { grid-template-columns: 1fr; } .cta-card .actions { justify-content: start; } }
 
 
 /* ── Animaciones de entrada ──────────────────────── */

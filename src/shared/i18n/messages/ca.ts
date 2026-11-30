@@ -143,6 +143,8 @@ const ca: Messages = {
   'home.onlyAppText': "La carpeta segura amb PIN, per guardar bloquejats els documents més sensibles, és a l’app per a Android.",
   'home.knowApp': "Coneix l’app",
   'home.privacy': "Política de privadesa",
+  'home.terms': "Condicions d'ús",
+  'home.contact': "Contacte",
   'home.cantOpen': "La web obre PDF, imatges i text. Per a Word i Excel, fes servir el Convertidor.",
   'quick.imgPdf': "Imatge a PDF",
   'quick.imgPdf.hint': "Ajunta fotos en un PDF",

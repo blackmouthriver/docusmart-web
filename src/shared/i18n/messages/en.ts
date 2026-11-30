@@ -143,6 +143,8 @@ const en: Messages = {
   'home.onlyAppText': "The PIN-protected secure folder, to keep your most sensitive documents locked, is in the Android app.",
   'home.knowApp': "Discover the app",
   'home.privacy': "Privacy policy",
+  'home.terms': "Terms of use",
+  'home.contact': "Contact",
   'home.cantOpen': "The web opens PDFs, images and text. For Word and Excel, use the Converter.",
   'quick.imgPdf': "Image to PDF",
   'quick.imgPdf.hint': "Combine photos into a PDF",

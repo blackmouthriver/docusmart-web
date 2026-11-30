@@ -49,8 +49,8 @@ alemán (idioma largo).
 | n | ❌ Descartado: medido en 1280 px, la herramienta usa 961 de 1040 px; el hallazgo salió de leer mal una captura reducida | App en escritorio, herramientas | La herramienta ocupa una columna angosta (~470 px) con mucho espacio vacío a los lados (p. ej. Unir PDF) | Ancho de contenido mayor en escritorio (~760 px) o vista previa al lado |
 | o | ✅ Media (PR #262) | Convertidor en el celular | Más de 20 tarjetas grandes en una sola columna: hay que desplazarse mucho | Tarjetas compactas en dos columnas o agrupadas (Imagen, PDF, Office y datos) con salto rápido |
 | p | ✅ Baja (PR #262: «Volver» en Hoja de vida y Cuenta de cobro) | Hoja de vida | Es la única herramienta sin «Volver» ni título debajo del encabezado; los botones de crear quedan al final de un formulario muy largo | Agregar «Volver» y una barra fija con «Crear PDF» / «Crear Word» (y vista previa al lado en escritorio) |
-| q | Baja | Portada | Mezcla mensajes de la app Android en la web («3 días de Premium gratis», «no salen de tu teléfono») | Revisar en W-155 (portada) |
-| r | Baja | Pie de página | En la app: enlaces diminutos (privacidad, redes, analítica); en las páginas estáticas solo «DocuSmart — com.docsmart · docusmart.online» | W-157 (pie de página común) |
+| q | Baja | Portada | Mezcla mensajes de la app Android en la web («3 días de Premium gratis», «no salen de tu teléfono») | Corregido: portada de la web y la app (W-155) y últimas frases que hablaban solo del teléfono |
+| r | Baja | Pie de página | En la app: enlaces diminutos (privacidad, redes, analítica); en las páginas estáticas solo «DocuSmart — com.docsmart · docusmart.online» | Corregido: pie común (W-157) y pie de la app con Términos y Contacto, enlaces de 44 px y letra más grande |
 
 ## 4. Orden propuesto
 

@@ -143,6 +143,8 @@ const it: Messages = {
   'home.onlyAppText': "La cartella sicura con PIN, per tenere bloccati i documenti più sensibili, è nell’app per Android.",
   'home.knowApp': "Scopri l’app",
   'home.privacy': "Informativa sulla privacy",
+  'home.terms': "Condizioni d'uso",
+  'home.contact': "Contatti",
   'home.cantOpen': "La versione web apre PDF, immagini e testo. Per Word ed Excel usa il Convertitore.",
   'quick.imgPdf': "Immagine in PDF",
   'quick.imgPdf.hint': "Unisci foto in un PDF",

@@ -1335,7 +1335,7 @@ export default {
       'Tela inicial do DocuSmart com atalhos para Digitalizar, Imagem para PDF, Segurança, Leitura, Notas, Pomodoro e QR',
     ],
     ['Pantalla de DocuSmart para unir varios PDF en un solo archivo', 'Tela do DocuSmart para juntar vários PDFs em um só arquivo'],
-    ['<small>Convertido en tu teléfono</small>', '<small>Convertido no seu celular</small>'],
+    ['<small>Convertido en tu dispositivo</small>', '<small>Convertido no seu dispositivo</small>'],
     ['Carpeta segura<small>Protegida con PIN</small>', 'Pasta segura<small>Protegida com PIN</small>'],
     ['aria-label="Formatos compatibles"', 'aria-label="Formatos compatíveis"'],
     ['Todo lo que haces con papeles, en el bolsillo.', 'Tudo o que você faz com papéis, no bolso.'],
@@ -1353,7 +1353,7 @@ export default {
     ['formas de convertir', 'formas de converter'],
     ['aria-label="Ejemplos de conversión"', 'aria-label="Exemplos de conversão"'],
     ['>Herramientas PDF<', '>Ferramentas PDF<'],
-    ['Une, divide y comprime sin abrir la computadora.', 'Junte, divida e comprima sem abrir o computador.'],
+    ['Une, divide y comprime sin instalar programas.', 'Junte, divida e comprima sem instalar programas.'],
     [
       'Arma un solo archivo para ese trámite, saca las páginas que necesitas o reduce el peso para enviarlo por correo.',
       'Monte um único arquivo para aquele processo, tire as páginas de que precisa ou reduza o tamanho para enviar por e-mail.',
@@ -1373,7 +1373,7 @@ export default {
     ['>Códigos QR<', '>Códigos QR<'],
     ['Lee y crea QR, también protegidos.', 'Leia e crie QR, também protegidos.'],
     ['>Idiomas<', '>Idiomas<'],
-    ['idiomas, se adapta al de tu teléfono.', 'idiomas, se adapta ao do seu celular.'],
+    ['idiomas, se adapta al de tu dispositivo.', 'idiomas, se adapta ao do seu dispositivo.'],
     ["Tus documentos no salen de tu dispositivo. <span>Punto.</span>", "Seus documentos não saem do seu dispositivo. <span>Ponto.</span>"],
     ['Procesamiento local', 'Processamento local'],
     [

@@ -1285,7 +1285,7 @@ export default {
       'DocuSmart 主屏幕，提供扫描、图片转 PDF、安全、朗读、笔记、番茄钟和二维码的快捷入口',
     ],
     ['Pantalla de DocuSmart para unir varios PDF en un solo archivo', 'DocuSmart 将多个 PDF 合并为一个文件的界面'],
-    ['<small>Convertido en tu teléfono</small>', '<small>在手机上完成转换</small>'],
+    ['<small>Convertido en tu dispositivo</small>', '<small>在你的设备上转换</small>'],
     ['Carpeta segura<small>Protegida con PIN</small>', '安全文件夹<small>PIN 码保护</small>'],
     ['aria-label="Formatos compatibles"', 'aria-label="支持的格式"'],
     ['Todo lo que haces con papeles, en el bolsillo.', '纸质文件的一切事务，都装进口袋。'],
@@ -1303,7 +1303,7 @@ export default {
     ['formas de convertir', '种转换方式'],
     ['aria-label="Ejemplos de conversión"', 'aria-label="转换示例"'],
     ['>Herramientas PDF<', '>PDF 工具<'],
-    ['Une, divide y comprime sin abrir la computadora.', '不用开电脑，就能合并、拆分和压缩。'],
+    ['Une, divide y comprime sin instalar programas.', '无需安装软件，就能合并、拆分和压缩。'],
     [
       'Arma un solo archivo para ese trámite, saca las páginas que necesitas o reduce el peso para enviarlo por correo.',
       '为办事整理出一个文件，取出需要的页面，或减小体积方便用邮件发送。',
@@ -1323,7 +1323,7 @@ export default {
     ['>Códigos QR<', '>二维码<'],
     ['Lee y crea QR, también protegidos.', '读取和生成二维码，也支持受保护的二维码。'],
     ['>Idiomas<', '>语言<'],
-    ['idiomas, se adapta al de tu teléfono.', '种语言，自动匹配手机语言。'],
+    ['idiomas, se adapta al de tu dispositivo.', '种语言，自动匹配设备语言。'],
     ["Tus documentos no salen de tu dispositivo. <span>Punto.</span>", "你的文档不会离开你的设备。<span>就这样。</span>"],
     ['Procesamiento local', '本地处理'],
     [

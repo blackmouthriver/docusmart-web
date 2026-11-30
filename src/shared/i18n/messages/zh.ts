@@ -143,6 +143,8 @@ const zh: Messages = {
   'home.onlyAppText': "用 PIN 锁住最敏感文档的安全文件夹在 Android 应用中。",
   'home.knowApp': "了解应用",
   'home.privacy': "隐私政策",
+  'home.terms': "使用条款",
+  'home.contact': "联系我们",
   'home.cantOpen': "网页版可打开 PDF、图片和文本。Word 和 Excel 请使用转换工具。",
   'quick.imgPdf': "图片转 PDF",
   'quick.imgPdf.hint': "把照片合成一个 PDF",

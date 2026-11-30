@@ -1347,7 +1347,7 @@ export default {
       'Главный экран DocuSmart с быстрым доступом к сканированию, изображению в PDF, безопасности, чтению, заметкам, Pomodoro и QR',
     ],
     ['Pantalla de DocuSmart para unir varios PDF en un solo archivo', 'Экран DocuSmart для объединения нескольких PDF в один файл'],
-    ['<small>Convertido en tu teléfono</small>', '<small>Конвертировано на телефоне</small>'],
+    ['<small>Convertido en tu dispositivo</small>', '<small>Конвертировано на устройстве</small>'],
     ['Carpeta segura<small>Protegida con PIN</small>', 'Защищённая папка<small>Под PIN-кодом</small>'],
     ['aria-label="Formatos compatibles"', 'aria-label="Поддерживаемые форматы"'],
     ['Todo lo que haces con papeles, en el bolsillo.', 'Все ваши бумаги — в кармане.'],
@@ -1365,7 +1365,7 @@ export default {
     ['formas de convertir', 'способов конвертации'],
     ['aria-label="Ejemplos de conversión"', 'aria-label="Примеры конвертации"'],
     ['>Herramientas PDF<', '>Инструменты PDF<'],
-    ['Une, divide y comprime sin abrir la computadora.', 'Объединяйте, разделяйте и сжимайте без компьютера.'],
+    ['Une, divide y comprime sin instalar programas.', 'Объединяйте, разделяйте и сжимайте без установки программ.'],
     [
       'Arma un solo archivo para ese trámite, saca las páginas que necesitas o reduce el peso para enviarlo por correo.',
       'Соберите один файл для заявления, извлеките нужные страницы или уменьшите размер для отправки по почте.',
@@ -1385,7 +1385,7 @@ export default {
     ['>Códigos QR<', '>QR-коды<'],
     ['Lee y crea QR, también protegidos.', 'Считывайте и создавайте QR, в том числе защищённые.'],
     ['>Idiomas<', '>Языки<'],
-    ['idiomas, se adapta al de tu teléfono.', 'языков, подстраивается под язык телефона.'],
+    ['idiomas, se adapta al de tu dispositivo.', 'языков, подстраивается под язык устройства.'],
     ["Tus documentos no salen de tu dispositivo. <span>Punto.</span>", "Ваши документы не покидают устройство. <span>Точка.</span>"],
     ['Procesamiento local', 'Локальная обработка'],
     [
