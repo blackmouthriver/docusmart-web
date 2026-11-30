@@ -62,7 +62,7 @@ export default {
         'We may update these terms; when we do, we will change the date above. If the change is important, we will announce it on the site or in the app. Changes do not apply retroactively.',
         'These terms are governed by the laws of Colombia, without depriving you of the mandatory protection given by the law of the country where you live.',
       ]],
-      ['Contact', ['If you have questions about these terms, write to us at:', '{mailbox}']],
+      ['Contact', ['Responsible for DocuSmart: <strong>Jhonnatan Bocanegra Rivera</strong>, Mosquera, Cundinamarca, Colombia.', 'If you have questions about these terms, write to us at:', '{mailbox}']],
     ],
   },
   about: {
@@ -77,7 +77,7 @@ export default {
         'It comes in two versions: <strong>DocuSmart Web</strong>, at <a href="{home}">docusmart.online</a>, with <a href="{tools}">more than 70 tools</a> you can use from any browser, and the <a href="{play}" target="_blank" rel="noopener">Android app</a>. Both are available in 12 languages.',
       ]],
       ['Your files are not uploaded', [
-        'Almost all the tools process files inside your browser or your phone: your documents do not travel to someone else’s server to be converted, compressed or signed. That way you can use DocuSmart with contracts, invoices or identity documents with peace of mind.',
+        'The tools process files inside your browser or your phone: your documents do not travel to someone else’s server to be converted, compressed or signed. That way you can use DocuSmart with contracts, invoices or identity documents with peace of mind.',
         'Artificial intelligence features, such as removing a background or turning audio into text, download their model only once from docusmart.online and then also run on your device. What data is used, and why, is detailed in the <a href="{privacy}">privacy policy</a>.',
       ]],
       ['Free, with no account', [

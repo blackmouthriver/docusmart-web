@@ -62,7 +62,7 @@ export default {
         'Nous pouvons mettre à jour ces conditions ; dans ce cas, nous changerons la date ci-dessus. Si la modification est importante, nous l’annoncerons sur le site ou dans l’app. Les modifications ne sont pas rétroactives.',
         'Ces conditions sont régies par les lois de la Colombie, sans vous priver de la protection impérative que vous accorde la loi du pays où vous vivez.',
       ]],
-      ['Contact', ['Si vous avez des questions sur ces conditions, écrivez-nous à :', '{mailbox}']],
+      ['Contact', ['Responsable de DocuSmart : <strong>Jhonnatan Bocanegra Rivera</strong>, Mosquera, Cundinamarca, Colombie.', 'Si vous avez des questions sur ces conditions, écrivez-nous à :', '{mailbox}']],
     ],
   },
   about: {
@@ -77,7 +77,7 @@ export default {
         'Il existe en deux versions : <strong>DocuSmart Web</strong>, sur <a href="{home}">docusmart.online</a>, avec <a href="{tools}">plus de 70 outils</a> utilisables dans n’importe quel navigateur, et l’<a href="{play}" target="_blank" rel="noopener">app Android</a>. Les deux sont disponibles en 12 langues.',
       ]],
       ['Vos fichiers ne sont pas envoyés', [
-        'Presque tous les outils traitent les fichiers dans votre navigateur ou votre téléphone : vos documents ne partent pas sur le serveur d’un tiers pour être convertis, compressés ou signés. Vous pouvez ainsi utiliser DocuSmart avec des contrats, des factures ou des pièces d’identité en toute tranquillité.',
+        'Les outils traitent les fichiers dans votre navigateur ou votre téléphone : vos documents ne partent pas sur le serveur d’un tiers pour être convertis, compressés ou signés. Vous pouvez ainsi utiliser DocuSmart avec des contrats, des factures ou des pièces d’identité en toute tranquillité.',
         'Les fonctions d’intelligence artificielle, comme la suppression du fond ou la transcription d’un audio, téléchargent leur modèle une seule fois depuis docusmart.online, puis fonctionnent elles aussi sur votre appareil. Le détail des données utilisées et de leur finalité se trouve dans la <a href="{privacy}">politique de confidentialité</a>.',
       ]],
       ['Sans compte et gratuit', [

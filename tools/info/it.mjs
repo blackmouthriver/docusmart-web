@@ -62,7 +62,7 @@ export default {
         'Possiamo aggiornare queste condizioni; in tal caso cambieremo la data in alto. Se la modifica è importante, la annunceremo sul sito o nell’app. Le modifiche non sono retroattive.',
         'Queste condizioni sono regolate dalle leggi della Colombia, senza privarti della protezione obbligatoria prevista dalla legge del Paese in cui vivi.',
       ]],
-      ['Contatti', ['Se hai domande su queste condizioni, scrivici a:', '{mailbox}']],
+      ['Contatti', ['Responsabile di DocuSmart: <strong>Jhonnatan Bocanegra Rivera</strong>, Mosquera, Cundinamarca, Colombia.', 'Se hai domande su queste condizioni, scrivici a:', '{mailbox}']],
     ],
   },
   about: {
@@ -77,7 +77,7 @@ export default {
         'Esiste in due versioni: <strong>DocuSmart Web</strong>, su <a href="{home}">docusmart.online</a>, con <a href="{tools}">più di 70 strumenti</a> utilizzabili da qualsiasi browser, e l’<a href="{play}" target="_blank" rel="noopener">app per Android</a>. Entrambe sono in 12 lingue.',
       ]],
       ['I tuoi file non vengono caricati', [
-        'Quasi tutti gli strumenti elaborano i file nel tuo browser o nel tuo telefono: i tuoi documenti non viaggiano verso un server altrui per essere convertiti, compressi o firmati. Così puoi usare DocuSmart con contratti, fatture o documenti d’identità in tutta tranquillità.',
+        'Gli strumenti elaborano i file nel tuo browser o nel tuo telefono: i tuoi documenti non viaggiano verso un server altrui per essere convertiti, compressi o firmati. Così puoi usare DocuSmart con contratti, fatture o documenti d’identità in tutta tranquillità.',
         'Le funzioni di intelligenza artificiale, come rimuovere lo sfondo o trasformare un audio in testo, scaricano il loro modello una sola volta da docusmart.online e poi lavorano anch’esse sul tuo dispositivo. Il dettaglio di quali dati si usano e perché è nell’<a href="{privacy}">informativa sulla privacy</a>.',
       ]],
       ['Senza account e gratis', [

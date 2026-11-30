@@ -62,7 +62,7 @@ export default {
         '我们可能会更新本条款，届时会更改上方的日期。如有重大变更，我们会在网站或应用中通知。变更不具有追溯力。',
         '本条款受哥伦比亚法律管辖，但不剥夺你居住国家/地区法律给予你的强制性保护。',
       ]],
-      ['联系我们', ['如对本条款有任何疑问，请发送邮件至：', '{mailbox}']],
+      ['联系我们', ['DocuSmart 负责人：<strong>Jhonnatan Bocanegra Rivera</strong>, Mosquera, Cundinamarca，哥伦比亚。', '如对本条款有任何疑问，请发送邮件至：', '{mailbox}']],
     ],
   },
   about: {
@@ -77,7 +77,7 @@ export default {
         '它有两个版本：<a href="{home}">docusmart.online</a> 上的 <strong>DocuSmart Web</strong>，提供 <a href="{tools}">70 多种工具</a>，可在任何浏览器中使用；以及 <a href="{play}" target="_blank" rel="noopener">Android 应用</a>。两者均支持 12 种语言。',
       ]],
       ['你的文件不会被上传', [
-        '几乎所有工具都在你的浏览器或手机中处理文件：你的文档不会为了转换、压缩或签署而传送到他人的服务器。因此你可以放心地用 DocuSmart 处理合同、发票或身份证件。',
+        '所有工具都在你的浏览器或手机中处理文件：你的文档不会为了转换、压缩或签署而传送到他人的服务器。因此你可以放心地用 DocuSmart 处理合同、发票或身份证件。',
         '人工智能功能（例如去除背景或将音频转为文字）只需从 docusmart.online 下载一次模型，之后同样在你的设备上运行。使用哪些数据及其用途，详见<a href="{privacy}">隐私政策</a>。',
       ]],
       ['无需账户，免费使用', [
