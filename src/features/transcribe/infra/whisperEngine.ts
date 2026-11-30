@@ -163,7 +163,8 @@ async function decodeBeams(e: Engine, hidden: Ort.Tensor, language: LanguageCode
     beams = next
   }
   const perToken = (b: { tokens: number[]; logProb: number }) => b.logProb / (b.tokens.length + 1)
-  const best = (finished.length ? finished : beams).reduce((a, b) => (perToken(b) > perToken(a) ? b : a))
+  const pool: Array<{ tokens: number[]; logProb: number }> = finished.length ? finished : beams
+  const best = pool.reduce((a, b) => (perToken(b) > perToken(a) ? b : a), pool[0])
   const text = decodeTokens(best.tokens, e.vocab).trim()
   return { tokens: best.tokens, noSpeech, avgLogProb: perToken(best), compression: compressionRatio(text, deflateSync), text }
 }
