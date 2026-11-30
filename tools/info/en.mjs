@@ -12,7 +12,7 @@ export default {
     sections: [
       ['What these terms cover', [
         'These terms apply to your use of the docusmart.online site, DocuSmart Web (docusmart.online/app) and the DocuSmart app for Android (package com.docsmart). By using DocuSmart you accept them; if you do not agree, please do not use it.',
-        'How your data is handled is explained in the <a href="{privacy}">privacy policy (in Spanish)</a>. The Android app is also subject to the Google Play terms.',
+        'How your data is handled is explained in the <a href="{privacy}">privacy policy</a>. The Android app is also subject to the Google Play terms.',
       ]],
       ['What DocuSmart is', [
         'DocuSmart offers tools to view, convert, edit, protect and organize documents, images, audio and video. Files are processed on your own device: they are not uploaded to our servers. You do not need to create an account.',
@@ -78,7 +78,7 @@ export default {
       ]],
       ['Your files are not uploaded', [
         'Almost all the tools process files inside your browser or your phone: your documents do not travel to someone else’s server to be converted, compressed or signed. That way you can use DocuSmart with contracts, invoices or identity documents with peace of mind.',
-        'Artificial intelligence features, such as removing a background or turning audio into text, download their model only once from docusmart.online and then also run on your device. What data is used, and why, is detailed in the <a href="{privacy}">privacy policy (in Spanish)</a>.',
+        'Artificial intelligence features, such as removing a background or turning audio into text, download their model only once from docusmart.online and then also run on your device. What data is used, and why, is detailed in the <a href="{privacy}">privacy policy</a>.',
       ]],
       ['Free, with no account', [
         'You do not need to create an account or give your name, email or phone number to use DocuSmart. The website is free and supported by Google AdSense ads, which only load if you accept them in the cookie notice and never cover a tool or its result. The Android app also has optional Premium features.',
@@ -109,7 +109,7 @@ export default {
         '<strong>Do not attach private documents</strong> (ID cards, contracts, bank statements): if a file is needed to reproduce the problem, use a test one with no personal data.',
       ]],
       ['Your data', [
-        'To ask what data is kept about your use of the app or the site, or to request its deletion, write to the same address. The <a href="{privacy}">privacy policy (in Spanish)</a> explains what is collected and what is not.',
+        'To ask what data is kept about your use of the app or the site, or to request its deletion, write to the same address. The <a href="{privacy}">privacy policy</a> explains what is collected and what is not.',
       ]],
       ['Social media and help', [
         'You can also find us on <a href="{facebook}" target="_blank" rel="noopener">Facebook</a>, <a href="{instagram}" target="_blank" rel="noopener">Instagram</a> and <a href="{tiktok}" target="_blank" rel="noopener">TikTok</a>. Before writing, the answer may already be in the <a href="{guides}">step-by-step guides</a> or with the assistant, in the corner of the screen.',

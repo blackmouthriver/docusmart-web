@@ -7,11 +7,11 @@
 import { consentNeeded, getConsent, setConsent } from './analytics'
 import { adsEnabled } from './adsConfig'
 import { consentText } from './consentText'
+import { privacyHref } from './privacyPath'
 
 /** Los estilos del banner se descargan solo cuando se muestra: así no bloquean el primer pintado. */
 const loadStyles = () => import('./consent.css').catch(() => undefined)
 
-const PRIVACY_HREF = '/privacidad.html#sitio-web'
 
 function showBanner() {
   void loadStyles().then(buildBanner)
@@ -42,7 +42,7 @@ function buildBanner() {
     p.append(' ', before, state, after)
   }
   const more = document.createElement('a')
-  more.href = PRIVACY_HREF
+  more.href = `${privacyHref(document.documentElement.lang)}#sitio-web`
   more.textContent = t.more
   p.append(' ', more)
 

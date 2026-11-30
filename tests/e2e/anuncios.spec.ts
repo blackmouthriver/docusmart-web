@@ -85,7 +85,7 @@ test('la app web no tiene anuncios: sus pantallas son la herramienta (política 
 test('nunca hay anuncios en la portada ni en la política de privacidad', async ({ page }) => {
   await fakeAdSense(page)
   await decide(page, 'granted')
-  for (const path of ['/', '/en/', '/privacidad']) {
+  for (const path of ['/', '/en/', '/privacidad', '/en/privacy']) {
     await page.goto(path)
     await page.waitForLoadState('networkidle')
     await expect(page.locator('.ad-slot'), path).toHaveCount(0)
@@ -104,7 +104,7 @@ test('si se rechaza, no hay espacios ni se carga nada', async ({ page }) => {
 })
 
 // W-156: en estas páginas el botón se veía, pero no abría nada.
-for (const path of ['/privacidad', '/terminos', '/en/contact'])
+for (const path of ['/privacidad', '/terminos', '/en/contact', '/en/privacy'])
   test(`en ${path}, «Preferencias de cookies» del pie abre el aviso`, async ({ page }) => {
     const requested = await fakeAdSense(page)
     await decide(page, 'denied')

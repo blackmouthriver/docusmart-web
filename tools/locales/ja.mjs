@@ -21,7 +21,7 @@ export default {
     privacyTitle: 'ファイルは端末の外に出ません',
     privacyText:
       'ほかのオンラインツールと違い、DocuSmartは書類をどのサーバーにもアップロードしません。すべてブラウザの中で処理されます。契約書や請求書、身分証明書も安心して扱えます。',
-    privacyLink: 'プライバシーポリシーを読む（スペイン語）',
+    privacyLink: 'プライバシーポリシーを読む',
     faqTitle: 'よくある質問',
     moreTools: 'ほかの無料ツール',
     allTools: 'すべてのツール',
@@ -1423,7 +1423,7 @@ export default {
     ],
     ['Ordena tus documentos hoy.', '今日から書類を整理しよう。'],
     ["Úsalo gratis en tu navegador o descarga la app para Android.", "ブラウザで無料で使うか、Androidアプリをダウンロード。"],
-    ['>Política de privacidad<', '>プライバシーポリシー（スペイン語）<'],
+    ['>Política de privacidad<', '>プライバシーポリシー<'],
     ['>Contacto<', '>お問い合わせ<'],
     // Bloque "Lo nuevo en DocuSmart" (W-103)
     ['Lo nuevo en DocuSmart', 'DocuSmart の新機能'],

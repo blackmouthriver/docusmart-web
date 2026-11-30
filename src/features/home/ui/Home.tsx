@@ -5,6 +5,7 @@ import { Icon, type IconName } from '../../../shared/ui/Icon'
 import { HeroCard } from '../../../shared/ui/ui'
 import { consentNeeded, track } from '../../../shared/platform/analytics'
 import { kindOf } from '../../../shared/files/files'
+import { privacyHref } from '../../../shared/platform/privacyPath'
 import { useT } from '../../../shared/i18n/I18n'
 import type { MessageKey } from '../../../shared/i18n/messages/es'
 import { CATEGORIES, countByCategory } from '../../tools/core/catalog'
@@ -34,7 +35,7 @@ const QUICK: Array<{ id: string; icon: IconName; cls: string; to: [string, strin
 
 export function Home() {
   const { setOpenFile, toast } = useApp()
-  const { t } = useT()
+  const { t, lang } = useT()
   const input = useRef<HTMLInputElement>(null)
 
   const open = (file: File | undefined) => {
@@ -125,7 +126,7 @@ export function Home() {
       </div>
 
       <footer className="home-foot">
-        <a href="/privacidad.html">{t('home.privacy')}</a>
+        <a href={privacyHref(lang)}>{t('home.privacy')}</a>
         <a href={FACEBOOK_URL} target="_blank" rel="noopener noreferrer">
           Facebook
         </a>

@@ -12,7 +12,7 @@ export default {
     sections: [
       ['Zer hartzen duten baldintza hauek', [
         'Baldintza hauek docusmart.online gunearen, DocuSmart Web-en (docusmart.online/app) eta Androiderako DocuSmart aplikazioaren (com.docsmart paketea) erabilerari aplikatzen zaizkio. DocuSmart erabiltzean onartu egiten dituzu; ados ez bazaude, ez erabili.',
-        'Zure datuak nola tratatzen diren <a href="{privacy}">pribatutasun-politikan (gaztelaniaz)</a> azaltzen da. Android aplikazioari Google Playren baldintzak ere aplikatzen zaizkio.',
+        'Zure datuak nola tratatzen diren <a href="{privacy}">pribatutasun-politikan</a> azaltzen da. Android aplikazioari Google Playren baldintzak ere aplikatzen zaizkio.',
       ]],
       ['Zer da DocuSmart', [
         'DocuSmartek dokumentuak, irudiak, audioa eta bideoa ikusteko, bihurtzeko, editatzeko, babesteko eta antolatzeko tresnak eskaintzen ditu. Fitxategiak zure gailuan bertan prozesatzen dira: ez dira gure zerbitzarietara igotzen. Ez da konturik sortu behar.',
@@ -78,7 +78,7 @@ export default {
       ]],
       ['Zure fitxategiak ez dira igotzen', [
         'Ia tresna guztiek zure nabigatzailean edo mugikorrean prozesatzen dituzte fitxategiak: zure dokumentuak ez doaz besteren zerbitzari batera bihurtzeko, konprimitzeko edo sinatzeko. Horrela, lasai erabil dezakezu DocuSmart kontratu, faktura edo nortasun-agiriekin.',
-        'Adimen artifizialeko funtzioek, hala nola atzealdea kentzeak edo audioa testu bihurtzeak, behin bakarrik deskargatzen dute eredua docusmart.online gunetik, eta gero zure gailuan egiten dute lan. Zer datu erabiltzen diren eta zertarako, <a href="{privacy}">pribatutasun-politikan (gaztelaniaz)</a> dago xehatuta.',
+        'Adimen artifizialeko funtzioek, hala nola atzealdea kentzeak edo audioa testu bihurtzeak, behin bakarrik deskargatzen dute eredua docusmart.online gunetik, eta gero zure gailuan egiten dute lan. Zer datu erabiltzen diren eta zertarako, <a href="{privacy}">pribatutasun-politikan</a> dago xehatuta.',
       ]],
       ['Konturik gabe eta doan', [
         'Ez da beharrezkoa kontu bat sortzea, ezta zure izena, posta edo telefonoa ematea ere DocuSmart erabiltzeko. Webgunea doakoa da eta Google AdSense-ren iragarkiei esker mantentzen da; cookie-oharrean onartzen badituzu bakarrik kargatzen dira eta ez dute inoiz tresna bat edo haren emaitza estaltzen. Android aplikazioak, gainera, aukerako Premium funtzioak ditu.',
@@ -109,7 +109,7 @@ export default {
         '<strong>Ez erantsi dokumentu pribaturik</strong> (nortasun-agiriak, kontratuak, banku-laburpenak): arazoa errepikatzeko fitxategi bat behar bada, erabili datu pertsonalik gabeko probako bat.',
       ]],
       ['Zure datuak', [
-        'Aplikazioaren edo gunearen erabilerari buruz zer datu gordetzen diren galdetzeko, edo ezabatzeko eskatzeko, idatzi posta berera. <a href="{privacy}">Pribatutasun-politikan (gaztelaniaz)</a> dago zer biltzen den eta zer ez.',
+        'Aplikazioaren edo gunearen erabilerari buruz zer datu gordetzen diren galdetzeko, edo ezabatzeko eskatzeko, idatzi posta berera. <a href="{privacy}">Pribatutasun-politikan</a> dago zer biltzen den eta zer ez.',
       ]],
       ['Sare sozialak eta laguntza', [
         '<a href="{facebook}" target="_blank" rel="noopener">Facebooken</a>, <a href="{instagram}" target="_blank" rel="noopener">Instagramen</a> eta <a href="{tiktok}" target="_blank" rel="noopener">TikToken</a> ere bagaude. Idatzi aurretik, agian erantzuna <a href="{guides}">urratsez urratseko gidetan</a> edo laguntzailean dago, pantailaren izkinan.',

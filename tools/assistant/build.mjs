@@ -2,6 +2,7 @@
 // con las generadas desde cada herramienta (qué hace, pasos y preguntas frecuentes de tools/pages.mjs y
 // sus traducciones) y resuelve las acciones a enlaces. scripts/generate-tool-pages.mjs la escribe en
 // public/assistant/<idioma>.json (estático, se descarga solo al abrir el asistente).
+import { privacyPath } from '../privacy/index.mjs'
 import { FACEBOOK_URL, INSTAGRAM_URL, pages } from '../pages.mjs'
 import { guidesIndexPath } from '../guides/index.mjs'
 import { LANGS, homePath, hubPath, localized, pagePath } from '../locales/index.mjs'
@@ -25,7 +26,7 @@ export const SUPPORT_EMAIL = 'supportdocusmart@docusmart.online'
 
 /** Páginas y pantallas a las que puede llevar una respuesta (["page", clave]). `app`: ruta dentro de /app/. */
 export const PAGES = {
-  privacy: (loc) => ({ href: '/privacidad' }),
+  privacy: (loc) => ({ href: privacyPath(loc.lang) }),
   tools: (loc) => ({ href: hubPath(loc) }),
   app: () => ({ href: '/app/', app: '' }),
   home: (loc) => ({ href: homePath(loc) }),

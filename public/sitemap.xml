@@ -23786,7 +23786,234 @@
     <priority>0.7</priority>
   </url>
   <url><loc>https://docusmart.online/app/</loc><lastmod>2026-11-20</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://docusmart.online/privacidad</loc><lastmod>2026-11-29</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url>
+    <loc>https://docusmart.online/privacidad</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://docusmart.online/privacidad"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://docusmart.online/en/privacy"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://docusmart.online/pt/privacidade"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://docusmart.online/fr/confidentialite"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://docusmart.online/it/privacy"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://docusmart.online/de/datenschutz"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://docusmart.online/ca/privacitat"/>
+    <xhtml:link rel="alternate" hreflang="eu" href="https://docusmart.online/eu/pribatutasuna"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://docusmart.online/ru/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://docusmart.online/ja/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://docusmart.online/ko/privacy"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://docusmart.online/zh/privacy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://docusmart.online/privacidad"/>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://docusmart.online/en/privacy</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://docusmart.online/privacidad"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://docusmart.online/en/privacy"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://docusmart.online/pt/privacidade"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://docusmart.online/fr/confidentialite"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://docusmart.online/it/privacy"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://docusmart.online/de/datenschutz"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://docusmart.online/ca/privacitat"/>
+    <xhtml:link rel="alternate" hreflang="eu" href="https://docusmart.online/eu/pribatutasuna"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://docusmart.online/ru/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://docusmart.online/ja/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://docusmart.online/ko/privacy"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://docusmart.online/zh/privacy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://docusmart.online/privacidad"/>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://docusmart.online/pt/privacidade</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://docusmart.online/privacidad"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://docusmart.online/en/privacy"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://docusmart.online/pt/privacidade"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://docusmart.online/fr/confidentialite"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://docusmart.online/it/privacy"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://docusmart.online/de/datenschutz"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://docusmart.online/ca/privacitat"/>
+    <xhtml:link rel="alternate" hreflang="eu" href="https://docusmart.online/eu/pribatutasuna"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://docusmart.online/ru/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://docusmart.online/ja/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://docusmart.online/ko/privacy"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://docusmart.online/zh/privacy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://docusmart.online/privacidad"/>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://docusmart.online/fr/confidentialite</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://docusmart.online/privacidad"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://docusmart.online/en/privacy"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://docusmart.online/pt/privacidade"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://docusmart.online/fr/confidentialite"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://docusmart.online/it/privacy"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://docusmart.online/de/datenschutz"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://docusmart.online/ca/privacitat"/>
+    <xhtml:link rel="alternate" hreflang="eu" href="https://docusmart.online/eu/pribatutasuna"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://docusmart.online/ru/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://docusmart.online/ja/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://docusmart.online/ko/privacy"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://docusmart.online/zh/privacy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://docusmart.online/privacidad"/>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://docusmart.online/it/privacy</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://docusmart.online/privacidad"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://docusmart.online/en/privacy"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://docusmart.online/pt/privacidade"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://docusmart.online/fr/confidentialite"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://docusmart.online/it/privacy"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://docusmart.online/de/datenschutz"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://docusmart.online/ca/privacitat"/>
+    <xhtml:link rel="alternate" hreflang="eu" href="https://docusmart.online/eu/pribatutasuna"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://docusmart.online/ru/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://docusmart.online/ja/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://docusmart.online/ko/privacy"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://docusmart.online/zh/privacy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://docusmart.online/privacidad"/>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://docusmart.online/de/datenschutz</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://docusmart.online/privacidad"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://docusmart.online/en/privacy"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://docusmart.online/pt/privacidade"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://docusmart.online/fr/confidentialite"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://docusmart.online/it/privacy"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://docusmart.online/de/datenschutz"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://docusmart.online/ca/privacitat"/>
+    <xhtml:link rel="alternate" hreflang="eu" href="https://docusmart.online/eu/pribatutasuna"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://docusmart.online/ru/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://docusmart.online/ja/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://docusmart.online/ko/privacy"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://docusmart.online/zh/privacy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://docusmart.online/privacidad"/>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://docusmart.online/ca/privacitat</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://docusmart.online/privacidad"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://docusmart.online/en/privacy"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://docusmart.online/pt/privacidade"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://docusmart.online/fr/confidentialite"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://docusmart.online/it/privacy"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://docusmart.online/de/datenschutz"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://docusmart.online/ca/privacitat"/>
+    <xhtml:link rel="alternate" hreflang="eu" href="https://docusmart.online/eu/pribatutasuna"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://docusmart.online/ru/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://docusmart.online/ja/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://docusmart.online/ko/privacy"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://docusmart.online/zh/privacy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://docusmart.online/privacidad"/>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://docusmart.online/eu/pribatutasuna</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://docusmart.online/privacidad"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://docusmart.online/en/privacy"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://docusmart.online/pt/privacidade"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://docusmart.online/fr/confidentialite"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://docusmart.online/it/privacy"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://docusmart.online/de/datenschutz"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://docusmart.online/ca/privacitat"/>
+    <xhtml:link rel="alternate" hreflang="eu" href="https://docusmart.online/eu/pribatutasuna"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://docusmart.online/ru/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://docusmart.online/ja/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://docusmart.online/ko/privacy"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://docusmart.online/zh/privacy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://docusmart.online/privacidad"/>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://docusmart.online/ru/privacy</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://docusmart.online/privacidad"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://docusmart.online/en/privacy"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://docusmart.online/pt/privacidade"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://docusmart.online/fr/confidentialite"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://docusmart.online/it/privacy"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://docusmart.online/de/datenschutz"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://docusmart.online/ca/privacitat"/>
+    <xhtml:link rel="alternate" hreflang="eu" href="https://docusmart.online/eu/pribatutasuna"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://docusmart.online/ru/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://docusmart.online/ja/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://docusmart.online/ko/privacy"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://docusmart.online/zh/privacy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://docusmart.online/privacidad"/>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://docusmart.online/ja/privacy</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://docusmart.online/privacidad"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://docusmart.online/en/privacy"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://docusmart.online/pt/privacidade"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://docusmart.online/fr/confidentialite"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://docusmart.online/it/privacy"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://docusmart.online/de/datenschutz"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://docusmart.online/ca/privacitat"/>
+    <xhtml:link rel="alternate" hreflang="eu" href="https://docusmart.online/eu/pribatutasuna"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://docusmart.online/ru/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://docusmart.online/ja/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://docusmart.online/ko/privacy"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://docusmart.online/zh/privacy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://docusmart.online/privacidad"/>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://docusmart.online/ko/privacy</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://docusmart.online/privacidad"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://docusmart.online/en/privacy"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://docusmart.online/pt/privacidade"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://docusmart.online/fr/confidentialite"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://docusmart.online/it/privacy"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://docusmart.online/de/datenschutz"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://docusmart.online/ca/privacitat"/>
+    <xhtml:link rel="alternate" hreflang="eu" href="https://docusmart.online/eu/pribatutasuna"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://docusmart.online/ru/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://docusmart.online/ja/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://docusmart.online/ko/privacy"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://docusmart.online/zh/privacy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://docusmart.online/privacidad"/>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://docusmart.online/zh/privacy</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://docusmart.online/privacidad"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://docusmart.online/en/privacy"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://docusmart.online/pt/privacidade"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://docusmart.online/fr/confidentialite"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://docusmart.online/it/privacy"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://docusmart.online/de/datenschutz"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://docusmart.online/ca/privacitat"/>
+    <xhtml:link rel="alternate" hreflang="eu" href="https://docusmart.online/eu/pribatutasuna"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://docusmart.online/ru/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://docusmart.online/ja/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://docusmart.online/ko/privacy"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://docusmart.online/zh/privacy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://docusmart.online/privacidad"/>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
   <url>
     <loc>https://docusmart.online/terminos</loc>
     <xhtml:link rel="alternate" hreflang="es" href="https://docusmart.online/terminos"/>

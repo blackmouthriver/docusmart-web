@@ -12,7 +12,7 @@ export default {
     sections: [
       ['Ce que couvrent ces conditions', [
         'Ces conditions s’appliquent à l’utilisation du site docusmart.online, de DocuSmart Web (docusmart.online/app) et de l’app DocuSmart pour Android (paquet com.docsmart). En utilisant DocuSmart, vous les acceptez ; si vous n’êtes pas d’accord, ne l’utilisez pas.',
-        'Le traitement de vos données est expliqué dans la <a href="{privacy}">politique de confidentialité (en espagnol)</a>. L’app Android est aussi soumise aux conditions de Google Play.',
+        'Le traitement de vos données est expliqué dans la <a href="{privacy}">politique de confidentialité</a>. L’app Android est aussi soumise aux conditions de Google Play.',
       ]],
       ['Ce qu’est DocuSmart', [
         'DocuSmart propose des outils pour consulter, convertir, modifier, protéger et organiser documents, images, audio et vidéo. Les fichiers sont traités sur votre propre appareil : ils ne sont pas envoyés sur nos serveurs. Aucun compte n’est nécessaire.',
@@ -78,7 +78,7 @@ export default {
       ]],
       ['Vos fichiers ne sont pas envoyés', [
         'Presque tous les outils traitent les fichiers dans votre navigateur ou votre téléphone : vos documents ne partent pas sur le serveur d’un tiers pour être convertis, compressés ou signés. Vous pouvez ainsi utiliser DocuSmart avec des contrats, des factures ou des pièces d’identité en toute tranquillité.',
-        'Les fonctions d’intelligence artificielle, comme la suppression du fond ou la transcription d’un audio, téléchargent leur modèle une seule fois depuis docusmart.online, puis fonctionnent elles aussi sur votre appareil. Le détail des données utilisées et de leur finalité se trouve dans la <a href="{privacy}">politique de confidentialité (en espagnol)</a>.',
+        'Les fonctions d’intelligence artificielle, comme la suppression du fond ou la transcription d’un audio, téléchargent leur modèle une seule fois depuis docusmart.online, puis fonctionnent elles aussi sur votre appareil. Le détail des données utilisées et de leur finalité se trouve dans la <a href="{privacy}">politique de confidentialité</a>.',
       ]],
       ['Sans compte et gratuit', [
         'Il n’est pas nécessaire de créer un compte ni de donner votre nom, votre e-mail ou votre téléphone pour utiliser DocuSmart. Le site est gratuit et financé par des publicités Google AdSense, qui ne se chargent que si vous les acceptez dans l’avis sur les cookies et ne couvrent jamais un outil ni son résultat. L’app Android propose aussi des fonctions Premium facultatives.',
@@ -109,7 +109,7 @@ export default {
         '<strong>Ne joignez pas de documents privés</strong> (pièces d’identité, contrats, relevés) : s’il faut un fichier pour reproduire le problème, utilisez un fichier de test sans données personnelles.',
       ]],
       ['Vos données', [
-        'Pour savoir quelles données sont conservées sur votre utilisation de l’app ou du site, ou demander leur suppression, écrivez à la même adresse. La <a href="{privacy}">politique de confidentialité (en espagnol)</a> précise ce qui est collecté et ce qui ne l’est pas.',
+        'Pour savoir quelles données sont conservées sur votre utilisation de l’app ou du site, ou demander leur suppression, écrivez à la même adresse. La <a href="{privacy}">politique de confidentialité</a> précise ce qui est collecté et ce qui ne l’est pas.',
       ]],
       ['Réseaux sociaux et aide', [
         'Nous sommes aussi sur <a href="{facebook}" target="_blank" rel="noopener">Facebook</a>, <a href="{instagram}" target="_blank" rel="noopener">Instagram</a> et <a href="{tiktok}" target="_blank" rel="noopener">TikTok</a>. Avant d’écrire, la réponse se trouve peut-être déjà dans les <a href="{guides}">guides pas à pas</a> ou auprès de l’assistant, dans le coin de l’écran.',
