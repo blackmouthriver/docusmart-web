@@ -77,7 +77,7 @@ export default {
         'Há duas versões: o <strong>DocuSmart Web</strong>, em <a href="{home}">docusmart.online</a>, com <a href="{tools}">mais de 70 ferramentas</a> que funcionam em qualquer navegador, e o <a href="{play}" target="_blank" rel="noopener">app para Android</a>. Os dois estão em 12 idiomas.',
       ]],
       ['Seus arquivos não são enviados', [
-        'Quase todas as ferramentas processam os arquivos dentro do seu navegador ou celular: seus documentos não viajam a um servidor alheio para serem convertidos, comprimidos ou assinados. Assim você pode usar o DocuSmart com contratos, faturas ou documentos de identidade com tranquilidade.',
+        'As ferramentas processam os arquivos dentro do seu navegador ou celular: seus documentos não viajam a um servidor alheio para serem convertidos, comprimidos ou assinados. Assim você pode usar o DocuSmart com contratos, faturas ou documentos de identidade com tranquilidade.',
         'As funções com inteligência artificial, como remover o fundo ou transformar áudio em texto, baixam o modelo uma única vez de docusmart.online e depois também trabalham no seu dispositivo. Os detalhes de quais dados são usados e para quê estão na <a href="{privacy}">política de privacidade</a>.',
       ]],
       ['Sem conta e grátis', [

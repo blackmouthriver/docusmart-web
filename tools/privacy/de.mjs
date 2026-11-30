@@ -1,6 +1,6 @@
 // Datenschutzerklärung auf Deutsch (W-156): gleiche Reihenfolge wie die Segmente von site/privacidad.html.
 export default {
-  source: '0b779a9c9d64',
+  source: 'ae8a554ab9e7',
   slug: 'datenschutz',
   segments: [
     'Datenschutzerklärung — DocuSmart',
@@ -42,7 +42,7 @@ export default {
     'Um die Premium-Funktionen zu aktivieren und zu prüfen, ob dein Abo noch gültig ist.',
     'Was die Website erhebt, wird gesondert in <a href="#sitio-web">Abschnitt 10</a> erklärt.',
     '3. Was wir NICHT erheben',
-    'Du musst kein Konto erstellen — wir erheben weder deinen Namen noch deine E-Mail-Adresse oder Telefonnummer, damit du die App oder die Website nutzen kannst.',
+    'Du musst kein Konto erstellen — wir erheben weder deinen Namen noch deine E-Mail-Adresse oder Telefonnummer, damit du die App oder die Website nutzen kannst. Wenn du dem Support schreibst, erhalten wir deine E-Mail-Adresse und das, was du uns mitteilst, und verwenden es nur, um dir zu antworten.',
     'Wir lesen den Inhalt deiner Dokumente (PDF, Word, Excel, Bilder) nicht und laden ihn auf keinen Server hoch — Umwandlungen, Passwortschutz und Scannen werden auf deinem eigenen Gerät oder in deinem Browser verarbeitet.',
     'Der Inhalt deiner Notizen im Lernmodus und der QR-Codes, die du erstellst oder liest, bleibt auf deinem Gerät oder in deinem Browser.',
     'Die PIN und die biometrischen Daten (Fingerabdruck/Gesicht) des Sicheren Ordners verlassen nie dein Gerät und gelangen nie zu uns — Android prüft deinen Fingerabdruck/dein Gesicht intern und teilt uns nur „richtig“ oder „falsch“ mit, nie die biometrischen Daten selbst.',
@@ -107,9 +107,9 @@ export default {
     '<strong>Vorlesen:</strong> Der Lernmodus liest mit den Stimmen vor, die dein Browser oder dein System mitbringt. Die als <em>benötigt Internet</em> gekennzeichneten Stimmen stellt der Hersteller des Browsers bereit (zum Beispiel Google oder Microsoft), und der vorgelesene Text kann an diesen Anbieter gesendet werden, um den Ton zu erzeugen, gemäß dessen eigener Datenschutzerklärung. Wenn du eine Stimme ohne diese Kennzeichnung wählst, findet das Vorlesen auf deinem Gerät statt.',
     '<strong>Benachrichtigungen:</strong> Der Pomodoro und der Terminplaner können deinen Browser um Erlaubnis bitten, dich zu benachrichtigen, wenn ein Zeitabschnitt endet oder ein Termin ansteht. Die Benachrichtigung erzeugt dein eigener Browser; wir senden keine Benachrichtigungen von Servern.',
     '<strong>Chat-Assistent:</strong> Der Assistent antwortet anhand einer Sammlung von Fragen und Antworten, die beim Öffnen in deinen Browser heruntergeladen wird; die Suche findet auf deinem Gerät statt, sodass das, was du schreibst, weder an uns noch an Dritte gesendet und beim Schließen der Seite nicht gespeichert wird. Wenn er keine Antwort weiß, kannst du auf <em>Diese Frage senden</em> klicken: Deine E-Mail-App öffnet sich, in der deine Frage und die Seite, auf der du warst, schon eingetragen sind, und wir erhalten sie nur, wenn du die E-Mail abschickst. Wenn du die Analyse akzeptiert hast, wird nur erfasst, welche Antwort angezeigt wurde und ob sie dir geholfen hat (👍/👎), nie der Text, den du geschrieben hast. Wenn dein Browser eine eigene integrierte und bereits heruntergeladene künstliche Intelligenz mitbringt (zum Beispiel Gemini Nano in Chrome), kann der Assistent sie nutzen, um die Antwort auf Grundlage unserer Sammlung natürlicher zu formulieren; diese KI läuft auf deinem Gerät, sodass das, was du schreibst, es auch dabei nicht verlässt. So formulierte Antworten tragen das Zeichen „✨“.',
-    '<strong>Hosting:</strong> Die Website wird auf Firebase Hosting (Google) gehostet. Wie jeder Webserver verarbeitet es technische Daten jedes Besuchs (IP-Adresse, Browser, angeforderte Seite), um die Seiten auszuliefern und den Dienst zu schützen.',
+    '<strong>Hosting:</strong> Die Website wird auf Firebase Hosting (Google) gehostet. Wie jeder Webserver verarbeitet es technische Daten jedes Besuchs (IP-Adresse, Browser, angeforderte Seite), um die Seiten auszuliefern und den Dienst zu schützen. Diese Besuche werden für begrenzte Zeit (standardmäßig 30 Tage) in technischen Protokollen von Google Cloud gespeichert, die wir nutzen, um die Website zu pflegen und Missbrauch zu erkennen.',
     '11. Änderungen dieser Erklärung',
-    'Wenn wir diese Erklärung aktualisieren, ändern wir das Datum bei „Zuletzt aktualisiert“ oben. Wesentliche Änderungen werden auch im Eintrag der App im Play Store angegeben.',
+    'Wenn wir diese Erklärung aktualisieren, ändern wir das Datum bei „Zuletzt aktualisiert“ oben. Wichtige Änderungen kündigen wir auf der Website oder in der App an.',
     '12. Kontakt',
     'Bei Fragen zu dieser Erklärung oder zu deinen Daten schreib uns an:',
   ],

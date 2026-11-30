@@ -1,6 +1,6 @@
 // Politique de confidentialité en français (W-156) : même ordre que les fragments de site/privacidad.html.
 export default {
-  source: '0b779a9c9d64',
+  source: 'ae8a554ab9e7',
   slug: 'confidentialite',
   segments: [
     'Politique de confidentialité — DocuSmart',
@@ -42,7 +42,7 @@ export default {
     'Activer les fonctions Premium et vérifier que votre abonnement est toujours valable.',
     'Ce que recueille le site web est expliqué à part, dans la <a href="#sitio-web">section 10</a>.',
     '3. Ce que nous ne recueillons PAS',
-    'Nous ne vous demandons pas de créer un compte — nous ne recueillons ni votre nom, ni votre e-mail, ni votre numéro de téléphone pour utiliser l’app ou le site.',
+    'Nous ne vous demandons pas de créer un compte — nous ne recueillons ni votre nom, ni votre e-mail, ni votre numéro de téléphone pour utiliser l’app ou le site. Si vous écrivez à l’assistance, nous recevons votre adresse e-mail et ce que vous nous racontez, et nous ne nous en servons que pour vous répondre.',
     'Nous ne lisons pas et n’envoyons à aucun serveur le contenu de vos documents (PDF, Word, Excel, images) — les conversions, la protection par mot de passe et le scan sont traités sur votre propre appareil ou dans votre navigateur.',
     'Le contenu de vos notes du Mode Étude et des codes QR que vous créez ou lisez reste sur votre appareil ou dans votre navigateur.',
     'Le code PIN et les données biométriques (empreinte/visage) du Dossier sécurisé ne quittent jamais votre appareil et ne nous parviennent jamais — Android vérifie votre empreinte/visage en interne et nous indique seulement « correct » ou « incorrect », jamais la donnée biométrique elle-même.',
@@ -107,9 +107,9 @@ export default {
     '<strong>Lecture à voix haute :</strong> le Mode Étude lit avec les voix fournies par votre navigateur ou votre système. Les voix signalées comme <em>nécessite internet</em> sont proposées par l’éditeur du navigateur (par exemple, Google ou Microsoft), et le texte lu peut être envoyé à ce fournisseur pour générer l’audio, selon sa propre politique de confidentialité. Si vous choisissez une voix sans cette mention, la lecture a lieu sur votre appareil.',
     '<strong>Notifications :</strong> le Pomodoro et l’Agenda peuvent demander à votre navigateur l’autorisation de vous prévenir quand une période se termine ou qu’arrive l’heure d’un événement. La notification est générée par votre propre navigateur ; nous n’envoyons pas de notifications depuis des serveurs.',
     '<strong>Assistant de chat :</strong> l’assistant répond à partir d’une base de questions et réponses qui se télécharge dans votre navigateur quand vous l’ouvrez ; la recherche se fait sur votre appareil, donc ce que vous écrivez n’est envoyé ni à nous ni à des tiers et n’est pas conservé à la fermeture de la page. S’il ne sait pas répondre, vous pouvez appuyer sur <em>Envoyer cette question</em> : votre app de messagerie s’ouvre avec votre question et la page où vous étiez déjà écrites, et cela ne nous parvient que si vous envoyez l’e-mail. Si vous avez accepté la mesure d’audience, seules sont enregistrées la réponse affichée et son utilité pour vous (👍/👎), jamais le texte que vous avez écrit. Si votre navigateur dispose de sa propre intelligence artificielle intégrée et déjà téléchargée (par exemple, Gemini Nano dans Chrome), l’assistant peut l’utiliser pour rédiger la réponse plus naturellement à partir de notre base ; cette IA fonctionne sur votre appareil, donc ce que vous écrivez n’en sort pas non plus. Les réponses rédigées ainsi portent la marque « ✨ ».',
-    '<strong>Hébergement :</strong> le site est hébergé sur Firebase Hosting (Google). Comme tout serveur web, il traite des données techniques de chaque visite (adresse IP, navigateur, page demandée) pour fournir les pages et protéger le service.',
+    '<strong>Hébergement :</strong> le site est hébergé sur Firebase Hosting (Google). Comme tout serveur web, il traite des données techniques de chaque visite (adresse IP, navigateur, page demandée) pour fournir les pages et protéger le service. Ces visites sont conservées dans des journaux techniques de Google Cloud pendant une durée limitée (30 jours par défaut), que nous utilisons pour entretenir le site et détecter les abus.',
     '11. Modifications de cette politique',
-    'Si nous mettons à jour cette politique, nous changerons la date de « Dernière mise à jour » en haut de la page. Les changements importants seront également indiqués sur la fiche de l’app dans le Play Store.',
+    'Si nous mettons à jour cette politique, nous changerons la date de « Dernière mise à jour » en haut de la page. Si la modification est importante, nous l’annoncerons sur le site ou dans l’app.',
     '12. Contact',
     'Pour toute question sur cette politique ou sur vos données, écrivez-nous à :',
   ],

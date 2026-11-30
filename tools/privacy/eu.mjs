@@ -1,6 +1,6 @@
 // Pribatutasun-politika euskaraz (W-156): site/privacidad.html fitxategiko zatien ordena berean.
 export default {
-  source: '0b779a9c9d64',
+  source: 'ae8a554ab9e7',
   slug: 'pribatutasuna',
   segments: [
     'Pribatutasun-politika — DocuSmart',
@@ -42,7 +42,7 @@ export default {
     'Premium funtzioak aktibatzeko eta zure harpidetzak indarrean jarraitzen duela egiaztatzeko.',
     'Webguneak biltzen duena bereiz azaltzen da, <a href="#sitio-web">10. atalean</a>.',
     '3. Zer EZ dugun biltzen',
-    'Ez dizugu kontu bat sortzeko eskatzen — ez dugu zure izenik, posta elektronikorik edo telefonorik biltzen aplikazioa edo gunea erabiltzeko.',
+    'Ez dizugu kontu bat sortzeko eskatzen — ez dugu zure izenik, posta elektronikorik edo telefonorik biltzen aplikazioa edo gunea erabiltzeko. Laguntzara idazten badiguzu, zure helbide elektronikoa eta kontatzen diguzuna jasotzen ditugu, eta zuri erantzuteko bakarrik erabiltzen ditugu.',
     'Ez dugu zure dokumentuen (PDF, Word, Excel, irudiak) edukia irakurtzen, ezta inongo zerbitzaritara igotzen ere — bihurketak, pasahitz bidezko babesa eta eskaneatzea zure gailuan edo nabigatzailean bertan prozesatzen dira.',
     'Ikasketa moduko zure oharren eta sortzen edo irakurtzen dituzun QR kodeen edukia zure gailuan edo nabigatzailean geratzen da.',
     'Karpeta Seguruaren PINa eta datu biometrikoak (hatz-marka/aurpegia) ez dira inoiz zure gailutik ateratzen, ezta guregana iristen ere — Androidek barnean egiaztatzen du zure hatz-marka/aurpegia eta "zuzena" edo "okerra" bakarrik jakinarazten digu, inoiz ez datu biometrikoa bera.',
@@ -107,9 +107,9 @@ export default {
     '<strong>Ozen irakurtzea:</strong> Ikasketa moduak zure nabigatzaileak edo sistemak dakartzan ahotsekin irakurtzen du. <em>interneta behar du</em> gisa markatutako ahotsak nabigatzailearen fabrikatzaileak eskaintzen ditu (adibidez, Googlek edo Microsoftek), eta irakurtzen den testua hornitzaile horri bidal dakioke audioa sortzeko, haren pribatutasun-politikaren arabera. Marka hori gabeko ahots bat aukeratzen baduzu, irakurketa zure gailuan egiten da.',
     '<strong>Jakinarazpenak:</strong> Pomodoroak eta Agendak baimena eska diezaiokete zure nabigatzaileari, aldi bat amaitzen denean edo gertaera baten ordua iristen denean zuri abisatzeko. Abisua zure nabigatzaileak berak sortzen du; ez dugu zerbitzarietatik jakinarazpenik bidaltzen.',
     '<strong>Txat-laguntzailea:</strong> laguntzaileak irekitzean zure nabigatzailera deskargatzen den galdera-erantzunen oinarri batekin erantzuten du; bilaketa zure gailuan egiten da, beraz, idazten duzuna ez zaigu guri bidaltzen, ezta hirugarrenei ere, eta ez da gordetzen orria ixtean. Erantzuten ez badaki, <em>Bidali galdera hau</em> saka dezakezu: zure posta-aplikazioa irekitzen da, zure galdera eta zeunden orria jada idatzita dituela, eta zuk mezua bidaltzen baduzu bakarrik iristen zaigu. Analitika onartu baduzu, zein erantzun erakutsi den eta baliagarria izan zaizun (👍/👎) bakarrik erregistratzen da, inoiz ez idatzi duzun testua. Zure nabigatzaileak bere adimen artifizial integratua eta dagoeneko deskargatua badakar (adibidez, Gemini Nano Chromen), laguntzaileak erantzuna gure oinarritik abiatuta modu naturalagoan idazteko erabil dezake; AA horrek zure gailuan funtzionatzen du, beraz, idazten duzuna orduan ere ez da bertatik ateratzen. Horrela idatzitako erantzunek «✨» marka daramate.',
-    '<strong>Ostatatzea:</strong> gunea Firebase Hosting-en (Google) ostatatuta dago. Edozein web-zerbitzarik bezala, bisita bakoitzaren datu teknikoak prozesatzen ditu (IP helbidea, nabigatzailea, eskatutako orria) orriak emateko eta zerbitzua babesteko.',
+    '<strong>Ostatatzea:</strong> gunea Firebase Hosting-en (Google) ostatatuta dago. Edozein web-zerbitzarik bezala, bisita bakoitzaren datu teknikoak prozesatzen ditu (IP helbidea, nabigatzailea, eskatutako orria) orriak emateko eta zerbitzua babesteko. Bisita horiek Google Clouden erregistro teknikoetan gordetzen dira denbora mugatu batez (30 egun, lehenespenez); gunea zaintzeko eta gehiegikeriak hautemateko erabiltzen ditugu.',
     '11. Politika honen aldaketak',
-    'Politika hau eguneratzen badugu, goiko aldean dagoen "Azken eguneratzea" data aldatuko dugu. Aldaketa esanguratsuak Play Store-ko aplikazioaren fitxan ere jasoko dira.',
+    'Politika hau eguneratzen badugu, goiko aldean dagoen "Azken eguneratzea" data aldatuko dugu. Aldaketa garrantzitsua bada, gunean edo aplikazioan jakinaraziko dugu.',
     '12. Kontaktua',
     'Politika honi edo zure datuei buruzko galderak badituzu, idatzi hona:',
   ],

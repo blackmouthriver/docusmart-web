@@ -1,6 +1,6 @@
 // Política de privacidade em português (W-156): mesma ordem dos fragmentos de site/privacidad.html.
 export default {
-  source: '0b779a9c9d64',
+  source: 'ae8a554ab9e7',
   slug: 'privacidade',
   segments: [
     'Política de privacidade — DocuSmart',
@@ -42,7 +42,7 @@ export default {
     'Ativar as funções Premium e verificar se a sua assinatura continua vigente.',
     'O que o site coleta é explicado separadamente, na <a href="#sitio-web">seção 10</a>.',
     '3. O que NÃO coletamos',
-    'Não pedimos que você crie uma conta — não coletamos seu nome, e-mail nem telefone para usar o app ou o site.',
+    'Não pedimos que você crie uma conta — não coletamos seu nome, e-mail nem telefone para usar o app ou o site. Se você escrever ao suporte, recebemos o seu e-mail e o que nos contar, e usamos isso apenas para responder.',
     'Não lemos nem enviamos o conteúdo dos seus documentos (PDF, Word, Excel, imagens) a nenhum servidor — as conversões, a proteção com senha e o escaneamento são processados no seu próprio dispositivo ou navegador.',
     'O conteúdo das suas notas do Modo Estudo e dos códigos QR que você cria ou lê permanece no seu dispositivo ou navegador.',
     'O PIN e os dados biométricos (impressão digital/rosto) da Pasta Segura nunca saem do seu dispositivo nem chegam até nós — o Android verifica sua impressão digital/rosto internamente e só nos informa "correto" ou "incorreto", nunca o dado biométrico em si.',
@@ -107,9 +107,9 @@ export default {
     '<strong>Leitura em voz alta:</strong> o Modo Estudo lê com as vozes que vêm no seu navegador ou no seu sistema. As vozes marcadas como <em>requer internet</em> são oferecidas pelo fabricante do navegador (por exemplo, Google ou Microsoft), e o texto lido pode ser enviado a esse fornecedor para gerar o áudio, de acordo com a política de privacidade dele. Se você escolher uma voz sem essa marca, a leitura ocorre no seu dispositivo.',
     '<strong>Notificações:</strong> o Pomodoro e a Agenda podem pedir permissão ao seu navegador para avisar você quando um período termina ou chega a hora de um evento. O aviso é gerado pelo seu próprio navegador; não enviamos notificações a partir de servidores.',
     '<strong>Assistente de chat:</strong> o assistente responde com uma base de perguntas e respostas que é baixada para o seu navegador quando você o abre; a busca é feita no seu dispositivo, portanto o que você escreve não é enviado a nós nem a terceiros e não fica salvo ao fechar a página. Se ele não souber responder, você pode tocar em <em>Enviar esta pergunta</em>: seu app de e-mail se abre com a sua pergunta e a página em que você estava já escritas, e ela só chega até nós se você enviar o e-mail. Se você aceitou a análise de uso, só se registra qual resposta foi exibida e se ela foi útil para você (👍/👎), nunca o texto que você escreveu. Se o seu navegador traz sua própria inteligência artificial integrada e já baixada (por exemplo, o Gemini Nano no Chrome), o assistente pode usá-la para redigir a resposta com mais naturalidade a partir da nossa base; essa IA funciona no seu dispositivo, portanto o que você escreve também não sai dele. As respostas redigidas assim levam a marca “✨”.',
-    '<strong>Hospedagem:</strong> o site está hospedado no Firebase Hosting (Google). Como qualquer servidor web, ele processa dados técnicos de cada visita (endereço IP, navegador, página solicitada) para entregar as páginas e proteger o serviço.',
+    '<strong>Hospedagem:</strong> o site está hospedado no Firebase Hosting (Google). Como qualquer servidor web, ele processa dados técnicos de cada visita (endereço IP, navegador, página solicitada) para entregar as páginas e proteger o serviço. Essas visitas ficam em registros técnicos do Google Cloud por um tempo limitado (30 dias por padrão), que usamos para cuidar do site e detectar abusos.',
     '11. Mudanças nesta política',
-    'Se atualizarmos esta política, mudaremos a data de "Última atualização" na parte superior. As mudanças significativas também serão refletidas na página do app na Play Store.',
+    'Se atualizarmos esta política, mudaremos a data de "Última atualização" na parte superior. Se a mudança for importante, avisaremos no site ou no app.',
     '12. Contato',
     'Para perguntas sobre esta política ou sobre os seus dados, escreva para nós em:',
   ],

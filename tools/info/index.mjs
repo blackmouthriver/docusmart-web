@@ -18,7 +18,7 @@ import zh from './zh.mjs'
 const INFO = { es, en, pt, fr, it, de, ca, eu, ru, ja, ko, zh }
 export const INFO_PAGES = ['terms', 'about', 'contact']
 /** Fecha de cada página: la de Términos también se muestra en la página. */
-export const INFO_UPDATED = { terms: '2026-11-29', about: '2026-11-29', contact: '2026-11-29' }
+export const INFO_UPDATED = { terms: '2026-11-29', about: '2026-11-30', contact: '2026-11-29' }
 
 // Cada traducción debe tener la misma forma que el español: nada puede quedar sin traducir.
 const shape = (p) => JSON.stringify(p.sections.map(([, blocks]) => blocks.map((b) => (Array.isArray(b) ? b.length : b === '{mailbox}' ? 'm' : 'p'))))

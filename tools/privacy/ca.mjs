@@ -1,6 +1,6 @@
 // Política de privacitat en català (W-156): mateix ordre que els fragments de site/privacidad.html.
 export default {
-  source: '0b779a9c9d64',
+  source: 'ae8a554ab9e7',
   slug: 'privacitat',
   segments: [
     'Política de privacitat — DocuSmart',
@@ -42,7 +42,7 @@ export default {
     'Activar les funcions Premium i verificar que la teva subscripció continua vigent.',
     'El que recull el lloc web s’explica a part, a la <a href="#sitio-web">secció 10</a>.',
     '3. Què NO recollim',
-    'No et demanem que creïs cap compte — no recollim el teu nom, correu ni telèfon per fer servir l’app ni el lloc.',
+    'No et demanem que creïs cap compte — no recollim el teu nom, correu ni telèfon per fer servir l’app ni el lloc. Si escrius a suport, rebem el teu correu i el que ens expliquis, i només ho fem servir per respondre’t.',
     'No llegim ni pugem el contingut dels teus documents (PDF, Word, Excel, imatges) a cap servidor — les conversions, la protecció amb contrasenya i l’escaneig es processen al teu propi dispositiu o navegador.',
     'El contingut de les teves notes del Mode Estudi i dels codis QR que crees o llegeixes es queda al teu dispositiu o navegador.',
     'El PIN i les dades biomètriques (empremta/rostre) de la Carpeta Segura mai no surten del teu dispositiu ni ens arriben — Android verifica la teva empremta o el teu rostre internament i només ens diu "correcte" o "incorrecte", mai la dada biomètrica en si.',
@@ -107,9 +107,9 @@ export default {
     '<strong>Lectura en veu alta:</strong> el Mode Estudi llegeix amb les veus que porta el teu navegador o el teu sistema. Les veus marcades com a <em>requereix internet</em> les ofereix el fabricant del navegador (per exemple, Google o Microsoft), i el text que es llegeix es pot enviar a aquest proveïdor per generar l’àudio, segons la seva pròpia política de privacitat. Si tries una veu sense aquesta marca, la lectura es fa al teu dispositiu.',
     '<strong>Notificacions:</strong> el Pomodoro i l’Agenda poden demanar permís al teu navegador per avisar-te quan acaba un període o arriba l’hora d’un esdeveniment. L’avís el genera el teu propi navegador; no enviem notificacions des de servidors.',
     '<strong>Assistent de xat:</strong> l’assistent respon amb una base de preguntes i respostes que es descarrega al teu navegador en obrir-lo; la cerca es fa al teu dispositiu, així que el que escrius no s’envia ni a nosaltres ni a tercers i no es desa en tancar la pàgina. Si no sap respondre, pots prémer <em>Envia aquesta pregunta</em>: s’obre la teva app de correu amb la teva pregunta i la pàgina on eres ja escrites, i només ens arriba si tu envies el correu. Si has acceptat l’analítica, només es registra quina resposta s’ha mostrat i si t’ha servit (👍/👎), mai el text que has escrit. Si el teu navegador porta la seva pròpia intel·ligència artificial integrada i ja descarregada (per exemple, Gemini Nano a Chrome), l’assistent la pot fer servir per redactar la resposta amb més naturalitat a partir de la nostra base; aquesta IA funciona al teu dispositiu, així que el que escrius tampoc no en surt. Les respostes redactades així porten la marca «✨».',
-    '<strong>Allotjament:</strong> el lloc està allotjat a Firebase Hosting (Google). Com qualsevol servidor web, processa dades tècniques de cada visita (adreça IP, navegador, pàgina demanada) per lliurar les pàgines i protegir el servei.',
+    '<strong>Allotjament:</strong> el lloc està allotjat a Firebase Hosting (Google). Com qualsevol servidor web, processa dades tècniques de cada visita (adreça IP, navegador, pàgina demanada) per lliurar les pàgines i protegir el servei. Aquestes visites queden en registres tècnics de Google Cloud durant un temps limitat (30 dies per defecte), que fem servir per cuidar el lloc i detectar abusos.',
     '11. Canvis en aquesta política',
-    'Si actualitzem aquesta política, canviarem la data d’"Última actualització" a la part superior. Els canvis significatius es reflectiran també a la fitxa de l’app a Play Store.',
+    'Si actualitzem aquesta política, canviarem la data d’"Última actualització" a la part superior. Si el canvi és important, ho avisarem al lloc o a l’app.',
     '12. Contacte',
     'Per a preguntes sobre aquesta política o sobre les teves dades, escriu-nos a:',
   ],

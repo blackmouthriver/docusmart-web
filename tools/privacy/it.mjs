@@ -1,6 +1,6 @@
 // Informativa sulla privacy in italiano (W-156): stesso ordine dei frammenti di site/privacidad.html.
 export default {
-  source: '0b779a9c9d64',
+  source: 'ae8a554ab9e7',
   slug: 'privacy',
   segments: [
     'Informativa sulla privacy — DocuSmart',
@@ -42,7 +42,7 @@ export default {
     'Attivare le funzioni Premium e verificare che il tuo abbonamento sia ancora valido.',
     'Ciò che raccoglie il sito web è spiegato a parte, nella <a href="#sitio-web">sezione 10</a>.',
     '3. Cosa NON raccogliamo',
-    'Non ti chiediamo di creare un account — non raccogliamo il tuo nome, la tua e-mail né il tuo numero di telefono per usare l’app o il sito.',
+    'Non ti chiediamo di creare un account — non raccogliamo il tuo nome, la tua e-mail né il tuo numero di telefono per usare l’app o il sito. Se scrivi all’assistenza, riceviamo il tuo indirizzo e-mail e ciò che ci racconti, e li usiamo solo per risponderti.',
     'Non leggiamo né carichiamo il contenuto dei tuoi documenti (PDF, Word, Excel, immagini) su alcun server — le conversioni, la protezione con password e la scansione vengono elaborate sul tuo dispositivo o nel tuo browser.',
     'Il contenuto delle tue note della Modalità studio e dei codici QR che crei o leggi rimane sul tuo dispositivo o nel tuo browser.',
     'Il PIN e i dati biometrici (impronta/volto) della Cartella sicura non lasciano mai il tuo dispositivo né arrivano a noi — Android verifica la tua impronta/il tuo volto internamente e ci comunica solo "corretto" o "errato", mai il dato biometrico in sé.',
@@ -107,9 +107,9 @@ export default {
     '<strong>Lettura ad alta voce:</strong> la Modalità studio legge con le voci incluse nel tuo browser o nel tuo sistema. Le voci contrassegnate come <em>richiede internet</em> sono offerte dal produttore del browser (per esempio, Google o Microsoft), e il testo letto può essere inviato a quel fornitore per generare l’audio, secondo la sua informativa sulla privacy. Se scegli una voce senza quel contrassegno, la lettura avviene sul tuo dispositivo.',
     '<strong>Notifiche:</strong> il Pomodoro e l’Agenda possono chiedere al tuo browser il permesso di avvisarti quando finisce un periodo o arriva l’ora di un evento. L’avviso è generato dal tuo stesso browser; non inviamo notifiche da server.',
     '<strong>Assistente di chat:</strong> l’assistente risponde con una base di domande e risposte che viene scaricata nel tuo browser quando lo apri; la ricerca avviene sul tuo dispositivo, quindi ciò che scrivi non viene inviato a noi né a terzi e non viene conservato alla chiusura della pagina. Se non sa rispondere, puoi premere <em>Invia questa domanda</em>: si apre la tua app di posta con la tua domanda e la pagina in cui eri già scritte, e ci arriva solo se invii l’e-mail. Se hai accettato l’analisi di utilizzo, viene registrato solo quale risposta è stata mostrata e se ti è stata utile (👍/👎), mai il testo che hai scritto. Se il tuo browser ha una propria intelligenza artificiale integrata e già scaricata (per esempio, Gemini Nano in Chrome), l’assistente può usarla per formulare la risposta con più naturalezza a partire dalla nostra base; quell’IA funziona sul tuo dispositivo, quindi nemmeno in questo caso ciò che scrivi ne esce. Le risposte formulate così riportano il simbolo “✨”.',
-    '<strong>Hosting:</strong> il sito è ospitato su Firebase Hosting (Google). Come qualsiasi server web, elabora dati tecnici di ogni visita (indirizzo IP, browser, pagina richiesta) per fornire le pagine e proteggere il servizio.',
+    '<strong>Hosting:</strong> il sito è ospitato su Firebase Hosting (Google). Come qualsiasi server web, elabora dati tecnici di ogni visita (indirizzo IP, browser, pagina richiesta) per fornire le pagine e proteggere il servizio. Queste visite restano nei registri tecnici di Google Cloud per un periodo limitato (30 giorni per impostazione predefinita), che usiamo per curare il sito e rilevare abusi.',
     '11. Modifiche a questa informativa',
-    'Se aggiorniamo questa informativa, cambieremo la data di "Ultimo aggiornamento" nella parte superiore. Le modifiche significative saranno riportate anche nella scheda dell’app sul Play Store.',
+    'Se aggiorniamo questa informativa, cambieremo la data di "Ultimo aggiornamento" nella parte superiore. Se la modifica è importante, la annunceremo sul sito o nell’app.',
     '12. Contatti',
     'Per domande su questa informativa o sui tuoi dati, scrivici a:',
   ],

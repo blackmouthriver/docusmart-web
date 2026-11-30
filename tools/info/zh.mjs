@@ -77,7 +77,7 @@ export default {
         '它有两个版本：<a href="{home}">docusmart.online</a> 上的 <strong>DocuSmart Web</strong>，提供 <a href="{tools}">70 多种工具</a>，可在任何浏览器中使用；以及 <a href="{play}" target="_blank" rel="noopener">Android 应用</a>。两者均支持 12 种语言。',
       ]],
       ['你的文件不会被上传', [
-        '几乎所有工具都在你的浏览器或手机中处理文件：你的文档不会为了转换、压缩或签署而传送到他人的服务器。因此你可以放心地用 DocuSmart 处理合同、发票或身份证件。',
+        '所有工具都在你的浏览器或手机中处理文件：你的文档不会为了转换、压缩或签署而传送到他人的服务器。因此你可以放心地用 DocuSmart 处理合同、发票或身份证件。',
         '人工智能功能（例如去除背景或将音频转为文字）只需从 docusmart.online 下载一次模型，之后同样在你的设备上运行。使用哪些数据及其用途，详见<a href="{privacy}">隐私政策</a>。',
       ]],
       ['无需账户，免费使用', [

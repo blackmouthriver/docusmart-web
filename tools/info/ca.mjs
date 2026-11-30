@@ -77,7 +77,7 @@ export default {
         'Té dues versions: <strong>DocuSmart Web</strong>, a <a href="{home}">docusmart.online</a>, amb <a href="{tools}">més de 70 eines</a> que es fan servir des de qualsevol navegador, i l’<a href="{play}" target="_blank" rel="noopener">app per a Android</a>. Totes dues són en 12 idiomes.',
       ]],
       ['Els teus fitxers no es pugen', [
-        'Gairebé totes les eines processen els fitxers dins del teu navegador o del teu mòbil: els teus documents no viatgen a un servidor aliè per convertir-se, comprimir-se o signar-se. Així pots fer servir DocuSmart amb contractes, factures o documents d’identitat amb tranquil·litat.',
+        'Les eines processen els fitxers dins del teu navegador o del teu mòbil: els teus documents no viatgen a un servidor aliè per convertir-se, comprimir-se o signar-se. Així pots fer servir DocuSmart amb contractes, factures o documents d’identitat amb tranquil·litat.',
         'Les funcions amb intel·ligència artificial, com treure el fons o passar un àudio a text, descarreguen el seu model una sola vegada des de docusmart.online i després també treballen al teu equip. El detall de quines dades es fan servir i per a què és a la <a href="{privacy}">política de privacitat</a>.',
       ]],
       ['Sense compte i gratis', [
