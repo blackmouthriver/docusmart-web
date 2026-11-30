@@ -20,7 +20,7 @@ export const TIKTOK_URL = 'https://www.tiktok.com/@docusmartsupport'
 /** Última revisión del contenido de portada, /herramientas y páginas de herramienta (<lastmod> del sitemap). Actualizar al cambiar sus textos. */
 export const PAGES_UPDATED = '2026-11-20'
 /** Fecha de la versión vigente de /privacidad (<lastmod> del sitemap). */
-export const PRIVACY_UPDATED = '2026-11-28'
+export const PRIVACY_UPDATED = '2026-11-29'
 
 /** Categorías de herramientas (W-76), en el orden en que se muestran. Nombres en tools/locales (ui.cats). */
 export const CATEGORIES = [
@@ -757,6 +757,7 @@ export const pages = [
   {
     slug: 'imagen-a-texto',
     category: 'escanear',
+    alsoIn: ['imagen'],
     tool: { kind: 'img', id: 'texto' },
     title: "Imagen a texto online gratis (OCR): copia el texto de una foto | DocuSmart",
     description: "Saca el texto de fotos, capturas y documentos escaneados para copiarlo, editarlo o pasarlo a Word o .txt. Gratis, sin registro y sin subir imágenes.",
@@ -833,6 +834,7 @@ export const pages = [
   {
     slug: 'generador-de-contrasenas',
     category: 'texto',
+    alsoIn: ['seguridad'],
     tool: { kind: 'text', id: 'contrasena' },
     title: "Generador de contraseñas seguras online gratis | DocuSmart",
     description: "Crea contraseñas fuertes y aleatorias con letras, números y símbolos, del largo que quieras. Se generan en tu navegador y no se guardan ni se envían.",
@@ -852,6 +854,7 @@ export const pages = [
   {
     slug: 'resumir-pdf',
     category: 'texto',
+    alsoIn: ['documentos'],
     tool: { kind: 'text', id: 'resumir' },
     title: "Resumir PDF gratis: ideas principales y palabras clave | DocuSmart",
     description: "Resume un PDF, un Word o un texto en segundos y obtén sus ideas principales y palabras clave, en 12 idiomas. Gratis, sin registro y sin subir el archivo.",
@@ -871,6 +874,7 @@ export const pages = [
   {
     slug: 'audio-a-texto',
     category: 'multimedia',
+    alsoIn: ['texto'],
     tool: { kind: 'media', id: 'texto' },
     title: "Audio a texto gratis: transcribir notas de voz y videos | DocuSmart",
     description: "Transcribe notas de voz, reuniones, clases y videos a texto, y crea subtítulos SRT, sin subir el audio: el reconocimiento de voz corre en tu navegador.",

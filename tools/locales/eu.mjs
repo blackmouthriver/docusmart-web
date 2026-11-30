@@ -17,7 +17,7 @@ export default {
     privacyTitle: 'Zure fitxategiak ez dira zure gailutik irteten',
     privacyText:
       'Lineako beste tresna batzuek ez bezala, DocuSmartek ez ditu zure dokumentuak inongo zerbitzarira igotzen: dena zure nabigatzailean prozesatzen da. Lasai erabil dezakezu kontratu, faktura edo nortasun-agiriekin.',
-    privacyLink: 'Irakurri gure pribatutasun-politika (gaztelaniaz)',
+    privacyLink: 'Irakurri gure pribatutasun-politika',
     faqTitle: 'Ohiko galderak',
     moreTools: 'Doako tresna gehiago',
     allTools: 'Tresna guztiak',
@@ -35,6 +35,7 @@ export default {
     footResources: "Baliabideak",
     footLegal: "Lege-oharrak eta kontaktua",
     footAbout: "DocuSmart-i buruz",
+    footTerms: "Erabilera-baldintzak",
     footContact: "Kontaktua",
     footAndroid: "Android aplikazioa",
     os: 'Windows, macOS, Linux, ChromeOS, Android, iOS',
@@ -1341,7 +1342,7 @@ export default {
       'DocuSmarten hasierako pantaila, Eskaneatu, Iruditik PDFra, Segurtasuna, Irakurketa, Oharrak, Pomodoro eta QR lasterbideekin',
     ],
     ['Pantalla de DocuSmart para unir varios PDF en un solo archivo', 'DocuSmart-en pantaila, hainbat PDF fitxategi bakar batean batzeko'],
-    ['<small>Convertido en tu teléfono</small>', '<small>Mugikorrean bihurtua</small>'],
+    ['<small>Convertido en tu dispositivo</small>', '<small>Zure gailuan bihurtua</small>'],
     ['Carpeta segura<small>Protegida con PIN</small>', 'Karpeta segurua<small>PINarekin babestua</small>'],
     ['aria-label="Formatos compatibles"', 'aria-label="Formatu bateragarriak"'],
     ['Todo lo que haces con papeles, en el bolsillo.', 'Paperekin egiten duzun guztia, poltsikoan.'],
@@ -1359,7 +1360,7 @@ export default {
     ['formas de convertir', 'bihurtzeko modu'],
     ['aria-label="Ejemplos de conversión"', 'aria-label="Bihurketa-adibideak"'],
     ['>Herramientas PDF<', '>PDF tresnak<'],
-    ['Une, divide y comprime sin abrir la computadora.', 'Batu, zatitu eta konprimitu ordenagailua piztu gabe.'],
+    ['Une, divide y comprime sin instalar programas.', 'Batu, zatitu eta konprimitu programarik instalatu gabe.'],
     [
       'Arma un solo archivo para ese trámite, saca las páginas que necesitas o reduce el peso para enviarlo por correo.',
       'Osatu fitxategi bakar bat izapide horretarako, atera behar dituzun orriak edo murriztu pisua posta elektronikoz bidaltzeko.',
@@ -1379,7 +1380,7 @@ export default {
     ['>Códigos QR<', '>QR kodeak<'],
     ['Lee y crea QR, también protegidos.', 'Irakurri eta sortu QRak, babestuak ere bai.'],
     ['>Idiomas<', '>Hizkuntzak<'],
-    ['idiomas, se adapta al de tu teléfono.', 'hizkuntza, zure mugikorrarenera egokitzen da.'],
+    ['idiomas, se adapta al de tu dispositivo.', 'hizkuntza, zure gailukora egokitzen da.'],
     ["Tus documentos no salen de tu dispositivo. <span>Punto.</span>", "Zure dokumentuak ez dira zure gailutik ateratzen. <span>Kito.</span>"],
     ['Procesamiento local', 'Prozesamendu lokala'],
     [
@@ -1438,7 +1439,7 @@ export default {
     ],
     ['Ordena tus documentos hoy.', 'Antolatu zure dokumentuak gaur.'],
     ["Úsalo gratis en tu navegador o descarga la app para Android.", "Erabili doan nabigatzailean edo deskargatu Android aplikazioa."],
-    ['>Política de privacidad<', '>Pribatutasun-politika (gaztelaniaz)<'],
+    ['>Política de privacidad<', '>Pribatutasun-politika<'],
     ['>Contacto<', '>Harremanetarako<'],
     // Bloque "Lo nuevo en DocuSmart" (W-103)
     ['Lo nuevo en DocuSmart', 'DocuSmart-en berritasunak'],

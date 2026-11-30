@@ -17,6 +17,9 @@ import { GUIDES_UPDATED } from '../tools/guides.mjs'
 import { GUIDE_IMAGES, ogShot } from '../tools/guide-images.mjs'
 import { SHOT_WIDTHS } from '../tools/guide-shots.mjs'
 import { GUIDE_LANGS, guideFile, guideLangs, guidePath, guideUi, guides, guidesIn, guidesIndexFile, guidesIndexPath, hasGuideIn, hasGuides, localizedGuide } from '../tools/guides/index.mjs'
+import { PRIVACY_SOURCE, privacyFile, privacyPath, privacySegments } from '../tools/privacy/index.mjs'
+import { mapSegments } from '../tools/privacy/segments.mjs'
+import { INFO_PAGES, INFO_UPDATED, infoFile, infoIn, infoPath } from '../tools/info/index.mjs'
 import { ES, LANGS, LOCALES, filePath, homePath, hubFile, hubPath, localized, pagePath, toolCount } from '../tools/locales/index.mjs'
 
 const root = join(import.meta.dirname, '..')
@@ -118,8 +121,6 @@ function langMenu(current, pathFor, cls, indent) {
 /** Las herramientas más usadas, en el pie de todas las páginas. */
 const FOOT_TOOLS = ['unir-pdf', 'comprimir-pdf', 'pdf-a-word', 'imagen-a-pdf', 'firmar-pdf']
 const PLAY_URL = 'https://play.google.com/store/apps/details?id=com.docsmart'
-/** Fecha de las páginas Acerca de y Contacto (<lastmod> del sitemap). */
-const INFO_UPDATED = '2026-11-28'
 export const CONTACT_EMAIL = 'supportdocusmart@docusmart.online'
 /**
  * Pie común de las páginas estáticas (portada, herramientas, listado, guías, privacidad, acerca de y
@@ -156,14 +157,15 @@ ${tools}
       <ul>
 ${guides}        <li><a href="/app/" data-track="web_app_footer">DocuSmart Web</a></li>
         <li><a href="${PLAY_URL}" target="_blank" rel="noopener" data-track="play_store_footer">${esc(ui.footAndroid)}</a></li>
-        <li><a href="/acerca-de">${esc(ui.footAbout)}</a></li>
+        <li><a href="${infoPath('about', loc.lang)}">${esc(ui.footAbout)}</a></li>
       </ul>
     </nav>
     <nav class="sf-col" aria-label="${esc(ui.footLegal)}">
       <h2 class="sf-title">${esc(ui.footLegal)}</h2>
       <ul>
-        <li><a href="/privacidad">${esc(ui.footPrivacy)}</a></li>
-        <li><a href="/contacto">${esc(ui.footContact)}</a></li>
+        <li><a href="${privacyPath(loc.lang)}">${esc(ui.footPrivacy)}</a></li>
+        <li><a href="${infoPath('terms', loc.lang)}">${esc(ui.footTerms)}</a></li>
+        <li><a href="${infoPath('contact', loc.lang)}">${esc(ui.footContact)}</a></li>
         <li><a href="mailto:${CONTACT_EMAIL}">${CONTACT_EMAIL}</a></li>
         <li><button type="button" class="sf-link" data-consent-open hidden>${esc(ui.footConsent)}</button></li>
       </ul>
@@ -306,7 +308,7 @@ ${p.steps.map((s, i) => `      <li class="reveal"><span class="tp-step-ico">${sv
 
   <section class="tp-wrap tp-section tp-privacy reveal">
     <h2>${esc(ui.privacyTitle)}</h2>
-    <p>${esc(ui.privacyText)} <a href="/privacidad">${esc(ui.privacyLink)}</a>.</p>
+    <p>${esc(ui.privacyText)} <a href="${privacyPath(loc.lang)}">${esc(ui.privacyLink)}</a>.</p>
   </section>
 
   <section class="tp-wrap tp-section reveal">
@@ -499,7 +501,8 @@ function localHref(href, lang, where) {
   if (href === '/guias') return guidesIndexPath(lang)
   const guide = guides.find((g) => `/guias/${g.slug}` === href)
   if (guide) return guidePath(guide, hasGuideIn(guide, lang) ? lang : 'es')
-  if (href === '/app/' || href === '/privacidad') return href
+  if (href === '/privacidad') return privacyPath(lang)
+  if (href === '/app/') return href
   throw new Error(`guías (${where}): enlace a una ruta que no existe: ${href}`)
 }
 /** Texto con **negrita** y enlaces internos [texto](/ruta); todo lo demás se escapa. */
@@ -939,11 +942,129 @@ ${cards}
   return out
 }
 
-// Páginas solo en español con el pie común: privacidad, acerca de y contacto (W-157).
-for (const name of ['privacidad', 'acerca-de', 'contacto']) {
-  const file = `${SITE_DIR}/${name}.html`
-  emit(file, block(readFileSync(join(root, file), 'utf-8'), 'footer', siteFoot(ES), file))
+// ── Términos, Acerca de y Contacto en los 12 idiomas (W-156) ────────────────
+const BACK_ICON = '<svg class="pv-svg pv-back-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>'
+const longDate = (iso, lang) => new Date(`${iso}T12:00:00Z`).toLocaleDateString(lang, { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' })
+/** Lista de idiomas al final de las páginas de información y de la privacidad. */
+const langList = (loc, pathFor) => `  <nav class="pv-langs" aria-label="${esc(loc.ui.langMenu)}">
+    <ul>
+${LANGS.map((l) => `      <li><a href="${pathFor(l)}" hreflang="${l.lang}" lang="${l.lang}" data-set-lang="${l.lang}"${l.lang === loc.lang ? ' aria-current="page"' : ''}>${esc(l.label)}</a></li>`).join('\n')}
+    </ul>
+  </nav>`
+function renderInfo(id, loc) {
+  const info = infoIn(loc.lang)
+  const p = info[id]
+  const file = `${SITE_DIR}/${infoFile(id, loc.lang)}`
+  const up = '../'.repeat(infoFile(id, loc.lang).split('/').length)
+  const urls = {
+    home: homePath(loc), tools: hubPath(loc), guides: guidesIndexPath(loc.lang), privacy: privacyPath(loc.lang), play: PLAY_URL, mail: CONTACT_EMAIL,
+    terms: infoPath('terms', loc.lang), contact: infoPath('contact', loc.lang), original: infoPath('terms', 'es'),
+    facebook: FACEBOOK_URL, instagram: INSTAGRAM_URL, tiktok: TIKTOK_URL,
+  }
+  const fillUrls = (s) => s.replace(/\{([a-z]+)\}/g, (_, k) => {
+    if (!urls[k]) throw new Error(`${file}: marca desconocida {${k}}`)
+    return urls[k]
+  })
+  const block1 = (b) => {
+    if (b === '{mailbox}') return `    <p class="contact"><a href="mailto:${CONTACT_EMAIL}">${CONTACT_EMAIL}</a></p>`
+    if (Array.isArray(b)) return `    <ul>\n${b.map((x) => `      <li>${fillUrls(x)}</li>`).join('\n')}\n    </ul>`
+    return `    <p>${fillUrls(b)}</p>`
+  }
+  const sections = p.sections
+    .map(([h, blocks], i) => `  <section class="pv-card reveal" aria-labelledby="i${i + 1}">
+    <div class="pv-card-head"><h2 id="i${i + 1}">${id === 'terms' ? `${i + 1}. ` : ''}${esc(h)}</h2></div>
+${blocks.map(block1).join('\n')}
+  </section>`)
+    .join('\n\n')
+  const date = id === 'terms' ? `\n    <p class="pv-updated">${esc(info.updated.replace('{date}', longDate(INFO_UPDATED.terms, loc.lang)))}</p>` : ''
+  // La traducción de los Términos es una ayuda: vale el original en español.
+  const notice = id === 'terms' && loc.lang !== 'es' ? `  <p class="pv-notice">${fillUrls(info.notice)}</p>\n\n` : ''
+  return `<!DOCTYPE html>
+<!-- Generado por scripts/generate-tool-pages.mjs desde tools/info/. No editar a mano. -->
+<html lang="${loc.lang}">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>${esc(p.title)}</title>
+<meta name="description" content="${esc(p.description)}">
+<link rel="canonical" href="${SITE}${infoPath(id, loc.lang)}">
+${alternates((l) => infoPath(id, l.lang))}
+<link rel="icon" href="/img/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="${up}src/shared/ui/motion.css">
+<link rel="stylesheet" href="${up}src/entries/privacy.css">
+</head>
+<body>
+<header class="pv-hero">
+  <div class="pv-hero-inner">
+    <a class="pv-back" href="${homePath(loc)}">${BACK_ICON} ${esc(info.back)}</a>
+    <div class="pv-brand"><img src="/img/icon.svg" alt="" width="44" height="44"> DocuSmart</div>
+    <h1 class="pv-title">${esc(p.h1)}</h1>${date}
+    <p class="pv-lead">${esc(p.lead)}</p>
+  </div>
+</header>
+
+<main class="pv-main pv-solo">
+${notice}${sections}
+
+${langList(loc, (l) => infoPath(id, l.lang))}
+</main>
+
+<!-- footer:start -->
+${siteFoot(loc)}
+<!-- footer:end -->
+<script type="module" src="${up}src/entries/privacy.ts"></script>
+</body>
+</html>
+`
 }
+// ── Privacidad: el español a mano y sus traducciones por fragmentos (W-156) ─
+{
+  const pathFor = (l) => privacyPath(l.lang)
+  const common = (html, loc, file) => {
+    let out = block(html, 'hreflang', alternates(pathFor), file)
+    out = block(out, 'langs', langList(loc, pathFor), file)
+    return block(out, 'footer', siteFoot(loc), file)
+  }
+  const esFile = `${SITE_DIR}/${privacyFile('es')}`
+  if (esFile !== PRIVACY_SOURCE) throw new Error('privacidad: la fuente no coincide con su ruta')
+  const es = common(readFileSync(join(root, esFile), 'utf-8'), ES, esFile)
+  emit(esFile, es)
+  for (const loc of LOCALES) {
+    const file = `${SITE_DIR}/${privacyFile(loc.lang)}`
+    const info = infoIn(loc.lang)
+    const [title, description, tocName, tocTitle, toTop, ...body] = privacySegments(loc.lang)
+    let i = 0
+    let html = mapSegments(es, () => body[i++])
+    if (i !== body.length) throw new Error(`${file}: sobran textos traducidos`)
+    const headings = Object.fromEntries([...html.matchAll(/<h2 id="([\w-]+)">(\d+\. [^<]*)<\/h2>/g)].map((m) => [m[1], m[2]]))
+    const swap = (from, to) => {
+      const next = html.replace(from, to)
+      if (next === html) throw new Error(`${file}: no se pudo reemplazar ${from}`)
+      html = next
+    }
+    swap(/<!DOCTYPE html>\n<html lang="es">/i, () => `<!DOCTYPE html>\n<!-- Generado por scripts/generate-tool-pages.mjs desde ${PRIVACY_SOURCE} y tools/privacy/. No editar a mano. -->\n<html lang="${loc.lang}">`)
+    swap(/<title>.*?<\/title>/, () => `<title>${esc(title)}</title>`)
+    swap(/(<meta name="description" content=").*?(">)/, (_, a, b) => a + esc(description) + b)
+    swap(/(<link rel="canonical" href=").*?(">)/, (_, a, b) => `${a}${SITE}${privacyPath(loc.lang)}${b}`)
+    swap(/(class="pv-toc" aria-label=").*?"/, (_, a) => `${a}${esc(tocName)}"`)
+    swap(/(class="pv-toc-title">).*?</, (_, a) => `${a}${esc(tocTitle)}<`)
+    swap(/(class="pv-top" aria-label=").*?"/, (_, a) => `${a}${esc(toTop)}"`)
+    swap(/<a class="pv-back" href="\/">(<svg[\s\S]*?<\/svg>)[^<]*<\/a>/, (_, icon) => `<a class="pv-back" href="${homePath(loc)}">${icon} ${esc(info.back)}</a>`)
+    swap(/(<p class="pv-updated">)[^<]*/, (_, a) => a + esc(info.updated.replace('{date}', longDate(PRIVACY_UPDATED, loc.lang))))
+    swap(/<li><a href="#[\w-]+">\d+\. [^<]*<\/a><\/li>/g, (m) => {
+      const id = /#([\w-]+)/.exec(m)[1]
+      return `<li><a href="#${id}">${headings[id]}</a></li>`
+    })
+    swap(/href="\/terminos"/, () => `href="${infoPath('terms', loc.lang)}"`)
+    swap('<main class="pv-main">', () => `<main class="pv-main">\n    <p class="pv-notice">${info.notice.replace('{original}', privacyPath('es'))}</p>`)
+    html = html.replaceAll('"../src/', '"../../src/')
+    emit(file, common(html, loc, file))
+  }
+}
+// Rutas de la privacidad, los términos y el contacto para la app y el aviso de cookies.
+emit('src/shared/files/infoPaths.json', `${JSON.stringify(Object.fromEntries(['terms', 'contact'].map((id) => [id, Object.fromEntries(LANGS.map((l) => [l.lang, infoPath(id, l.lang)]))])), null, 2)}\n`)
+emit('src/shared/files/privacyPaths.json', `${JSON.stringify(Object.fromEntries(LANGS.map((l) => [l.lang, privacyPath(l.lang)])), null, 2)}\n`)
+for (const id of INFO_PAGES) for (const loc of LANGS) emit(`${SITE_DIR}/${infoFile(id, loc.lang)}`, renderInfo(id, loc))
 
 const landingEs = landingBlocks(readFileSync(join(root, SITE_DIR, 'index.html'), 'utf-8'), ES, `${SITE_DIR}/index.html`)
 emit(`${SITE_DIR}/index.html`, landingEs)
@@ -981,11 +1102,11 @@ for (const loc of LOCALES) {
 }
 
 // ── sitemap.xml con las versiones de cada página ─────────────────────────────
-const entry = (pathFor, freq, prio) => {
+const entry = (pathFor, freq, prio, lastmod = PAGES_UPDATED) => {
   const links = [...LANGS.map((l) => [l.lang, pathFor(l)]), ['x-default', pathFor(ES)]]
     .map(([hl, p]) => `    <xhtml:link rel="alternate" hreflang="${hl}" href="${SITE}${p}"/>`)
     .join('\n')
-  return LANGS.map((l) => `  <url>\n    <loc>${SITE}${pathFor(l)}</loc>\n${links}\n    <lastmod>${PAGES_UPDATED}</lastmod>\n    <changefreq>${freq}</changefreq>\n    <priority>${prio}</priority>\n  </url>`).join('\n')
+  return LANGS.map((l) => `  <url>\n    <loc>${SITE}${pathFor(l)}</loc>\n${links}\n    <lastmod>${lastmod}</lastmod>\n    <changefreq>${freq}</changefreq>\n    <priority>${prio}</priority>\n  </url>`).join('\n')
 }
 /** Guías en el sitemap: una <url> por idioma, con sus alternativas. */
 function guideEntries() {
@@ -1007,9 +1128,8 @@ ${entry(hubPath, 'monthly', '0.9')}
 ${pages.map((p) => entry((l) => pagePath(p, l), 'monthly', '0.9')).join('\n')}
 ${guideEntries()}
   <url><loc>${SITE}/app/</loc><lastmod>${PAGES_UPDATED}</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>${SITE}/privacidad</loc><lastmod>${PRIVACY_UPDATED}</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
-  <url><loc>${SITE}/acerca-de</loc><lastmod>${INFO_UPDATED}</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
-  <url><loc>${SITE}/contacto</loc><lastmod>${INFO_UPDATED}</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
+${entry((l) => privacyPath(l.lang), 'yearly', '0.3', PRIVACY_UPDATED)}
+${INFO_PAGES.map((id) => entry((l) => infoPath(id, l.lang), 'yearly', '0.3', INFO_UPDATED[id])).join('\n')}
 </urlset>
 `
 emit('public/sitemap.xml', sitemap)

@@ -71,7 +71,7 @@ export const es = {
   'side.privacy': 'Tus archivos se procesan en este navegador. No se suben a ningún servidor.',
   'side.playOn': "Disponible en",
   'side.getApp': '¿Más funciones? Descarga la app →',
-  'side.analytics': 'Preferencias de analítica',
+  'side.analytics': "Preferencias de cookies",
   'common.loading': 'Cargando…',
 
   // Ajustes
@@ -147,6 +147,10 @@ export const es = {
   'home.onlyAppText': "La carpeta segura con PIN, para guardar bloqueados tus documentos más sensibles, está en la app para Android.",
   'home.knowApp': 'Conocer la app',
   'home.privacy': 'Política de privacidad',
+  'home.terms': "Términos de uso",
+  'home.contact': "Contacto",
+  'conv.yes': "Sí",
+  'conv.no': "No",
   'home.cantOpen': 'La web abre PDF, imágenes y texto. Para Word y Excel usa el Convertidor.',
   'quick.imgPdf': "Imagen a PDF",
   'quick.imgPdf.hint': 'Junta fotos en un PDF',
@@ -2300,7 +2304,7 @@ export const es = {
   'txt.upper': "Mayúsculas (A-Z)",
   'txt.digits': "Números (0-9)",
   'txt.symbols': "Símbolos (!@#…)",
-  'txt.ambiguous': "Evitar caracteres que se confunden (I, l, 1, O, 0)",
+  'txt.ambiguous': "Evitar caracteres que se confunden (I, l, 1, O, o, 0)",
   'txt.strength': "Fuerza: {label} ({bits} bits)",
   'txt.s.weak': "débil",
   'txt.s.fair': "aceptable",

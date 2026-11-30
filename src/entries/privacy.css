@@ -44,7 +44,7 @@ code { font-size: .88em; padding: 1px 6px; border-radius: 6px; background: var(-
 .pv-back-ico { width: 16px; height: 16px; }
 .pv-brand { display: flex; align-items: center; gap: 10px; margin-top: 36px; font-family: var(--font-display); font-weight: 700; font-size: 18px; opacity: .95; }
 .pv-brand img { border-radius: 12px; box-shadow: 0 10px 30px -10px rgba(0, 0, 0, .5); }
-.pv-title { margin: 14px 0 0; max-width: 18ch; font-family: var(--font-display); font-size: clamp(34px, 6vw, 60px); line-height: 1.02; letter-spacing: -0.035em; }
+.pv-title { overflow-wrap: break-word; margin: 14px 0 0; max-width: 18ch; font-family: var(--font-display); font-size: clamp(34px, 6vw, 60px); line-height: 1.02; letter-spacing: -0.035em; }
 .pv-updated { margin: 14px 0 0; color: rgba(255, 255, 255, .7); font-size: 14px; }
 .pv-lead { margin: 18px 0 0; max-width: 46ch; font-size: clamp(16px, 2vw, 19px); color: rgba(255, 255, 255, .9); }
 
@@ -131,3 +131,11 @@ code { font-size: .88em; padding: 1px 6px; border-radius: 6px; background: var(-
 /* Acerca de y Contacto (W-157): el mismo diseño, en una sola columna y sin índice. */
 .pv-solo { max-width: calc(820px + 2 * var(--gutter)); margin: 32px auto 0; padding: 0 var(--gutter); display: grid; gap: 16px; }
 .pv-solo ul { padding-left: 1.2em; }
+
+/* ── Aviso de traducción e idiomas de Términos, Acerca de y Contacto (W-156) ── */
+.pv-notice { margin: 0; max-width: calc(75ch * 16 / 14.5); padding: 12px 18px; border-radius: 16px; background: var(--blue-soft); color: var(--ink-soft); font-size: 14.5px; }
+.pv-langs ul { list-style: none; margin: 8px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 4px 6px; max-width: 75ch; }
+.pv-langs a { display: inline-flex; align-items: center; min-height: 36px; padding: 0 12px; border-radius: 99px; color: var(--ink-soft); text-decoration: none; font-size: 14px; }
+.pv-langs a[aria-current] { background: var(--blue-soft); color: var(--ink); font-weight: 700; }
+@media (hover: hover) and (pointer: fine) { .pv-langs a:hover { text-decoration: underline; } }
+@media (max-width: 760px) { .pv-langs a { min-height: 44px; } }

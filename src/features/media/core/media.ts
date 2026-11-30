@@ -208,9 +208,11 @@ export const trimNeedsReencode = (start: number, key: number | null) => start > 
 
 /** Tamaños máximos más pedidos, en MB (lo que acepta cada servicio para enviar un video). */
 export const SIZE_TARGETS = [
-  { id: 'discord', mb: 10 },
-  { id: 'whatsapp', mb: 16 },
+  // Discord sin Nitro: 20 MB (ayuda oficial, 2026-11).
+  { id: 'discord', mb: 20 },
   { id: 'correo', mb: 25 },
+  // WhatsApp: 100 MB con buena conexión y 64 MB con una lenta (ayuda oficial, 2026-11); 64 sirve en las dos.
+  { id: 'whatsapp', mb: 64 },
 ] as const
 export type SizeTargetId = (typeof SIZE_TARGETS)[number]['id']
 

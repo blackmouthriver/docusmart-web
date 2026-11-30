@@ -21,7 +21,7 @@ export type ConsentText = {
 
 const TEXTS: Record<string, ConsentText> = {
   es: {
-    title: 'Preferencias de analítica',
+    title: 'Preferencias de cookies',
     body: 'Usamos Google Analytics (Firebase) para saber qué funciones se usan y mejorar DocuSmart. Nunca enviamos tus archivos ni su contenido.',
     current: 'Ahora mismo la tienes {state}.',
     on: 'activada',
@@ -33,7 +33,7 @@ const TEXTS: Record<string, ConsentText> = {
     adsBody: 'Usamos Google Analytics (Firebase) para mejorar DocuSmart y Google AdSense para mostrar anuncios que mantienen la web gratis; ambos usan cookies. Nunca enviamos tus archivos ni su contenido.',
   },
   en: {
-    title: 'Analytics preferences',
+    title: 'Cookie preferences',
     body: 'We use Google Analytics (Firebase) to see which features are used and improve DocuSmart. We never send your files or their content.',
     current: 'It is currently {state}.',
     on: 'on',
@@ -45,7 +45,7 @@ const TEXTS: Record<string, ConsentText> = {
     adsBody: 'We use Google Analytics (Firebase) to improve DocuSmart and Google AdSense to show ads that keep the site free; both use cookies. We never send your files or their content.',
   },
   pt: {
-    title: 'Preferências de análise',
+    title: 'Preferências de cookies',
     body: 'Usamos o Google Analytics (Firebase) para saber quais funções são usadas e melhorar o DocuSmart. Nunca enviamos seus arquivos nem o conteúdo deles.',
     current: 'Neste momento ela está {state}.',
     on: 'ativada',
@@ -57,7 +57,7 @@ const TEXTS: Record<string, ConsentText> = {
     adsBody: 'Usamos o Google Analytics (Firebase) para melhorar o DocuSmart e o Google AdSense para exibir anúncios que mantêm o site gratuito; ambos usam cookies. Nunca enviamos seus arquivos nem o conteúdo deles.',
   },
   de: {
-    title: 'Analyse-Einstellungen',
+    title: 'Cookie-Einstellungen',
     body: 'Wir nutzen Google Analytics (Firebase), um zu sehen, welche Funktionen genutzt werden, und DocuSmart zu verbessern. Deine Dateien und ihr Inhalt werden nie gesendet.',
     current: 'Sie ist derzeit {state}.',
     on: 'aktiviert',
@@ -69,7 +69,7 @@ const TEXTS: Record<string, ConsentText> = {
     adsBody: 'Wir nutzen Google Analytics (Firebase), um DocuSmart zu verbessern, und Google AdSense für Anzeigen, die die Website kostenlos halten; beide verwenden Cookies. Deine Dateien und ihr Inhalt werden nie gesendet.',
   },
   ru: {
-    title: 'Настройки аналитики',
+    title: 'Настройки cookie',
     body: 'Мы используем Google Analytics (Firebase), чтобы понимать, какие функции используются, и улучшать DocuSmart. Мы никогда не отправляем ваши файлы и их содержимое.',
     current: 'Сейчас она {state}.',
     on: 'включена',
@@ -81,7 +81,7 @@ const TEXTS: Record<string, ConsentText> = {
     adsBody: 'Мы используем Google Analytics (Firebase), чтобы улучшать DocuSmart, и Google AdSense для рекламы, благодаря которой сайт остаётся бесплатным; оба используют cookie. Мы никогда не отправляем ваши файлы и их содержимое.',
   },
   ja: {
-    title: 'アナリティクスの設定',
+    title: 'Cookie の設定',
     body: 'どの機能が使われているかを把握してDocuSmartを改善するため、Google Analytics（Firebase）を使用しています。ファイルやその内容を送信することはありません。',
     current: '現在は{state}です。',
     on: 'オン',
@@ -93,7 +93,7 @@ const TEXTS: Record<string, ConsentText> = {
     adsBody: 'DocuSmartの改善にGoogle Analytics（Firebase）を、サイトを無料で提供するための広告表示にGoogle AdSenseを使用しています。どちらもCookieを使用します。ファイルやその内容を送信することはありません。',
   },
   ko: {
-    title: '분석 설정',
+    title: '쿠키 설정',
     body: '어떤 기능이 사용되는지 파악하고 DocuSmart를 개선하기 위해 Google Analytics(Firebase)를 사용합니다. 파일이나 그 내용은 절대 보내지 않습니다.',
     current: '현재 {state} 상태입니다.',
     on: '켜짐',
@@ -105,7 +105,7 @@ const TEXTS: Record<string, ConsentText> = {
     adsBody: 'DocuSmart 개선을 위해 Google Analytics(Firebase)를, 사이트를 무료로 유지하는 광고 표시를 위해 Google AdSense를 사용합니다. 둘 다 쿠키를 사용합니다. 파일이나 그 내용은 절대 보내지 않습니다.',
   },
   zh: {
-    title: '分析偏好设置',
+    title: 'Cookie 偏好设置',
     body: '我们使用 Google Analytics（Firebase）了解哪些功能被使用，以改进 DocuSmart。我们绝不会发送你的文件或其内容。',
     current: '当前为{state}。',
     on: '开启',
@@ -117,7 +117,7 @@ const TEXTS: Record<string, ConsentText> = {
     adsBody: '我们使用 Google Analytics（Firebase）改进 DocuSmart，并使用 Google AdSense 展示让本站保持免费的广告；两者都会使用 Cookie。我们绝不会发送你的文件或其内容。',
   },
   it: {
-    title: 'Preferenze di analisi',
+    title: 'Preferenze dei cookie',
     body: 'Usiamo Google Analytics (Firebase) per sapere quali funzioni vengono usate e migliorare DocuSmart. Non inviamo mai i tuoi file né il loro contenuto.',
     current: 'In questo momento è {state}.',
     on: 'attiva',
@@ -129,7 +129,7 @@ const TEXTS: Record<string, ConsentText> = {
     adsBody: 'Usiamo Google Analytics (Firebase) per migliorare DocuSmart e Google AdSense per mostrare annunci che mantengono il sito gratuito; entrambi usano cookie. Non inviamo mai i tuoi file né il loro contenuto.',
   },
   fr: {
-    title: "Préférences d'analyse",
+    title: "Préférences de cookies",
     body: 'Nous utilisons Google Analytics (Firebase) pour savoir quelles fonctions sont utilisées et améliorer DocuSmart. Nous n’envoyons jamais vos fichiers ni leur contenu.',
     current: 'Elle est actuellement {state}.',
     on: 'activée',
@@ -141,7 +141,7 @@ const TEXTS: Record<string, ConsentText> = {
     adsBody: 'Nous utilisons Google Analytics (Firebase) pour améliorer DocuSmart et Google AdSense pour afficher des annonces qui gardent le site gratuit ; tous deux utilisent des cookies. Nous n’envoyons jamais vos fichiers ni leur contenu.',
   },
   ca: {
-    title: "Preferències d'analítica",
+    title: "Preferències de galetes",
     body: 'Fem servir Google Analytics (Firebase) per saber quines funcions es fan servir i millorar DocuSmart. Mai no enviem els teus fitxers ni el seu contingut.',
     current: 'Ara mateix la tens {state}.',
     on: 'activada',
@@ -153,7 +153,7 @@ const TEXTS: Record<string, ConsentText> = {
     adsBody: 'Fem servir Google Analytics (Firebase) per millorar DocuSmart i Google AdSense per mostrar anuncis que mantenen el web gratuït; tots dos fan servir galetes. Mai no enviem els teus fitxers ni el seu contingut.',
   },
   eu: {
-    title: 'Analitika-hobespenak',
+    title: 'Cookie-hobespenak',
     body: 'Google Analytics (Firebase) erabiltzen dugu zein funtzio erabiltzen diren jakiteko eta DocuSmart hobetzeko. Ez ditugu inoiz zure fitxategiak edo haien edukia bidaltzen.',
     current: 'Une honetan {state} dago.',
     on: 'aktibatuta',

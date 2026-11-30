@@ -498,6 +498,39 @@ export type WindowScore = { compression: number; avgLogProb: number; noSpeech: n
 /** ¿Hay que volver a decodificar la ventana con más temperatura? (bucle o texto poco probable) */
 export const needsFallback = (s: WindowScore) => !isSilence(s.noSpeech, s.avgLogProb) && (s.compression > COMPRESSION_LIMIT || s.avgLogProb < LOGPROB_LIMIT)
 
+/* ───────────── Comparar varias frases (búsqueda por haces) ───────────── */
+
+/** Cuántas frases se comparan a la vez. */
+export const BEAM_SIZE = 5
+/** Por debajo de esta confianza vale la pena comparar: el habla clara queda por encima y no tarda más. */
+export const BEAM_LOGPROB = -0.25
+
+/** ¿Conviene comparar varias frases? (habla rápida o coloquial, ruido o un texto en bucle) */
+export const worthBeam = (s: WindowScore) => !isSilence(s.noSpeech, s.avgLogProb) && (s.avgLogProb < BEAM_LOGPROB || s.compression > COMPRESSION_LIMIT)
+
+/**
+ * ¿La frase comparada es mejor que la primera? Más probable y sin recortar el texto: una frase muy
+ * corta siempre parece más probable, salvo que la primera fuera un bucle.
+ */
+export function beamWins(first: WindowScore, firstLength: number, beam: WindowScore, beamLength: number): boolean {
+  if (attemptScore(beam, beamLength) <= attemptScore(first, firstLength)) return false
+  return first.compression > COMPRESSION_LIMIT || beamLength >= firstLength * 0.7
+}
+
+/** Los `k` tokens más probables, con su probabilidad (log). */
+export function topLogProbs(logits: Float32Array, k: number): Array<{ id: number; logProb: number }> {
+  const total = logSumExp(logits, 0, logits.length)
+  const top: number[] = []
+  for (let i = 0; i < logits.length; i++) {
+    if (logits[i] === -Infinity || (top.length === k && logits[i] <= logits[top[k - 1]])) continue
+    let at = top.length
+    while (at > 0 && logits[top[at - 1]] < logits[i]) at--
+    top.splice(at, 0, i)
+    if (top.length > k) top.pop()
+  }
+  return top.map((id) => ({ id, logProb: logits[id] - total }))
+}
+
 /** Elige un token al azar según los logits suavizados por la temperatura (0: el más probable). */
 export function sampleToken(logits: Float32Array, temperature: number, random: () => number): number {
   if (temperature <= 0) return argmax(logits)

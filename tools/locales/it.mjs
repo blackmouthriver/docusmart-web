@@ -17,7 +17,7 @@ export default {
     privacyTitle: 'I tuoi file non lasciano il tuo dispositivo',
     privacyText:
       'A differenza di altri strumenti online, DocuSmart non carica i tuoi documenti su nessun server: tutto viene elaborato nel tuo browser. Puoi usarlo con contratti, fatture o documenti d’identità in totale tranquillità.',
-    privacyLink: 'Leggi la nostra informativa sulla privacy (in spagnolo)',
+    privacyLink: 'Leggi la nostra informativa sulla privacy',
     faqTitle: 'Domande frequenti',
     moreTools: 'Altri strumenti gratis',
     allTools: 'Tutti gli strumenti',
@@ -35,6 +35,7 @@ export default {
     footResources: "Risorse",
     footLegal: "Note legali e contatti",
     footAbout: "Chi siamo",
+    footTerms: "Condizioni d'uso",
     footContact: "Contatti",
     footAndroid: "App per Android",
     os: 'Windows, macOS, Linux, ChromeOS, Android, iOS',
@@ -1334,7 +1335,7 @@ export default {
       'Schermata iniziale di DocuSmart con scorciatoie per Scansiona, Immagine in PDF, Sicurezza, Lettura, Note, Pomodoro e QR',
     ],
     ['Pantalla de DocuSmart para unir varios PDF en un solo archivo', 'Schermata di DocuSmart per unire più PDF in un unico file'],
-    ['<small>Convertido en tu teléfono</small>', '<small>Convertito sul telefono</small>'],
+    ['<small>Convertido en tu dispositivo</small>', '<small>Convertito sul tuo dispositivo</small>'],
     ['Carpeta segura<small>Protegida con PIN</small>', 'Cartella sicura<small>Protetta da PIN</small>'],
     ['aria-label="Formatos compatibles"', 'aria-label="Formati supportati"'],
     ['Todo lo que haces con papeles, en el bolsillo.', 'Tutto quello che fai con le carte, in tasca.'],
@@ -1352,7 +1353,7 @@ export default {
     ['formas de convertir', 'modi per convertire'],
     ['aria-label="Ejemplos de conversión"', 'aria-label="Esempi di conversione"'],
     ['>Herramientas PDF<', '>Strumenti PDF<'],
-    ['Une, divide y comprime sin abrir la computadora.', 'Unisci, dividi e comprimi senza accendere il computer.'],
+    ['Une, divide y comprime sin instalar programas.', 'Unisci, dividi e comprimi senza installare programmi.'],
     [
       'Arma un solo archivo para ese trámite, saca las páginas que necesitas o reduce el peso para enviarlo por correo.',
       'Prepara un unico file per quella pratica, estrai le pagine che ti servono o riduci il peso per inviarlo via e-mail.',
@@ -1372,7 +1373,7 @@ export default {
     ['>Códigos QR<', '>Codici QR<'],
     ['Lee y crea QR, también protegidos.', 'Leggi e crea QR, anche protetti.'],
     ['>Idiomas<', '>Lingue<'],
-    ['idiomas, se adapta al de tu teléfono.', 'lingue, si adatta a quella del telefono.'],
+    ['idiomas, se adapta al de tu dispositivo.', 'lingue, si adatta a quella del dispositivo.'],
     ["Tus documentos no salen de tu dispositivo. <span>Punto.</span>", "I tuoi documenti non lasciano il tuo dispositivo. <span>Punto.</span>"],
     ['Procesamiento local', 'Elaborazione locale'],
     [
@@ -1431,7 +1432,7 @@ export default {
     ],
     ['Ordena tus documentos hoy.', 'Metti in ordine i tuoi documenti oggi.'],
     ["Úsalo gratis en tu navegador o descarga la app para Android.", "Usalo gratis nel browser o scarica l’app per Android."],
-    ['>Política de privacidad<', '>Informativa sulla privacy (in spagnolo)<'],
+    ['>Política de privacidad<', '>Informativa sulla privacy<'],
     ['>Contacto<', '>Contatti<'],
     // Bloque "Lo nuevo en DocuSmart" (W-103)
     ['Lo nuevo en DocuSmart', 'Le novità di DocuSmart'],

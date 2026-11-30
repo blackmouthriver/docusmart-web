@@ -6,6 +6,21 @@
 <title>Política de Privacidad — DocuSmart</title>
 <meta name="description" content="Qué datos recopila DocuSmart (app Android y docusmart.online), para qué y qué opciones tienes.">
 <link rel="canonical" href="https://docusmart.online/privacidad">
+<!-- hreflang:start -->
+<link rel="alternate" hreflang="es" href="https://docusmart.online/privacidad">
+<link rel="alternate" hreflang="en" href="https://docusmart.online/en/privacy">
+<link rel="alternate" hreflang="pt" href="https://docusmart.online/pt/privacidade">
+<link rel="alternate" hreflang="fr" href="https://docusmart.online/fr/confidentialite">
+<link rel="alternate" hreflang="it" href="https://docusmart.online/it/privacy">
+<link rel="alternate" hreflang="de" href="https://docusmart.online/de/datenschutz">
+<link rel="alternate" hreflang="ca" href="https://docusmart.online/ca/privacitat">
+<link rel="alternate" hreflang="eu" href="https://docusmart.online/eu/pribatutasuna">
+<link rel="alternate" hreflang="ru" href="https://docusmart.online/ru/privacy">
+<link rel="alternate" hreflang="ja" href="https://docusmart.online/ja/privacy">
+<link rel="alternate" hreflang="ko" href="https://docusmart.online/ko/privacy">
+<link rel="alternate" hreflang="zh" href="https://docusmart.online/zh/privacy">
+<link rel="alternate" hreflang="x-default" href="https://docusmart.online/privacidad">
+<!-- hreflang:end -->
 <link rel="icon" href="/img/icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../src/shared/ui/motion.css">
 <link rel="stylesheet" href="../src/entries/privacy.css">
@@ -16,7 +31,7 @@
     <a class="pv-back" href="/"><svg class="pv-svg pv-back-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg> Volver a DocuSmart</a>
     <div class="pv-brand"><img src="/img/icon.svg" alt="" width="44" height="44"> DocuSmart</div>
     <h1 class="pv-title">Política de Privacidad de DocuSmart</h1>
-    <p class="pv-updated">Última actualización: 28 de noviembre de 2026</p>
+    <p class="pv-updated">Última actualización: 29 de noviembre de 2026</p>
     <p class="pv-lead">Tus documentos se quedan contigo. Aquí está, en claro, qué datos usamos y para qué.</p>
   </div>
 </header>
@@ -201,10 +216,14 @@
 
   <p>El sitio <strong>docusmart.online</strong> incluye una página informativa y <strong>DocuSmart Web</strong>
   (<code>docusmart.online/app</code>), una versión para el navegador con visor, convertidor,
-  herramientas PDF, códigos QR y Modo Estudio.</p>
+  herramientas de PDF, imagen, audio y video, códigos QR y Modo Estudio. Las reglas de uso están en los
+  <a href="/terminos">términos de uso</a>.</p>
   <ul>
     <li><strong>Tus archivos no se suben:</strong> todo lo que abres, conviertes, unes o divides se procesa
     dentro de tu navegador. Ni nosotros ni Google recibimos el archivo ni su contenido.</li>
+    <li><strong>Inteligencia artificial en tu equipo:</strong> quitar el fondo de una foto, pasar un audio a texto o
+    distinguir a quienes hablan usan modelos que se descargan una sola vez desde docusmart.online (entre 13 y 90 MB
+    cada uno) y quedan guardados en tu navegador. El modelo viaja hacia tu equipo; tus fotos y audios no salen de él.</li>
     <li><strong>Analítica y publicidad solo con tu permiso:</strong> al entrar verás un aviso
     <em>Privacidad y cookies</em> para aceptar o rechazar la analítica y la publicidad. Si aceptas, usamos Google Analytics para Firebase para contar visitas y qué funciones
     se usan (por ejemplo, "se convirtió una imagen a PDF" o "se abrió la sección de preguntas"), con la IP
@@ -224,8 +243,8 @@
       <ul>
         <li><code>ds-consent</code> y <code>ds-consent-scope</code> (almacenamiento local): recuerdan si aceptaste
         o rechazaste la analítica y la publicidad, y que lo decidiste con el aviso que menciona la publicidad.</li>
-        <li><code>ds-lang</code> y <code>ds-appearance</code> (almacenamiento local): el idioma y la apariencia
-        (tema claro u oscuro) que elegiste.</li>
+        <li><code>ds-lang</code>, <code>ds-appearance</code> y <code>ds-sidebar</code> (almacenamiento local): el idioma,
+        la apariencia (tema claro u oscuro) y si dejaste plegada la barra lateral.</li>
         <li><code>ds-notes</code> (almacenamiento local): tus notas de Modo Estudio. Las imágenes que agregas a
         las notas se guardan en la base de datos del navegador <code>docusmart-study</code> (IndexedDB).</li>
         <li><code>ds-study-history</code> (almacenamiento local) y la base de datos <code>docusmart-study</code>
@@ -237,6 +256,23 @@
         pomodoros completados) y la voz de lectura que elegiste.</li>
         <li><code>ds-qr-history</code> (almacenamiento local): los últimos 50 códigos QR que creaste o leíste,
         con su contenido, para que puedas volver a usarlos.</li>
+        <li><code>ds-agenda</code> y <code>ds-agenda-fired</code> (almacenamiento local): los eventos de tu Agenda
+        y cuáles ya te avisamos.</li>
+        <li><code>ds-cv-autosave-v1</code> y <code>ds-cv-autosave-off</code> (almacenamiento local): el borrador de tu
+        hoja de vida, sin la foto. Se guarda automáticamente mientras escribes; si apagas el guardado automático, se borra.</li>
+        <li><code>ds-billing-issuer</code>, <code>ds-billing-counters</code>, <code>ds-billing-clients</code>,
+        <code>ds-billing-items</code> y <code>ds-billing-history</code> (almacenamiento local): la numeración de tus
+        cuentas de cobro, cotizaciones y recibos y, <strong>solo si marcas que se recuerden</strong>, tus datos y logo,
+        los últimos 30 clientes, 60 conceptos y 50 documentos. La cuenta para el pago nunca se guarda.</li>
+        <li><code>ds-signature-v1</code> (almacenamiento local): la imagen de tu firma, <strong>solo si eliges</strong>
+        «Recordar mi firma en este equipo».</li>
+        <li><code>ds-assistant-next</code> (almacenamiento local): si apagaste las sugerencias del asistente.
+        <code>ds-assistant-seen</code>, <code>ds-assistant-chain</code> y <code>ds-tool-options</code> (almacenamiento de
+        la pestaña): si ya viste o abriste el asistente y los pasos u opciones que le pediste preparar, nunca con
+        contraseñas. Se borran al cerrar la pestaña.</li>
+        <li><code>ds-models-v1</code>, <code>ds-pages-*</code> y <code>ds-static</code> (caché del navegador) y
+        <code>ds-offline-ready</code> (almacenamiento local): los modelos de inteligencia artificial y las partes del
+        sitio que se guardan para funcionar sin conexión.</li>
         <li><code>_ga</code> y <code>_ga_*</code> (cookies de Google Analytics): <strong>solo si aceptas</strong> la
         analítica. Distinguen visitas anónimas y duran hasta 2 años.</li>
         <li>Cookies de Google AdSense (por ejemplo <code>__gads</code>, <code>__gpi</code> y <code>__eoi</code>, y
@@ -248,7 +284,7 @@
       desde la configuración de tu navegador.
     </li>
     <li><strong>Cambiar tu decisión:</strong> en cualquier momento, usa el enlace <em>Preferencias de
-    analítica</em> al pie del sitio o en el menú de DocuSmart Web. Si rechazas, dejamos de enviar eventos, se
+    cookies</em> al pie del sitio o en el menú de DocuSmart Web. Si rechazas, dejamos de enviar eventos, se
     borran las cookies <code>_ga</code> y se quitan los espacios de publicidad.</li>
     <li><strong>Guardar en Google Drive o Dropbox (solo si lo eliges):</strong> al terminar una herramienta
     puedes guardar el resultado en tu propia cuenta. Se abre una ventana de Google o de Dropbox para que
@@ -259,17 +295,22 @@
     desde la configuración de seguridad de tu cuenta de Google o de Dropbox.</li>
     <li><strong>Compartir:</strong> el botón <em>Compartir</em> usa la función de compartir de tu dispositivo
     (WhatsApp, correo, etc.); el archivo pasa directamente a la app que elijas.</li>
-    <li><strong>Cámara:</strong> el lector de QR de DocuSmart Web pide permiso a tu navegador para usar la
-    cámara. La imagen se analiza en tu navegador y no se graba ni se envía a ningún lado.</li>
+    <li><strong>Cámara:</strong> el lector de QR y el escáner de documentos piden permiso a tu navegador para usar la
+    cámara. El lector de QR solo analiza la imagen; el escáner conserva las páginas que capturas mientras armas el
+    documento. Nada de eso se envía a ningún lado.</li>
+    <li><strong>Micrófono:</strong> Audio a texto pide permiso solo si eliges grabar. La grabación se transcribe en tu
+    navegador y no se envía a ningún lado.</li>
     <li><strong>Lectura en voz alta:</strong> el Modo Estudio lee con las voces que trae tu navegador o tu
-    sistema. Las voces marcadas como <em>en línea</em> las ofrece el fabricante del navegador (por ejemplo,
+    sistema. Las voces marcadas como <em>requiere internet</em> las ofrece el fabricante del navegador (por ejemplo,
     Google o Microsoft), y el texto que se lee puede enviarse a ese proveedor para generar el audio, según
     su propia política de privacidad. Si eliges una voz sin esa marca, la lectura ocurre en tu dispositivo.</li>
-    <li><strong>Notificaciones:</strong> el Pomodoro puede pedir permiso a tu navegador para avisarte cuando
-    termina un periodo. El aviso lo genera tu propio navegador; no enviamos notificaciones desde servidores.</li>
+    <li><strong>Notificaciones:</strong> el Pomodoro y la Agenda pueden pedir permiso a tu navegador para avisarte cuando
+    termina un periodo o llega la hora de un evento. El aviso lo genera tu propio navegador; no enviamos notificaciones desde servidores.</li>
     <li><strong>Asistente de chat:</strong> el asistente responde con una base de preguntas y respuestas que
     se descarga a tu navegador al abrirlo; la búsqueda se hace en tu dispositivo, así que lo que escribes no se
-    envía a nosotros ni a terceros y no se guarda al cerrar la página. Si aceptaste la analítica, solo se registra
+    envía a nosotros ni a terceros y no se guarda al cerrar la página. Si no sabe responder, puedes pulsar
+    <em>Enviar esta pregunta</em>: se abre tu app de correo con tu pregunta y la página donde estabas ya escritas, y solo
+    nos llega si tú envías el correo. Si aceptaste la analítica, solo se registra
     qué respuesta se mostró y si te sirvió (👍/👎), nunca el texto que escribiste. Si tu navegador trae su propia
     inteligencia artificial integrada y ya descargada (por ejemplo, Gemini Nano en Chrome), el asistente puede usarla
     para redactar la respuesta con más naturalidad a partir de nuestra base; esa IA funciona en tu dispositivo, así que
@@ -293,6 +334,24 @@
     <p><a href="mailto:supportdocusmart@docusmart.online">supportdocusmart@docusmart.online</a></p>
   </div>
     </section>
+  <!-- langs:start -->
+  <nav class="pv-langs" aria-label="Idioma">
+    <ul>
+      <li><a href="/privacidad" hreflang="es" lang="es" data-set-lang="es" aria-current="page">Español</a></li>
+      <li><a href="/en/privacy" hreflang="en" lang="en" data-set-lang="en">English</a></li>
+      <li><a href="/pt/privacidade" hreflang="pt" lang="pt" data-set-lang="pt">Português</a></li>
+      <li><a href="/fr/confidentialite" hreflang="fr" lang="fr" data-set-lang="fr">Français</a></li>
+      <li><a href="/it/privacy" hreflang="it" lang="it" data-set-lang="it">Italiano</a></li>
+      <li><a href="/de/datenschutz" hreflang="de" lang="de" data-set-lang="de">Deutsch</a></li>
+      <li><a href="/ca/privacitat" hreflang="ca" lang="ca" data-set-lang="ca">Català</a></li>
+      <li><a href="/eu/pribatutasuna" hreflang="eu" lang="eu" data-set-lang="eu">Euskara</a></li>
+      <li><a href="/ru/privacy" hreflang="ru" lang="ru" data-set-lang="ru">Русский</a></li>
+      <li><a href="/ja/privacy" hreflang="ja" lang="ja" data-set-lang="ja">日本語</a></li>
+      <li><a href="/ko/privacy" hreflang="ko" lang="ko" data-set-lang="ko">한국어</a></li>
+      <li><a href="/zh/privacy" hreflang="zh" lang="zh" data-set-lang="zh">中文</a></li>
+    </ul>
+  </nav>
+<!-- langs:end -->
   </main>
 </div>
 
@@ -334,6 +393,7 @@
       <h2 class="sf-title">Legal y contacto</h2>
       <ul>
         <li><a href="/privacidad">Política de privacidad</a></li>
+        <li><a href="/terminos">Términos de uso</a></li>
         <li><a href="/contacto">Contacto</a></li>
         <li><a href="mailto:supportdocusmart@docusmart.online">supportdocusmart@docusmart.online</a></li>
         <li><button type="button" class="sf-link" data-consent-open hidden>Preferencias de cookies</button></li>

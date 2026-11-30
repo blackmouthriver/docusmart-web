@@ -1,6 +1,8 @@
 import { readFileSync } from 'node:fs'
 import { resolve } from 'node:path'
 import { describe, expect, it } from 'vitest'
+import { infoPath } from '../../../../tools/info/index.mjs'
+import { privacyPath } from '../../../../tools/privacy/index.mjs'
 import { PAGES_UPDATED, PRIVACY_UPDATED, pages } from '../../../../tools/pages.mjs'
 import { LANGS } from '../../../../tools/locales/index.mjs'
 
@@ -39,7 +41,46 @@ describe('SEO de la portada', () => {
     expect(urls.length).toBeGreaterThan(0)
     for (const u of urls) expect(u).toMatch(/<lastmod>\d{4}-\d{2}-\d{2}<\/lastmod>/)
     expect(sitemap).toContain(`<lastmod>${PAGES_UPDATED}</lastmod>`)
-    expect(sitemap).toContain(`/privacidad</loc><lastmod>${PRIVACY_UPDATED}</lastmod>`)
+    expect(/\/privacidad<\/loc>[\s\S]*?<lastmod>([^<]+)</.exec(sitemap)?.[1]).toBe(PRIVACY_UPDATED)
+  })
+
+  it('Términos de uso: la fecha visible es la del sitemap', () => {
+    const iso = /\/terminos<\/loc>[\s\S]*?<lastmod>(\d{4})-(\d{2})-(\d{2})</.exec(read('public/sitemap.xml'))
+    expect(iso).not.toBeNull()
+    const [, y, m, d] = iso ?? []
+    const month = new Date(Number(y), Number(m) - 1, 1).toLocaleDateString('es', { month: 'long' })
+    expect(read('site/terminos.html')).toContain(`Última actualización: ${Number(d)} de ${month} de ${y}`)
+  })
+
+  it.each(LANGS.map((l) => l.lang))('privacidad en %s: enlazada, con su fecha, su índice y sin español suelto', (lang) => {
+    const path = privacyPath(lang)
+    const html = read(`site${path}.html`)
+    expect(read(landingFile(lang))).toContain(`href="${path}"`)
+    expect(html).toContain(`<html lang="${lang}">`)
+    expect(html).toContain('id="sitio-web"')
+    // El índice repite los títulos de las secciones.
+    const titles = [...html.matchAll(/<h2 id="[\w-]+">(\d+\. [^<]*)</g)].map((m) => m[1])
+    const toc = [...html.matchAll(/<li><a href="#[\w-]+">([^<]*)</g)].map((m) => m[1])
+    expect(titles).toHaveLength(12)
+    expect(toc).toEqual(titles)
+    expect(html.includes('class="pv-notice"')).toBe(lang !== 'es')
+    if (lang !== 'es') expect(html).not.toMatch(/Última actualización: |Términos de uso<|almacenamiento local/)
+  })
+
+  // W-156: el pie de cada idioma lleva a sus propias páginas, y la traducción avisa que vale el original.
+  it.each(LANGS.map((l) => l.lang))('Términos, Acerca de y Contacto en %s: enlazados desde el pie del idioma', (lang) => {
+    const home = read(landingFile(lang))
+    const foot = home.slice(home.indexOf('<footer'))
+    const { terms, about, contact } = { terms: infoPath('terms', lang), about: infoPath('about', lang), contact: infoPath('contact', lang) }
+    for (const path of [terms, about, contact]) {
+      expect(foot).toContain(`href="${path}"`)
+      const html = read(`site${path}.html`)
+      expect(html).toContain(`<html lang="${lang}">`)
+      expect(html.match(/hreflang="x-default"/g)).toHaveLength(1)
+      // Ninguna marca sin reemplazar.
+      expect(html).not.toMatch(/\{[a-z]+\}/)
+    }
+    expect(read(`site${terms}.html`).includes('class="pv-notice"')).toBe(lang !== 'es')
   })
 
   it.each(LANGS.map((l) => l.lang))('portada %s: dice cuántas herramientas hay (el número real)', (lang) => {

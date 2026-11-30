@@ -17,7 +17,7 @@ export default {
     privacyTitle: 'Els teus fitxers no surten del teu equip',
     privacyText:
       'A diferència d’altres eines en línia, DocuSmart no puja els teus documents a cap servidor: tot es processa dins del teu navegador. La pots fer servir amb contractes, factures o documents d’identitat amb total tranquil·litat.',
-    privacyLink: 'Llegeix la nostra política de privacitat (en castellà)',
+    privacyLink: 'Llegeix la nostra política de privacitat',
     faqTitle: 'Preguntes freqüents',
     moreTools: 'Més eines gratis',
     allTools: 'Totes les eines',
@@ -35,6 +35,7 @@ export default {
     footResources: "Recursos",
     footLegal: "Legal i contacte",
     footAbout: "Sobre DocuSmart",
+    footTerms: "Condicions d'ús",
     footContact: "Contacte",
     footAndroid: "App per a Android",
     os: 'Windows, macOS, Linux, ChromeOS, Android, iOS',
@@ -1334,7 +1335,7 @@ export default {
       'Pantalla d’inici de DocuSmart amb accessos ràpids a Escanejar, Imatge a PDF, Seguretat, Lectura, Notes, Pomodoro i QR',
     ],
     ['Pantalla de DocuSmart para unir varios PDF en un solo archivo', 'Pantalla de DocuSmart per unir diversos PDF en un sol fitxer'],
-    ['<small>Convertido en tu teléfono</small>', '<small>Convertit al mòbil</small>'],
+    ['<small>Convertido en tu dispositivo</small>', '<small>Convertit al teu dispositiu</small>'],
     ['Carpeta segura<small>Protegida con PIN</small>', 'Carpeta segura<small>Protegida amb PIN</small>'],
     ['aria-label="Formatos compatibles"', 'aria-label="Formats compatibles"'],
     ['Todo lo que haces con papeles, en el bolsillo.', 'Tot el que fas amb papers, a la butxaca.'],
@@ -1352,7 +1353,7 @@ export default {
     ['formas de convertir', 'maneres de convertir'],
     ['aria-label="Ejemplos de conversión"', 'aria-label="Exemples de conversió"'],
     ['>Herramientas PDF<', '>Eines PDF<'],
-    ['Une, divide y comprime sin abrir la computadora.', 'Uneix, divideix i comprimeix sense obrir l’ordinador.'],
+    ['Une, divide y comprime sin instalar programas.', 'Uneix, divideix i comprimeix sense instal·lar programes.'],
     [
       'Arma un solo archivo para ese trámite, saca las páginas que necesitas o reduce el peso para enviarlo por correo.',
       'Munta un sol fitxer per a aquell tràmit, treu les pàgines que necessites o redueix el pes per enviar-lo per correu.',
@@ -1372,7 +1373,7 @@ export default {
     ['>Códigos QR<', '>Codis QR<'],
     ['Lee y crea QR, también protegidos.', 'Llegeix i crea QR, també protegits.'],
     ['>Idiomas<', '>Idiomes<'],
-    ['idiomas, se adapta al de tu teléfono.', 'idiomes, s’adapta al del teu mòbil.'],
+    ['idiomas, se adapta al de tu dispositivo.', 'idiomes, s’adapta al del teu dispositiu.'],
     ["Tus documentos no salen de tu dispositivo. <span>Punto.</span>", "Els teus documents no surten del teu dispositiu. <span>Punt.</span>"],
     ['Procesamiento local', 'Processament local'],
     [
@@ -1431,7 +1432,7 @@ export default {
     ],
     ['Ordena tus documentos hoy.', 'Endreça els teus documents avui.'],
     ["Úsalo gratis en tu navegador o descarga la app para Android.", "Fes-lo servir gratis al navegador o baixa l’app per a Android."],
-    ['>Política de privacidad<', '>Política de privacitat (en castellà)<'],
+    ['>Política de privacidad<', '>Política de privacitat<'],
     ['>Contacto<', '>Contacte<'],
     // Bloque "Lo nuevo en DocuSmart" (W-103)
     ['Lo nuevo en DocuSmart', 'Novetats de DocuSmart'],

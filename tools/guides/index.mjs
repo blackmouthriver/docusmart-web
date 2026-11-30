@@ -14,6 +14,7 @@ import ru from './ru.mjs'
 import ja from './ja.mjs'
 import ko from './ko.mjs'
 import zh from './zh.mjs'
+import { LOTE_4 } from './lote4/index.mjs'
 
 /** Textos fijos de las páginas de guías, en español. */
 export const ES_GUIDE_UI = {
@@ -35,6 +36,7 @@ export const ES_GUIDE_UI = {
 
 // Mismo orden que los idiomas del sitio (tools/locales).
 const TRANSLATIONS = { en, pt, fr, it, de, ca, eu, ru, ja, ko, zh }
+for (const [lang, t] of Object.entries(TRANSLATIONS)) Object.assign(t.guides, LOTE_4[lang].guides)
 
 /** Idiomas que tienen guías (el español primero). */
 export const GUIDE_LANGS = ['es', ...Object.keys(TRANSLATIONS)]

@@ -3,6 +3,8 @@
 // español). `shot` es <herramienta>/<paso> de tools/guide-shots.mjs. `alt` describe lo que se ve
 // (no "imagen de…") en los 12 idiomas.
 
+import { LOTE_4 } from './guides/lote4/index.mjs'
+
 export const GUIDE_IMAGES = {
   'unir-pdf-en-el-celular': [
     {
@@ -755,7 +757,7 @@ export const GUIDE_IMAGES = {
       after: 0,
       shot: 'comprimir-video/opciones',
       alt: {
-        es: 'Comprimir video con el video vacaciones.mp4 cargado y la opción Tamaño máximo en WhatsApp (16 MB), junto a Por calidad, Discord (10 MB), Correo (25 MB) y Otro, y el botón Comprimir video.',
+        es: 'Comprimir video con el video vacaciones.mp4 cargado y la opción Tamaño máximo en WhatsApp (64 MB), junto a Por calidad, Discord (20 MB), Correo (25 MB) y Otro, y el botón Comprimir video.',
       },
     },
     {
@@ -763,7 +765,7 @@ export const GUIDE_IMAGES = {
       after: 1,
       shot: 'comprimir-video/resultado',
       alt: {
-        es: 'Video comprimido listo: pasó de 845 KB a 482 KB (43 % menos), con un reproductor para revisarlo, el nombre vacaciones-comprimido.mp4 y el botón Descargar.',
+        es: 'Video comprimido listo: cuánto pesaba, cuánto pesa ahora y el porcentaje ahorrado, con un reproductor para revisarlo, el nombre vacaciones-comprimido.mp4 y el botón Descargar.',
       },
     },
   ],
@@ -846,6 +848,10 @@ export const GUIDE_IMAGES = {
     },
   ],
 }
+
+// Textos alternativos del lote 4 en los demás idiomas (en el orden de las capturas).
+for (const [lang, { alts }] of Object.entries(LOTE_4))
+  for (const [slug, list] of Object.entries(alts)) GUIDE_IMAGES[slug].forEach((img, i) => (img.alt[lang] = list[i]))
 
 /**
  * La captura que representa la guía al compartirla (og:image, W-102): la marcada con `og`; si no hay,

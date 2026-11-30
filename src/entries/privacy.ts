@@ -6,12 +6,18 @@ import '../shared/platform/fonts'
 import './site-foot.css'
 import { applyAppearance, loadAppearance, watchSystemTheme } from '../app/appearance'
 import { initMotion, scrollBehavior } from '../shared/platform/motion'
+import { mountConsentBanner } from '../shared/platform/consent'
+import { rememberLangChoice } from '../shared/platform/langChoice'
 import { mountAssistantLauncher } from '../features/assistant/ui/launcher'
 
 applyAppearance(loadAppearance())
 watchSystemTheme(loadAppearance)
 // Aparición suave al entrar en pantalla (sistema de movimiento común, W-72).
 initMotion()
+// Aviso de cookies y su botón del pie, igual que en el resto del sitio.
+mountConsentBanner()
+// El idioma elegido en la lista del final se recuerda, como en las demás páginas.
+rememberLangChoice()
 // Asistente (W-70d): el mismo botón flotante de todo el sitio; el panel se descarga al abrirlo.
 mountAssistantLauncher({ lang: document.documentElement.lang })
 

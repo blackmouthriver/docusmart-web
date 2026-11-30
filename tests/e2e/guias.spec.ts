@@ -39,7 +39,7 @@ test('una guía en inglés enlaza a las herramientas en inglés y ofrece las otr
   await expect(page.locator('link[rel="alternate"][hreflang="pt"]')).toHaveAttribute('href', 'https://docusmart.online/pt/guias/juntar-pdf-no-celular')
   await page.goto('/pt/guias')
   // Las 6 de W-19 y las 24 por herramienta (W-101), ya traducidas.
-  await expect(page.locator('.gd-cards > li')).toHaveCount(30)
+  await expect(page.locator('.gd-cards > li')).toHaveCount(39)
 })
 
 test('las guías muestran capturas de la herramienta, en su idioma y sin mover la página (W-100) @movil', async ({ page }) => {
@@ -116,7 +116,7 @@ test('una guía del lote 2 en ruso: captura en ruso y enlaces en ruso (W-101)', 
   await expect(page.locator('.gd-shot img').first()).toHaveAttribute('src', '/img/guides/ru/reparar-pdf/resultado-1280.webp')
   await expect(page.locator('.gd-article a[href="/reparar-pdf"]')).toHaveCount(0)
   await page.goto('/en/guides')
-  await expect(page.locator('.gd-cards > li')).toHaveCount(30)
+  await expect(page.locator('.gd-cards > li')).toHaveCount(39)
 })
 
 
@@ -142,4 +142,14 @@ test('una guía del lote 3 (W-101): captura y enlaces en cada idioma', async ({ 
   await expect(page.locator('.gd-shot img').first()).toHaveAttribute('src', '/img/guides/en/cuenta-de-cobro/conceptos-1280.webp')
   await expect(page.locator('.gd-article a[href="/en/invoice-generator"]').first()).toBeVisible()
   await expect(page.locator('.gd-article a[href="/cuenta-de-cobro"]')).toHaveCount(0)
+})
+
+test('una guía del lote 4 (W-101) en japonés: captura y enlaces del idioma', async ({ page }) => {
+  await page.goto('/guias/abrir-un-csv-en-excel')
+  const ja = await page.locator('link[rel="alternate"][hreflang="ja"]').getAttribute('href')
+  await page.goto(ja!.replace('https://docusmart.online', ''))
+  await expect(page.locator('html')).toHaveAttribute('lang', 'ja')
+  await expect(page.locator('.gd-shot img').first()).toHaveAttribute('src', '/img/guides/ja/csv-a-excel/resultado-1280.webp')
+  await expect(page.locator('.gd-article a[href="/ja/csv-to-excel"]').first()).toBeVisible()
+  await expect(page.locator('.gd-article a[href="/csv-a-excel"]')).toHaveCount(0)
 })

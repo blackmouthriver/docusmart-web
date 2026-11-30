@@ -6,6 +6,8 @@
 // Para sumar un idioma: crea su archivo y agrégalo a LOCALES.
 import { CATEGORIES, pages } from '../pages.mjs'
 import { guideHtmlFiles } from '../guides/index.mjs'
+import { privacyHtmlFiles, privacyPath } from '../privacy/index.mjs'
+import { INFO_PAGES, infoHtmlFiles, infoPath } from '../info/index.mjs'
 import en from './en.mjs'
 import pt from './pt.mjs'
 import fr from './fr.mjs'
@@ -51,6 +53,7 @@ export const ES_UI = {
   footResources: "Recursos",
   footLegal: "Legal y contacto",
   footAbout: "Acerca de DocuSmart",
+  footTerms: "Términos de uso",
   footContact: "Contacto",
   footAndroid: "App para Android",
   os: 'Windows, macOS, Linux, ChromeOS, Android, iOS',
@@ -120,7 +123,7 @@ export const filePath = (page, loc) => (loc.lang === 'es' ? `${page.slug}.html` 
 // Ninguna ruta puede repetirse entre idiomas.
 const seen = new Set()
 for (const loc of LANGS)
-  for (const path of [...pages.map((p) => pagePath(p, loc)), hubPath(loc)]) {
+  for (const path of [...pages.map((p) => pagePath(p, loc)), hubPath(loc), ...INFO_PAGES.map((id) => infoPath(id, loc.lang)), privacyPath(loc.lang)]) {
     if (seen.has(path)) throw new Error(`Ruta repetida: ${path}`)
     seen.add(path)
   }
@@ -135,4 +138,8 @@ export const generatedHtml = () => [
   ...LANGS.map(hubFile),
   // Guías (W-19) en los idiomas que las tienen.
   ...guideHtmlFiles(),
+  // Términos, Acerca de y Contacto (W-156).
+  ...infoHtmlFiles(),
+  // Privacidad traducida (la española se escribe a mano).
+  ...privacyHtmlFiles(),
 ]

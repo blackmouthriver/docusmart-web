@@ -608,8 +608,8 @@ export const SHOTS = [
         id: 'opciones',
         run: async ({ host, files }) => {
           await pickVideo(host, files)
-          // «Tamaño máximo»: WhatsApp (sin límite, Discord, WhatsApp, correo, otro).
-          await host.locator('.segmented').first().locator('button').nth(2).click()
+          // «Tamaño máximo»: WhatsApp (sin límite, Discord, correo, WhatsApp, otro).
+          await host.locator('.segmented').first().locator('button').nth(3).click()
           await host.page().waitForTimeout(300)
         },
         maxHeight: { escritorio: 900, movil: 1100 },
@@ -643,7 +643,7 @@ export const SHOTS = [
           await host.page().waitForTimeout(800)
           await primary(host).click()
           await host.locator('.compare-panel').last().locator('img, canvas').last().waitFor({ timeout: 240_000 })
-          await host.getByRole('button', { name: /Descargar|Download/ }).first().waitFor({ timeout: 240_000 })
+          await host.locator('.doc-placeholder').first().waitFor({ state: 'detached', timeout: 240_000 })
           await host.page().waitForTimeout(1000)
         },
         target: (host) => host.locator('.compare-panel').last(),
@@ -712,7 +712,11 @@ export const SHOTS = [
       },
       {
         id: 'lectura',
-        run: async () => {},
+        // No todos los idiomas tienen fórmula de lectura: ahí se muestra el texto en español.
+        run: async ({ host, files, lang }) => {
+          if (['eu', 'ru', 'ja', 'ko', 'zh'].includes(lang)) await host.locator('textarea').first().fill(files.textEs)
+          await host.locator('[data-testid=readability]').waitFor()
+        },
         target: (host) => host.locator('[data-testid=readability]').locator('xpath=ancestor::*[contains(@class,"card")][1]'),
         maxHeight: { escritorio: 700, movil: 900 },
       },

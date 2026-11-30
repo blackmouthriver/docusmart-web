@@ -16,6 +16,8 @@ export interface ToolPage {
   slug: string
   /** Categoría (W-76): una de CATEGORIES. */
   category: CategoryId
+  /** Otras categorías donde también se lista (W-119). */
+  alsoIn?: CategoryId[]
   tool: ToolSpec
   title: string
   description: string

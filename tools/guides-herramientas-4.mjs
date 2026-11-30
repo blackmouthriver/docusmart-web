@@ -72,10 +72,10 @@ export const TOOL_GUIDES_4 = [
   },
   {
     slug: 'comprimir-un-video-para-whatsapp',
-    updated: UPDATED,
+    updated: '2026-11-29',
     title: 'Cómo comprimir un video para WhatsApp o el correo, gratis | DocuSmart',
     description:
-      'Reduce el peso de un video para que entre en WhatsApp (16 MB), el correo (25 MB) o Discord (10 MB), o elige el nivel de compresión. Gratis y sin subir el video.',
+      'Reduce el peso de un video para que entre en WhatsApp (64 MB), el correo (25 MB) o Discord (20 MB), o elige el nivel de compresión. Gratis y sin subir el video.',
     h1: 'Cómo comprimir un video para WhatsApp',
     lead: 'Los videos del celular pesan mucho y WhatsApp, el correo o Discord tienen un límite. Comprimir video los deja por debajo de ese límite sin que pierdas el video.',
     minutes: 4,
@@ -91,7 +91,7 @@ export const TOOL_GUIDES_4 = [
       {
         h2: 'Paso a paso: comprimir a un tamaño',
         body: [
-          'Abre [Comprimir video](/comprimir-video) y elige el video. En **Tamaño máximo** escoge **WhatsApp (16 MB)**, **Correo (25 MB)**, **Discord (10 MB)** u **Otro** para escribir los MB que necesitas, como en la imagen. DocuSmart calcula la calidad y el tamaño de la imagen según la duración, y si el resultado se pasa, lo vuelve a intentar.',
+          'Abre [Comprimir video](/comprimir-video) y elige el video. En **Tamaño máximo** escoge **WhatsApp (64 MB)**, **Correo (25 MB)**, **Discord (20 MB)** u **Otro** para escribir los MB que necesitas, como en la imagen. DocuSmart calcula la calidad y el tamaño de la imagen según la duración, y si el resultado se pasa, lo vuelve a intentar.',
           'Pulsa **Comprimir video**. Al terminar verás cuánto pesaba y cuánto pesa ahora, con el porcentaje que se ahorró, y un reproductor para revisar cómo quedó antes de descargarlo.',
         ],
       },
@@ -123,14 +123,14 @@ export const TOOL_GUIDES_4 = [
     ],
     steps: [
       { name: 'Abre Comprimir video', text: 'Entra a docusmart.online/comprimir-video y elige el video.' },
-      { name: 'Elige el límite', text: 'WhatsApp (16 MB), correo (25 MB), Discord (10 MB) u otro tamaño.' },
+      { name: 'Elige el límite', text: 'WhatsApp (64 MB), correo (25 MB), Discord (20 MB) u otro tamaño.' },
       { name: 'Comprime', text: 'Pulsa Comprimir video y mira cuánto se ahorró.' },
       { name: 'Revisa y descarga', text: 'Reprodúcelo y descárgalo o compártelo.' },
     ],
     faq: [
-      ['¿Cuánto puede pesar un video en WhatsApp?', 'Como video normal, hasta 16 MB. Por eso esa es una de las opciones de Tamaño máximo.'],
+      ['¿Cuánto puede pesar un video en WhatsApp?', 'Como video normal, hasta 100 MB con una buena conexión y 64 MB con una lenta; como documento, hasta 2 GB. La opción usa 64 MB para que sirva en los dos casos.'],
       ['¿El video se ve peor?', 'Depende de cuánto haya que reducirlo. Con Ligera o Recomendada casi no se nota en un celular; con Fuerte sí.'],
-      ['¿Qué hago si un video muy largo no entra en 16 MB?', 'Recórtalo o divídelo en partes con Recortar audio o video; a menos duración, mejor calidad con el mismo peso.'],
+      ['¿Qué hago si un video muy largo no entra en 64 MB?', 'Recórtalo o divídelo en partes con Recortar audio o video; a menos duración, mejor calidad con el mismo peso.'],
     ],
   },
   {
@@ -289,7 +289,7 @@ export const TOOL_GUIDES_4 = [
       {
         h2: 'Reuniones y entrevistas: quién habla',
         body: [
-          'Marca **Distinguir quién habla** y el texto se separa por persona (Hablante 1, Hablante 2…). Al terminar puedes ponerle nombre a cada uno, y los subtítulos los incluyen. La primera vez se descargan unos 12 MB más para reconocer las voces; funciona mejor con voces claras y sin música de fondo.',
+          'Marca **Distinguir quién habla** y el texto se separa por persona (Hablante 1, Hablante 2…). Al terminar puedes ponerle nombre a cada uno, y los subtítulos los incluyen. La primera vez se descargan unos 13 MB más para reconocer las voces; funciona mejor con voces claras y sin música de fondo.',
           'Con **Traducir al inglés**, la transcripción sale directamente en inglés, sea cual sea el idioma del audio.',
         ],
       },
@@ -333,7 +333,7 @@ export const TOOL_GUIDES_4 = [
       {
         h2: 'Por qué enviar la presentación en PDF',
         body: [
-          'Muchas plataformas de universidades, empresas y convocatorias solo aceptan PDF. Además, el PDF se abre en cualquier celular sin PowerPoint, no cambia las fuentes ni el orden de los elementos y pesa menos que la presentación original. También es más cómodo para imprimir o para que el profesor o el cliente lo revise y le agregue comentarios sin dañar el diseño.',
+          'Muchas plataformas de universidades, empresas y convocatorias solo aceptan PDF. Además, el PDF se abre en cualquier celular sin PowerPoint, no cambia las fuentes ni el orden de los elementos y suele pesar menos que la presentación original. También es más cómodo para imprimir o para que el profesor o el cliente lo revise y le agregue comentarios sin dañar el diseño.',
         ],
       },
       {
