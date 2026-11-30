@@ -289,7 +289,7 @@ export const TOOL_GUIDES_4 = [
       {
         h2: 'Reuniones y entrevistas: quién habla',
         body: [
-          'Marca **Distinguir quién habla** y el texto se separa por persona (Hablante 1, Hablante 2…). Al terminar puedes ponerle nombre a cada uno, y los subtítulos los incluyen. La primera vez se descargan unos 12 MB más para reconocer las voces; funciona mejor con voces claras y sin música de fondo.',
+          'Marca **Distinguir quién habla** y el texto se separa por persona (Hablante 1, Hablante 2…). Al terminar puedes ponerle nombre a cada uno, y los subtítulos los incluyen. La primera vez se descargan unos 13 MB más para reconocer las voces; funciona mejor con voces claras y sin música de fondo.',
           'Con **Traducir al inglés**, la transcripción sale directamente en inglés, sea cual sea el idioma del audio.',
         ],
       },
@@ -333,7 +333,7 @@ export const TOOL_GUIDES_4 = [
       {
         h2: 'Por qué enviar la presentación en PDF',
         body: [
-          'Muchas plataformas de universidades, empresas y convocatorias solo aceptan PDF. Además, el PDF se abre en cualquier celular sin PowerPoint, no cambia las fuentes ni el orden de los elementos y pesa menos que la presentación original. También es más cómodo para imprimir o para que el profesor o el cliente lo revise y le agregue comentarios sin dañar el diseño.',
+          'Muchas plataformas de universidades, empresas y convocatorias solo aceptan PDF. Además, el PDF se abre en cualquier celular sin PowerPoint, no cambia las fuentes ni el orden de los elementos y suele pesar menos que la presentación original. También es más cómodo para imprimir o para que el profesor o el cliente lo revise y le agregue comentarios sin dañar el diseño.',
         ],
       },
       {

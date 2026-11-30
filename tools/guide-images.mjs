@@ -3,6 +3,8 @@
 // español). `shot` es <herramienta>/<paso> de tools/guide-shots.mjs. `alt` describe lo que se ve
 // (no "imagen de…") en los 12 idiomas.
 
+import { LOTE_4 } from './guides/lote4/index.mjs'
+
 export const GUIDE_IMAGES = {
   'unir-pdf-en-el-celular': [
     {
@@ -846,6 +848,10 @@ export const GUIDE_IMAGES = {
     },
   ],
 }
+
+// Textos alternativos del lote 4 en los demás idiomas (en el orden de las capturas).
+for (const [lang, { alts }] of Object.entries(LOTE_4))
+  for (const [slug, list] of Object.entries(alts)) GUIDE_IMAGES[slug].forEach((img, i) => (img.alt[lang] = list[i]))
 
 /**
  * La captura que representa la guía al compartirla (og:image, W-102): la marcada con `og`; si no hay,

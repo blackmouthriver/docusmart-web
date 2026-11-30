@@ -137,14 +137,14 @@ describe('guías ilustradas por herramienta (W-101)', () => {
         }
   })
 
-  it('los lotes 1, 2 y 3 están en los 12 idiomas', () => {
-    for (const g of TOOL_GUIDES.slice(0, 24)) expect(guideLangs(g), g.slug).toEqual(GUIDE_LANGS)
+  it('los lotes 1 a 4 están en los 12 idiomas', () => {
+    for (const g of TOOL_GUIDES.slice(0, 33)) expect(guideLangs(g), g.slug).toEqual(GUIDE_LANGS)
   })
 
   it('una guía todavía sin traducir solo existe en español (sin hreflang ni páginas en otros idiomas)', () => {
-    // Las guías nuevas se publican primero en español (hoy, las 9 del lote 4).
+    // Las guías nuevas se publican primero en español (hoy no hay ninguna).
     const pending = TOOL_GUIDES.filter((g) => guideLangs(g).length === 1)
-    expect(pending.map((g) => g.slug)).toEqual(TOOL_GUIDES.slice(24).map((g) => g.slug))
+    expect(pending.map((g) => g.slug)).toEqual(TOOL_GUIDES.slice(33).map((g) => g.slug))
     const html = generatedHtml()
     for (const g of pending) {
       expect(guideLangs(g)).toEqual(['es'])
