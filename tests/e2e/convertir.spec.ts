@@ -43,6 +43,20 @@ test('CSV guardado por Excel en español (Windows-1252): las tildes llegan bien'
   expect(all).not.toContain('�')
 })
 
+test('CSV guardado por Excel en japonés (Shift_JIS): el texto llega bien y los euros siguen siendo euros', async ({ page }) => {
+  await page.goto('/csv-a-excel')
+  // «氏名,住所 / 山田太郎,東京都千代田区» en Shift_JIS.
+  const buffer = Buffer.concat([Buffer.from('joGWvCyPWo+KCo5Sk2ORvphZLJOMi56Tc5DnkeOTY4vmCg==', 'base64')])
+  const ja = await convert(page, [{ name: 'meibo.csv', mimeType: 'text/csv', buffer }])
+  expect(strFromU8(unzipSync(ja.bytes)['xl/worksheets/sheet1.xml'])).toContain('東京都千代田区')
+
+  await page.goto('/csv-a-excel')
+  const eu = await convert(page, [{ name: 'precios.csv', mimeType: 'text/csv', buffer: Buffer.from('Producto;Precio\r\nMesa;1.234,56 €\r\nSilla;$ 900\r\n', 'utf8') }])
+  const styles = strFromU8(unzipSync(eu.bytes)['xl/styles.xml'])
+  expect(styles).toContain('formatCode="#,##0.00&quot; €&quot;"')
+  expect(strFromU8(unzipSync(eu.bytes)['xl/worksheets/sheet1.xml'])).toContain('<v>1234.56</v>')
+})
+
 test('Imagen a PDF: A4, horizontal según la foto y con márgenes @movil', async ({ page }) => {
   await page.goto('/imagen-a-pdf')
   const b64 = await page.evaluate(async () => {

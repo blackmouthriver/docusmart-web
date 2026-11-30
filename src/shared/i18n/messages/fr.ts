@@ -2296,7 +2296,7 @@ const fr: Messages = {
   'txt.upper': "Majuscules (A-Z)",
   'txt.digits': "Chiffres (0-9)",
   'txt.symbols': "Symboles (!@#…)",
-  'txt.ambiguous': "Éviter les caractères qui se confondent (I, l, 1, O, 0)",
+  'txt.ambiguous': "Éviter les caractères qui se confondent (I, l, 1, O, o, 0)",
   'txt.strength': "Robustesse : {label} ({bits} bits)",
   'txt.s.weak': "faible",
   'txt.s.fair': "moyenne",

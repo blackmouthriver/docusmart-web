@@ -2296,7 +2296,7 @@ const en: Messages = {
   'txt.upper': "Uppercase (A-Z)",
   'txt.digits': "Numbers (0-9)",
   'txt.symbols': "Symbols (!@#…)",
-  'txt.ambiguous': "Avoid look-alike characters (I, l, 1, O, 0)",
+  'txt.ambiguous': "Avoid look-alike characters (I, l, 1, O, o, 0)",
   'txt.strength': "Strength: {label} ({bits} bits)",
   'txt.s.weak': "weak",
   'txt.s.fair': "fair",

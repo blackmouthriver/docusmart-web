@@ -2300,7 +2300,7 @@ export const es = {
   'txt.upper': "Mayúsculas (A-Z)",
   'txt.digits': "Números (0-9)",
   'txt.symbols': "Símbolos (!@#…)",
-  'txt.ambiguous': "Evitar caracteres que se confunden (I, l, 1, O, 0)",
+  'txt.ambiguous': "Evitar caracteres que se confunden (I, l, 1, O, o, 0)",
   'txt.strength': "Fuerza: {label} ({bits} bits)",
   'txt.s.weak': "débil",
   'txt.s.fair': "aceptable",

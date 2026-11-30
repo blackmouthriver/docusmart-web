@@ -2296,7 +2296,7 @@ const ko: Messages = {
   'txt.upper': "대문자 (A-Z)",
   'txt.digits': "숫자 (0-9)",
   'txt.symbols': "기호 (!@#…)",
-  'txt.ambiguous': "헷갈리는 문자 제외 (I, l, 1, O, 0)",
+  'txt.ambiguous': "헷갈리는 문자 제외 (I, l, 1, O, o, 0)",
   'txt.strength': "강도: {label} ({bits}비트)",
   'txt.s.weak': "약함",
   'txt.s.fair': "보통",
