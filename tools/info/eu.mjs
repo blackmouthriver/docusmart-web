@@ -62,7 +62,7 @@ export default {
         'Baldintza hauek egunera ditzakegu; hala egitean goiko data aldatuko dugu. Aldaketa garrantzitsua bada, gunean edo aplikazioan jakinaraziko dugu. Aldaketek ez dute atzerako eraginik.',
         'Baldintza hauek Kolonbiako legeen mende daude, bizi zaren herrialdeko legeak ematen dizun nahitaezko babesa kendu gabe.',
       ]],
-      ['Kontaktua', ['Baldintza hauei buruzko galderarik baduzu, idatzi hona:', '{mailbox}']],
+      ['Kontaktua', ['DocuSmarten arduraduna: <strong>Jhonnatan Bocanegra Rivera</strong>, Mosquera, Cundinamarca, Kolonbia.', 'Baldintza hauei buruzko galderarik baduzu, idatzi hona:', '{mailbox}']],
     ],
   },
   about: {
@@ -77,7 +77,7 @@ export default {
         'Bi bertsio ditu: <strong>DocuSmart Web</strong>, <a href="{home}">docusmart.online</a> helbidean, edozein nabigatzailetatik erabiltzeko <a href="{tools}">70 tresna baino gehiagorekin</a>, eta <a href="{play}" target="_blank" rel="noopener">Android aplikazioa</a>. Biak 12 hizkuntzatan daude.',
       ]],
       ['Zure fitxategiak ez dira igotzen', [
-        'Ia tresna guztiek zure nabigatzailean edo mugikorrean prozesatzen dituzte fitxategiak: zure dokumentuak ez doaz besteren zerbitzari batera bihurtzeko, konprimitzeko edo sinatzeko. Horrela, lasai erabil dezakezu DocuSmart kontratu, faktura edo nortasun-agiriekin.',
+        'Tresnek zure nabigatzailean edo mugikorrean prozesatzen dituzte fitxategiak: zure dokumentuak ez doaz besteren zerbitzari batera bihurtzeko, konprimitzeko edo sinatzeko. Horrela, lasai erabil dezakezu DocuSmart kontratu, faktura edo nortasun-agiriekin.',
         'Adimen artifizialeko funtzioek, hala nola atzealdea kentzeak edo audioa testu bihurtzeak, behin bakarrik deskargatzen dute eredua docusmart.online gunetik, eta gero zure gailuan egiten dute lan. Zer datu erabiltzen diren eta zertarako, <a href="{privacy}">pribatutasun-politikan</a> dago xehatuta.',
       ]],
       ['Konturik gabe eta doan', [

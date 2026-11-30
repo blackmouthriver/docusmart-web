@@ -62,7 +62,7 @@ export default {
         'Wir können diese Bedingungen aktualisieren; dann ändern wir das Datum oben. Wichtige Änderungen kündigen wir auf der Website oder in der App an. Änderungen gelten nicht rückwirkend.',
         'Für diese Bedingungen gilt das Recht Kolumbiens, ohne dir den zwingenden Schutz zu nehmen, den dir das Recht deines Wohnsitzlandes gibt.',
       ]],
-      ['Kontakt', ['Wenn du Fragen zu diesen Bedingungen hast, schreib uns an:', '{mailbox}']],
+      ['Kontakt', ['Verantwortlich für DocuSmart: <strong>Jhonnatan Bocanegra Rivera</strong>, Mosquera, Cundinamarca, Kolumbien.', 'Wenn du Fragen zu diesen Bedingungen hast, schreib uns an:', '{mailbox}']],
     ],
   },
   about: {
@@ -77,7 +77,7 @@ export default {
         'Es gibt zwei Versionen: <strong>DocuSmart Web</strong> auf <a href="{home}">docusmart.online</a> mit <a href="{tools}">mehr als 70 Werkzeugen</a> für jeden Browser und die <a href="{play}" target="_blank" rel="noopener">Android-App</a>. Beide gibt es in 12 Sprachen.',
       ]],
       ['Deine Dateien werden nicht hochgeladen', [
-        'Fast alle Werkzeuge verarbeiten die Dateien in deinem Browser oder auf deinem Handy: Deine Dokumente gelangen nicht auf fremde Server, um umgewandelt, komprimiert oder unterschrieben zu werden. So kannst du DocuSmart unbesorgt mit Verträgen, Rechnungen oder Ausweisdokumenten nutzen.',
+        'Die Werkzeuge verarbeiten die Dateien in deinem Browser oder auf deinem Handy: Deine Dokumente gelangen nicht auf fremde Server, um umgewandelt, komprimiert oder unterschrieben zu werden. So kannst du DocuSmart unbesorgt mit Verträgen, Rechnungen oder Ausweisdokumenten nutzen.',
         'KI-Funktionen wie Hintergrund entfernen oder Audio in Text umwandeln laden ihr Modell nur einmal von docusmart.online herunter und arbeiten danach ebenfalls auf deinem Gerät. Welche Daten wofür verwendet werden, steht in der <a href="{privacy}">Datenschutzerklärung</a>.',
       ]],
       ['Ohne Konto und kostenlos', [
