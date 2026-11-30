@@ -5,24 +5,12 @@
  */
 import { parseNumber, type Cell, type Sheet } from './pdfExcel'
 
+export { decodeText } from './textEncoding'
+
 export type Delimiter = ',' | ';' | '\t' | '|'
 export const DELIMITERS: readonly Delimiter[] = [',', ';', '\t', '|']
 
 const stripBom = (s: string) => (s.charCodeAt(0) === 0xfeff ? s.slice(1) : s)
-
-/**
- * El texto de un CSV en la codificación correcta (W-146.7): UTF-8 (con o sin BOM), UTF-16 con BOM
- * o, si no es UTF-8 válido, Windows-1252, que es como guarda Excel en español el "CSV delimitado".
- */
-export function decodeText(bytes: Uint8Array): string {
-  if (bytes[0] === 0xff && bytes[1] === 0xfe) return new TextDecoder('utf-16le').decode(bytes.subarray(2))
-  if (bytes[0] === 0xfe && bytes[1] === 0xff) return new TextDecoder('utf-16be').decode(bytes.subarray(2))
-  try {
-    return stripBom(new TextDecoder('utf-8', { fatal: true }).decode(bytes))
-  } catch {
-    return new TextDecoder('windows-1252').decode(bytes)
-  }
-}
 
 /** Separador más probable: el que aparece el mismo número de veces (y más) en las primeras líneas, fuera de comillas. */
 export function detectDelimiter(text: string): Delimiter {
@@ -90,16 +78,20 @@ export function parseCsv(text: string, delimiter: Delimiter = detectDelimiter(te
   return rows
 }
 
+/** Miles con espacio y, además, decimales o moneda: "1 234,56", "1 500 ₽". */
+const SPACED_AMOUNT = /^[^\d]{0,4}\d{1,3}(?:\s\d{3})+(?:[.,]\d{1,2}\s?[^\d]{0,4}|\s?[^\d\s]{1,4})$/
+
 /**
  * ¿Se puede guardar como número sin perder nada? No si tiene ceros a la izquierda (cédulas,
- * códigos), espacios internos (teléfonos) o más de 15 cifras (Excel las redondea).
+ * códigos), espacios internos (teléfonos) o más de 15 cifras (Excel las redondea). El espacio sí
+ * vale como separador de miles cuando se ve que es un monto ("1 234,56", "1 500 ₽") y no un teléfono.
  */
 function asNumber(raw: string): ReturnType<typeof parseNumber> {
   const t = raw.trim()
-  if (!t || /\d\s+\d/.test(t)) return null
+  if (!t || (/\d\s+\d/.test(t) && !SPACED_AMOUNT.test(t))) return null
   const digits = t.replace(/\D/g, '')
   if (digits.length > 15) return null
-  if (/^[-−(]?\s*0\d/.test(t.replace(/^(\$|COP|USD|€)\s?/i, ''))) return null
+  if (/^[-−(]?\s*0\d/.test(t.replace(/^[^\d-]{0,4}/, ''))) return null
   return parseNumber(t)
 }
 
@@ -110,7 +102,7 @@ export function csvToSheet(rows: string[][], name: string): Sheet {
     r.map((raw) => {
       if (ri === 0 && header) return { v: raw.trim(), bold: true }
       const n = asNumber(raw)
-      return n ? { v: n.value, fmt: n.fmt } : { v: raw }
+      return n ? { v: n.value, fmt: n.fmt, ...(n.money && { money: n.money }) } : { v: raw }
     }),
   )
   return { name: sheetName(name), rows: out }

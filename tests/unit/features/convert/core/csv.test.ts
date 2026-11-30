@@ -98,3 +98,16 @@ describe('toCsv', () => {
     expect(parseCsv(toCsv(rows, { delimiter: ';', decimalComma: true }))).toEqual(rows)
   })
 })
+
+describe('montos con espacio de miles', () => {
+  it('con decimales o moneda es número; un teléfono sigue siendo texto', () => {
+    const v = (raw: string) => csvToSheet([['x'], [raw]], 'A').rows[1][0].v
+    expect(v('1 234,56')).toBe(1234.56)
+    expect(v('1\u00a0234,56')).toBe(1234.56)
+    expect(v('12 500 ₽')).toBe(12500)
+    expect(v('1 500 руб.')).toBe(1500)
+    expect(v('300 123 4567')).toBe('300 123 4567')
+    expect(v('300 123 456')).toBe('300 123 456')
+    expect(v('00125')).toBe('00125')
+  })
+})

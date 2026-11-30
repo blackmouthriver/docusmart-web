@@ -2296,7 +2296,7 @@ const ja: Messages = {
   'txt.upper': "大文字 (A-Z)",
   'txt.digits': "数字 (0-9)",
   'txt.symbols': "記号 (!@#…)",
-  'txt.ambiguous': "紛らわしい文字を避ける (I, l, 1, O, 0)",
+  'txt.ambiguous': "紛らわしい文字を避ける (I, l, 1, O, o, 0)",
   'txt.strength': "強度：{label}（{bits}ビット）",
   'txt.s.weak': "弱い",
   'txt.s.fair': "普通",

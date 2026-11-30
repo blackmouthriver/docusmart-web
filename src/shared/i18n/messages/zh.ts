@@ -2296,7 +2296,7 @@ const zh: Messages = {
   'txt.upper': "大写字母 (A-Z)",
   'txt.digits': "数字 (0-9)",
   'txt.symbols': "符号 (!@#…)",
-  'txt.ambiguous': "避免易混淆字符 (I, l, 1, O, 0)",
+  'txt.ambiguous': "避免易混淆字符 (I, l, 1, O, o, 0)",
   'txt.strength': "强度：{label}（{bits} 位）",
   'txt.s.weak': "弱",
   'txt.s.fair': "一般",
