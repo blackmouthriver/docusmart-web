@@ -8,7 +8,7 @@ const SPLIT = /(<!-- langs:start -->[\s\S]*?<!-- langs:end -->|<svg[\s\S]*?<\/sv
 const clean = (s) => s.replace(/\s+/g, ' ').trim()
 /** Lo que no se traduce: la marca, el correo y la fecha (que se formatea en cada idioma). */
 const isFixed = (s) => {
-  const text = clean(s.replace(/<[^>]+>/g, ''))
+  const text = clean(s.split(/<[^>]*>/).join(''))
   return !/\p{L}/u.test(text) || text === 'DocuSmart' || /^[\w.]+@[\w.]+$/.test(text) || text.startsWith('Última actualización: ')
 }
 
