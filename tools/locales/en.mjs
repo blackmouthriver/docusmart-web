@@ -1336,7 +1336,7 @@ export default {
       'DocuSmart home screen with shortcuts to Scan, Image to PDF, Security, Reading, Notes, Pomodoro and QR',
     ],
     ['Pantalla de DocuSmart para unir varios PDF en un solo archivo', 'DocuSmart screen for merging several PDFs into one file'],
-    ['<small>Convertido en tu teléfono</small>', '<small>Converted on your phone</small>'],
+    ['<small>Convertido en tu dispositivo</small>', '<small>Converted on your device</small>'],
     ['Carpeta segura<small>Protegida con PIN</small>', 'Secure folder<small>PIN-protected</small>'],
     ['aria-label="Formatos compatibles"', 'aria-label="Supported formats"'],
     ['Todo lo que haces con papeles, en el bolsillo.', 'Everything you do with paperwork, in your pocket.'],
@@ -1354,7 +1354,7 @@ export default {
     ['formas de convertir', 'ways to convert'],
     ['aria-label="Ejemplos de conversión"', 'aria-label="Conversion examples"'],
     ['>Herramientas PDF<', '>PDF tools<'],
-    ['Une, divide y comprime sin abrir la computadora.', 'Merge, split and compress without opening your computer.'],
+    ['Une, divide y comprime sin instalar programas.', 'Merge, split and compress without installing software.'],
     [
       'Arma un solo archivo para ese trámite, saca las páginas que necesitas o reduce el peso para enviarlo por correo.',
       'Put together a single file for that application, take out the pages you need or reduce the size to send it by email.',
@@ -1374,7 +1374,7 @@ export default {
     ['>Códigos QR<', '>QR codes<'],
     ['Lee y crea QR, también protegidos.', 'Read and create QR codes, protected ones too.'],
     ['>Idiomas<', '>Languages<'],
-    ['idiomas, se adapta al de tu teléfono.', "languages, matches your phone's."],
+    ['idiomas, se adapta al de tu dispositivo.', 'languages, matches your device’s.'],
     ["Tus documentos no salen de tu dispositivo. <span>Punto.</span>", "Your documents don't leave your device. <span>Period.</span>"],
     ['Procesamiento local', 'Local processing'],
     [

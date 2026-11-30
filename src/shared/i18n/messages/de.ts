@@ -143,6 +143,8 @@ const de: Messages = {
   'home.onlyAppText': "Der sichere Ordner mit PIN, in dem deine sensibelsten Dokumente gesperrt bleiben, ist in der Android-App.",
   'home.knowApp': "App entdecken",
   'home.privacy': "Datenschutzerklärung",
+  'home.terms': "Nutzungsbedingungen",
+  'home.contact': "Kontakt",
   'home.cantOpen': "Die Web-App öffnet PDFs, Bilder und Text. Für Word und Excel nutze den Konverter.",
   'quick.imgPdf': "Bild in PDF",
   'quick.imgPdf.hint': "Fotos zu einem PDF zusammenfügen",

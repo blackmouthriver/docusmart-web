@@ -82,10 +82,11 @@ p { margin: 0; }
 .side-foot .privacy-note svg { width: 16px; height: 16px; color: var(--scan); flex: none; margin-top: 2px; }
 .side-foot a { color: var(--on-night); text-decoration: none; font-weight: 600; }
 .link-btn { padding: 0; border: 0; background: none; font: inherit; color: inherit; cursor: pointer; text-align: left; text-decoration: underline; text-underline-offset: 2px; }
-.side-foot .link-btn { color: var(--on-night-soft); font-size: 12.5px; }
-.home-foot { display: flex; flex-wrap: wrap; gap: 0 18px; margin-top: 22px; color: var(--ink-faint); font-size: 13px; }
-/* Relleno vertical para que se toquen fácil con el dedo (~36 px de alto). */
-.home-foot a, .home-foot .link-btn { color: inherit; padding: 8px 0; min-height: 24px; }
+.side-foot .link-btn { min-height: 32px; color: var(--on-night-soft); font-size: 13px; }
+.home-foot { display: flex; flex-wrap: wrap; gap: 0 20px; margin-top: 22px; color: var(--ink-soft); font-size: 14.5px; }
+/* Altos de 44 px para que se toquen fácil con el dedo (W-154 r). */
+.home-foot a, .home-foot .link-btn { display: inline-flex; align-items: center; min-height: 44px; color: inherit; text-decoration: none; }
+@media (hover: hover) and (pointer: fine) { .home-foot a:hover, .home-foot .link-btn:hover { text-decoration: underline; text-underline-offset: 3px; } }
 
 .main { margin-left: var(--sidebar); min-height: 100dvh; transition: margin-left 420ms cubic-bezier(.22, 1, .36, 1); }
 

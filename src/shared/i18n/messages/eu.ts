@@ -143,6 +143,8 @@ const eu: Messages = {
   'home.onlyAppText': "PIN bidezko karpeta segurua, dokumentu sentikorrenak blokeatuta gordetzeko, Android aplikazioan dago.",
   'home.knowApp': "Ezagutu aplikazioa",
   'home.privacy': "Pribatutasun politika",
+  'home.terms': "Erabilera-baldintzak",
+  'home.contact': "Kontaktua",
   'home.cantOpen': "Webak PDFak, irudiak eta testua irekitzen ditu. Word eta Excelerako, erabili Bihurgailua.",
   'quick.imgPdf': "Iruditik PDFra",
   'quick.imgPdf.hint': "Bildu argazkiak PDF batean",

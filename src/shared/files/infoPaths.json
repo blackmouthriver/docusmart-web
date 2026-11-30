@@ -1,0 +1,30 @@
+{
+  "terms": {
+    "es": "/terminos",
+    "en": "/en/terms",
+    "pt": "/pt/termos",
+    "fr": "/fr/conditions",
+    "it": "/it/condizioni",
+    "de": "/de/nutzungsbedingungen",
+    "ca": "/ca/condicions",
+    "eu": "/eu/baldintzak",
+    "ru": "/ru/terms",
+    "ja": "/ja/terms",
+    "ko": "/ko/terms",
+    "zh": "/zh/terms"
+  },
+  "contact": {
+    "es": "/contacto",
+    "en": "/en/contact",
+    "pt": "/pt/contato",
+    "fr": "/fr/contact",
+    "it": "/it/contatti",
+    "de": "/de/kontakt",
+    "ca": "/ca/contacte",
+    "eu": "/eu/kontaktua",
+    "ru": "/ru/contact",
+    "ja": "/ja/contact",
+    "ko": "/ko/contact",
+    "zh": "/zh/contact"
+  }
+}

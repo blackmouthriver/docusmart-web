@@ -147,6 +147,8 @@ export const es = {
   'home.onlyAppText': "La carpeta segura con PIN, para guardar bloqueados tus documentos más sensibles, está en la app para Android.",
   'home.knowApp': 'Conocer la app',
   'home.privacy': 'Política de privacidad',
+  'home.terms': "Términos de uso",
+  'home.contact': "Contacto",
   'home.cantOpen': 'La web abre PDF, imágenes y texto. Para Word y Excel usa el Convertidor.',
   'quick.imgPdf': "Imagen a PDF",
   'quick.imgPdf.hint': 'Junta fotos en un PDF',

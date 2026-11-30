@@ -143,6 +143,8 @@ const ru: Messages = {
   'home.onlyAppText': "Защищённая папка с PIN-кодом, где самые важные документы хранятся под замком, есть в приложении для Android.",
   'home.knowApp': "О приложении",
   'home.privacy': "Политика конфиденциальности",
+  'home.terms': "Условия использования",
+  'home.contact': "Контакты",
   'home.cantOpen': "Веб-версия открывает PDF, изображения и текст. Для Word и Excel используйте конвертер.",
   'quick.imgPdf': "Изображение в PDF",
   'quick.imgPdf.hint': "Объединить фото в PDF",
