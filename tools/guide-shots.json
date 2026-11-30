@@ -1,4 +1,12 @@
 {
+ "ca/audio-a-texto/texto-1280": [
+  940,
+  450
+ ],
+ "ca/audio-a-texto/texto-390": [
+  700,
+  1160
+ ],
  "ca/censurar-pdf/zonas-1280": [
   940,
   640
@@ -31,6 +39,38 @@
   612,
   1120
  ],
+ "ca/comprimir-video/opciones-1280": [
+  940,
+  703
+ ],
+ "ca/comprimir-video/opciones-390": [
+  700,
+  1406
+ ],
+ "ca/comprimir-video/resultado-1280": [
+  940,
+  706
+ ],
+ "ca/comprimir-video/resultado-390": [
+  700,
+  1294
+ ],
+ "ca/contador-de-palabras/conteo-1280": [
+  940,
+  519
+ ],
+ "ca/contador-de-palabras/conteo-390": [
+  700,
+  1470
+ ],
+ "ca/contador-de-palabras/lectura-1280": [
+  940,
+  136
+ ],
+ "ca/contador-de-palabras/lectura-390": [
+  700,
+  314
+ ],
  "ca/crear-codigo-qr/resultado-1280": [
   463,
   900
@@ -38,6 +78,14 @@
  "ca/crear-codigo-qr/resultado-390": [
   700,
   1600
+ ],
+ "ca/csv-a-excel/resultado-1280": [
+  896,
+  800
+ ],
+ "ca/csv-a-excel/resultado-390": [
+  612,
+  1800
  ],
  "ca/cuenta-de-cobro/conceptos-1280": [
   940,
@@ -110,6 +158,14 @@
  "ca/firmar-pdf/firma-390": [
   700,
   1070
+ ],
+ "ca/generador-de-contrasenas/contrasena-1280": [
+  940,
+  512
+ ],
+ "ca/generador-de-contrasenas/contrasena-390": [
+  700,
+  1312
  ],
  "ca/hoja-de-vida/resultado-1280": [
   940,
@@ -215,6 +271,14 @@
   612,
   1280
  ],
+ "ca/powerpoint-a-pdf/resultado-1280": [
+  896,
+  600
+ ],
+ "ca/powerpoint-a-pdf/resultado-390": [
+  612,
+  1520
+ ],
  "ca/proteger-pdf/clave-1280": [
   940,
   601
@@ -223,6 +287,14 @@
   700,
   1368
  ],
+ "ca/quitar-fondo/resultado-1280": [
+  896,
+  760
+ ],
+ "ca/quitar-fondo/resultado-390": [
+  612,
+  1800
+ ],
  "ca/quitar-metadatos/datos-1280": [
   896,
   281
@@ -230,6 +302,14 @@
  "ca/quitar-metadatos/datos-390": [
   612,
   606
+ ],
+ "ca/recortar-audio-video/tramo-1280": [
+  940,
+  738
+ ],
+ "ca/recortar-audio-video/tramo-390": [
+  700,
+  1564
  ],
  "ca/recortar-pdf/recorte-1280": [
   940,
@@ -279,6 +359,30 @@
   612,
   1080
  ],
+ "ca/video-a-mp3/opciones-1280": [
+  940,
+  762
+ ],
+ "ca/video-a-mp3/opciones-390": [
+  700,
+  1268
+ ],
+ "ca/video-a-mp3/resultado-1280": [
+  940,
+  363
+ ],
+ "ca/video-a-mp3/resultado-390": [
+  700,
+  982
+ ],
+ "de/audio-a-texto/texto-1280": [
+  940,
+  450
+ ],
+ "de/audio-a-texto/texto-390": [
+  700,
+  1158
+ ],
  "de/censurar-pdf/zonas-1280": [
   940,
   640
@@ -311,6 +415,38 @@
   612,
   1120
  ],
+ "de/comprimir-video/opciones-1280": [
+  940,
+  703
+ ],
+ "de/comprimir-video/opciones-390": [
+  700,
+  1446
+ ],
+ "de/comprimir-video/resultado-1280": [
+  940,
+  706
+ ],
+ "de/comprimir-video/resultado-390": [
+  700,
+  1294
+ ],
+ "de/contador-de-palabras/conteo-1280": [
+  940,
+  550
+ ],
+ "de/contador-de-palabras/conteo-390": [
+  700,
+  1532
+ ],
+ "de/contador-de-palabras/lectura-1280": [
+  940,
+  136
+ ],
+ "de/contador-de-palabras/lectura-390": [
+  700,
+  314
+ ],
  "de/crear-codigo-qr/resultado-1280": [
   463,
   900
@@ -318,6 +454,14 @@
  "de/crear-codigo-qr/resultado-390": [
   700,
   1600
+ ],
+ "de/csv-a-excel/resultado-1280": [
+  896,
+  800
+ ],
+ "de/csv-a-excel/resultado-390": [
+  612,
+  1800
  ],
  "de/cuenta-de-cobro/conceptos-1280": [
   940,
@@ -390,6 +534,14 @@
  "de/firmar-pdf/firma-390": [
   700,
   1070
+ ],
+ "de/generador-de-contrasenas/contrasena-1280": [
+  940,
+  511
+ ],
+ "de/generador-de-contrasenas/contrasena-390": [
+  700,
+  1310
  ],
  "de/hoja-de-vida/resultado-1280": [
   940,
@@ -495,6 +647,14 @@
   612,
   1280
  ],
+ "de/powerpoint-a-pdf/resultado-1280": [
+  896,
+  600
+ ],
+ "de/powerpoint-a-pdf/resultado-390": [
+  612,
+  1520
+ ],
  "de/proteger-pdf/clave-1280": [
   940,
   601
@@ -503,6 +663,14 @@
   700,
   1412
  ],
+ "de/quitar-fondo/resultado-1280": [
+  896,
+  760
+ ],
+ "de/quitar-fondo/resultado-390": [
+  612,
+  1800
+ ],
  "de/quitar-metadatos/datos-1280": [
   896,
   281
@@ -510,6 +678,14 @@
  "de/quitar-metadatos/datos-390": [
   612,
   694
+ ],
+ "de/recortar-audio-video/tramo-1280": [
+  940,
+  739
+ ],
+ "de/recortar-audio-video/tramo-390": [
+  700,
+  1606
  ],
  "de/recortar-pdf/recorte-1280": [
   940,
@@ -559,6 +735,30 @@
   612,
   1080
  ],
+ "de/video-a-mp3/opciones-1280": [
+  940,
+  762
+ ],
+ "de/video-a-mp3/opciones-390": [
+  700,
+  1308
+ ],
+ "de/video-a-mp3/resultado-1280": [
+  940,
+  363
+ ],
+ "de/video-a-mp3/resultado-390": [
+  700,
+  982
+ ],
+ "en/audio-a-texto/texto-1280": [
+  940,
+  449
+ ],
+ "en/audio-a-texto/texto-390": [
+  700,
+  1160
+ ],
  "en/censurar-pdf/zonas-1280": [
   940,
   640
@@ -591,6 +791,38 @@
   612,
   1120
  ],
+ "en/comprimir-video/opciones-1280": [
+  940,
+  703
+ ],
+ "en/comprimir-video/opciones-390": [
+  700,
+  1366
+ ],
+ "en/comprimir-video/resultado-1280": [
+  940,
+  706
+ ],
+ "en/comprimir-video/resultado-390": [
+  700,
+  1292
+ ],
+ "en/contador-de-palabras/conteo-1280": [
+  940,
+  520
+ ],
+ "en/contador-de-palabras/conteo-390": [
+  700,
+  1472
+ ],
+ "en/contador-de-palabras/lectura-1280": [
+  940,
+  136
+ ],
+ "en/contador-de-palabras/lectura-390": [
+  700,
+  312
+ ],
  "en/crear-codigo-qr/resultado-1280": [
   463,
   900
@@ -598,6 +830,14 @@
  "en/crear-codigo-qr/resultado-390": [
   700,
   1600
+ ],
+ "en/csv-a-excel/resultado-1280": [
+  896,
+  800
+ ],
+ "en/csv-a-excel/resultado-390": [
+  612,
+  1800
  ],
  "en/cuenta-de-cobro/conceptos-1280": [
   940,
@@ -670,6 +910,14 @@
  "en/firmar-pdf/firma-390": [
   700,
   1070
+ ],
+ "en/generador-de-contrasenas/contrasena-1280": [
+  940,
+  512
+ ],
+ "en/generador-de-contrasenas/contrasena-390": [
+  700,
+  1230
  ],
  "en/hoja-de-vida/resultado-1280": [
   940,
@@ -775,6 +1023,14 @@
   612,
   1280
  ],
+ "en/powerpoint-a-pdf/resultado-1280": [
+  896,
+  600
+ ],
+ "en/powerpoint-a-pdf/resultado-390": [
+  612,
+  1520
+ ],
  "en/proteger-pdf/clave-1280": [
   940,
   601
@@ -783,6 +1039,14 @@
   700,
   1288
  ],
+ "en/quitar-fondo/resultado-1280": [
+  896,
+  760
+ ],
+ "en/quitar-fondo/resultado-390": [
+  612,
+  1800
+ ],
  "en/quitar-metadatos/datos-1280": [
   896,
   281
@@ -790,6 +1054,14 @@
  "en/quitar-metadatos/datos-390": [
   612,
   650
+ ],
+ "en/recortar-audio-video/tramo-1280": [
+  940,
+  738
+ ],
+ "en/recortar-audio-video/tramo-390": [
+  700,
+  1564
  ],
  "en/recortar-pdf/recorte-1280": [
   940,
@@ -838,6 +1110,22 @@
  "en/unir-pdf/resultado-390": [
   612,
   1080
+ ],
+ "en/video-a-mp3/opciones-1280": [
+  940,
+  762
+ ],
+ "en/video-a-mp3/opciones-390": [
+  700,
+  1266
+ ],
+ "en/video-a-mp3/resultado-1280": [
+  940,
+  363
+ ],
+ "en/video-a-mp3/resultado-390": [
+  700,
+  982
  ],
  "es/audio-a-texto/texto-1280": [
   940,
@@ -1215,6 +1503,14 @@
   700,
   982
  ],
+ "eu/audio-a-texto/texto-1280": [
+  940,
+  450
+ ],
+ "eu/audio-a-texto/texto-390": [
+  700,
+  1198
+ ],
  "eu/censurar-pdf/zonas-1280": [
   940,
   640
@@ -1247,6 +1543,38 @@
   612,
   1120
  ],
+ "eu/comprimir-video/opciones-1280": [
+  940,
+  703
+ ],
+ "eu/comprimir-video/opciones-390": [
+  700,
+  1406
+ ],
+ "eu/comprimir-video/resultado-1280": [
+  940,
+  706
+ ],
+ "eu/comprimir-video/resultado-390": [
+  700,
+  1334
+ ],
+ "eu/contador-de-palabras/conteo-1280": [
+  940,
+  538
+ ],
+ "eu/contador-de-palabras/conteo-390": [
+  700,
+  1510
+ ],
+ "eu/contador-de-palabras/lectura-1280": [
+  940,
+  137
+ ],
+ "eu/contador-de-palabras/lectura-390": [
+  700,
+  352
+ ],
  "eu/crear-codigo-qr/resultado-1280": [
   463,
   900
@@ -1254,6 +1582,14 @@
  "eu/crear-codigo-qr/resultado-390": [
   700,
   1600
+ ],
+ "eu/csv-a-excel/resultado-1280": [
+  896,
+  800
+ ],
+ "eu/csv-a-excel/resultado-390": [
+  612,
+  1800
  ],
  "eu/cuenta-de-cobro/conceptos-1280": [
   940,
@@ -1326,6 +1662,14 @@
  "eu/firmar-pdf/firma-390": [
   700,
   1070
+ ],
+ "eu/generador-de-contrasenas/contrasena-1280": [
+  940,
+  512
+ ],
+ "eu/generador-de-contrasenas/contrasena-390": [
+  700,
+  1308
  ],
  "eu/hoja-de-vida/resultado-1280": [
   940,
@@ -1431,6 +1775,14 @@
   612,
   1280
  ],
+ "eu/powerpoint-a-pdf/resultado-1280": [
+  896,
+  600
+ ],
+ "eu/powerpoint-a-pdf/resultado-390": [
+  612,
+  1520
+ ],
  "eu/proteger-pdf/clave-1280": [
   940,
   601
@@ -1439,6 +1791,14 @@
   700,
   1370
  ],
+ "eu/quitar-fondo/resultado-1280": [
+  896,
+  760
+ ],
+ "eu/quitar-fondo/resultado-390": [
+  612,
+  1800
+ ],
  "eu/quitar-metadatos/datos-1280": [
   896,
   281
@@ -1446,6 +1806,14 @@
  "eu/quitar-metadatos/datos-390": [
   612,
   692
+ ],
+ "eu/recortar-audio-video/tramo-1280": [
+  940,
+  739
+ ],
+ "eu/recortar-audio-video/tramo-390": [
+  700,
+  1566
  ],
  "eu/recortar-pdf/recorte-1280": [
   940,
@@ -1495,6 +1863,30 @@
   612,
   1080
  ],
+ "eu/video-a-mp3/opciones-1280": [
+  940,
+  762
+ ],
+ "eu/video-a-mp3/opciones-390": [
+  700,
+  1266
+ ],
+ "eu/video-a-mp3/resultado-1280": [
+  940,
+  363
+ ],
+ "eu/video-a-mp3/resultado-390": [
+  700,
+  1022
+ ],
+ "fr/audio-a-texto/texto-1280": [
+  940,
+  450
+ ],
+ "fr/audio-a-texto/texto-390": [
+  700,
+  1160
+ ],
  "fr/censurar-pdf/zonas-1280": [
   940,
   640
@@ -1527,6 +1919,38 @@
   612,
   1120
  ],
+ "fr/comprimir-video/opciones-1280": [
+  940,
+  703
+ ],
+ "fr/comprimir-video/opciones-390": [
+  700,
+  1446
+ ],
+ "fr/comprimir-video/resultado-1280": [
+  940,
+  706
+ ],
+ "fr/comprimir-video/resultado-390": [
+  700,
+  1334
+ ],
+ "fr/contador-de-palabras/conteo-1280": [
+  940,
+  519
+ ],
+ "fr/contador-de-palabras/conteo-390": [
+  700,
+  1470
+ ],
+ "fr/contador-de-palabras/lectura-1280": [
+  940,
+  136
+ ],
+ "fr/contador-de-palabras/lectura-390": [
+  700,
+  314
+ ],
  "fr/crear-codigo-qr/resultado-1280": [
   463,
   900
@@ -1534,6 +1958,14 @@
  "fr/crear-codigo-qr/resultado-390": [
   700,
   1600
+ ],
+ "fr/csv-a-excel/resultado-1280": [
+  896,
+  800
+ ],
+ "fr/csv-a-excel/resultado-390": [
+  612,
+  1800
  ],
  "fr/cuenta-de-cobro/conceptos-1280": [
   940,
@@ -1606,6 +2038,14 @@
  "fr/firmar-pdf/firma-390": [
   700,
   1070
+ ],
+ "fr/generador-de-contrasenas/contrasena-1280": [
+  940,
+  511
+ ],
+ "fr/generador-de-contrasenas/contrasena-390": [
+  700,
+  1268
  ],
  "fr/hoja-de-vida/resultado-1280": [
   940,
@@ -1711,6 +2151,14 @@
   612,
   1280
  ],
+ "fr/powerpoint-a-pdf/resultado-1280": [
+  896,
+  600
+ ],
+ "fr/powerpoint-a-pdf/resultado-390": [
+  612,
+  1520
+ ],
  "fr/proteger-pdf/clave-1280": [
   940,
   601
@@ -1719,6 +2167,14 @@
   700,
   1370
  ],
+ "fr/quitar-fondo/resultado-1280": [
+  896,
+  760
+ ],
+ "fr/quitar-fondo/resultado-390": [
+  612,
+  1800
+ ],
  "fr/quitar-metadatos/datos-1280": [
   896,
   281
@@ -1726,6 +2182,14 @@
  "fr/quitar-metadatos/datos-390": [
   612,
   692
+ ],
+ "fr/recortar-audio-video/tramo-1280": [
+  940,
+  739
+ ],
+ "fr/recortar-audio-video/tramo-390": [
+  700,
+  1606
  ],
  "fr/recortar-pdf/recorte-1280": [
   940,
@@ -1775,6 +2239,30 @@
   612,
   1080
  ],
+ "fr/video-a-mp3/opciones-1280": [
+  940,
+  762
+ ],
+ "fr/video-a-mp3/opciones-390": [
+  700,
+  1306
+ ],
+ "fr/video-a-mp3/resultado-1280": [
+  940,
+  363
+ ],
+ "fr/video-a-mp3/resultado-390": [
+  700,
+  1022
+ ],
+ "it/audio-a-texto/texto-1280": [
+  940,
+  450
+ ],
+ "it/audio-a-texto/texto-390": [
+  700,
+  1158
+ ],
  "it/censurar-pdf/zonas-1280": [
   940,
   640
@@ -1807,6 +2295,38 @@
   612,
   1120
  ],
+ "it/comprimir-video/opciones-1280": [
+  940,
+  703
+ ],
+ "it/comprimir-video/opciones-390": [
+  700,
+  1406
+ ],
+ "it/comprimir-video/resultado-1280": [
+  940,
+  706
+ ],
+ "it/comprimir-video/resultado-390": [
+  700,
+  1294
+ ],
+ "it/contador-de-palabras/conteo-1280": [
+  940,
+  520
+ ],
+ "it/contador-de-palabras/conteo-390": [
+  700,
+  1432
+ ],
+ "it/contador-de-palabras/lectura-1280": [
+  940,
+  136
+ ],
+ "it/contador-de-palabras/lectura-390": [
+  700,
+  312
+ ],
  "it/crear-codigo-qr/resultado-1280": [
   463,
   900
@@ -1814,6 +2334,14 @@
  "it/crear-codigo-qr/resultado-390": [
   700,
   1600
+ ],
+ "it/csv-a-excel/resultado-1280": [
+  896,
+  800
+ ],
+ "it/csv-a-excel/resultado-390": [
+  612,
+  1800
  ],
  "it/cuenta-de-cobro/conceptos-1280": [
   940,
@@ -1886,6 +2414,14 @@
  "it/firmar-pdf/firma-390": [
   700,
   1070
+ ],
+ "it/generador-de-contrasenas/contrasena-1280": [
+  940,
+  512
+ ],
+ "it/generador-de-contrasenas/contrasena-390": [
+  700,
+  1228
  ],
  "it/hoja-de-vida/resultado-1280": [
   940,
@@ -1991,6 +2527,14 @@
   612,
   1280
  ],
+ "it/powerpoint-a-pdf/resultado-1280": [
+  896,
+  600
+ ],
+ "it/powerpoint-a-pdf/resultado-390": [
+  612,
+  1520
+ ],
  "it/proteger-pdf/clave-1280": [
   940,
   601
@@ -1999,6 +2543,14 @@
   700,
   1290
  ],
+ "it/quitar-fondo/resultado-1280": [
+  896,
+  760
+ ],
+ "it/quitar-fondo/resultado-390": [
+  612,
+  1800
+ ],
  "it/quitar-metadatos/datos-1280": [
   896,
   281
@@ -2006,6 +2558,14 @@
  "it/quitar-metadatos/datos-390": [
   612,
   694
+ ],
+ "it/recortar-audio-video/tramo-1280": [
+  940,
+  738
+ ],
+ "it/recortar-audio-video/tramo-390": [
+  700,
+  1564
  ],
  "it/recortar-pdf/recorte-1280": [
   940,
@@ -2055,6 +2615,30 @@
   612,
   1080
  ],
+ "it/video-a-mp3/opciones-1280": [
+  940,
+  762
+ ],
+ "it/video-a-mp3/opciones-390": [
+  700,
+  1266
+ ],
+ "it/video-a-mp3/resultado-1280": [
+  940,
+  363
+ ],
+ "it/video-a-mp3/resultado-390": [
+  700,
+  982
+ ],
+ "ja/audio-a-texto/texto-1280": [
+  940,
+  449
+ ],
+ "ja/audio-a-texto/texto-390": [
+  700,
+  1160
+ ],
  "ja/censurar-pdf/zonas-1280": [
   940,
   640
@@ -2087,6 +2671,38 @@
   612,
   1120
  ],
+ "ja/comprimir-video/opciones-1280": [
+  940,
+  703
+ ],
+ "ja/comprimir-video/opciones-390": [
+  700,
+  1406
+ ],
+ "ja/comprimir-video/resultado-1280": [
+  940,
+  706
+ ],
+ "ja/comprimir-video/resultado-390": [
+  700,
+  1294
+ ],
+ "ja/contador-de-palabras/conteo-1280": [
+  940,
+  520
+ ],
+ "ja/contador-de-palabras/conteo-390": [
+  700,
+  1472
+ ],
+ "ja/contador-de-palabras/lectura-1280": [
+  940,
+  136
+ ],
+ "ja/contador-de-palabras/lectura-390": [
+  700,
+  312
+ ],
  "ja/crear-codigo-qr/resultado-1280": [
   463,
   900
@@ -2094,6 +2710,14 @@
  "ja/crear-codigo-qr/resultado-390": [
   700,
   1600
+ ],
+ "ja/csv-a-excel/resultado-1280": [
+  896,
+  800
+ ],
+ "ja/csv-a-excel/resultado-390": [
+  612,
+  1800
  ],
  "ja/cuenta-de-cobro/conceptos-1280": [
   940,
@@ -2166,6 +2790,14 @@
  "ja/firmar-pdf/firma-390": [
   700,
   1010
+ ],
+ "ja/generador-de-contrasenas/contrasena-1280": [
+  940,
+  512
+ ],
+ "ja/generador-de-contrasenas/contrasena-390": [
+  700,
+  1266
  ],
  "ja/hoja-de-vida/resultado-1280": [
   940,
@@ -2271,6 +2903,14 @@
   612,
   1280
  ],
+ "ja/powerpoint-a-pdf/resultado-1280": [
+  896,
+  600
+ ],
+ "ja/powerpoint-a-pdf/resultado-390": [
+  612,
+  1520
+ ],
  "ja/proteger-pdf/clave-1280": [
   940,
   600
@@ -2279,6 +2919,14 @@
   700,
   1288
  ],
+ "ja/quitar-fondo/resultado-1280": [
+  896,
+  760
+ ],
+ "ja/quitar-fondo/resultado-390": [
+  612,
+  1800
+ ],
  "ja/quitar-metadatos/datos-1280": [
   896,
   281
@@ -2286,6 +2934,14 @@
  "ja/quitar-metadatos/datos-390": [
   612,
   650
+ ],
+ "ja/recortar-audio-video/tramo-1280": [
+  940,
+  738
+ ],
+ "ja/recortar-audio-video/tramo-390": [
+  700,
+  1604
  ],
  "ja/recortar-pdf/recorte-1280": [
   940,
@@ -2335,6 +2991,30 @@
   612,
   1080
  ],
+ "ja/video-a-mp3/opciones-1280": [
+  940,
+  762
+ ],
+ "ja/video-a-mp3/opciones-390": [
+  700,
+  1306
+ ],
+ "ja/video-a-mp3/resultado-1280": [
+  940,
+  363
+ ],
+ "ja/video-a-mp3/resultado-390": [
+  700,
+  984
+ ],
+ "ko/audio-a-texto/texto-1280": [
+  940,
+  449
+ ],
+ "ko/audio-a-texto/texto-390": [
+  700,
+  1160
+ ],
  "ko/censurar-pdf/zonas-1280": [
   940,
   640
@@ -2367,6 +3047,38 @@
   612,
   1120
  ],
+ "ko/comprimir-video/opciones-1280": [
+  940,
+  703
+ ],
+ "ko/comprimir-video/opciones-390": [
+  700,
+  1270
+ ],
+ "ko/comprimir-video/resultado-1280": [
+  940,
+  706
+ ],
+ "ko/comprimir-video/resultado-390": [
+  700,
+  1294
+ ],
+ "ko/contador-de-palabras/conteo-1280": [
+  940,
+  499
+ ],
+ "ko/contador-de-palabras/conteo-390": [
+  700,
+  1432
+ ],
+ "ko/contador-de-palabras/lectura-1280": [
+  940,
+  137
+ ],
+ "ko/contador-de-palabras/lectura-390": [
+  700,
+  312
+ ],
  "ko/crear-codigo-qr/resultado-1280": [
   463,
   900
@@ -2374,6 +3086,14 @@
  "ko/crear-codigo-qr/resultado-390": [
   700,
   1600
+ ],
+ "ko/csv-a-excel/resultado-1280": [
+  896,
+  800
+ ],
+ "ko/csv-a-excel/resultado-390": [
+  612,
+  1800
  ],
  "ko/cuenta-de-cobro/conceptos-1280": [
   940,
@@ -2446,6 +3166,14 @@
  "ko/firmar-pdf/firma-390": [
   700,
   1010
+ ],
+ "ko/generador-de-contrasenas/contrasena-1280": [
+  940,
+  491
+ ],
+ "ko/generador-de-contrasenas/contrasena-390": [
+  700,
+  1142
  ],
  "ko/hoja-de-vida/resultado-1280": [
   940,
@@ -2551,6 +3279,14 @@
   612,
   1280
  ],
+ "ko/powerpoint-a-pdf/resultado-1280": [
+  896,
+  600
+ ],
+ "ko/powerpoint-a-pdf/resultado-390": [
+  612,
+  1520
+ ],
  "ko/proteger-pdf/clave-1280": [
   940,
   600
@@ -2559,6 +3295,14 @@
   700,
   1288
  ],
+ "ko/quitar-fondo/resultado-1280": [
+  896,
+  760
+ ],
+ "ko/quitar-fondo/resultado-390": [
+  612,
+  1800
+ ],
  "ko/quitar-metadatos/datos-1280": [
   896,
   281
@@ -2566,6 +3310,14 @@
  "ko/quitar-metadatos/datos-390": [
   612,
   650
+ ],
+ "ko/recortar-audio-video/tramo-1280": [
+  940,
+  738
+ ],
+ "ko/recortar-audio-video/tramo-390": [
+  700,
+  1564
  ],
  "ko/recortar-pdf/recorte-1280": [
   940,
@@ -2615,6 +3367,30 @@
   612,
   1080
  ],
+ "ko/video-a-mp3/opciones-1280": [
+  940,
+  762
+ ],
+ "ko/video-a-mp3/opciones-390": [
+  700,
+  1266
+ ],
+ "ko/video-a-mp3/resultado-1280": [
+  940,
+  363
+ ],
+ "ko/video-a-mp3/resultado-390": [
+  700,
+  982
+ ],
+ "pt/audio-a-texto/texto-1280": [
+  940,
+  450
+ ],
+ "pt/audio-a-texto/texto-390": [
+  700,
+  1158
+ ],
  "pt/censurar-pdf/zonas-1280": [
   940,
   640
@@ -2647,6 +3423,38 @@
   612,
   1120
  ],
+ "pt/comprimir-video/opciones-1280": [
+  940,
+  703
+ ],
+ "pt/comprimir-video/opciones-390": [
+  700,
+  1406
+ ],
+ "pt/comprimir-video/resultado-1280": [
+  940,
+  707
+ ],
+ "pt/comprimir-video/resultado-390": [
+  700,
+  1334
+ ],
+ "pt/contador-de-palabras/conteo-1280": [
+  940,
+  519
+ ],
+ "pt/contador-de-palabras/conteo-390": [
+  700,
+  1472
+ ],
+ "pt/contador-de-palabras/lectura-1280": [
+  940,
+  136
+ ],
+ "pt/contador-de-palabras/lectura-390": [
+  700,
+  312
+ ],
  "pt/crear-codigo-qr/resultado-1280": [
   463,
   900
@@ -2654,6 +3462,14 @@
  "pt/crear-codigo-qr/resultado-390": [
   700,
   1600
+ ],
+ "pt/csv-a-excel/resultado-1280": [
+  896,
+  800
+ ],
+ "pt/csv-a-excel/resultado-390": [
+  612,
+  1800
  ],
  "pt/cuenta-de-cobro/conceptos-1280": [
   940,
@@ -2726,6 +3542,14 @@
  "pt/firmar-pdf/firma-390": [
   700,
   1070
+ ],
+ "pt/generador-de-contrasenas/contrasena-1280": [
+  940,
+  512
+ ],
+ "pt/generador-de-contrasenas/contrasena-390": [
+  700,
+  1230
  ],
  "pt/hoja-de-vida/resultado-1280": [
   940,
@@ -2831,6 +3655,14 @@
   612,
   1280
  ],
+ "pt/powerpoint-a-pdf/resultado-1280": [
+  896,
+  600
+ ],
+ "pt/powerpoint-a-pdf/resultado-390": [
+  612,
+  1520
+ ],
  "pt/proteger-pdf/clave-1280": [
   940,
   600
@@ -2839,6 +3671,14 @@
   700,
   1288
  ],
+ "pt/quitar-fondo/resultado-1280": [
+  896,
+  760
+ ],
+ "pt/quitar-fondo/resultado-390": [
+  612,
+  1800
+ ],
  "pt/quitar-metadatos/datos-1280": [
   896,
   281
@@ -2846,6 +3686,14 @@
  "pt/quitar-metadatos/datos-390": [
   612,
   650
+ ],
+ "pt/recortar-audio-video/tramo-1280": [
+  940,
+  738
+ ],
+ "pt/recortar-audio-video/tramo-390": [
+  700,
+  1566
  ],
  "pt/recortar-pdf/recorte-1280": [
   940,
@@ -2895,6 +3743,30 @@
   612,
   1080
  ],
+ "pt/video-a-mp3/opciones-1280": [
+  940,
+  762
+ ],
+ "pt/video-a-mp3/opciones-390": [
+  700,
+  1266
+ ],
+ "pt/video-a-mp3/resultado-1280": [
+  940,
+  363
+ ],
+ "pt/video-a-mp3/resultado-390": [
+  700,
+  1024
+ ],
+ "ru/audio-a-texto/texto-1280": [
+  940,
+  449
+ ],
+ "ru/audio-a-texto/texto-390": [
+  700,
+  1158
+ ],
  "ru/censurar-pdf/zonas-1280": [
   940,
   640
@@ -2927,6 +3799,38 @@
   612,
   1120
  ],
+ "ru/comprimir-video/opciones-1280": [
+  940,
+  703
+ ],
+ "ru/comprimir-video/opciones-390": [
+  700,
+  1406
+ ],
+ "ru/comprimir-video/resultado-1280": [
+  940,
+  706
+ ],
+ "ru/comprimir-video/resultado-390": [
+  700,
+  1334
+ ],
+ "ru/contador-de-palabras/conteo-1280": [
+  940,
+  538
+ ],
+ "ru/contador-de-palabras/conteo-390": [
+  700,
+  1470
+ ],
+ "ru/contador-de-palabras/lectura-1280": [
+  940,
+  137
+ ],
+ "ru/contador-de-palabras/lectura-390": [
+  700,
+  314
+ ],
  "ru/crear-codigo-qr/resultado-1280": [
   463,
   900
@@ -2934,6 +3838,14 @@
  "ru/crear-codigo-qr/resultado-390": [
   700,
   1600
+ ],
+ "ru/csv-a-excel/resultado-1280": [
+  896,
+  800
+ ],
+ "ru/csv-a-excel/resultado-390": [
+  612,
+  1800
  ],
  "ru/cuenta-de-cobro/conceptos-1280": [
   940,
@@ -3006,6 +3918,14 @@
  "ru/firmar-pdf/firma-390": [
   700,
   1150
+ ],
+ "ru/generador-de-contrasenas/contrasena-1280": [
+  940,
+  511
+ ],
+ "ru/generador-de-contrasenas/contrasena-390": [
+  700,
+  1392
  ],
  "ru/hoja-de-vida/resultado-1280": [
   940,
@@ -3111,6 +4031,14 @@
   612,
   1280
  ],
+ "ru/powerpoint-a-pdf/resultado-1280": [
+  896,
+  600
+ ],
+ "ru/powerpoint-a-pdf/resultado-390": [
+  612,
+  1520
+ ],
  "ru/proteger-pdf/clave-1280": [
   940,
   600
@@ -3119,6 +4047,14 @@
   700,
   1412
  ],
+ "ru/quitar-fondo/resultado-1280": [
+  896,
+  760
+ ],
+ "ru/quitar-fondo/resultado-390": [
+  612,
+  1800
+ ],
  "ru/quitar-metadatos/datos-1280": [
   896,
   281
@@ -3126,6 +4062,14 @@
  "ru/quitar-metadatos/datos-390": [
   612,
   694
+ ],
+ "ru/recortar-audio-video/tramo-1280": [
+  940,
+  739
+ ],
+ "ru/recortar-audio-video/tramo-390": [
+  700,
+  1566
  ],
  "ru/recortar-pdf/recorte-1280": [
   940,
@@ -3175,6 +4119,30 @@
   612,
   1080
  ],
+ "ru/video-a-mp3/opciones-1280": [
+  940,
+  762
+ ],
+ "ru/video-a-mp3/opciones-390": [
+  700,
+  1266
+ ],
+ "ru/video-a-mp3/resultado-1280": [
+  940,
+  363
+ ],
+ "ru/video-a-mp3/resultado-390": [
+  700,
+  1022
+ ],
+ "zh/audio-a-texto/texto-1280": [
+  940,
+  449
+ ],
+ "zh/audio-a-texto/texto-390": [
+  700,
+  1078
+ ],
  "zh/censurar-pdf/zonas-1280": [
   940,
   640
@@ -3207,6 +4175,38 @@
   612,
   1120
  ],
+ "zh/comprimir-video/opciones-1280": [
+  940,
+  703
+ ],
+ "zh/comprimir-video/opciones-390": [
+  700,
+  1368
+ ],
+ "zh/comprimir-video/resultado-1280": [
+  940,
+  706
+ ],
+ "zh/comprimir-video/resultado-390": [
+  700,
+  1292
+ ],
+ "zh/contador-de-palabras/conteo-1280": [
+  940,
+  499
+ ],
+ "zh/contador-de-palabras/conteo-390": [
+  700,
+  1370
+ ],
+ "zh/contador-de-palabras/lectura-1280": [
+  940,
+  137
+ ],
+ "zh/contador-de-palabras/lectura-390": [
+  700,
+  314
+ ],
  "zh/crear-codigo-qr/resultado-1280": [
   463,
   900
@@ -3214,6 +4214,14 @@
  "zh/crear-codigo-qr/resultado-390": [
   700,
   1600
+ ],
+ "zh/csv-a-excel/resultado-1280": [
+  896,
+  800
+ ],
+ "zh/csv-a-excel/resultado-390": [
+  612,
+  1800
  ],
  "zh/cuenta-de-cobro/conceptos-1280": [
   940,
@@ -3286,6 +4294,14 @@
  "zh/firmar-pdf/firma-390": [
   700,
   1010
+ ],
+ "zh/generador-de-contrasenas/contrasena-1280": [
+  940,
+  491
+ ],
+ "zh/generador-de-contrasenas/contrasena-390": [
+  700,
+  1142
  ],
  "zh/hoja-de-vida/resultado-1280": [
   940,
@@ -3391,6 +4407,14 @@
   612,
   1280
  ],
+ "zh/powerpoint-a-pdf/resultado-1280": [
+  896,
+  600
+ ],
+ "zh/powerpoint-a-pdf/resultado-390": [
+  612,
+  1520
+ ],
  "zh/proteger-pdf/clave-1280": [
   940,
   600
@@ -3399,6 +4423,14 @@
   700,
   1246
  ],
+ "zh/quitar-fondo/resultado-1280": [
+  896,
+  760
+ ],
+ "zh/quitar-fondo/resultado-390": [
+  612,
+  1800
+ ],
  "zh/quitar-metadatos/datos-1280": [
   896,
   282
@@ -3406,6 +4438,14 @@
  "zh/quitar-metadatos/datos-390": [
   612,
   606
+ ],
+ "zh/recortar-audio-video/tramo-1280": [
+  940,
+  738
+ ],
+ "zh/recortar-audio-video/tramo-390": [
+  700,
+  1566
  ],
  "zh/recortar-pdf/recorte-1280": [
   940,
@@ -3454,5 +4494,21 @@
  "zh/unir-pdf/resultado-390": [
   612,
   1080
+ ],
+ "zh/video-a-mp3/opciones-1280": [
+  940,
+  761
+ ],
+ "zh/video-a-mp3/opciones-390": [
+  700,
+  1266
+ ],
+ "zh/video-a-mp3/resultado-1280": [
+  940,
+  363
+ ],
+ "zh/video-a-mp3/resultado-390": [
+  700,
+  982
  ]
 }

@@ -643,7 +643,7 @@ export const SHOTS = [
           await host.page().waitForTimeout(800)
           await primary(host).click()
           await host.locator('.compare-panel').last().locator('img, canvas').last().waitFor({ timeout: 240_000 })
-          await host.getByRole('button', { name: /Descargar|Download/ }).first().waitFor({ timeout: 240_000 })
+          await host.locator('.doc-placeholder').first().waitFor({ state: 'detached', timeout: 240_000 })
           await host.page().waitForTimeout(1000)
         },
         target: (host) => host.locator('.compare-panel').last(),
