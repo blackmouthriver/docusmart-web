@@ -529,13 +529,13 @@ export default {
       "Gaztelaniazko ahots-ohar baten transkripzioa, hautemandako hizkuntzarekin, testu editagarriarekin eta Kopiatu, .txt, Word (.docx), .srt eta .vtt botoiekin.",
     ],
     'convertir-un-powerpoint-a-pdf': [
-      "PowerPoint PDFra: ezkerrean .pptx aurkezpena eta eskuinean 3 orriko PDFa, «Informe trimestral» azalarekin, fitxategiaren izena eta Deskargatu botoia.",
+      "PowerPoint PDFra: ezkerrean .pptx aurkezpena eta eskuinean 3 orriko PDFa, «Hiruhileko txostena» azalarekin, fitxategiaren izena eta Deskargatu botoia.",
     ],
     'abrir-un-csv-en-excel': [
-      "CSV Excelera: inventario.csv fitxategia orri bihurtuta, Código, Producto, Cantidad, Precio eta Proveedor zutabeekin, kodeak ezkerreko zeroekin eta orri 1ean 7 errenkada daudela dioen oharra.",
+      "CSV Excelera: inventario.csv fitxategia orri bihurtuta, Kodea, Produktua, Kopurua, Prezioa eta Hornitzailea zutabeekin, kodeak ezkerreko zeroekin eta orri 1ean 7 errenkada daudela dioen oharra.",
     ],
     'contar-las-palabras-de-un-texto': [
-      "Hitz-kontagailua urari buruzko gaztelaniazko testu batekin: 101 hitz, 548 karaktere, 446 zuriunerik gabe, 7 esaldi, 3 paragrafo, 5 lerro eta irakurtzeko eta ozen irakurtzeko denborak.",
+      "Hitz-kontagailua urari buruzko testu batekin: 75 hitz, 540 karaktere, 464 zuriunerik gabe, 7 esaldi, 3 paragrafo, 5 lerro eta irakurtzeko eta ozen irakurtzeko denborak.",
       "Testuaren irakurketa-maila: 89 / 100, erraza, barra berde batekin eta gaztelaniarako erabiltzen den Fernández Huertaren formularekin.",
     ],
     'crear-una-contrasena-segura': [

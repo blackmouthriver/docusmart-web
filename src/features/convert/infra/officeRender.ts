@@ -4,6 +4,7 @@
 // docxRead/xlsxRead/officeModels/officePdf).
 import type { SheetData } from '../core/officeModels'
 import type { CsvOptions } from '../core/csv'
+import { pageLocale } from '../../../shared/i18n/formatLocale'
 import { tr } from '../../../shared/i18n/translate'
 
 const DOCX = 'application/vnd.openxmlformats-officedocument.wordprocessingml.document'
@@ -93,13 +94,14 @@ export async function xlsxToCsv(file: Blob, o: CsvOptions): Promise<Array<{ shee
 
 export async function xlsxToPdf(file: Blob, title: string): Promise<Uint8Array> {
   const [sheets, { fromSheets }, { layoutPdf }] = await Promise.all([readBook(file), import('../core/officeModels'), import('../core/officePdf')])
-  const { maxColumns } = fromSheets(sheets)
+  const locale = pageLocale()
+  const { maxColumns } = fromSheets(sheets, Infinity, locale)
   // Muchas columnas: página horizontal y letra más chica.
   const wide = maxColumns > 6
   const baseSize = maxColumns > 10 ? 7.5 : wide ? 9 : 10
   const pageWidth = wide ? 841.89 : 595.28
   // Caracteres que caben a lo ancho (unos 0,6 em por letra, con la negrita del encabezado).
-  const { blocks } = fromSheets(sheets, Math.floor((pageWidth - 80) / (baseSize * 0.6)))
+  const { blocks } = fromSheets(sheets, Math.floor((pageWidth - 80) / (baseSize * 0.6)), locale)
   if (!blocks.length) throw emptyError(tr('libErr.officeEmptyBook'))
   return layoutPdf(blocks, { title, pageSize: wide ? [841.89, 595.28] : undefined, baseSize, margin: 40 })
 }

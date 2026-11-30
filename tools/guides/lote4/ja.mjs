@@ -529,13 +529,13 @@ export default {
       'スペイン語のボイスメッセージの文字起こし：検出された言語、編集できるテキスト、「コピー」、.txt、Word（.docx）、.srt、.vttのボタン。',
     ],
     'convertir-un-powerpoint-a-pdf': [
-      '「PowerPoint を PDF に」：左に.pptxのプレゼンテーション、右に表紙「Informe trimestral」のある3ページのPDF、ファイル名、「ダウンロード」ボタン。',
+      '「PowerPoint を PDF に」：左に.pptxのプレゼンテーション、右に表紙「四半期報告」のある3ページのPDF、ファイル名、「ダウンロード」ボタン。',
     ],
     'abrir-un-csv-en-excel': [
-      '「CSV を Excel に」：inventario.csvを変換したシート。Código、Producto、Cantidad、Precio、Proveedorの列があり、コードの先頭のゼロも残り、1シートに7行と表示されている。',
+      '「CSV を Excel に」：inventario.csvを変換したシート。コード、商品、数量、価格、仕入先の列があり、コードの先頭のゼロも残り、1シートに7行と表示されている。',
     ],
     'contar-las-palabras-de-un-texto': [
-      '水についてのスペイン語の文章を入力した「文字数・単語数カウンター」：101語、548文字、スペースなしで446文字、7文、3段落、5行、読む時間と音読時間。',
+      '水についての文章を入力した「文字数・単語数カウンター」：120語、215文字、スペースなしで211文字、8文、3段落、5行、読む時間と音読時間。',
       '文章の読みやすさ：100点中89点、「易しい」。緑のバーと、スペイン語に使われるFernández Huertaの式。',
     ],
     'crear-una-contrasena-segura': [

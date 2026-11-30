@@ -145,6 +145,8 @@ const ja: Messages = {
   'home.privacy': "プライバシーポリシー",
   'home.terms': "利用規約",
   'home.contact': "お問い合わせ",
+  'conv.yes': "はい",
+  'conv.no': "いいえ",
   'home.cantOpen': "Web版ではPDF、画像、テキストを開けます。WordとExcelは変換ツールをご利用ください。",
   'quick.imgPdf': "画像を PDF に",
   'quick.imgPdf.hint': "写真をまとめてPDFに",

@@ -428,7 +428,7 @@ export default {
         {
           h2: 'Livello di lettura e limiti di caratteri',
           body: [
-            "In **Livello di lettura** vedrai una barra con un punteggio: più è alto, più è facile da leggere, come nell'immagine. Per un testo in italiano si usa la formula di Flesch-Vacca (nell'esempio in spagnolo dell'immagine, quella di Fernández Huerta); funziona anche in inglese e in altre lingue, in base alla lingua del testo. Se risulta difficile, prova con frasi più corte e parole più comuni.",
+            "In **Livello di lettura** vedrai una barra con un punteggio: più è alto, più è facile da leggere, come nell'immagine. Per un testo in italiano si usa la formula di Flesch-Vacca; funziona anche in inglese e in altre lingue, in base alla lingua del testo. Se risulta difficile, prova con frasi più corte e parole più comuni.",
             'In **Limiti di caratteri** vedi a colpo d\'occhio se il testo rientra in X (Twitter), in un SMS o in una didascalia di Instagram, e quanti caratteri sono di troppo se superi il limite.',
             'In **Parole più ripetute** vedi quali usi più spesso, utile per non ripetere la stessa parola in ogni riga.',
           ],
@@ -529,14 +529,14 @@ export default {
       'Trascrizione di un vocale in spagnolo, con la lingua rilevata, il testo modificabile e i pulsanti Copia, .txt, Word (.docx), .srt e .vtt.',
     ],
     'convertir-un-powerpoint-a-pdf': [
-      'PowerPoint in PDF: a sinistra la presentazione .pptx e a destra il PDF di 3 pagine con la copertina «Informe trimestral», il nome del file e il pulsante Scarica.',
+      'PowerPoint in PDF: a sinistra la presentazione .pptx e a destra il PDF di 3 pagine con la copertina «Relazione trimestrale», il nome del file e il pulsante Scarica.',
     ],
     'abrir-un-csv-en-excel': [
-      "CSV in Excel: il file inventario.csv convertito in un foglio con le colonne Código, Producto, Cantidad, Precio e Proveedor, i codici con gli zeri iniziali e l'avviso di 7 righe in 1 foglio.",
+      "CSV in Excel: il file inventario.csv convertito in un foglio con le colonne Codice, Prodotto, Quantità, Prezzo e Fornitore, i codici con gli zeri iniziali e l'avviso di 7 righe in 1 foglio.",
     ],
     'contar-las-palabras-de-un-texto': [
-      "Contaparole con un testo in spagnolo sull'acqua: 101 parole, 548 caratteri, 446 senza spazi, 7 frasi, 3 paragrafi, 5 righe e i tempi di lettura e ad alta voce.",
-      "Livello di lettura del testo: 89 su 100, facile, con una barra verde e la formula di Fernández Huerta usata per lo spagnolo.",
+      "Contaparole con un testo sull'acqua: 98 parole, 585 caratteri, 486 senza spazi, 7 frasi, 3 paragrafi, 5 righe e i tempi di lettura e ad alta voce.",
+      "Livello di lettura del testo: 80 su 100, facile, con una barra verde e la formula di Flesch-Vacca usata per l'italiano.",
     ],
     'crear-una-contrasena-segura': [
       "Generatore di password con una password di 20 caratteri, sicurezza molto forte, i pulsanti Copia e Generane un'altra, e le opzioni minuscole, maiuscole, numeri, simboli ed evita caratteri che si confondono.",

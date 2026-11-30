@@ -42,3 +42,44 @@ describe('Excel', () => {
     expect(t.rows[1][1][0].align).toBe('right')
   })
 })
+
+describe('decimales opcionales y monedas del formato', () => {
+  it.each([
+    [3.2, '#,##0.##########', '3,2'],
+    [1234.5678, '#,##0.##########', '1.234,5678'],
+    [3, '0.0#', '3,0'],
+    [3.25, '0.0#', '3,25'],
+    [3.2, '0.00', '3,20'],
+    [1500, '#,##0" ₽"', '1.500 ₽'],
+    [12000, '"₩"#,##0', '₩ 12.000'],
+    [1234.5, '#,##0.00" EUR"', '1.234,50 EUR'],
+  ])('%s con %s → %s', (v, fmt, text) => {
+    expect(cellText(v, fmt)).toBe(text)
+  })
+})
+
+describe('números y fechas según el idioma', () => {
+  const day = new Date(Date.UTC(2026, 10, 16))
+  it.each([
+    ['es-CO', '1.234,5', '16/11/2026', '12,60 %', '$ 1.500,50'],
+    ['en-US', '1,234.5', '11/16/2026', '12.60%', '$1,500.50'],
+    ['en-GB', '1,234.5', '16/11/2026', '12.60%', '$1,500.50'],
+    ['pt-BR', '1.234,5', '16/11/2026', '12,60%', '$ 1.500,50'],
+    ['fr', '1 234,5', '16/11/2026', '12,60 %', '$ 1 500,50'],
+    ['de', '1.234,5', '16.11.2026', '12,60 %', '$ 1.500,50'],
+    ['ru', '1 234,5', '16.11.2026', '12,60 %', '$ 1 500,50'],
+    ['ja', '1,234.5', '2026/11/16', '12.60%', '$1,500.50'],
+    ['zh', '1,234.5', '2026/11/16', '12.60%', '$1,500.50'],
+  ])('%s', (locale, number, date, percent, money) => {
+    expect(cellText(1234.5, undefined, locale)).toBe(number)
+    expect(cellText(day, undefined, locale)).toBe(date)
+    expect(cellText(0.126, '0.00%', locale)).toBe(percent)
+    expect(cellText(1500.5, '"$"#,##0.00', locale)).toBe(money)
+  })
+
+  it('el símbolo va pegado en los idiomas que lo escriben así', () => {
+    expect(cellText(12000, '#,##0"円"', 'ja')).toBe('12,000円')
+    expect(cellText(12, '#,##0" EUR"', 'en-US')).toBe('12 EUR')
+    expect(cellText(12000, '#,##0" ₽"', 'ru')).toBe('12 000 ₽')
+  })
+})

@@ -145,6 +145,8 @@ const ko: Messages = {
   'home.privacy': "개인정보 처리방침",
   'home.terms': "이용약관",
   'home.contact': "문의",
+  'conv.yes': "예",
+  'conv.no': "아니요",
   'home.cantOpen': "웹에서는 PDF, 이미지, 텍스트를 열 수 있습니다. Word와 Excel은 변환기를 이용하세요.",
   'quick.imgPdf': "이미지를 PDF로",
   'quick.imgPdf.hint': "사진을 하나의 PDF로",

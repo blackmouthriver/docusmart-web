@@ -428,7 +428,7 @@ export default {
         {
           h2: 'Niveau de lecture et limites de caractères',
           body: [
-            "Dans **Niveau de lecture**, vous verrez une barre avec un score : plus il est élevé, plus le texte est facile à lire, comme sur l'image. Pour un texte en français, la formule de Kandel et Moles est utilisée (dans l'exemple en espagnol de l'image, celle de Fernández Huerta) ; l'outil fonctionne aussi en anglais et dans d'autres langues, selon la langue du texte. Si le résultat est difficile, essayez des phrases plus courtes et des mots plus courants.",
+            "Dans **Niveau de lecture**, vous verrez une barre avec un score : plus il est élevé, plus le texte est facile à lire, comme sur l'image. Pour un texte en français, la formule de Kandel et Moles est utilisée ; l'outil fonctionne aussi en anglais et dans d'autres langues, selon la langue du texte. Si le résultat est difficile, essayez des phrases plus courtes et des mots plus courants.",
             "Dans **Limites de caractères**, vous voyez d'un coup d'œil si le texte tient dans X (Twitter), un SMS ou une légende Instagram, et combien de caractères sont en trop si vous dépassez.",
             'Dans **Mots les plus répétés**, vous voyez ceux que vous utilisez le plus, ce qui aide à ne pas répéter le même mot à chaque ligne.',
           ],
@@ -529,14 +529,14 @@ export default {
       "Transcription d'un message vocal en espagnol, avec la langue détectée, le texte modifiable et les boutons Copier, .txt, Word (.docx), .srt et .vtt.",
     ],
     'convertir-un-powerpoint-a-pdf': [
-      "PowerPoint en PDF : à gauche la présentation .pptx et à droite le PDF de 3 pages avec la couverture « Informe trimestral », le nom du fichier et le bouton Télécharger.",
+      "PowerPoint en PDF : à gauche la présentation .pptx et à droite le PDF de 3 pages avec la couverture « Rapport trimestriel », le nom du fichier et le bouton Télécharger.",
     ],
     'abrir-un-csv-en-excel': [
-      "CSV en Excel : le fichier inventario.csv converti en une feuille avec les colonnes Código, Producto, Cantidad, Precio et Proveedor, les codes avec leurs zéros initiaux et l'avis de 7 lignes dans 1 feuille.",
+      "CSV en Excel : le fichier inventario.csv converti en une feuille avec les colonnes Code, Produit, Quantité, Prix et Fournisseur, les codes avec leurs zéros initiaux et l'avis de 7 lignes dans 1 feuille.",
     ],
     'contar-las-palabras-de-un-texto': [
-      "Compteur de mots avec un texte en espagnol sur l'eau : 101 mots, 548 caractères, 446 sans espaces, 7 phrases, 3 paragraphes, 5 lignes et les temps de lecture et à voix haute.",
-      "Niveau de lecture du texte : 89 sur 100, facile, avec une barre verte et la formule de Fernández Huerta utilisée pour l'espagnol.",
+      "Compteur de mots avec un texte sur l'eau : 108 mots, 626 caractères, 516 sans espaces, 7 phrases, 3 paragraphes, 5 lignes et les temps de lecture et à voix haute.",
+      "Niveau de lecture du texte : 73 sur 100, assez facile, avec une barre verte et la formule de Kandel-Moles utilisée pour le français.",
     ],
     'crear-una-contrasena-segura': [
       "Générateur de mots de passe avec un mot de passe de 20 caractères, robustesse très forte, les boutons Copier et En générer un autre, et les options minuscules, majuscules, chiffres, symboles et éviter les caractères qui se confondent.",

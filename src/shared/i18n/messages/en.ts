@@ -145,6 +145,8 @@ const en: Messages = {
   'home.privacy': "Privacy policy",
   'home.terms': "Terms of use",
   'home.contact': "Contact",
+  'conv.yes': "Yes",
+  'conv.no': "No",
   'home.cantOpen': "The web opens PDFs, images and text. For Word and Excel, use the Converter.",
   'quick.imgPdf': "Image to PDF",
   'quick.imgPdf.hint': "Combine photos into a PDF",

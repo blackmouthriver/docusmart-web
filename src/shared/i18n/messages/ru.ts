@@ -145,6 +145,8 @@ const ru: Messages = {
   'home.privacy': "Политика конфиденциальности",
   'home.terms': "Условия использования",
   'home.contact': "Контакты",
+  'conv.yes': "Да",
+  'conv.no': "Нет",
   'home.cantOpen': "Веб-версия открывает PDF, изображения и текст. Для Word и Excel используйте конвертер.",
   'quick.imgPdf': "Изображение в PDF",
   'quick.imgPdf.hint': "Объединить фото в PDF",
