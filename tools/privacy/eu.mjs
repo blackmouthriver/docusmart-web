@@ -1,6 +1,6 @@
 // Pribatutasun-politika euskaraz (W-156): site/privacidad.html fitxategiko zatien ordena berean.
 export default {
-  source: '6f42029b0ce1',
+  source: '2c5eba19acb6',
   slug: 'pribatutasuna',
   segments: [
     'Pribatutasun-politika — DocuSmart',
@@ -52,10 +52,14 @@ export default {
     'Zertarako erabiltzen den',
     'Kamera',
     'Dokumentuak eta QR kodeak eskaneatzeko. Eskanerra irekitzen duzunean bakarrik aktibatzen da.',
-    'Gailuko argazkiak, bideoak eta fitxategiak',
-    'Zuk berariaz aukeratzen dituzun dokumentuak eta irudiak irekitzeko eta bihurtzeko.',
-    'Internet',
-    'Google AdMobek (iragarkiak) eta Google Play Billingek (erosketak) behar dute, baita analitika/hutsegite-txostenak bidaltzeak ere.',
+    'Gailuko fitxategiak (Android 12 edo lehenagokoa)',
+    'Aukeratzen dituzun dokumentuak ireki eta gordetzeko. Android 13an edo berriagoan ez da eskatzen: fitxategiak sistemaren hautatzailearekin aukeratzen dituzu.',
+    'Jakinarazpenak eta lehen planoko zerbitzua',
+    'Pomodoroa martxan edukitzeko eta abisuen berri emateko.',
+    'Alarma zehatzak eta telefonoaren abiaraztea',
+    'Agendako gertaeren eta oharren orduan abisatzeko, eta telefonoa berrabiarazi ondoren abisuak berriro programatzeko.',
+    'Internet, sarearen egoera eta lo-modua saihestea',
+    'Googleren zerbitzuek erabiltzen dituzte iragarkietarako (AdMob), erosketetarako (Google Play Billing), analitikarako eta hutsegite-txostenetarako.',
     '5. Hirugarrenen zerbitzuak',
     'Zerbitzu hauek erabiltzen ditugu, bakoitza bere pribatutasun-politikarekin:',
     '<strong>Google Firebase Analytics</strong> — aplikazioaren erabileraren analitika (eta webgunearena, zure adostasunarekin bakarrik). <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Googleren pribatutasun-politika</a>',

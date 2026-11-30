@@ -1,6 +1,6 @@
 // Informativa sulla privacy in italiano (W-156): stesso ordine dei frammenti di site/privacidad.html.
 export default {
-  source: '6f42029b0ce1',
+  source: '2c5eba19acb6',
   slug: 'privacy',
   segments: [
     'Informativa sulla privacy — DocuSmart',
@@ -52,10 +52,14 @@ export default {
     'A cosa serve',
     'Fotocamera',
     'Scansionare documenti e codici QR. Si attiva solo quando apri lo scanner.',
-    'Foto, video e file del dispositivo',
-    'Aprire e convertire i documenti e le immagini che scegli esplicitamente.',
-    'Internet',
-    'Richiesta da Google AdMob (annunci), da Google Play Billing (acquisti) e per l’invio dei dati di analisi di utilizzo e delle segnalazioni di arresti anomali.',
+    'File del dispositivo (Android 12 o precedente)',
+    'Aprire e salvare i documenti che scegli. Su Android 13 o successivo non viene richiesto: scegli i file con il selettore di sistema.',
+    'Notifiche e servizio in primo piano',
+    'Tenere attivo il Pomodoro e avvisarti dei promemoria.',
+    'Sveglie esatte e avvio del telefono',
+    'Avvisarti all’ora degli eventi dell’Agenda e delle note, e riprogrammare gli avvisi dopo il riavvio del telefono.',
+    'Internet, stato della rete e blocco della sospensione',
+    'Li usano i servizi di Google per gli annunci (AdMob), gli acquisti (Google Play Billing), l’analisi di utilizzo e i rapporti sugli arresti anomali.',
     '5. Servizi di terzi',
     'Usiamo i seguenti servizi, ciascuno con la propria informativa sulla privacy:',
     '<strong>Google Firebase Analytics</strong> — analisi di utilizzo dell’app (e del sito web, solo con il tuo consenso). <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Norme sulla privacy di Google</a>',

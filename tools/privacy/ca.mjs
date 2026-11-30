@@ -1,6 +1,6 @@
 // Política de privacitat en català (W-156): mateix ordre que els fragments de site/privacidad.html.
 export default {
-  source: '6f42029b0ce1',
+  source: '2c5eba19acb6',
   slug: 'privacitat',
   segments: [
     'Política de privacitat — DocuSmart',
@@ -52,10 +52,14 @@ export default {
     'Per a què es fa servir',
     'Càmera',
     'Escanejar documents i codis QR. Només s’activa quan obres l’escàner.',
-    'Fotos, vídeos i fitxers del dispositiu',
-    'Obrir i convertir els documents i les imatges que tu triïs explícitament.',
-    'Internet',
-    'Requerit per Google AdMob (anuncis), Google Play Billing (compres) i per enviar analítica/informes de fallades.',
+    'Fitxers del dispositiu (Android 12 o anterior)',
+    'Obrir i desar els documents que triïs. A Android 13 o posterior no es demana: tries els fitxers amb el selector del sistema.',
+    'Notificacions i servei en primer pla',
+    'Mantenir el Pomodoro en marxa i avisar-te dels recordatoris.',
+    'Alarmes exactes i inici del telèfon',
+    'Avisar-te a l’hora dels esdeveniments de l’Agenda i de les notes, i tornar a programar els avisos després de reiniciar el telèfon.',
+    'Internet, estat de la xarxa i evitar la suspensió',
+    'Els fan servir els serveis de Google per als anuncis (AdMob), les compres (Google Play Billing), l’analítica i els informes d’errors.',
     '5. Serveis de tercers',
     'Fem servir els serveis següents, cadascun amb la seva pròpia política de privacitat:',
     '<strong>Google Firebase Analytics</strong> — analítica d’ús de l’app (i del lloc web, només amb el teu consentiment). <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Política de privacitat de Google</a>',

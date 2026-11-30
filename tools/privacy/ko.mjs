@@ -1,6 +1,6 @@
 // Privacy policy in Korean (W-156): same order as the segments of site/privacidad.html.
 export default {
-  source: '6f42029b0ce1',
+  source: '2c5eba19acb6',
   slug: 'privacy',
   segments: [
     '개인정보 처리방침 — DocuSmart',
@@ -52,10 +52,14 @@ export default {
     '용도',
     '카메라',
     '문서와 QR 코드를 스캔합니다. 스캐너를 열 때만 활성화됩니다.',
-    '기기의 사진, 동영상 및 파일',
-    '사용자가 명시적으로 선택한 문서와 이미지를 열고 변환합니다.',
-    '인터넷',
-    'Google AdMob(광고), Google Play Billing(구매)과 분석 데이터/비정상 종료 보고서 전송에 필요합니다.',
+    '기기의 파일(Android 12 이하)',
+    '선택한 문서를 열고 저장하기 위해 사용합니다. Android 13 이상에서는 요청하지 않으며 시스템 선택기로 파일을 고릅니다.',
+    '알림 및 포그라운드 서비스',
+    '포모도로를 계속 실행하고 미리 알림을 알려 드리기 위해 사용합니다.',
+    '정확한 알람 및 휴대폰 시작',
+    '일정과 메모의 시간에 알려 드리고, 휴대폰을 다시 시작한 뒤 알림을 다시 예약하기 위해 사용합니다.',
+    '인터넷, 네트워크 상태 및 절전 방지',
+    '광고(AdMob), 구매(Google Play Billing), 분석, 비정상 종료 보고를 위해 Google 서비스가 사용합니다.',
     '5. 제3자 서비스',
     '당사는 다음 서비스를 사용하며, 각 서비스에는 자체 개인정보 처리방침이 있습니다.',
     '<strong>Google Firebase Analytics</strong> — 앱의 이용 분석(웹사이트는 동의한 경우에만). <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google 개인정보처리방침</a>',

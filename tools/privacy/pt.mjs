@@ -1,6 +1,6 @@
 // Política de privacidade em português (W-156): mesma ordem dos fragmentos de site/privacidad.html.
 export default {
-  source: '6f42029b0ce1',
+  source: '2c5eba19acb6',
   slug: 'privacidade',
   segments: [
     'Política de privacidade — DocuSmart',
@@ -52,10 +52,14 @@ export default {
     'Para que é usada',
     'Câmera',
     'Escanear documentos e códigos QR. Só é ativada quando você abre o scanner.',
-    'Fotos, vídeos e arquivos do dispositivo',
-    'Abrir e converter os documentos e imagens que você escolher explicitamente.',
-    'Internet',
-    'Exigida pelo Google AdMob (anúncios), pelo Google Play Billing (compras) e para o envio de dados de análise de uso/relatórios de falhas.',
+    'Arquivos do dispositivo (Android 12 ou anterior)',
+    'Abrir e salvar os documentos que você escolher. No Android 13 ou posterior não é solicitado: você escolhe os arquivos com o seletor do sistema.',
+    'Notificações e serviço em primeiro plano',
+    'Manter o Pomodoro em andamento e avisar você dos lembretes.',
+    'Alarmes exatos e inicialização do telefone',
+    'Avisar você na hora dos eventos da Agenda e das notas, e programar os avisos de novo depois de reiniciar o telefone.',
+    'Internet, estado da rede e impedir a suspensão',
+    'Usados pelos serviços do Google para os anúncios (AdMob), as compras (Google Play Billing), a análise de uso e os relatórios de falhas.',
     '5. Serviços de terceiros',
     'Usamos os seguintes serviços, cada um com sua própria política de privacidade:',
     '<strong>Google Firebase Analytics</strong> — análise de uso do app (e do site, somente com o seu consentimento). <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Política de privacidade do Google</a>',

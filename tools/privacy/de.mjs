@@ -1,6 +1,6 @@
 // Datenschutzerklärung auf Deutsch (W-156): gleiche Reihenfolge wie die Segmente von site/privacidad.html.
 export default {
-  source: '6f42029b0ce1',
+  source: '2c5eba19acb6',
   slug: 'datenschutz',
   segments: [
     'Datenschutzerklärung — DocuSmart',
@@ -52,10 +52,14 @@ export default {
     'Wofür sie verwendet wird',
     'Kamera',
     'Zum Scannen von Dokumenten und QR-Codes. Sie wird nur aktiviert, wenn du den Scanner öffnest.',
-    'Fotos, Videos und Dateien auf dem Gerät',
-    'Zum Öffnen und Umwandeln der Dokumente und Bilder, die du ausdrücklich auswählst.',
-    'Internet',
-    'Erforderlich für Google AdMob (Werbung), Google Play Billing (Käufe) und für das Senden von Analysedaten/Absturzberichten.',
+    'Dateien auf dem Gerät (Android 12 oder älter)',
+    'Öffnen und Speichern der von dir gewählten Dokumente. Ab Android 13 wird die Berechtigung nicht angefordert: Du wählst die Dateien mit der Systemauswahl.',
+    'Benachrichtigungen und Vordergrunddienst',
+    'Den Pomodoro weiterlaufen lassen und dich an Erinnerungen hinweisen.',
+    'Genaue Wecker und Start des Telefons',
+    'Dich zur Zeit deiner Termine im Terminplaner und deiner Notizen benachrichtigen und die Hinweise nach einem Neustart erneut planen.',
+    'Internet, Netzwerkstatus und Ruhezustand verhindern',
+    'Werden von Google-Diensten für Werbung (AdMob), Käufe (Google Play Billing), Analyse und Absturzberichte verwendet.',
     '5. Dienste Dritter',
     'Wir nutzen die folgenden Dienste, jeder mit seiner eigenen Datenschutzerklärung:',
     '<strong>Google Firebase Analytics</strong> — Analyse der Nutzung der App (und der Website, nur mit deiner Einwilligung). <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Datenschutzerklärung von Google</a>',

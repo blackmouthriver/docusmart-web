@@ -1,6 +1,6 @@
 // Politique de confidentialité en français (W-156) : même ordre que les fragments de site/privacidad.html.
 export default {
-  source: '6f42029b0ce1',
+  source: '2c5eba19acb6',
   slug: 'confidentialite',
   segments: [
     'Politique de confidentialité — DocuSmart',
@@ -52,10 +52,14 @@ export default {
     'À quoi elle sert',
     'Appareil photo',
     'Scanner des documents et des codes QR. Il ne s’active que lorsque vous ouvrez le scanner.',
-    'Photos, vidéos et fichiers de l’appareil',
-    'Ouvrir et convertir les documents et les images que vous choisissez explicitement.',
-    'Internet',
-    'Requis par Google AdMob (publicités), Google Play Billing (achats) et pour l’envoi des données de mesure d’audience et des rapports de plantage.',
+    'Fichiers de l’appareil (Android 12 ou antérieur)',
+    'Ouvrir et enregistrer les documents que vous choisissez. Sur Android 13 ou ultérieur, cette autorisation n’est pas demandée : vous choisissez les fichiers avec le sélecteur du système.',
+    'Notifications et service au premier plan',
+    'Maintenir le Pomodoro en marche et vous signaler les rappels.',
+    'Alarmes exactes et démarrage du téléphone',
+    'Vous avertir à l’heure des événements de l’Agenda et des notes, et reprogrammer les rappels après un redémarrage du téléphone.',
+    'Internet, état du réseau et empêcher la mise en veille',
+    'Utilisés par les services de Google pour les publicités (AdMob), les achats (Google Play Billing), la mesure d’audience et les rapports de plantage.',
     '5. Services tiers',
     'Nous utilisons les services suivants, chacun ayant sa propre politique de confidentialité :',
     '<strong>Google Firebase Analytics</strong> — mesure de l’utilisation de l’app (et du site web, uniquement avec votre consentement). <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Politique de confidentialité de Google</a>',

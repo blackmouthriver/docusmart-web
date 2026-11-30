@@ -1,6 +1,6 @@
 // Privacy policy in Simplified Chinese (W-156): same order as the segments of site/privacidad.html.
 export default {
-  source: '6f42029b0ce1',
+  source: '2c5eba19acb6',
   slug: 'privacy',
   segments: [
     '隐私政策 — DocuSmart',
@@ -52,10 +52,14 @@ export default {
     '用途',
     '相机',
     '扫描文档和二维码。仅在你打开扫描器时启用。',
-    '设备上的照片、视频和文件',
-    '打开和转换你明确选择的文档和图片。',
-    '互联网',
-    'Google AdMob（广告）、Google Play Billing（购买）以及发送分析数据/崩溃报告所必需。',
+    '设备上的文件（Android 12 或更早版本）',
+    '用于打开和保存你选择的文档。在 Android 13 或更高版本上不会请求此权限：你通过系统选择器选择文件。',
+    '通知和前台服务',
+    '用于保持番茄钟运行并提醒你。',
+    '精确闹钟和手机启动',
+    '用于在日程事件和笔记的时间提醒你，并在手机重启后重新安排提醒。',
+    '互联网、网络状态和防止休眠',
+    '供 Google 服务用于广告（AdMob）、购买（Google Play Billing）、分析和崩溃报告。',
     '5. 第三方服务',
     '我们使用以下服务，每项服务都有自己的隐私政策：',
     '<strong>Google Firebase Analytics</strong> — 应用的使用情况分析（网站仅在你同意后使用）。<a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google 隐私权政策</a>',

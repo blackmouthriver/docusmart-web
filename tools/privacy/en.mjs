@@ -1,6 +1,6 @@
 // Privacy policy in English (W-156): same order as the segments of site/privacidad.html.
 export default {
-  source: '6f42029b0ce1',
+  source: '2c5eba19acb6',
   slug: 'privacy',
   segments: [
     'Privacy Policy — DocuSmart',
@@ -52,10 +52,14 @@ export default {
     'What it is used for',
     'Camera',
     'To scan documents and QR codes. It is only activated when you open the scanner.',
-    'Photos, videos and files on the device',
-    'To open and convert the documents and images you explicitly choose.',
-    'Internet',
-    'Required by Google AdMob (ads), Google Play Billing (purchases) and for sending analytics/crash reports.',
+    'Files on the device (Android 12 or earlier)',
+    'To open and save the documents you choose. On Android 13 or later it is not requested: you choose the files with the system picker.',
+    'Notifications and foreground service',
+    'To keep the Pomodoro running and notify you of reminders.',
+    'Exact alarms and phone startup',
+    'To notify you at the time of your Agenda events and notes, and to schedule the reminders again after the phone restarts.',
+    'Internet, network state and preventing sleep',
+    'Used by Google services for ads (AdMob), purchases (Google Play Billing), analytics and crash reports.',
     '5. Third-party services',
     'We use the following services, each with its own privacy policy:',
     '<strong>Google Firebase Analytics</strong> — usage analytics for the app (and for the website, only with your consent). <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a>',
