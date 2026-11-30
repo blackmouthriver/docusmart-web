@@ -9,17 +9,26 @@ import { bandOf, buildLines, tableColumns, xmlText, type Line, type PageInfo, ty
 import { tr } from '../../../shared/i18n/translate'
 
 export type NumFmt = 'integer' | 'decimal' | 'currency' | 'currency2' | 'percent'
-export type Cell = { v: string | number; bold?: boolean; fmt?: NumFmt }
+/** Moneda distinta de "$": el símbolo tal como venía y si va delante o detrás del número. */
+export type Money = { symbol: string; before: boolean }
+export type Cell = { v: string | number; bold?: boolean; fmt?: NumFmt; money?: Money }
 export type Sheet = { name: string; rows: Cell[][] }
 
 /* ───────────── Números ───────────── */
+
+/** Monedas que se reconocen junto al número; las de varias letras primero. */
+const MONEY = String.raw`COP|USD|EUR|GBP|JPY|CNY|KRW|RUB|R\$|руб\.?|\$|€|£|¥|￥|₩|₽|円|元|원`
+const MONEY_BEFORE = new RegExp(`^(${MONEY})(\\s?)`, 'i')
+const MONEY_AFTER = new RegExp(`(\\s?)(${MONEY})$`, 'i')
+/** Las que se muestran con "$", como siempre. */
+const DOLLAR = /^(\$|COP|USD)$/i
 
 /**
  * Convierte "1.500.000", "1,234.56", "$ 2.000", "45%" o "-3,5" en número.
  * Con punto y coma a la vez, el último es el decimal; con uno solo, grupos de
  * 3 cifras indican miles (formato colombiano "1.500" = 1500).
  */
-export function parseNumber(raw: string): { value: number; fmt: NumFmt } | null {
+export function parseNumber(raw: string): { value: number; fmt: NumFmt; money?: Money } | null {
   let s = raw.trim().replace(/[\u00a0\u202f]/g, ' ')
   if (!s || s.length > 30) return null
   let negative = false
@@ -32,8 +41,14 @@ export function parseNumber(raw: string): { value: number; fmt: NumFmt } | null 
     s = s.slice(1).trim()
   }
   // La moneda delante ("$ 2.000", "COP 1.500") o detrás, como en Europa ("2.000 €", "1.234,56 EUR").
-  const currency = /^(\$|COP|USD|EUR|€)\s?/i.test(s) || /\s?(€|EUR|COP|USD)$/i.test(s)
-  s = s.replace(/^(\$|COP|USD|EUR|€)\s?/i, '').replace(/\s?(€|EUR|COP|USD)$/i, '').trim()
+  const before = MONEY_BEFORE.exec(s)
+  if (before) s = s.slice(before[0].length)
+  const after = before ? null : MONEY_AFTER.exec(s)
+  if (after) s = s.slice(0, after.index)
+  s = s.trim()
+  const code = before?.[1] ?? after?.[2]
+  const currency = code !== undefined
+  const money: Money | undefined = !code || DOLLAR.test(code) ? undefined : before ? { symbol: code + before[2], before: true } : { symbol: (after?.[1] ?? '') + code, before: false }
   const percent = s.endsWith('%')
   if (percent) s = s.slice(0, -1).trim()
   if (!/^\d[\d.,\s]*$/.test(s) || /[.,]$/.test(s)) return null
@@ -57,7 +72,7 @@ export function parseNumber(raw: string): { value: number; fmt: NumFmt } | null 
     value /= 100
     return { value, fmt: 'percent' }
   }
-  return { value, fmt: currency ? (hasDecimals ? 'currency2' : 'currency') : hasDecimals ? 'decimal' : 'integer' }
+  return { value, fmt: currency ? (hasDecimals ? 'currency2' : 'currency') : hasDecimals ? 'decimal' : 'integer', ...(money && { money }) }
 }
 
 /* ───────────── Hojas ───────────── */
@@ -67,7 +82,7 @@ const segBold = (l: Line, i: number) => l.segments[i].runs.every((r) => r.bold)
 
 function toCell(text: string, bold: boolean): Cell {
   const n = parseNumber(text)
-  return n ? { v: n.value, fmt: n.fmt, bold } : { v: text, bold }
+  return n ? { v: n.value, fmt: n.fmt, bold, ...(n.money && { money: n.money }) } : { v: text, bold }
 }
 
 /** Filas de una página: columnas según la alineación; líneas de un solo bloque, en la columna A. */
@@ -133,18 +148,28 @@ const colName = (i: number): string => (i < 26 ? String.fromCharCode(65 + i) : c
 
 // Estilos: 0 normal, 1 negrita; 2..6 formatos numéricos; 7..11 los mismos en negrita.
 const FMT_ORDER: NumFmt[] = ['integer', 'decimal', 'currency', 'currency2', 'percent']
-const styleOf = (c: Cell) => (c.fmt ? 2 + FMT_ORDER.indexOf(c.fmt) + (c.bold ? 5 : 0) : c.bold ? 1 : 0)
+const BASE_STYLES = 12
+/** Formato de Excel de una moneda: "€"#,##0.00 o #,##0.00" €". */
+const moneyFormat = (c: Cell) => {
+  const quoted = `"${c.money?.symbol.replace(/"/g, '')}"`
+  const number = c.fmt === 'currency2' ? '#,##0.00' : '#,##0'
+  return c.money?.before ? quoted + number : number + quoted
+}
+/** Los formatos de moneda que usa el libro; cada uno suma dos estilos (normal y negrita). */
+const moneyFormats = (sheets: Sheet[]) => [...new Set(sheets.flatMap((s) => s.rows.flat()).filter((c) => c.money).map(moneyFormat))]
+const styleOf = (c: Cell, formats: string[]) =>
+  c.money ? BASE_STYLES + formats.indexOf(moneyFormat(c)) * 2 + (c.bold ? 1 : 0) : c.fmt ? 2 + FMT_ORDER.indexOf(c.fmt) + (c.bold ? 5 : 0) : c.bold ? 1 : 0
 
 /** Caracteres que ocupa la celda ya con formato ("$1.234.567,50"), para que no salga "#####". */
 function displayWidth(c: Cell): number {
   if (typeof c.v !== 'number') return c.v.length
   const digits = String(Math.trunc(Math.abs(c.fmt === 'percent' ? c.v * 100 : c.v))).length
   const separators = Math.floor((digits - 1) / 3)
-  const extra = (c.fmt?.startsWith('currency') ? 1 : 0) + (c.fmt === 'currency2' || c.fmt === 'decimal' ? 3 : 0) + (c.fmt === 'percent' ? 1 : 0) + (c.v < 0 ? 1 : 0)
+  const extra = (c.fmt?.startsWith('currency') ? (c.money?.symbol.length ?? 1) : 0) + (c.fmt === 'currency2' || c.fmt === 'decimal' ? 3 : 0) + (c.fmt === 'percent' ? 1 : 0) + (c.v < 0 ? 1 : 0)
   return digits + separators + extra + (c.bold ? 1 : 0)
 }
 
-function sheetXml(sheet: Sheet): string {
+function sheetXml(sheet: Sheet, formats: string[]): string {
   const widths: number[] = []
   const rows = sheet.rows
     .map((row, r) => {
@@ -153,7 +178,7 @@ function sheetXml(sheet: Sheet): string {
           widths[i] = Math.max(widths[i] ?? 8, Math.min(60, displayWidth(c) + 2))
           if (c.v === '') return ''
           const ref = `${colName(i)}${r + 1}`
-          const s = styleOf(c)
+          const s = styleOf(c, formats)
           const style = s ? ` s="${s}"` : ''
           return typeof c.v === 'number' ? `<c r="${ref}"${style}><v>${c.v}</v></c>` : `<c r="${ref}"${style} t="inlineStr"><is><t xml:space="preserve">${xmlText(c.v)}</t></is></c>`
         })
@@ -165,18 +190,24 @@ function sheetXml(sheet: Sheet): string {
   return `<?xml version="1.0" encoding="UTF-8" standalone="yes"?><worksheet xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main">${cols}<sheetData>${rows}</sheetData></worksheet>`
 }
 
-const STYLES =
+const stylesXml = (formats: string[]) =>
   '<?xml version="1.0" encoding="UTF-8" standalone="yes"?><styleSheet xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main">' +
-  '<numFmts count="3"><numFmt numFmtId="164" formatCode="&quot;$&quot;#,##0"/><numFmt numFmtId="165" formatCode="&quot;$&quot;#,##0.00"/><numFmt numFmtId="166" formatCode="#,##0.##########"/></numFmts>' +
+  `<numFmts count="${3 + formats.length}">` +
+  '<numFmt numFmtId="164" formatCode="&quot;$&quot;#,##0"/><numFmt numFmtId="165" formatCode="&quot;$&quot;#,##0.00"/><numFmt numFmtId="166" formatCode="#,##0.##########"/>' +
+  formats.map((f, i) => `<numFmt numFmtId="${167 + i}" formatCode="${xmlText(f).replace(/"/g, '&quot;')}"/>`).join('') +
+  '</numFmts>' +
   '<fonts count="2"><font><sz val="11"/><name val="Calibri"/></font><font><b/><sz val="11"/><name val="Calibri"/></font></fonts>' +
   '<fills count="2"><fill><patternFill patternType="none"/></fill><fill><patternFill patternType="gray125"/></fill></fills>' +
   '<borders count="1"><border><left/><right/><top/><bottom/><diagonal/></border></borders>' +
-  '<cellStyleXfs count="1"><xf numFmtId="0" fontId="0" fillId="0" borderId="0"/></cellStyleXfs><cellXfs count="12">' +
+  '<cellStyleXfs count="1"><xf numFmtId="0" fontId="0" fillId="0" borderId="0"/></cellStyleXfs>' +
+  `<cellXfs count="${BASE_STYLES + formats.length * 2}">` +
   '<xf numFmtId="0" fontId="0" fillId="0" borderId="0" xfId="0"/><xf numFmtId="0" fontId="1" fillId="0" borderId="0" xfId="0" applyFont="1"/>' +
   [0, 1].map((bold) => ['3', '166', '164', '165', '9'].map((id) => `<xf numFmtId="${id}" fontId="${bold}" fillId="0" borderId="0" xfId="0" applyNumberFormat="1"${bold ? ' applyFont="1"' : ''}/>`).join('')).join('') +
+  formats.flatMap((_, i) => [0, 1].map((bold) => `<xf numFmtId="${167 + i}" fontId="${bold}" fillId="0" borderId="0" xfId="0" applyNumberFormat="1"${bold ? ' applyFont="1"' : ''}/>`)).join('') +
   '</cellXfs><cellStyles count="1"><cellStyle name="Normal" xfId="0" builtinId="0"/></cellStyles></styleSheet>'
 
 export function writeXlsx(sheets: Sheet[]): Uint8Array {
+  const formats = moneyFormats(sheets)
   const files: Record<string, Uint8Array> = {
     '[Content_Types].xml': strToU8(
       '<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="xml" ContentType="application/xml"/>' +
@@ -197,9 +228,9 @@ export function writeXlsx(sheets: Sheet[]): Uint8Array {
         .map((_, i) => `<Relationship Id="rId${i + 1}" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/worksheet" Target="worksheets/sheet${i + 1}.xml"/>`)
         .join('')}<Relationship Id="rIdStyles" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/styles" Target="styles.xml"/></Relationships>`,
     ),
-    'xl/styles.xml': strToU8(STYLES),
+    'xl/styles.xml': strToU8(stylesXml(formats)),
   }
-  sheets.forEach((s, i) => (files[`xl/worksheets/sheet${i + 1}.xml`] = strToU8(sheetXml(s))))
+  sheets.forEach((s, i) => (files[`xl/worksheets/sheet${i + 1}.xml`] = strToU8(sheetXml(s, formats))))
   return zipSync(files, { level: 6 })
 }
 

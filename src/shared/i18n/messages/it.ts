@@ -2298,7 +2298,7 @@ const it: Messages = {
   'txt.upper': "Maiuscole (A-Z)",
   'txt.digits': "Numeri (0-9)",
   'txt.symbols': "Simboli (!@#…)",
-  'txt.ambiguous': "Evita caratteri che si confondono (I, l, 1, O, 0)",
+  'txt.ambiguous': "Evita caratteri che si confondono (I, l, 1, O, o, 0)",
   'txt.strength': "Sicurezza: {label} ({bits} bit)",
   'txt.s.weak': "debole",
   'txt.s.fair': "discreta",

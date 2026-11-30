@@ -2298,7 +2298,7 @@ const eu: Messages = {
   'txt.upper': "Maiuskulak (A-Z)",
   'txt.digits': "Zenbakiak (0-9)",
   'txt.symbols': "Ikurrak (!@#…)",
-  'txt.ambiguous': "Saihestu nahasten diren karaktereak (I, l, 1, O, 0)",
+  'txt.ambiguous': "Saihestu nahasten diren karaktereak (I, l, 1, O, o, 0)",
   'txt.strength': "Sendotasuna: {label} ({bits} bit)",
   'txt.s.weak': "ahula",
   'txt.s.fair': "onargarria",

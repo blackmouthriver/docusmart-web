@@ -2298,7 +2298,7 @@ const de: Messages = {
   'txt.upper': "Großbuchstaben (A-Z)",
   'txt.digits': "Ziffern (0-9)",
   'txt.symbols': "Sonderzeichen (!@#…)",
-  'txt.ambiguous': "Verwechselbare Zeichen vermeiden (I, l, 1, O, 0)",
+  'txt.ambiguous': "Verwechselbare Zeichen vermeiden (I, l, 1, O, o, 0)",
   'txt.strength': "Stärke: {label} ({bits} Bit)",
   'txt.s.weak': "schwach",
   'txt.s.fair': "mittel",

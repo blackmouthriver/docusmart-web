@@ -2298,7 +2298,7 @@ const ca: Messages = {
   'txt.upper': "Majúscules (A-Z)",
   'txt.digits': "Números (0-9)",
   'txt.symbols': "Símbols (!@#…)",
-  'txt.ambiguous': "Evitar caràcters que es confonen (I, l, 1, O, 0)",
+  'txt.ambiguous': "Evitar caràcters que es confonen (I, l, 1, O, o, 0)",
   'txt.strength': "Força: {label} ({bits} bits)",
   'txt.s.weak': "feble",
   'txt.s.fair': "acceptable",

@@ -27,12 +27,6 @@ describe('parseNumber', () => {
     ['0.75', 0.75, 'decimal'],
     ['$2.000.000', 2000000, 'currency'],
     ['$ 1.250,50', 1250.5, 'currency2'],
-    // Moneda detrás, como en los extractos europeos, y espacio fino de miles (francés).
-    ['2.000 €', 2000, 'currency'],
-    ['1.234,56 €', 1234.56, 'currency2'],
-    ['1.234,56 EUR', 1234.56, 'currency2'],
-    ['2 000 €', 2000, 'currency'],
-    ['€ 2.000', 2000, 'currency'],
     ['COP 900', 900, 'currency'],
     ['45%', 0.45, 'percent'],
     ['-12', -12, 'integer'],
@@ -40,6 +34,26 @@ describe('parseNumber', () => {
     ['− 4,25', -4.25, 'decimal'],
   ])('%s → %s', (raw, value, fmt) => {
     expect(parseNumber(raw)).toEqual({ value, fmt })
+  })
+
+  // La moneda conserva su símbolo y su lugar (antes todas salían con "$").
+  it.each([
+    ['2.000 €', 2000, 'currency', { symbol: ' €', before: false }],
+    ['1.234,56 €', 1234.56, 'currency2', { symbol: ' €', before: false }],
+    ['1.234,56 EUR', 1234.56, 'currency2', { symbol: ' EUR', before: false }],
+    ['2\u202f000 €', 2000, 'currency', { symbol: ' €', before: false }],
+    ['€ 2.000', 2000, 'currency', { symbol: '€ ', before: true }],
+    ['£1,250.50', 1250.5, 'currency2', { symbol: '£', before: true }],
+    ['R$ 1.234,56', 1234.56, 'currency2', { symbol: 'R$ ', before: true }],
+    ['1 234,56 ₽', 1234.56, 'currency2', { symbol: ' ₽', before: false }],
+    ['1 500 руб.', 1500, 'currency', { symbol: ' руб.', before: false }],
+    ['¥12,000', 12000, 'currency', { symbol: '¥', before: true }],
+    ['12,000円', 12000, 'currency', { symbol: '円', before: false }],
+    ['₩15,000', 15000, 'currency', { symbol: '₩', before: true }],
+    ['15,000원', 15000, 'currency', { symbol: '원', before: false }],
+    ['-5 €', -5, 'currency', { symbol: ' €', before: false }],
+  ])('%s conserva su moneda', (raw, value, fmt, money) => {
+    expect(parseNumber(raw)).toEqual({ value, fmt, money })
   })
 
   it.each(['', 'Producto', '12/05/2026', '1.2.3', '300 123 4567x', 'abc123', '12.', '1.23.456', 'x'.repeat(40)])('no es número: %s', (raw) => {
@@ -159,5 +173,31 @@ describe('writeXlsx', () => {
 
   it('resume hojas, filas y números', () => {
     expect(summarizeSheets(sheets)).toEqual({ sheets: 2, rows: 4, numbers: 30 })
+  })
+})
+
+describe('monedas en el .xlsx', () => {
+  it('cada moneda tiene su propio formato y "$" sigue igual', () => {
+    const euro = { symbol: ' €', before: false }
+    const pound = { symbol: '£', before: true }
+    const files = unzipSync(
+      writeXlsx([
+        {
+          name: 'A',
+          rows: [
+            [{ v: 5, fmt: 'currency2', money: euro }, { v: 6, fmt: 'currency2', money: euro, bold: true }],
+            [{ v: 7, fmt: 'currency', money: pound }, { v: 8, fmt: 'currency' }],
+          ],
+        },
+      ]),
+    )
+    const styles = strFromU8(files['xl/styles.xml'])
+    expect(styles).toContain('<numFmts count="5">')
+    expect(styles).toContain('<numFmt numFmtId="167" formatCode="#,##0.00&quot; €&quot;"/>')
+    expect(styles).toContain('<numFmt numFmtId="168" formatCode="&quot;£&quot;#,##0"/>')
+    expect(styles).toContain('<cellXfs count="16">')
+    expect(styles.match(/<xf /g)).toHaveLength(17)
+    const xml = strFromU8(files['xl/worksheets/sheet1.xml'])
+    expect([...xml.matchAll(/ s="(\d+)"/g)].map((m) => m[1])).toEqual(['12', '13', '14', '4'])
   })
 })
