@@ -1,6 +1,6 @@
 // Pribatutasun-politika euskaraz (W-156): site/privacidad.html fitxategiko zatien ordena berean.
 export default {
-  source: 'ae8a554ab9e7',
+  source: '6f42029b0ce1',
   slug: 'pribatutasuna',
   segments: [
     'Pribatutasun-politika — DocuSmart',
@@ -74,7 +74,7 @@ export default {
     'Iragarkien pertsonalizazioa desaktiba dezakezu zure Android gailuaren Ezarpenetan (Google → Iragarkiak → Berrezarri/ezabatu publizitate-identifikatzailea).',
     'Zure Premium harpidetza Google Playn kudeatu edo bertan behera utz dezakezu (Play Store → Profila → Ordainketak eta harpidetzak → Harpidetzak).',
     'Webgunean analitika eta publizitatea onartu edo ukatu ditzakezu, eta erabakia nahi duzunean aldatu (ikus 10. atala).',
-    'Aplikazioaren edo gunearen zure erabilerari lotuta zer analitika-datu agregatu dauden jakiteko informazioa eska diezagukezu, edo horiek ezabatzeko eskatu, guri idatziz (ikus kontaktua behean).',
+    'Aplikazioaren edo gunearen erabilerari lotutako datuak ezagutzeko, eguneratzeko, zuzentzeko edo ezabatzeko, edo zure baimena kentzeko eska diezagukezu, guri idatziz (ikus kontaktua behean). Posta horretara bertara erantzungo dizugu.',
     '9. Adingabeak',
     'DocuSmart ez dago bereziki 13 urtetik beherakoei zuzenduta eta ez dugu nahita haurren datu pertsonalik eskatzen.',
     '10. Webgunea eta DocuSmart Web',
@@ -111,6 +111,7 @@ export default {
     '11. Politika honen aldaketak',
     'Politika hau eguneratzen badugu, goiko aldean dagoen "Azken eguneratzea" data aldatuko dugu. Aldaketa garrantzitsua bada, gunean edo aplikazioan jakinaraziko dugu.',
     '12. Kontaktua',
+    'Datuen tratamenduaren arduraduna: <strong>Jhonnatan Bocanegra Rivera</strong>, Mosquera, Cundinamarca, Kolonbia. Eskaerak, kontsultak eta erreklamazioak postaz erantzuten dira.',
     'Politika honi edo zure datuei buruzko galderak badituzu, idatzi hona:',
   ],
 }

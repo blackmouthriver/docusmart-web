@@ -62,7 +62,7 @@ export default {
         'Podem actualitzar aquestes condicions; en fer-ho canviarem la data de dalt. Si el canvi és important, ho avisarem al lloc o a l’app. Els canvis no s’apliquen enrere.',
         'Aquestes condicions es regeixen per les lleis de Colòmbia, sense treure’t la protecció obligatòria que et doni la llei del país on vius.',
       ]],
-      ['Contacte', ['Si tens preguntes sobre aquestes condicions, escriu-nos a:', '{mailbox}']],
+      ['Contacte', ['Responsable de DocuSmart: <strong>Jhonnatan Bocanegra Rivera</strong>, Mosquera, Cundinamarca, Colòmbia.', 'Si tens preguntes sobre aquestes condicions, escriu-nos a:', '{mailbox}']],
     ],
   },
   about: {

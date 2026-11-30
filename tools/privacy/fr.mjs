@@ -1,6 +1,6 @@
 // Politique de confidentialité en français (W-156) : même ordre que les fragments de site/privacidad.html.
 export default {
-  source: 'ae8a554ab9e7',
+  source: '6f42029b0ce1',
   slug: 'confidentialite',
   segments: [
     'Politique de confidentialité — DocuSmart',
@@ -74,7 +74,7 @@ export default {
     'Vous pouvez désactiver la personnalisation des publicités dans les Paramètres de votre appareil Android (Google → Annonces → Réinitialiser/supprimer l’identifiant publicitaire).',
     'Vous pouvez gérer ou annuler votre abonnement Premium depuis Google Play (Play Store → Profil → Paiements et abonnements → Abonnements).',
     'Sur le site web, vous pouvez accepter ou refuser la mesure d’audience et la publicité, et changer votre décision quand vous voulez (voir la section 10).',
-    'Vous pouvez nous demander quelles données agrégées de mesure d’audience sont associées à votre utilisation de l’app ou du site, ou demander leur suppression, en nous écrivant (voir le contact ci-dessous).',
+    'Vous pouvez nous demander de consulter, mettre à jour, corriger ou supprimer les données associées à votre utilisation de l’app ou du site, ou retirer votre autorisation, en nous écrivant (voir le contact ci-dessous). Nous répondrons à cette même adresse e-mail.',
     '9. Mineurs',
     'DocuSmart ne s’adresse pas spécifiquement aux enfants de moins de 13 ans et nous ne demandons pas intentionnellement de données personnelles à des enfants.',
     '10. Site web et DocuSmart Web',
@@ -111,6 +111,7 @@ export default {
     '11. Modifications de cette politique',
     'Si nous mettons à jour cette politique, nous changerons la date de « Dernière mise à jour » en haut de la page. Si la modification est importante, nous l’annoncerons sur le site ou dans l’app.',
     '12. Contact',
+    'Responsable du traitement des données : <strong>Jhonnatan Bocanegra Rivera</strong>, Mosquera, Cundinamarca, Colombie. Les demandes, questions et réclamations sont traitées par e-mail.',
     'Pour toute question sur cette politique ou sur vos données, écrivez-nous à :',
   ],
 }

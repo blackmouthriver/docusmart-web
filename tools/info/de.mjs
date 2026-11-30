@@ -62,7 +62,7 @@ export default {
         'Wir können diese Bedingungen aktualisieren; dann ändern wir das Datum oben. Wichtige Änderungen kündigen wir auf der Website oder in der App an. Änderungen gelten nicht rückwirkend.',
         'Für diese Bedingungen gilt das Recht Kolumbiens, ohne dir den zwingenden Schutz zu nehmen, den dir das Recht deines Wohnsitzlandes gibt.',
       ]],
-      ['Kontakt', ['Wenn du Fragen zu diesen Bedingungen hast, schreib uns an:', '{mailbox}']],
+      ['Kontakt', ['Verantwortlich für DocuSmart: <strong>Jhonnatan Bocanegra Rivera</strong>, Mosquera, Cundinamarca, Kolumbien.', 'Wenn du Fragen zu diesen Bedingungen hast, schreib uns an:', '{mailbox}']],
     ],
   },
   about: {

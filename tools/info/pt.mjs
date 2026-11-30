@@ -62,7 +62,7 @@ export default {
         'Podemos atualizar estes termos; ao fazer isso, mudaremos a data acima. Se a mudança for importante, avisaremos no site ou no app. As mudanças não têm efeito retroativo.',
         'Estes termos são regidos pelas leis da Colômbia, sem tirar de você a proteção obrigatória dada pela lei do país onde mora.',
       ]],
-      ['Contato', ['Se tiver dúvidas sobre estes termos, escreva para:', '{mailbox}']],
+      ['Contato', ['Responsável pelo DocuSmart: <strong>Jhonnatan Bocanegra Rivera</strong>, Mosquera, Cundinamarca, Colômbia.', 'Se tiver dúvidas sobre estes termos, escreva para:', '{mailbox}']],
     ],
   },
   about: {

@@ -1,6 +1,6 @@
 // Política de privacidade em português (W-156): mesma ordem dos fragmentos de site/privacidad.html.
 export default {
-  source: 'ae8a554ab9e7',
+  source: '6f42029b0ce1',
   slug: 'privacidade',
   segments: [
     'Política de privacidade — DocuSmart',
@@ -74,7 +74,7 @@ export default {
     'Você pode desativar a personalização de anúncios nas Configurações do seu dispositivo Android (Google → Anúncios → Redefinir/excluir o identificador de publicidade).',
     'Você pode gerenciar ou cancelar sua assinatura Premium no Google Play (Play Store → Perfil → Pagamentos e assinaturas → Assinaturas).',
     'No site, você pode aceitar ou recusar a análise de uso e a publicidade, e mudar sua decisão quando quiser (ver seção 10).',
-    'Você pode nos pedir informações sobre quais dados agregados de análise de uso existem associados ao seu uso do app ou do site, ou pedir a exclusão deles, escrevendo para nós (ver contato abaixo).',
+    'Você pode nos pedir para conhecer, atualizar, corrigir ou apagar os dados associados ao seu uso do app ou do site, ou retirar a sua autorização, escrevendo para nós (veja o contato abaixo). Responderemos por esse mesmo e-mail.',
     '9. Menores de idade',
     'O DocuSmart não é dirigido especificamente a menores de 13 anos e não solicitamos intencionalmente dados pessoais de crianças.',
     '10. Site e DocuSmart Web',
@@ -111,6 +111,7 @@ export default {
     '11. Mudanças nesta política',
     'Se atualizarmos esta política, mudaremos a data de "Última atualização" na parte superior. Se a mudança for importante, avisaremos no site ou no app.',
     '12. Contato',
+    'Responsável pelo tratamento dos dados: <strong>Jhonnatan Bocanegra Rivera</strong>, Mosquera, Cundinamarca, Colômbia. Os pedidos, consultas e reclamações são atendidos por e-mail.',
     'Para perguntas sobre esta política ou sobre os seus dados, escreva para nós em:',
   ],
 }

@@ -1,6 +1,6 @@
 // Privacy policy in English (W-156): same order as the segments of site/privacidad.html.
 export default {
-  source: 'ae8a554ab9e7',
+  source: '6f42029b0ce1',
   slug: 'privacy',
   segments: [
     'Privacy Policy — DocuSmart',
@@ -74,7 +74,7 @@ export default {
     'You can turn off ad personalization in your Android device’s Settings (Google → Ads → Reset/delete advertising ID).',
     'You can manage or cancel your Premium subscription from Google Play (Play Store → Profile → Payments &amp; subscriptions → Subscriptions).',
     'On the website you can accept or decline analytics and advertising, and change your decision whenever you want (see section 10).',
-    'You can ask us what aggregated analytics data exists associated with your use of the app or the site, or request its deletion, by writing to us (see contact below).',
+    'You can ask us to access, update, correct or delete the data associated with your use of the app or the site, or withdraw your authorization, by writing to us (see contact below). We will reply to that same email address.',
     '9. Minors',
     'DocuSmart is not specifically directed at children under 13 and we do not intentionally request personal data from children.',
     '10. Website and DocuSmart Web',
@@ -111,6 +111,7 @@ export default {
     '11. Changes to this policy',
     'If we update this policy, we will change the "Last updated" date at the top. If the change is important, we will announce it on the site or in the app.',
     '12. Contact',
+    'Data controller: <strong>Jhonnatan Bocanegra Rivera</strong>, Mosquera, Cundinamarca, Colombia. Requests, queries and complaints are handled by email.',
     'For questions about this policy or about your data, write to us at:',
   ],
 }

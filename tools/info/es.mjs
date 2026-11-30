@@ -62,7 +62,7 @@ export default {
         "Estos términos se rigen por las leyes de Colombia, sin quitarte la protección obligatoria que te dé la ley del país donde vives.",
       ]],
       ["Contacto", [
-        "Si tienes preguntas sobre estos términos, escríbenos a:",
+        "Responsable de DocuSmart: <strong>Jhonnatan Bocanegra Rivera</strong>, Mosquera, Cundinamarca, Colombia.", "Si tienes preguntas sobre estos términos, escríbenos a:",
         "{mailbox}",
       ]],
     ],

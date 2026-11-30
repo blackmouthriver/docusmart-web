@@ -1,6 +1,6 @@
 // Datenschutzerklärung auf Deutsch (W-156): gleiche Reihenfolge wie die Segmente von site/privacidad.html.
 export default {
-  source: 'ae8a554ab9e7',
+  source: '6f42029b0ce1',
   slug: 'datenschutz',
   segments: [
     'Datenschutzerklärung — DocuSmart',
@@ -74,7 +74,7 @@ export default {
     'Du kannst die Personalisierung von Werbung in den Einstellungen deines Android-Geräts deaktivieren (Google → Werbung → Werbe-ID zurücksetzen/löschen).',
     'Du kannst dein Premium-Abo bei Google Play verwalten oder kündigen (Play Store → Profil → Zahlungen und Abos → Abos).',
     'Auf der Website kannst du Analyse und Werbung akzeptieren oder ablehnen und deine Entscheidung jederzeit ändern (siehe Abschnitt 10).',
-    'Du kannst bei uns Auskunft darüber verlangen, welche aggregierten Analysedaten zu deiner Nutzung der App oder der Website vorliegen, oder ihre Löschung beantragen, indem du uns schreibst (siehe Kontakt unten).',
+    'Du kannst uns bitten, die mit deiner Nutzung der App oder der Website verbundenen Daten einzusehen, zu aktualisieren, zu berichtigen oder zu löschen, oder deine Einwilligung widerrufen, indem du uns schreibst (siehe Kontakt unten). Wir antworten an dieselbe E-Mail-Adresse.',
     '9. Minderjährige',
     'DocuSmart richtet sich nicht speziell an Kinder unter 13 Jahren, und wir fragen nicht absichtlich nach personenbezogenen Daten von Kindern.',
     '10. Website und DocuSmart Web',
@@ -111,6 +111,7 @@ export default {
     '11. Änderungen dieser Erklärung',
     'Wenn wir diese Erklärung aktualisieren, ändern wir das Datum bei „Zuletzt aktualisiert“ oben. Wichtige Änderungen kündigen wir auf der Website oder in der App an.',
     '12. Kontakt',
+    'Verantwortlich für die Datenverarbeitung: <strong>Jhonnatan Bocanegra Rivera</strong>, Mosquera, Cundinamarca, Kolumbien. Anfragen und Beschwerden werden per E-Mail bearbeitet.',
     'Bei Fragen zu dieser Erklärung oder zu deinen Daten schreib uns an:',
   ],
 }

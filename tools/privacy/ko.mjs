@@ -1,6 +1,6 @@
 // Privacy policy in Korean (W-156): same order as the segments of site/privacidad.html.
 export default {
-  source: 'ae8a554ab9e7',
+  source: '6f42029b0ce1',
   slug: 'privacy',
   segments: [
     '개인정보 처리방침 — DocuSmart',
@@ -74,7 +74,7 @@ export default {
     'Android 기기의 설정에서 광고 개인 최적화를 끌 수 있습니다(Google → 광고 → 광고 ID 재설정/삭제).',
     'Google Play에서 Premium 구독을 관리하거나 해지할 수 있습니다(Play 스토어 → 프로필 → 결제 및 정기 결제 → 정기 결제).',
     '웹사이트에서 분석과 광고에 동의하거나 거부할 수 있으며, 언제든지 결정을 바꿀 수 있습니다(10항 참조).',
-    '앱이나 사이트 이용과 관련된 어떤 집계 분석 데이터가 있는지 당사에 문의하거나 그 삭제를 요청할 수 있습니다(아래 문의 참조).',
+    '앱이나 사이트 이용과 관련된 데이터의 열람, 업데이트, 정정, 삭제를 요청하거나 동의를 철회하려면 저희에게 메일을 보내 주세요(아래 문의 참조). 같은 이메일 주소로 답변해 드립니다.',
     '9. 미성년자',
     'DocuSmart는 특별히 만 13세 미만을 대상으로 하지 않으며, 의도적으로 아동의 개인정보를 요청하지 않습니다.',
     '10. 웹사이트와 DocuSmart Web',
@@ -111,6 +111,7 @@ export default {
     '11. 처리방침의 변경',
     '이 처리방침을 업데이트하면 상단의 "최종 업데이트" 날짜를 변경합니다. 중요한 변경은 사이트나 앱에서 알립니다.',
     '12. 문의',
+    '데이터 처리 책임자: <strong>Jhonnatan Bocanegra Rivera</strong>, Mosquera, Cundinamarca, 콜롬비아. 요청, 문의, 이의 제기는 이메일로 처리합니다.',
     '이 처리방침이나 내 데이터에 대해 궁금한 점이 있으면 다음 주소로 보내 주세요.',
   ],
 }

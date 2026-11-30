@@ -62,7 +62,7 @@ export default {
         '我们可能会更新本条款，届时会更改上方的日期。如有重大变更，我们会在网站或应用中通知。变更不具有追溯力。',
         '本条款受哥伦比亚法律管辖，但不剥夺你居住国家/地区法律给予你的强制性保护。',
       ]],
-      ['联系我们', ['如对本条款有任何疑问，请发送邮件至：', '{mailbox}']],
+      ['联系我们', ['DocuSmart 负责人：<strong>Jhonnatan Bocanegra Rivera</strong>, Mosquera, Cundinamarca，哥伦比亚。', '如对本条款有任何疑问，请发送邮件至：', '{mailbox}']],
     ],
   },
   about: {

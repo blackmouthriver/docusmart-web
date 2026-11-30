@@ -1,6 +1,6 @@
 // Política de privacitat en català (W-156): mateix ordre que els fragments de site/privacidad.html.
 export default {
-  source: 'ae8a554ab9e7',
+  source: '6f42029b0ce1',
   slug: 'privacitat',
   segments: [
     'Política de privacitat — DocuSmart',
@@ -74,7 +74,7 @@ export default {
     'Pots desactivar la personalització d’anuncis des de la Configuració del teu dispositiu Android (Google → Anuncis → Restableix/suprimeix l’identificador de publicitat).',
     'Pots gestionar o cancel·lar la teva subscripció Premium des de Google Play (Play Store → Perfil → Pagaments i subscripcions → Subscripcions).',
     'Al lloc web pots acceptar o rebutjar l’analítica i la publicitat, i canviar la teva decisió quan vulguis (consulta la secció 10).',
-    'Pots sol·licitar-nos informació sobre quines dades d’analítica agregada hi ha associades al teu ús de l’app o del lloc, o demanar que s’eliminin, escrivint-nos (consulta el contacte més avall).',
+    'Pots demanar-nos conèixer, actualitzar, corregir o esborrar les dades associades al teu ús de l’app o del lloc, o retirar la teva autorització, escrivint-nos (vegeu el contacte a baix). Et respondrem al mateix correu.',
     '9. Menors d’edat',
     'DocuSmart no s’adreça específicament a menors de 13 anys i no sol·licitem intencionadament dades personals d’infants.',
     '10. Lloc web i DocuSmart Web',
@@ -111,6 +111,7 @@ export default {
     '11. Canvis en aquesta política',
     'Si actualitzem aquesta política, canviarem la data d’"Última actualització" a la part superior. Si el canvi és important, ho avisarem al lloc o a l’app.',
     '12. Contacte',
+    'Responsable del tractament de les dades: <strong>Jhonnatan Bocanegra Rivera</strong>, Mosquera, Cundinamarca, Colòmbia. Les peticions, consultes i reclamacions s’atenen per correu.',
     'Per a preguntes sobre aquesta política o sobre les teves dades, escriu-nos a:',
   ],
 }

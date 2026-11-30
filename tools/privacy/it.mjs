@@ -1,6 +1,6 @@
 // Informativa sulla privacy in italiano (W-156): stesso ordine dei frammenti di site/privacidad.html.
 export default {
-  source: 'ae8a554ab9e7',
+  source: '6f42029b0ce1',
   slug: 'privacy',
   segments: [
     'Informativa sulla privacy — DocuSmart',
@@ -74,7 +74,7 @@ export default {
     'Puoi disattivare la personalizzazione degli annunci dalle Impostazioni del tuo dispositivo Android (Google → Annunci → Reimposta/elimina l’identificatore pubblicitario).',
     'Puoi gestire o annullare il tuo abbonamento Premium da Google Play (Play Store → Profilo → Pagamenti e abbonamenti → Abbonamenti).',
     'Sul sito web puoi accettare o rifiutare l’analisi di utilizzo e la pubblicità, e cambiare la tua decisione quando vuoi (vedi sezione 10).',
-    'Puoi chiederci informazioni su quali dati aggregati di analisi di utilizzo esistono associati al tuo uso dell’app o del sito, oppure chiederne l’eliminazione, scrivendoci (vedi contatti più sotto).',
+    'Puoi chiederci di conoscere, aggiornare, correggere o cancellare i dati associati al tuo uso dell’app o del sito, o revocare la tua autorizzazione, scrivendoci (vedi i contatti in basso). Risponderemo allo stesso indirizzo e-mail.',
     '9. Minori',
     'DocuSmart non è rivolto specificamente ai minori di 13 anni e non richiediamo intenzionalmente dati personali di bambini.',
     '10. Sito web e DocuSmart Web',
@@ -111,6 +111,7 @@ export default {
     '11. Modifiche a questa informativa',
     'Se aggiorniamo questa informativa, cambieremo la data di "Ultimo aggiornamento" nella parte superiore. Se la modifica è importante, la annunceremo sul sito o nell’app.',
     '12. Contatti',
+    'Titolare del trattamento dei dati: <strong>Jhonnatan Bocanegra Rivera</strong>, Mosquera, Cundinamarca, Colombia. Le richieste, le domande e i reclami vengono gestiti via e-mail.',
     'Per domande su questa informativa o sui tuoi dati, scrivici a:',
   ],
 }

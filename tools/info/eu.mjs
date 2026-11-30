@@ -62,7 +62,7 @@ export default {
         'Baldintza hauek egunera ditzakegu; hala egitean goiko data aldatuko dugu. Aldaketa garrantzitsua bada, gunean edo aplikazioan jakinaraziko dugu. Aldaketek ez dute atzerako eraginik.',
         'Baldintza hauek Kolonbiako legeen mende daude, bizi zaren herrialdeko legeak ematen dizun nahitaezko babesa kendu gabe.',
       ]],
-      ['Kontaktua', ['Baldintza hauei buruzko galderarik baduzu, idatzi hona:', '{mailbox}']],
+      ['Kontaktua', ['DocuSmarten arduraduna: <strong>Jhonnatan Bocanegra Rivera</strong>, Mosquera, Cundinamarca, Kolonbia.', 'Baldintza hauei buruzko galderarik baduzu, idatzi hona:', '{mailbox}']],
     ],
   },
   about: {

@@ -1,6 +1,6 @@
 // Privacy policy in Simplified Chinese (W-156): same order as the segments of site/privacidad.html.
 export default {
-  source: 'ae8a554ab9e7',
+  source: '6f42029b0ce1',
   slug: 'privacy',
   segments: [
     '隐私政策 — DocuSmart',
@@ -74,7 +74,7 @@ export default {
     '你可以在 Android 设备的“设置”中关闭广告个性化（Google → 广告 → 重置/删除广告 ID）。',
     '你可以在 Google Play 中管理或取消 Premium 订阅（Play 商店 → 个人资料 → 付款和订阅 → 订阅）。',
     '在网站上，你可以接受或拒绝分析和广告，并可随时更改决定（见第 10 节）。',
-    '你可以写信给我们（见下方联系方式），询问存在哪些与你使用应用或网站相关的汇总分析数据，或要求将其删除。',
+    '你可以写信给我们（见下方联系方式），要求查阅、更新、更正或删除与你使用应用或网站相关的数据，或撤回你的授权。我们会回复到同一邮箱。',
     '9. 未成年人',
     'DocuSmart 并非专门面向 13 岁以下儿童，我们也不会有意索取儿童的个人数据。',
     '10. 网站和 DocuSmart Web',
@@ -111,6 +111,7 @@ export default {
     '11. 本政策的变更',
     '如果我们更新本政策，会更改顶部的“最后更新”日期。如有重大变更，我们会在网站或应用中通知。',
     '12. 联系我们',
+    '数据处理负责人：<strong>Jhonnatan Bocanegra Rivera</strong>, Mosquera, Cundinamarca，哥伦比亚。请求、咨询和投诉均通过邮件处理。',
     '如对本政策或你的数据有任何疑问，请发送邮件至：',
   ],
 }
