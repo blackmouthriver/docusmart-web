@@ -608,8 +608,8 @@ export const SHOTS = [
         id: 'opciones',
         run: async ({ host, files }) => {
           await pickVideo(host, files)
-          // «Tamaño máximo»: WhatsApp (sin límite, Discord, WhatsApp, correo, otro).
-          await host.locator('.segmented').first().locator('button').nth(2).click()
+          // «Tamaño máximo»: WhatsApp (sin límite, Discord, correo, WhatsApp, otro).
+          await host.locator('.segmented').first().locator('button').nth(3).click()
           await host.page().waitForTimeout(300)
         },
         maxHeight: { escritorio: 900, movil: 1100 },

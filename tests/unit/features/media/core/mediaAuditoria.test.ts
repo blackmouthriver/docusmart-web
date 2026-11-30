@@ -43,7 +43,7 @@ describe('recorte exacto (W-146.9)', () => {
 
 describe('comprimir a un tamaño (W-146.9)', () => {
   it('reparte la tasa de bits entre video y audio y baja el alto si hace falta', () => {
-    expect(SIZE_TARGETS.map((t) => t.mb)).toEqual([10, 16, 25])
+    expect(SIZE_TARGETS.map((t) => t.mb)).toEqual([20, 25, 64])
     // 16 MB en 60 s: unos 2,1 Mbit/s en total.
     const wa = bitratePlan(16 * 1024 * 1024, 60, true)!
     expect(wa.audioBps).toBe(128_000)

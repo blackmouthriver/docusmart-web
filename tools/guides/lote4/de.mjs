@@ -65,7 +65,7 @@ export default {
       slug: 'video-fuer-whatsapp-komprimieren',
       title: 'Video für WhatsApp oder E-Mail komprimieren, kostenlos | DocuSmart',
       description:
-        'Verkleinere ein Video, damit es in WhatsApp (16 MB), eine E-Mail (25 MB) oder Discord (10 MB) passt, oder wähle die Komprimierungsstufe. Kostenlos, ohne Upload.',
+        'Verkleinere ein Video, damit es in WhatsApp (64 MB), eine E-Mail (25 MB) oder Discord (20 MB) passt, oder wähle die Komprimierungsstufe. Kostenlos, ohne Upload.',
       h1: 'Ein Video für WhatsApp komprimieren',
       lead: 'Handyvideos sind groß, und WhatsApp, E-Mail und Discord haben ein Limit. Video komprimieren bringt sie unter dieses Limit, ohne dass du das Video verlierst.',
       sections: [
@@ -78,7 +78,7 @@ export default {
         {
           h2: 'Schritt für Schritt: auf eine Größe komprimieren',
           body: [
-            'Öffne [Video komprimieren](/comprimir-video) und wähle das Video. Unter **Maximale Größe** wählst du **WhatsApp (16 MB)**, **E-Mail (25 MB)**, **Discord (10 MB)** oder **Andere**, um die gewünschten MB selbst einzugeben, wie im Bild. DocuSmart berechnet Qualität und Bildmaße anhand der Dauer, und wenn das Ergebnis zu groß ist, versucht es das Tool noch einmal.',
+            'Öffne [Video komprimieren](/comprimir-video) und wähle das Video. Unter **Maximale Größe** wählst du **WhatsApp (64 MB)**, **E-Mail (25 MB)**, **Discord (20 MB)** oder **Andere**, um die gewünschten MB selbst einzugeben, wie im Bild. DocuSmart berechnet Qualität und Bildmaße anhand der Dauer, und wenn das Ergebnis zu groß ist, versucht es das Tool noch einmal.',
             'Tippe auf **Video komprimieren**. Am Ende siehst du, wie groß das Video war und wie groß es jetzt ist, mit der Ersparnis in Prozent, und einen Player, um das Ergebnis vor dem Herunterladen zu prüfen.',
           ],
         },
@@ -110,14 +110,14 @@ export default {
       ],
       steps: [
         { name: 'Video komprimieren öffnen', text: 'Öffne docusmart.online/de/video-komprimieren und wähle das Video.' },
-        { name: 'Limit wählen', text: 'WhatsApp (16 MB), E-Mail (25 MB), Discord (10 MB) oder eine andere Größe.' },
+        { name: 'Limit wählen', text: 'WhatsApp (64 MB), E-Mail (25 MB), Discord (20 MB) oder eine andere Größe.' },
         { name: 'Komprimieren', text: 'Tippe auf Video komprimieren und sieh, wie viel gespart wurde.' },
         { name: 'Prüfen und herunterladen', text: 'Spiel es ab und lade es herunter oder teile es.' },
       ],
       faq: [
-        ['Wie groß darf ein Video in WhatsApp sein?', 'Als normales Video bis zu 16 MB. Deshalb ist das eine der Optionen unter Maximale Größe.'],
+        ['Wie groß darf ein Video in WhatsApp sein?', 'Als normales Video bis zu 100 MB bei schneller und 64 MB bei langsamer Verbindung; als Dokument bis zu 2 GB. Die Option verwendet 64 MB, damit es in beiden Fällen passt.'],
         ['Sieht das Video schlechter aus?', 'Das hängt davon ab, wie stark es verkleinert werden muss. Mit Leicht oder Empfohlen merkt man es auf dem Handy kaum, mit Stark schon.'],
-        ['Was mache ich, wenn ein sehr langes Video nicht in 16 MB passt?', 'Kürze es oder teile es mit Audio oder Video schneiden in mehrere Teile; je kürzer, desto besser die Qualität bei gleicher Größe.'],
+        ['Was mache ich, wenn ein sehr langes Video nicht in 64 MB passt?', 'Kürze es oder teile es mit Audio oder Video schneiden in mehrere Teile; je kürzer, desto besser die Qualität bei gleicher Größe.'],
       ],
     },
     'recortar-un-video-o-un-audio': {
@@ -516,7 +516,7 @@ export default {
       'Audio fertig: Player mit der extrahierten MP3, der Dateiname und die Schaltflächen Herunterladen, Teilen, Google Drive und Dropbox.',
     ],
     'comprimir-un-video-para-whatsapp': [
-      'Video komprimieren mit dem geladenen Video vacaciones.mp4 und der Option Maximale Größe auf WhatsApp (16 MB), daneben Nach Qualität, Discord (10 MB), E-Mail (25 MB) und Andere, und der Schaltfläche Video komprimieren.',
+      'Video komprimieren mit dem geladenen Video vacaciones.mp4 und der Option Maximale Größe auf WhatsApp (64 MB), daneben Nach Qualität, Discord (20 MB), E-Mail (25 MB) und Andere, und der Schaltfläche Video komprimieren.',
       'Komprimiertes Video fertig: Größe vorher und nachher mit der Ersparnis, ein Player zum Prüfen, der Dateiname und die Schaltfläche Herunterladen.',
     ],
     'recortar-un-video-o-un-audio': [

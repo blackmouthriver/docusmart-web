@@ -65,7 +65,7 @@ export default {
       slug: 'compress-video-for-whatsapp',
       title: '如何免费压缩视频，用 WhatsApp 或邮件发送 | DocuSmart',
       description:
-        '减小视频体积，使其符合 WhatsApp（16 MB）、邮件（25 MB）或 Discord（10 MB）的限制，也可以自选压缩程度。免费使用，视频无需上传。',
+        '减小视频体积，使其符合 WhatsApp（64 MB）、邮件（25 MB）或 Discord（20 MB）的限制，也可以自选压缩程度。免费使用，视频无需上传。',
       h1: '如何压缩视频以便用 WhatsApp 发送',
       lead: '手机拍的视频很大，而 WhatsApp、邮件和 Discord 都有大小限制。压缩视频能把它们降到限制以内，又不用舍弃视频。',
       sections: [
@@ -78,7 +78,7 @@ export default {
         {
           h2: '操作步骤：压缩到指定大小',
           body: [
-            '打开[压缩视频](/comprimir-video)，选择视频。在**最大大小**中选择 **WhatsApp（16 MB）**、**邮件（25 MB）**、**Discord（10 MB）**，或选择**其他**，输入你需要的 MB 数，如图所示。DocuSmart 会根据时长计算画质和画面尺寸；如果结果超出，会再试一次。',
+            '打开[压缩视频](/comprimir-video)，选择视频。在**最大大小**中选择 **WhatsApp（64 MB）**、**邮件（25 MB）**、**Discord（20 MB）**，或选择**其他**，输入你需要的 MB 数，如图所示。DocuSmart 会根据时长计算画质和画面尺寸；如果结果超出，会再试一次。',
             '点击**压缩视频**。完成后，你会看到压缩前后的大小和节省的百分比，还有一个播放器，可以在下载前检查效果。',
           ],
         },
@@ -110,14 +110,14 @@ export default {
       ],
       steps: [
         { name: '打开压缩视频', text: '打开 docusmart.online/zh/compress-video，选择视频。' },
-        { name: '选择限制', text: 'WhatsApp（16 MB）、邮件（25 MB）、Discord（10 MB）或其他大小。' },
+        { name: '选择限制', text: 'WhatsApp（64 MB）、邮件（25 MB）、Discord（20 MB）或其他大小。' },
         { name: '压缩', text: '点击“压缩视频”，看看节省了多少。' },
         { name: '检查并下载', text: '播放确认后，下载或分享。' },
       ],
       faq: [
-        ['WhatsApp 的视频最大可以多大？', '作为普通视频发送时，最大 16 MB。所以“最大大小”中有这个选项。'],
+        ['WhatsApp 的视频最大可以多大？', '作为普通视频发送时，网络较快可达 100 MB，网络较慢为 64 MB；作为文档发送可达 2 GB。该选项采用 64 MB，两种情况都适用。'],
         ['画质会变差吗？', '取决于需要减小多少。选择“轻度”或“推荐”，在手机上几乎看不出差别；选择“强力”则能看出来。'],
-        ['很长的视频压不到 16 MB 怎么办？', '用“剪切音频或视频”剪短或分成几段；时长越短，同样大小下画质越好。'],
+        ['很长的视频压不到 64 MB 怎么办？', '用“剪切音频或视频”剪短或分成几段；时长越短，同样大小下画质越好。'],
       ],
     },
     'recortar-un-video-o-un-audio': {
@@ -516,7 +516,7 @@ export default {
       '音频已完成：提取的 MP3 播放器、文件名，以及下载、分享、Google Drive 和 Dropbox 按钮。',
     ],
     'comprimir-un-video-para-whatsapp': [
-      '压缩视频：已载入 vacaciones.mp4 视频，“最大大小”选择了 WhatsApp（16 MB），旁边还有按质量、Discord（10 MB）、邮件（25 MB）和其他，以及“压缩视频”按钮。',
+      '压缩视频：已载入 vacaciones.mp4 视频，“最大大小”选择了 WhatsApp（64 MB），旁边还有按质量、Discord（20 MB）、邮件（25 MB）和其他，以及“压缩视频”按钮。',
       '视频压缩完成：显示压缩前后的大小和减小的比例、用于检查的播放器、文件名 vacaciones-comprimido.mp4 和下载按钮。',
     ],
     'recortar-un-video-o-un-audio': [

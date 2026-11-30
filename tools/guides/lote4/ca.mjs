@@ -65,7 +65,7 @@ export default {
       slug: 'comprimir-un-video-per-a-whatsapp',
       title: "Com comprimir un vídeo per a WhatsApp o el correu, gratis | DocuSmart",
       description:
-        "Redueix el pes d'un vídeo perquè entri a WhatsApp (16 MB), al correu (25 MB) o a Discord (10 MB), o tria el nivell de compressió. Gratis i sense pujar el vídeo.",
+        "Redueix el pes d'un vídeo perquè entri a WhatsApp (64 MB), al correu (25 MB) o a Discord (20 MB), o tria el nivell de compressió. Gratis i sense pujar el vídeo.",
       h1: "Com comprimir un vídeo per a WhatsApp",
       lead: "Els vídeos del mòbil pesen molt i WhatsApp, el correu o Discord tenen un límit. Comprimir vídeo els deixa per sota d'aquest límit sense que perdis el vídeo.",
       sections: [
@@ -78,7 +78,7 @@ export default {
         {
           h2: "Pas a pas: comprimir a una mida",
           body: [
-            "Obre [Comprimir vídeo](/comprimir-video) i tria el vídeo. A **Mida màxima** tria **WhatsApp (16 MB)**, **Correu (25 MB)**, **Discord (10 MB)** o **Altre** per escriure els MB que necessites, com a la imatge. DocuSmart calcula la qualitat i la mida de la imatge segons la durada, i si el resultat se'n passa, ho torna a provar.",
+            "Obre [Comprimir vídeo](/comprimir-video) i tria el vídeo. A **Mida màxima** tria **WhatsApp (64 MB)**, **Correu (25 MB)**, **Discord (20 MB)** o **Altre** per escriure els MB que necessites, com a la imatge. DocuSmart calcula la qualitat i la mida de la imatge segons la durada, i si el resultat se'n passa, ho torna a provar.",
             "Toca **Comprimeix el vídeo**. En acabar veuràs quant pesava i quant pesa ara, amb el percentatge que s'ha estalviat, i un reproductor per revisar com ha quedat abans de baixar-lo.",
           ],
         },
@@ -110,14 +110,14 @@ export default {
       ],
       steps: [
         { name: "Obre Comprimir vídeo", text: "Entra a docusmart.online/ca/comprimir-video i tria el vídeo." },
-        { name: "Tria el límit", text: "WhatsApp (16 MB), correu (25 MB), Discord (10 MB) o una altra mida." },
+        { name: "Tria el límit", text: "WhatsApp (64 MB), correu (25 MB), Discord (20 MB) o una altra mida." },
         { name: "Comprimeix", text: "Toca Comprimeix el vídeo i mira quant s'ha estalviat." },
         { name: "Revisa i baixa", text: "Reprodueix-lo i baixa'l o comparteix-lo." },
       ],
       faq: [
-        ["Quant pot pesar un vídeo a WhatsApp?", "Com a vídeo normal, fins a 16 MB. Per això aquesta és una de les opcions de Mida màxima."],
+        ["Quant pot pesar un vídeo a WhatsApp?", 'Com a vídeo normal, fins a 100 MB amb una bona connexió i 64 MB amb una de lenta; com a document, fins a 2 GB. L’opció fa servir 64 MB perquè vagi bé en tots dos casos.'],
         ["El vídeo es veu pitjor?", "Depèn de quant calgui reduir-lo. Amb Lleugera o Recomanada gairebé no es nota en un mòbil; amb Forta, sí."],
-        ["Què faig si un vídeo molt llarg no entra en 16 MB?", "Retalla'l o divideix-lo en parts amb Retallar àudio o vídeo; com menys durada, millor qualitat amb el mateix pes."],
+        ["Què faig si un vídeo molt llarg no entra en 64 MB?", "Retalla'l o divideix-lo en parts amb Retallar àudio o vídeo; com menys durada, millor qualitat amb el mateix pes."],
       ],
     },
     'recortar-un-video-o-un-audio': {
@@ -516,7 +516,7 @@ export default {
       "Àudio a punt: reproductor de l'MP3 extret, el nom del fitxer i els botons Descarrega, Comparteix, Google Drive i Dropbox.",
     ],
     'comprimir-un-video-para-whatsapp': [
-      "Comprimir vídeo amb el vídeo vacaciones.mp4 carregat i l'opció Mida màxima a WhatsApp (16 MB), al costat de Per qualitat, Discord (10 MB), Correu (25 MB) i Altre, i el botó Comprimeix el vídeo.",
+      "Comprimir vídeo amb el vídeo vacaciones.mp4 carregat i l'opció Mida màxima a WhatsApp (64 MB), al costat de Per qualitat, Discord (20 MB), Correu (25 MB) i Altre, i el botó Comprimeix el vídeo.",
       "Vídeo comprimit a punt: el pes abans i després amb el que s'ha estalviat, un reproductor per revisar-lo, el nom del fitxer i el botó Descarrega.",
     ],
     'recortar-un-video-o-un-audio': [

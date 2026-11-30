@@ -65,7 +65,7 @@ export default {
       slug: 'compress-a-video-for-whatsapp',
       title: 'How to compress a video for WhatsApp or email, free | DocuSmart',
       description:
-        'Reduce the size of a video so it fits in WhatsApp (16 MB), email (25 MB) or Discord (10 MB), or choose the compression level. Free and without uploading the video.',
+        'Reduce the size of a video so it fits in WhatsApp (64 MB), email (25 MB) or Discord (20 MB), or choose the compression level. Free and without uploading the video.',
       h1: 'How to compress a video for WhatsApp',
       lead: 'Phone videos are big, and WhatsApp, email and Discord all have a limit. Compress video gets them under that limit without you having to give up the video.',
       sections: [
@@ -78,7 +78,7 @@ export default {
         {
           h2: 'Step by step: compress to a size',
           body: [
-            'Open [Compress video](/comprimir-video) and choose the video. Under **Maximum size** pick **WhatsApp (16 MB)**, **Email (25 MB)**, **Discord (10 MB)** or **Other** to enter the MB you need, as in the image. DocuSmart works out the quality and the frame size from the length, and if the result goes over, it tries again.',
+            'Open [Compress video](/comprimir-video) and choose the video. Under **Maximum size** pick **WhatsApp (64 MB)**, **Email (25 MB)**, **Discord (20 MB)** or **Other** to enter the MB you need, as in the image. DocuSmart works out the quality and the frame size from the length, and if the result goes over, it tries again.',
             "Press **Compress video**. When it finishes you'll see how big it was and how big it is now, with the percentage saved, and a player to check how it turned out before downloading it.",
           ],
         },
@@ -110,14 +110,14 @@ export default {
       ],
       steps: [
         { name: 'Open Compress video', text: 'Go to docusmart.online/en/compress-video and choose the video.' },
-        { name: 'Choose the limit', text: 'WhatsApp (16 MB), email (25 MB), Discord (10 MB) or another size.' },
+        { name: 'Choose the limit', text: 'WhatsApp (64 MB), email (25 MB), Discord (20 MB) or another size.' },
         { name: 'Compress', text: 'Press Compress video and see how much you saved.' },
         { name: 'Check and download', text: 'Play it, then download or share it.' },
       ],
       faq: [
-        ['How big can a video be on WhatsApp?', "As a regular video, up to 16 MB. That's why it's one of the Maximum size options."],
+        ['How big can a video be on WhatsApp?', 'As a regular video, up to 100 MB on a fast connection and 64 MB on a slow one; as a document, up to 2 GB. The option uses 64 MB so that it works in both cases.'],
         ['Does the video look worse?', "It depends on how much it has to be reduced. With Light or Recommended you'll hardly notice on a phone; with Strong you will."],
-        ["What if a very long video won't fit in 16 MB?", 'Shorten it or split it into parts with Trim audio or video; the shorter it is, the better the quality at the same size.'],
+        ["What if a very long video won't fit in 64 MB?", 'Shorten it or split it into parts with Trim audio or video; the shorter it is, the better the quality at the same size.'],
       ],
     },
     'recortar-un-video-o-un-audio': {
@@ -516,7 +516,7 @@ export default {
       'Audio ready: player with the extracted MP3, the file name and the Download, Share, Google Drive and Dropbox buttons.',
     ],
     'comprimir-un-video-para-whatsapp': [
-      'Compress video with the video vacaciones.mp4 loaded and Maximum size set to WhatsApp (16 MB), next to By quality, Discord (10 MB), Email (25 MB) and Other, and the Compress video button.',
+      'Compress video with the video vacaciones.mp4 loaded and Maximum size set to WhatsApp (64 MB), next to By quality, Discord (20 MB), Email (25 MB) and Other, and the Compress video button.',
       'Compressed video ready: its size before and after, a player to check it, the name vacaciones-compressed.mp4 and the Download button.',
     ],
     'recortar-un-video-o-un-audio': [

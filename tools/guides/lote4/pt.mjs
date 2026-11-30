@@ -65,7 +65,7 @@ export default {
       slug: 'comprimir-um-video-para-whatsapp',
       title: 'Como comprimir um vídeo para WhatsApp ou e-mail, grátis | DocuSmart',
       description:
-        'Reduza o peso de um vídeo para que caiba no WhatsApp (16 MB), no e-mail (25 MB) ou no Discord (10 MB), ou escolha o nível de compressão. Grátis e sem enviar o vídeo.',
+        'Reduza o peso de um vídeo para que caiba no WhatsApp (64 MB), no e-mail (25 MB) ou no Discord (20 MB), ou escolha o nível de compressão. Grátis e sem enviar o vídeo.',
       h1: 'Como comprimir um vídeo para WhatsApp',
       lead: 'Os vídeos do celular pesam muito, e o WhatsApp, o e-mail e o Discord têm um limite. O Comprimir vídeo os deixa abaixo desse limite sem que você perca o vídeo.',
       sections: [
@@ -78,7 +78,7 @@ export default {
         {
           h2: 'Passo a passo: comprimir para um tamanho',
           body: [
-            'Abra o [Comprimir vídeo](/comprimir-video) e escolha o vídeo. Em **Tamanho máximo**, escolha **WhatsApp (16 MB)**, **E-mail (25 MB)**, **Discord (10 MB)** ou **Outro** para digitar os MB de que você precisa, como na imagem. O DocuSmart calcula a qualidade e o tamanho da imagem conforme a duração e, se o resultado passar do limite, tenta de novo.',
+            'Abra o [Comprimir vídeo](/comprimir-video) e escolha o vídeo. Em **Tamanho máximo**, escolha **WhatsApp (64 MB)**, **E-mail (25 MB)**, **Discord (20 MB)** ou **Outro** para digitar os MB de que você precisa, como na imagem. O DocuSmart calcula a qualidade e o tamanho da imagem conforme a duração e, se o resultado passar do limite, tenta de novo.',
             'Toque em **Comprimir vídeo**. Ao terminar, você verá quanto ele pesava e quanto pesa agora, com a porcentagem economizada, e um player para conferir como ficou antes de baixar.',
           ],
         },
@@ -110,14 +110,14 @@ export default {
       ],
       steps: [
         { name: 'Abra o Comprimir vídeo', text: 'Acesse docusmart.online/pt/comprimir-video e escolha o vídeo.' },
-        { name: 'Escolha o limite', text: 'WhatsApp (16 MB), e-mail (25 MB), Discord (10 MB) ou outro tamanho.' },
+        { name: 'Escolha o limite', text: 'WhatsApp (64 MB), e-mail (25 MB), Discord (20 MB) ou outro tamanho.' },
         { name: 'Comprima', text: 'Toque em Comprimir vídeo e veja quanto economizou.' },
         { name: 'Confira e baixe', text: 'Reproduza o vídeo e baixe ou compartilhe.' },
       ],
       faq: [
-        ['Quanto um vídeo pode pesar no WhatsApp?', 'Como vídeo normal, até 16 MB. Por isso essa é uma das opções de Tamanho máximo.'],
+        ['Quanto um vídeo pode pesar no WhatsApp?', 'Como vídeo normal, até 100 MB com uma boa conexão e 64 MB com uma lenta; como documento, até 2 GB. A opção usa 64 MB para servir nos dois casos.'],
         ['O vídeo fica pior?', 'Depende de quanto é preciso reduzir. Com Leve ou Recomendada quase não se nota no celular; com Forte, sim.'],
-        ['O que faço se um vídeo muito longo não cabe em 16 MB?', 'Corte-o ou divida-o em partes com o Cortar áudio ou vídeo; quanto menor a duração, melhor a qualidade com o mesmo peso.'],
+        ['O que faço se um vídeo muito longo não cabe em 64 MB?', 'Corte-o ou divida-o em partes com o Cortar áudio ou vídeo; quanto menor a duração, melhor a qualidade com o mesmo peso.'],
       ],
     },
     'recortar-un-video-o-un-audio': {
@@ -516,7 +516,7 @@ export default {
       'Áudio pronto: player do MP3 extraído, o nome do arquivo e os botões Baixar, Compartilhar, Google Drive e Dropbox.',
     ],
     'comprimir-un-video-para-whatsapp': [
-      'Comprimir vídeo com o vídeo vacaciones.mp4 carregado e a opção Tamanho máximo em WhatsApp (16 MB), ao lado de Por qualidade, Discord (10 MB), E-mail (25 MB) e Outro, e o botão Comprimir vídeo.',
+      'Comprimir vídeo com o vídeo vacaciones.mp4 carregado e a opção Tamanho máximo em WhatsApp (64 MB), ao lado de Por qualidade, Discord (20 MB), E-mail (25 MB) e Outro, e o botão Comprimir vídeo.',
       'Vídeo comprimido pronto: o peso antes e depois, um player para conferir, o nome vacaciones-comprimido.mp4 e o botão Baixar.',
     ],
     'recortar-un-video-o-un-audio': [
