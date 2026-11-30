@@ -149,6 +149,8 @@ export const es = {
   'home.privacy': 'Política de privacidad',
   'home.terms': "Términos de uso",
   'home.contact': "Contacto",
+  'conv.yes': "Sí",
+  'conv.no': "No",
   'home.cantOpen': 'La web abre PDF, imágenes y texto. Para Word y Excel usa el Convertidor.',
   'quick.imgPdf': "Imagen a PDF",
   'quick.imgPdf.hint': 'Junta fotos en un PDF',

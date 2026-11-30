@@ -145,6 +145,8 @@ const ca: Messages = {
   'home.privacy': "Política de privadesa",
   'home.terms': "Condicions d'ús",
   'home.contact': "Contacte",
+  'conv.yes': "Sí",
+  'conv.no': "No",
   'home.cantOpen': "La web obre PDF, imatges i text. Per a Word i Excel, fes servir el Convertidor.",
   'quick.imgPdf': "Imatge a PDF",
   'quick.imgPdf.hint': "Ajunta fotos en un PDF",

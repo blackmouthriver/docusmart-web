@@ -18,6 +18,7 @@ import { PDFDocument, StandardFonts, rgb } from 'pdf-lib'
 import { LANGS, pagePath } from '../tools/locales/index.mjs'
 import { pages } from '../tools/pages.mjs'
 import { SHOT_WIDTHS, SHOTS } from '../tools/guide-shots.mjs'
+import { sampleCsv, samplePptx, sampleText } from './sample-texts.mjs'
 import { buildExif, jpegWithMeta } from '../tests/shared/metaFixtures.ts'
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..')
@@ -332,17 +333,6 @@ async function productPhoto(page) {
   return Buffer.from(b64, 'base64')
 }
 
-/** CSV de muestra (inventado), con punto y coma y ceros a la izquierda como los exporta Excel en español. */
-const SAMPLE_CSV = [
-  'Código;Producto;Cantidad;Precio;Proveedor',
-  '00125;Cuaderno argollado;40;6.500;Papelería Central',
-  '00126;Lápiz negro N.° 2;120;900;Papelería Central',
-  '00210;Resma carta;15;18.900;Distribuidora Andina',
-  '00211;Carpeta plástica;60;2.300;Distribuidora Andina',
-  '00305;Marcador borrable;35;3.800;Útiles del Norte',
-  '00306;Borrador de nata;80;700;Útiles del Norte',
-].join('\r\n')
-
 /** Texto de muestra para el Contador de palabras (inventado). */
 const SAMPLE_TEXT = [
   'El agua es el recurso más importante para la vida en el planeta. Sin agua no hay cultivos, no hay animales y no hay ciudades. Por eso cuidar el agua es una tarea de todos.',
@@ -453,8 +443,7 @@ try {
   files.video = await sampleVideo(helper, 8)
   files.voice = readFileSync(join(root, 'tests', 'fixtures', 'audio', 'voz-es.wav'))
   files.pptx = readFileSync(join(root, 'tests', 'fixtures', 'office', 'presentacion.pptx'))
-  files.csv = Buffer.from(SAMPLE_CSV, 'utf8')
-  files.text = SAMPLE_TEXT
+  files.textEs = SAMPLE_TEXT
   files.product = await productPhoto(helper)
   // Una foto de celular con cámara, fecha y GPS (para Quitar metadatos): datos inventados.
   files.metaPhoto = Buffer.from(jpegWithMeta(photos[0], buildExif({ make: 'Apple', model: 'iPhone 15', date: '2026:11:20 09:41:00', gps: [4.6097, -74.0817] }), false))
@@ -475,6 +464,8 @@ try {
       }
     })
     for (const loc of langs) {
+      // Las muestras de texto van en el idioma de la guía.
+      const local = { ...files, csv: Buffer.from(sampleCsv(loc.lang), 'utf8'), text: sampleText(loc.lang, SAMPLE_TEXT), pptx: samplePptx(loc.lang, files.pptx) }
       for (const shot of shots) {
         const tool = pages.find((p) => p.slug === shot.tool)
         const page = await context.newPage()
@@ -486,7 +477,7 @@ try {
           await host.locator('input[type=file], .pw-out').first().waitFor({ state: 'attached' })
           // Cada paso de la herramienta, en orden; se captura el que corresponde.
           for (const step of shot.steps) {
-            await step.run({ page, host, files, lang: loc.lang })
+            await step.run({ page, host, files: local, lang: loc.lang })
             await page.waitForTimeout(400)
             const name = `${loc.lang}/${shot.tool}/${step.id}-${width}`
             const png = await capture(page, step.target ? step.target(host) : host, heightFor(step.maxHeight, w))

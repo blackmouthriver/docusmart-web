@@ -145,6 +145,8 @@ const eu: Messages = {
   'home.privacy': "Pribatutasun politika",
   'home.terms': "Erabilera-baldintzak",
   'home.contact': "Kontaktua",
+  'conv.yes': "Bai",
+  'conv.no': "Ez",
   'home.cantOpen': "Webak PDFak, irudiak eta testua irekitzen ditu. Word eta Excelerako, erabili Bihurgailua.",
   'quick.imgPdf': "Iruditik PDFra",
   'quick.imgPdf.hint': "Bildu argazkiak PDF batean",

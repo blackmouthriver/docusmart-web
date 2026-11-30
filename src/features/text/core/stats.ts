@@ -224,7 +224,7 @@ const FORMULAS: Record<string, { name: string; syllables: (w: string) => number;
   ca: { name: 'Fernández Huerta', syllables: syllablesEs, score: (asl, asw) => 206.84 - 60 * asw - 102 / asl },
   en: { name: 'Flesch', syllables: syllablesEn, score: (asl, asw) => 206.835 - 1.015 * asl - 84.6 * asw },
   pt: { name: 'Flesch (Martins)', syllables: syllablesEs, score: (asl, asw) => 248.835 - 1.015 * asl - 84.6 * asw },
-  fr: { name: 'Kandel y Moles', syllables: syllablesGroups, score: (asl, asw) => 207 - 1.015 * asl - 73.6 * asw },
+  fr: { name: 'Kandel-Moles', syllables: syllablesGroups, score: (asl, asw) => 207 - 1.015 * asl - 73.6 * asw },
   it: { name: 'Flesch-Vacca', syllables: syllablesEs, score: (asl, asw) => 217 - 1.3 * asl - 60 * asw },
   de: { name: 'Amstad', syllables: syllablesGroups, score: (asl, asw) => 180 - asl - 58.5 * asw },
 }

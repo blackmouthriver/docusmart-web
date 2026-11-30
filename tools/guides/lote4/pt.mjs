@@ -529,14 +529,14 @@ export default {
       'Transcrição de uma mensagem de voz em espanhol, com o idioma detectado, o texto editável e os botões Copiar, .txt, Word (.docx), .srt e .vtt.',
     ],
     'convertir-un-powerpoint-a-pdf': [
-      'PowerPoint para PDF: à esquerda a apresentação .pptx e à direita o PDF de 3 páginas com a capa “Informe trimestral”, o nome do arquivo e o botão Baixar.',
+      'PowerPoint para PDF: à esquerda a apresentação .pptx e à direita o PDF de 3 páginas com a capa “Relatório trimestral”, o nome do arquivo e o botão Baixar.',
     ],
     'abrir-un-csv-en-excel': [
-      'CSV para Excel: o arquivo inventario.csv convertido em uma planilha com as colunas Código, Producto, Cantidad, Precio e Proveedor, os códigos com os zeros à esquerda e o aviso de 7 linhas em 1 planilha.',
+      'CSV para Excel: o arquivo inventario.csv convertido em uma planilha com as colunas Código, Produto, Quantidade, Preço e Fornecedor, os códigos com os zeros à esquerda e o aviso de 7 linhas em 1 planilha.',
     ],
     'contar-las-palabras-de-un-texto': [
-      'Contador de palavras com um texto em espanhol sobre a água: 101 palavras, 548 caracteres, 446 sem espaços, 7 frases, 3 parágrafos, 5 linhas e os tempos de leitura e em voz alta.',
-      'Nível de leitura do texto: 89 de 100, fácil, com uma barra verde e a fórmula de Fernández Huerta usada para o espanhol.',
+      'Contador de palavras com um texto sobre a água: 100 palavras, 547 caracteres, 446 sem espaços, 7 frases, 3 parágrafos, 5 linhas e os tempos de leitura e em voz alta.',
+      'Nível de leitura do texto: 74 de 100, razoavelmente fácil, com uma barra verde e a fórmula de Flesch (Martins) usada para o português.',
     ],
     'crear-una-contrasena-segura': [
       'Gerador de senhas com uma senha de 20 caracteres, força muito forte, os botões Copiar e Gerar outra, e as opções de minúsculas, maiúsculas, números, símbolos e evitar caracteres que se confundem.',

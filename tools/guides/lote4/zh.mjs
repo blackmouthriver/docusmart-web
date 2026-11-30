@@ -529,13 +529,13 @@ export default {
       '西班牙语语音消息的转写结果，显示检测到的语言、可编辑的文字，以及复制、.txt、Word (.docx)、.srt 和 .vtt 按钮。',
     ],
     'convertir-un-powerpoint-a-pdf': [
-      'PowerPoint 转 PDF：左侧是 .pptx 演示文稿，右侧是 3 页的 PDF，封面为“Informe trimestral”，并有文件名和下载按钮。',
+      'PowerPoint 转 PDF：左侧是 .pptx 演示文稿，右侧是 3 页的 PDF，封面为“季度报告”，并有文件名和下载按钮。',
     ],
     'abrir-un-csv-en-excel': [
       'CSV 转 Excel：inventario.csv 文件转换成的工作表，包含编号、产品、数量、价格和供应商各列，编号开头的零得以保留，并提示 1 个工作表共 7 行。',
     ],
     'contar-las-palabras-de-un-texto': [
-      '字数与字符统计：一篇关于水的西班牙语文本，101 个词、548 个字符、不含空格 446 个字符、7 个句子、3 个段落、5 行，以及阅读时间和朗读时间。',
+      '字数与字符统计：一篇关于水的文本，82 个词、162 个字符、不含空格 158 个字符、7 个句子、3 个段落、5 行，以及阅读时间和朗读时间。',
       '文本的阅读难度：89 / 100，容易，显示绿色进度条和用于西班牙语的 Fernández Huerta 公式。',
     ],
     'crear-una-contrasena-segura': [

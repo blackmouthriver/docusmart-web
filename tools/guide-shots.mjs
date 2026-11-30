@@ -712,7 +712,11 @@ export const SHOTS = [
       },
       {
         id: 'lectura',
-        run: async () => {},
+        // No todos los idiomas tienen fórmula de lectura: ahí se muestra el texto en español.
+        run: async ({ host, files, lang }) => {
+          if (['eu', 'ru', 'ja', 'ko', 'zh'].includes(lang)) await host.locator('textarea').first().fill(files.textEs)
+          await host.locator('[data-testid=readability]').waitFor()
+        },
         target: (host) => host.locator('[data-testid=readability]').locator('xpath=ancestor::*[contains(@class,"card")][1]'),
         maxHeight: { escritorio: 700, movil: 900 },
       },

@@ -532,11 +532,11 @@ export default {
       "PowerPoint a PDF: a l'esquerra la presentació .pptx i a la dreta el PDF de 3 pàgines amb la portada «Informe trimestral», el nom del fitxer i el botó Descarrega.",
     ],
     'abrir-un-csv-en-excel': [
-      "CSV a Excel: el fitxer inventario.csv convertit en un full amb les columnes Código, Producto, Cantidad, Precio i Proveedor, els codis amb els seus zeros a l'esquerra i l'avís de 7 files en 1 full.",
+      "CSV a Excel: el fitxer inventario.csv convertit en un full amb les columnes Codi, Producte, Quantitat, Preu i Proveïdor, els codis amb els seus zeros a l'esquerra i l'avís de 7 files en 1 full.",
     ],
     'contar-las-palabras-de-un-texto': [
-      "Comptador de paraules amb un text en castellà sobre l'aigua: 101 paraules, 548 caràcters, 446 sense espais, 7 frases, 3 paràgrafs, 5 línies i els temps de lectura i en veu alta.",
-      "Nivell de lectura del text: 89 de 100, fàcil, amb una barra verda i la fórmula de Fernández Huerta feta servir per al castellà.",
+      "Comptador de paraules amb un text sobre l'aigua: 98 paraules, 540 caràcters, 441 sense espais, 7 frases, 3 paràgrafs, 5 línies i els temps de lectura i en veu alta.",
+      "Nivell de lectura del text: 98 de 100, molt fàcil, amb una barra verda i la fórmula de Fernández Huerta feta servir per al català.",
     ],
     'crear-una-contrasena-segura': [
       "Generador de contrasenyes amb una contrasenya de 20 caràcters, força molt forta, els botons Copiar i Generar-ne una altra, i les opcions de minúscules, majúscules, números, símbols i evitar caràcters que es confonen.",

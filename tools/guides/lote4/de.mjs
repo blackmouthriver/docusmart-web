@@ -529,14 +529,14 @@ export default {
       'Transkript einer Sprachnachricht auf Spanisch, mit der erkannten Sprache, dem bearbeitbaren Text und den Schaltflächen Kopieren, .txt, Word (.docx), .srt und .vtt.',
     ],
     'convertir-un-powerpoint-a-pdf': [
-      'PowerPoint in PDF: links die .pptx-Präsentation und rechts das 3-seitige PDF mit dem Titelblatt „Informe trimestral“, dem Dateinamen und der Schaltfläche Herunterladen.',
+      'PowerPoint in PDF: links die .pptx-Präsentation und rechts das 3-seitige PDF mit dem Titelblatt „Quartalsbericht“, dem Dateinamen und der Schaltfläche Herunterladen.',
     ],
     'abrir-un-csv-en-excel': [
-      'CSV in Excel: die Datei inventario.csv, umgewandelt in ein Blatt mit den Spalten Código, Producto, Cantidad, Precio und Proveedor, die Codes mit ihren führenden Nullen und der Hinweis auf 7 Zeilen in 1 Blatt.',
+      'CSV in Excel: die Datei inventario.csv, umgewandelt in ein Blatt mit den Spalten Code, Produkt, Menge, Preis und Lieferant, die Codes mit ihren führenden Nullen und der Hinweis auf 7 Zeilen in 1 Blatt.',
     ],
     'contar-las-palabras-de-un-texto': [
-      'Wörter und Zeichen zählen mit einem spanischen Text über das Wasser: 101 Wörter, 548 Zeichen, 446 ohne Leerzeichen, 7 Sätze, 3 Absätze, 5 Zeilen sowie Lesezeit und Sprechzeit.',
-      'Lesbarkeit des Textes: 89 von 100, leicht, mit einem grünen Balken und der für Spanisch verwendeten Formel von Fernández Huerta.',
+      'Wörter und Zeichen zählen mit einem Text über das Wasser: 98 Wörter, 580 Zeichen, 481 ohne Leerzeichen, 7 Sätze, 3 Absätze, 5 Zeilen sowie Lesezeit und Sprechzeit.',
+      'Lesbarkeit des Textes: 71 von 100, eher leicht, mit einem grünen Balken und der für Deutsch verwendeten Formel von Amstad.',
     ],
     'crear-una-contrasena-segura': [
       'Passwort-Generator mit einem Passwort aus 20 Zeichen, der Stärke „sehr stark“, den Schaltflächen Kopieren und Neues erzeugen und den Optionen für Kleinbuchstaben, Großbuchstaben, Ziffern, Sonderzeichen und das Vermeiden verwechselbarer Zeichen.',

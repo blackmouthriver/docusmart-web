@@ -529,13 +529,13 @@ export default {
       '스페인어 음성 메모를 받아쓴 결과: 감지된 언어, 편집할 수 있는 텍스트, 복사·.txt·Word (.docx)·.srt·.vtt 버튼.',
     ],
     'convertir-un-powerpoint-a-pdf': [
-      'PowerPoint를 PDF로: 왼쪽에는 .pptx 프레젠테이션, 오른쪽에는 ‘Informe trimestral’ 표지가 있는 3페이지 PDF와 파일 이름, 다운로드 버튼.',
+      'PowerPoint를 PDF로: 왼쪽에는 .pptx 프레젠테이션, 오른쪽에는 ‘분기 보고서’ 표지가 있는 3페이지 PDF와 파일 이름, 다운로드 버튼.',
     ],
     'abrir-un-csv-en-excel': [
       'CSV를 Excel로: inventario.csv 파일을 코드, 제품, 수량, 가격, 공급업체 열이 있는 시트로 변환한 결과. 코드 앞자리 0이 유지되고 시트 1개에 7행이라는 안내가 보입니다.',
     ],
     'contar-las-palabras-de-un-texto': [
-      '물에 관한 스페인어 글을 넣은 단어 수·글자 수 세기: 단어 101개, 글자 548자, 공백 제외 446자, 문장 7개, 문단 3개, 줄 5개와 읽기 시간, 낭독 시간.',
+      '물에 관한 글을 넣은 단어 수·글자 수 세기: 단어 65개, 글자 256자, 공백 제외 190자, 문장 8개, 문단 3개, 줄 5개와 읽기 시간, 낭독 시간.',
       '글의 읽기 난이도: 100점 중 89점, 쉬움. 초록색 막대와 스페인어에 쓰는 Fernández Huerta 공식이 표시됩니다.',
     ],
     'crear-una-contrasena-segura': [

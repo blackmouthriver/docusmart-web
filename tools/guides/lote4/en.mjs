@@ -529,14 +529,14 @@ export default {
       'Transcription of a voice message in Spanish, with the detected language, the editable text and the Copy, .txt, Word (.docx), .srt and .vtt buttons.',
     ],
     'convertir-un-powerpoint-a-pdf': [
-      'PowerPoint to PDF: on the left the .pptx presentation and on the right the 3-page PDF with the cover “Informe trimestral”, the file name and the Download button.',
+      'PowerPoint to PDF: on the left the .pptx presentation and on the right the 3-page PDF with the cover “Quarterly report”, the file name and the Download button.',
     ],
     'abrir-un-csv-en-excel': [
-      'CSV to Excel: the file inventario.csv converted into a sheet with the columns Código, Producto, Cantidad, Precio and Proveedor, the codes with their leading zeros and the notice of 7 rows in 1 sheet.',
+      'CSV to Excel: the file inventario.csv converted into a sheet with the columns Code, Product, Quantity, Price and Supplier, the codes with their leading zeros and the notice of 7 rows in 1 sheet.',
     ],
     'contar-las-palabras-de-un-texto': [
-      'Word counter with a text in Spanish about water: 101 words, 548 characters, 446 without spaces, 7 sentences, 3 paragraphs, 5 lines, and the reading and speaking times.',
-      'Reading level of the text: 89 out of 100, easy, with a green bar and the Fernández Huerta formula used for Spanish.',
+      'Word counter with a text about water: 104 words, 533 characters, 428 without spaces, 7 sentences, 3 paragraphs, 5 lines, and the reading and speaking times.',
+      'Reading level of the text: 78 out of 100, fairly easy, with a green bar and the Flesch formula used for English.',
     ],
     'crear-una-contrasena-segura': [
       'Password generator with a 20-character password, very strong, the Copy and Generate another buttons, and the options for lowercase, uppercase, numbers, symbols and avoiding look-alike characters.',

@@ -145,6 +145,8 @@ const de: Messages = {
   'home.privacy': "Datenschutzerklärung",
   'home.terms': "Nutzungsbedingungen",
   'home.contact': "Kontakt",
+  'conv.yes': "Ja",
+  'conv.no': "Nein",
   'home.cantOpen': "Die Web-App öffnet PDFs, Bilder und Text. Für Word und Excel nutze den Konverter.",
   'quick.imgPdf': "Bild in PDF",
   'quick.imgPdf.hint': "Fotos zu einem PDF zusammenfügen",
