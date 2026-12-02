@@ -66,6 +66,12 @@ Con ru y ko también (2026-12-02): capa 3 **89,6 %**, igual que la capa 1. ru 80
 respuestas equivocadas con confianza: hay que ajustar la confianza por idioma antes de usarla
 (W-151.12).
 
+Con variantes en los 12 idiomas (2026-12-02): capa 3 **89,6 %** en las 547 preguntas de W-151.1,
+igual que la capa 1 (de y fr suben a 96,7 %; it y ca bajan una pregunta cada uno). En las 633
+variantes apartadas acierta el 57,3 % y se equivoca con confianza en el 17,7 %. Con este tamaño de
+datos, más variantes del mismo tipo ya no mueven la evaluación: lo siguiente es ajustar la
+confianza por idioma y combinarla con la capa 1.
+
 Las preguntas de evaluación (no las de control) se usaron para ajustar la capa 1, así que ahí la
 comparación la favorece. La capa 3 todavía se equivoca con confianza entre un 3 % y un 20 % según el
 conjunto: se usará solo cuando la capa 1 no esté segura (W-151.12), y le faltan variantes en los

@@ -139,28 +139,28 @@
     },
     "fr": {
       "base": 866,
-      "train": 0,
-      "eval": 0
+      "train": 265,
+      "eval": 52
     },
     "it": {
       "base": 872,
-      "train": 0,
-      "eval": 0
+      "train": 281,
+      "eval": 48
     },
     "de": {
       "base": 865,
-      "train": 0,
-      "eval": 0
+      "train": 280,
+      "eval": 52
     },
     "ca": {
       "base": 867,
-      "train": 0,
-      "eval": 0
+      "train": 281,
+      "eval": 43
     },
     "eu": {
       "base": 868,
-      "train": 0,
-      "eval": 0
+      "train": 282,
+      "eval": 54
     },
     "ru": {
       "base": 857,
