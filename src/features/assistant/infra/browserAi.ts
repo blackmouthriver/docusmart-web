@@ -11,7 +11,7 @@ import { AI_PLAN_MS, aiPlanSystemPrompt, aiPlanUserPrompt, parseAiPlan } from '.
 type Session = {
   promptStreaming: (input: string, opts?: { signal?: AbortSignal }) => ReadableStream<string>
   /** Respuesta completa; con `responseConstraint` (esquema JSON) la salida lo cumple (W-151.14). */
-  prompt?: (input: string, opts?: { signal?: AbortSignal; responseConstraint?: object }) => Promise<string>
+  prompt?: (input: string, opts?: { signal?: AbortSignal; responseConstraint?: object; omitResponseConstraintInput?: boolean }) => Promise<string>
   clone?: (opts?: { signal?: AbortSignal }) => Promise<Session>
   destroy?: () => void
 }
@@ -61,7 +61,9 @@ async function detect(lang: string): Promise<LocalAi | null> {
         // Sesión nueva para cada pedido, con las instrucciones y la lista de herramientas del idioma.
         session = await api.create({ ...languageOptions(lang), signal: ctrl.signal, initialPrompts: [{ role: 'system', content: aiPlanSystemPrompt(tools) }] })
         if (!session.prompt || ctrl.signal.aborted) return null
-        const answer = session.prompt(aiPlanUserPrompt(request), { signal: ctrl.signal, responseConstraint: actionSchema() })
+        // El esquema no se repite en el mensaje (ocupa contexto, que en Gemini Nano es poco): las instrucciones ya
+        // describen el formato, como recomienda la documentación de Chrome.
+        const answer = session.prompt(aiPlanUserPrompt(request), { signal: ctrl.signal, responseConstraint: actionSchema(), omitResponseConstraintInput: true })
         // Si la IA no respeta la señal, el tiempo máximo igual se cumple.
         const timeout = new Promise<null>((resolve) => ctrl.signal.addEventListener('abort', () => resolve(null)))
         const text = await Promise.race([answer, timeout])

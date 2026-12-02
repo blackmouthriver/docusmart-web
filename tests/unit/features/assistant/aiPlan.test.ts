@@ -73,6 +73,7 @@ describe('conexión con la IA del navegador (simulada)', () => {
     const a = await ai!.planAction('pon derecho este documento que quedó acostado', [['rotar-pdf', 'Rotar PDF']])
     expect(a).toEqual({ kind: 'openTool', tool: 'rotar-pdf', options: { angle: '90' } })
     expect(calls[0].opts?.responseConstraint).toHaveProperty('oneOf')
+    expect(calls[0].opts).toMatchObject({ omitResponseConstraintInput: true })
     expect(calls[0].input).toContain('pon derecho este documento')
   })
 
