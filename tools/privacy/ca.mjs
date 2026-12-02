@@ -1,6 +1,6 @@
 // Política de privacitat en català (W-156): mateix ordre que els fragments de site/privacidad.html.
 export default {
-  source: 'd20a8073dcb9',
+  source: 'fd7a6fb59a79',
   slug: 'privacitat',
   segments: [
     'Política de privacitat — DocuSmart',
@@ -93,6 +93,7 @@ export default {
     '<code>ds-notes</code> (emmagatzematge local): les teves notes del Mode Estudi. Les imatges que afegeixes a les notes es desen a la base de dades del navegador <code>docusmart-study</code> (IndexedDB).',
     '<code>ds-study-history</code> (emmagatzematge local) i la base de dades <code>docusmart-study</code> (IndexedDB): la llista dels últims 10 documents que has llegit al Mode Estudi, amb la pàgina on eres, i una còpia dels últims 5 (de fins a 30 MB cadascun) perquè puguis reprendre la lectura sense tornar a triar el fitxer.',
     '<code>ds-study-highlights</code>, <code>ds-study-stats</code> i <code>ds-study-voice</code> (emmagatzematge local): els fragments que has ressaltat, les teves estadístiques d’estudi (temps d’escolta i pomodoros completats) i la veu de lectura que has triat.',
+    '<code>ds-study-cards</code> (emmagatzematge local): els teus paquets de targetes de repàs del Mode Estudi, amb el que has escrit a cada targeta i quan et toca repassar-la.',
     '<code>ds-qr-history</code> (emmagatzematge local): els últims 50 codis QR que has creat o llegit, amb el seu contingut, perquè els puguis tornar a fer servir.',
     '<code>ds-agenda</code> i <code>ds-agenda-fired</code> (emmagatzematge local): els esdeveniments de la teva Agenda i de quins ja t’hem avisat.',
     '<code>ds-cv-autosave-v1</code> i <code>ds-cv-autosave-off</code> (emmagatzematge local): l’esborrany del teu currículum, sense la foto. Es desa automàticament mentre escrius; si desactives el desament automàtic, s’esborra.',

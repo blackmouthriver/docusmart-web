@@ -1,6 +1,6 @@
 // Pribatutasun-politika euskaraz (W-156): site/privacidad.html fitxategiko zatien ordena berean.
 export default {
-  source: 'd20a8073dcb9',
+  source: 'fd7a6fb59a79',
   slug: 'pribatutasuna',
   segments: [
     'Pribatutasun-politika — DocuSmart',
@@ -93,6 +93,7 @@ export default {
     '<code>ds-notes</code> (biltegiratze lokala): Ikasketa moduko zure oharrak. Oharretan gehitzen dituzun irudiak nabigatzailearen <code>docusmart-study</code> datu-basean (IndexedDB) gordetzen dira.',
     '<code>ds-study-history</code> (biltegiratze lokala) eta <code>docusmart-study</code> datu-basea (IndexedDB): Ikasketa moduan irakurri dituzun azken 10 dokumentuen zerrenda, zein orritan zinen adierazita, eta azken 5en kopia bat (gehienez 30 MB bakoitza), irakurketari berriro ekin ahal izateko fitxategia berriz aukeratu gabe.',
     '<code>ds-study-highlights</code>, <code>ds-study-stats</code> eta <code>ds-study-voice</code> (biltegiratze lokala): nabarmendu dituzun zatiak, zure ikasketa-estatistikak (entzute-denbora eta osatutako pomodoroak) eta aukeratu duzun irakurketa-ahotsa.',
+    '<code>ds-study-cards</code> (biltegiratze lokala): Ikasketa moduko errepaso-txartelen zure sortak, txartel bakoitzean idatzi duzunarekin eta noiz errepasatu behar duzun.',
     '<code>ds-qr-history</code> (biltegiratze lokala): sortu edo irakurri dituzun azken 50 QR kodeak, haien edukiarekin, berriro erabili ahal izateko.',
     '<code>ds-agenda</code> eta <code>ds-agenda-fired</code> (biltegiratze lokala): zure Agendako gertaerak eta dagoeneko zeinen abisua eman dizugun.',
     '<code>ds-cv-autosave-v1</code> eta <code>ds-cv-autosave-off</code> (biltegiratze lokala): zure curriculumaren zirriborroa, argazkirik gabe. Automatikoki gordetzen da idazten duzun bitartean; gordetze automatikoa desaktibatzen baduzu, ezabatu egiten da.',
