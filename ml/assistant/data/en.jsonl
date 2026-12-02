@@ -861,6 +861,9 @@
 {"text":"Convert JPG, PNG and other images to WebP, the modern format that is lighter and makes your website load faster. Free and without uploading them.","intent":"tool:imagen-a-webp","source":"base","split":"train"}
 {"text":"convert photos to webp","intent":"tool:imagen-a-webp","source":"base","split":"train"}
 {"text":"lighter images for a website","intent":"tool:imagen-a-webp","source":"base","split":"train"}
+{"text":"photo to webp","intent":"tool:imagen-a-webp","source":"base","split":"train"}
+{"text":"jpg to webp","intent":"tool:imagen-a-webp","source":"base","split":"train"}
+{"text":"png to webp","intent":"tool:imagen-a-webp","source":"base","split":"train"}
 {"text":"Rotate video","intent":"tool:girar-video","source":"base","split":"train"}
 {"text":"Straighten or flip a video","intent":"tool:girar-video","source":"base","split":"train"}
 {"text":"How to rotate a video in 3 steps","intent":"tool:girar-video","source":"base","split":"train"}
@@ -1063,7 +1066,6 @@
 {"text":"export svg as png","intent":"tool:svg-a-png","source":"manual","split":"train"}
 {"text":"tiff into jpeg","intent":"tool:tiff-a-jpg","source":"manual","split":"train"}
 {"text":"convert image to webp","intent":"tool:imagen-a-webp","source":"manual","split":"train"}
-{"text":"jpg to webp","intent":"tool:imagen-a-webp","source":"manual","split":"eval"}
 {"text":"webp pictures for my website","intent":"tool:imagen-a-webp","source":"manual","split":"train"}
 {"text":"convert image to bmp","intent":"tool:imagen-a-bmp","source":"manual","split":"train"}
 {"text":"jpg to bmp","intent":"tool:imagen-a-bmp","source":"manual","split":"train"}

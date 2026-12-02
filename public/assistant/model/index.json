@@ -43,8 +43,8 @@
    "wrong": 3
   },
   "variantes-en": {
-   "n": 60,
-   "top1": 39,
+   "n": 59,
+   "top1": 38,
    "wrong": 11
   },
   "control-errores-es": {
@@ -59,7 +59,7 @@
   },
   "es": {
    "n": 90,
-   "top1": 84,
+   "top1": 83,
    "wrong": 5
   },
   "variantes-es": {

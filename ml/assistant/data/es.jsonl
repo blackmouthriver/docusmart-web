@@ -866,6 +866,9 @@
 {"text":"Convierte JPG, PNG y otras imágenes a WebP, el formato moderno que pesa menos y hace que tu web cargue más rápido. Gratis y sin subirlas.","intent":"tool:imagen-a-webp","source":"base","split":"train"}
 {"text":"convertir fotos a webp","intent":"tool:imagen-a-webp","source":"base","split":"train"}
 {"text":"imágenes más livianas para una página web","intent":"tool:imagen-a-webp","source":"base","split":"train"}
+{"text":"pasar foto a webp","intent":"tool:imagen-a-webp","source":"base","split":"train"}
+{"text":"jpg a webp","intent":"tool:imagen-a-webp","source":"base","split":"train"}
+{"text":"png a webp","intent":"tool:imagen-a-webp","source":"base","split":"train"}
 {"text":"Girar video","intent":"tool:girar-video","source":"base","split":"train"}
 {"text":"Endereza o voltea un video","intent":"tool:girar-video","source":"base","split":"train"}
 {"text":"Cómo girar un video en 3 pasos","intent":"tool:girar-video","source":"base","split":"train"}
