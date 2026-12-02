@@ -45,15 +45,16 @@ describe('SideNav', () => {
     expect(html).toMatch(/href="#\/pdf\/unir" aria-current="page"/)
   })
 
-  it('Modo Estudio es un grupo desplegable con sus 6 funciones, abierto en sus pantallas', () => {
+  it('Modo Estudio es un grupo desplegable con sus 7 funciones, abierto en sus pantallas', () => {
     const closed = draw({ section: 'pdf', sub: 'unir' })
     expect(closed).toMatch(/aria-expanded="false" aria-controls="nav-cat-estudio"/)
     const html = draw({ section: 'estudio', sub: 'notas' })
     expect(html).toMatch(/aria-expanded="true" aria-controls="nav-cat-estudio"/)
-    expect(html).toContain('<span class="nav-label">nav.study</span><span class="nav-count">6</span>')
+    expect(html).toContain('<span class="nav-label">nav.study</span><span class="nav-count">7</span>')
     expect(html).toMatch(/aria-controls="nav-cat-estudio"[^>]*data-current="true"/)
     expect(html).toMatch(/href="#\/estudio\/notas" aria-current="page"/)
     expect(html).toContain('href="#/estudio/tarjetas"')
+    expect(html).toContain('href="#/estudio/citas"')
   })
 
   it('Inicio y Todas las herramientas se marcan en sus pantallas', () => {

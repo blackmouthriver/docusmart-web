@@ -726,6 +726,16 @@ audio.media-player { background: transparent; max-height: none; }
 .bill-words { justify-self: end; text-align: right; }
 .bill-sign img { max-height: 56px; max-width: 200px; border-radius: 8px; background: #fff; box-shadow: 0 0 0 1px var(--line); }
 @media (max-width: 600px) { .bill-item { grid-template-columns: 1fr 1fr; } .bill-desc { grid-column: 1 / -1; } .bill-line { grid-column: 1 / 2; text-align: left; } }
+/* Citas APA e IEEE (W-134) */
+.cite-grid { display: grid; gap: 10px; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); }
+.cite-out { display: grid; gap: 10px; }
+.cite-row { display: grid; gap: 6px; padding: 12px; border-radius: 14px; background: var(--paper); box-shadow: 0 0 0 1px var(--line) inset; }
+.cite-row p { margin: 0; overflow-wrap: anywhere; }
+.cite-row .btn { justify-self: start; }
+.cite-list { display: grid; gap: 10px; }
+.cite-list ol { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; }
+.cite-list li { padding-left: 2em; text-indent: -2em; overflow-wrap: anywhere; }
+.cite-list ol.cite-ieee li { padding-left: 0; text-indent: 0; }
 /* Tarjetas de repaso y cuestionarios (W-134) */
 .cards-decks { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); }
 .cards-decks .tool-card { width: 100%; text-align: left; display: grid; gap: 4px; }
