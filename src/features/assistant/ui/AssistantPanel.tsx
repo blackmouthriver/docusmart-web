@@ -9,7 +9,8 @@ import { track } from '../../../shared/platform/analytics'
 import { prefersReducedMotion } from '../../../shared/platform/motion'
 import { suggestionsFor, type Index, type Kb, type KbAction, type KbEntry } from '../core/engine'
 import { answerFor, contextForRoute, reply, type Reply } from '../core/reply'
-import { loadKb } from '../infra/kbLoader'
+import { loadClassifier, loadKb } from '../infra/kbLoader'
+import type { Model } from '../core/classifier'
 import { typingDelay } from '../core/launcher'
 import { kbLangFor } from '../core/reply'
 import { localAiFor, type LocalAi } from '../infra/browserAi'
@@ -59,6 +60,8 @@ export function AssistantPanel({ lang, onClose: close, inApp = false, section = 
   }
   const [data, setData] = useState<{ kb: Kb; index: Index } | null>(null)
   const [failed, setFailed] = useState(false)
+  /** Clasificador entrenado (W-151.12): llega después de la base; mientras tanto responde el buscador. */
+  const [model, setModel] = useState<Model | null>(null)
   const [msgs, setMsgs] = useState<Msg[]>([{ id: 0, role: 'bot', reply: { kind: 'greeting' } }])
   const [typing, setTyping] = useState(false)
   /** IA integrada del navegador, si ya está disponible (W-70f); si no, respuestas fijas. */
@@ -75,7 +78,11 @@ export function AssistantPanel({ lang, onClose: close, inApp = false, section = 
   useEffect(() => {
     let alive = true
     loadKb(lang).then(
-      (d) => alive && setData(d),
+      (d) => {
+        if (!alive) return
+        setData(d)
+        void loadClassifier(lang).then((m) => alive && setModel(m))
+      },
       () => alive && setFailed(true),
     )
     track('assistant_opened', { screen })
@@ -170,7 +177,7 @@ export function AssistantPanel({ lang, onClose: close, inApp = false, section = 
     setText('')
     const plan = planFor(data.index, data.kb, q)
     if (plan) return pushPlan(q, plan)
-    const r = reply(data.index, q, context)
+    const r = reply(data.index, q, context, model)
     // «¿Por qué no me deja?» (o algo que el buscador no sabe) con un error reciente en esta pantalla: se explica ese error.
     const err = r.kind === 'fallback' || asksWhy((data.kb as { parse?: Lexicon }).parse, q) ? errorReply(data.index) : null
     if (err) {
@@ -466,10 +473,13 @@ function BotMessage({
     const actions = send ? [send, ...contact] : contact
     return (
       <div className="assistant-bot">
-        <p className="assistant-bubble bot">{ui.fallback}</p>
+        {/* «¿Te refieres a…?» (W-151.12): primero las opciones; si no es ninguna, enviar la pregunta. Justo
+            después de publicar, el service worker puede dar una vez la base anterior, sin estos textos. */}
+        <p className="assistant-bubble bot">{r.clarify && ui.clarify && ui.clarifyOptions ? `${ui.clarify} ${ui.clarifyOptions}` : ui.fallback}</p>
+        {r.clarify && <Chips title={ui.clarifyOptions || ui.suggestions} entries={r.suggestions} onChoose={onChoose} />}
         {actions.length > 0 && <Actions actions={actions} onAction={onAction} />}
         {send && <small className="assistant-send-note">{ui.sendNote}</small>}
-        <Chips title={ui.suggestions} entries={r.suggestions} onChoose={onChoose} />
+        {!r.clarify && <Chips title={ui.suggestions} entries={r.suggestions} onChoose={onChoose} />}
       </div>
     )
   }

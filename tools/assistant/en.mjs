@@ -26,6 +26,9 @@ export default {
     clear: 'Clear conversation',
     suggestions: 'Suggested questions',
     related: 'You might also find this useful',
+    // «¿Te refieres a…?» cuando el asistente duda entre dos respuestas (W-151.12).
+    clarify: "I'm not sure I understood.",
+    clarifyOptions: "Did you mean one of these?",
     fallback: "I don't have an answer for that. Try asking another way or pick one of these suggestions; if you prefer, write to us and we'll help.",
     helpful: 'Was this helpful?',
     yes: 'Yes',

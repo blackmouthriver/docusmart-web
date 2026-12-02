@@ -3,6 +3,7 @@ export default {
   labels: { openTool: '{tool} öffnen', privacy: 'Datenschutzerklärung ansehen', tools: 'Alle Tools ansehen', app: 'DocuSmart Web öffnen', home: 'Zur Startseite', study: 'Lernmodus öffnen', qr: 'QR-Codes öffnen', viewer: 'Ein Dokument öffnen', convert: 'Konverter öffnen', play: 'Bei Google Play laden', mail: 'Support anschreiben', guides: 'Anleitungen ansehen', facebook: 'Facebook', instagram: 'Instagram' },
   ui: {
     title: 'DocuSmart-Assistent', greeting: 'Hallo! Ich bin der DocuSmart-Assistent. Frag mich, wie ein Tool funktioniert, oder alles, was du über die App und die Website wissen willst.', placeholder: 'Schreib deine Frage…', send: 'Senden', open: 'Assistent öffnen', close: 'Assistent schließen', clear: 'Unterhaltung löschen', suggestions: 'Vorgeschlagene Fragen', related: 'Das könnte dir auch helfen',
+    clarify: "Ich bin nicht sicher, ob ich dich verstanden habe.", clarifyOptions: "Meintest du eines davon?",
     fallback: 'Darauf habe ich keine Antwort. Versuch es mit einer anderen Formulierung oder wähle einen dieser Vorschläge; wenn du willst, schreib uns und wir helfen dir.', helpful: 'War das hilfreich?', yes: 'Ja', no: 'Nein', thanks: 'Danke für dein Feedback!', privacyNote: 'Alles passiert in deinem Browser: Was du schreibst, wird nirgendwohin gesendet.',
     aiBadge: "✨ Von der KI deines Browsers aus unserer Wissensbasis formuliert",
     sendQuestion: "Diese Frage senden",

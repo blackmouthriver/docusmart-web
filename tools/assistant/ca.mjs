@@ -3,6 +3,7 @@ export default {
   labels: { openTool: 'Obrir {tool}', privacy: 'Veure la política de privacitat', tools: 'Veure totes les eines', app: 'Obrir DocuSmart Web', home: "Anar a l'inici", study: 'Obrir el Mode Estudi', qr: 'Obrir Codis QR', viewer: 'Obrir un document', convert: 'Obrir el convertidor', play: 'Descarregar a Google Play', mail: 'Escriure al suport', guides: 'Veure les guies', facebook: 'Facebook', instagram: 'Instagram' },
   ui: {
     title: 'Assistent de DocuSmart', greeting: "Hola! Soc l'assistent de DocuSmart. Pregunta'm com fer servir una eina o el que vulguis saber de l'app i el web.", placeholder: 'Escriu la teva pregunta…', send: 'Enviar', open: "Obrir l'assistent", close: "Tancar l'assistent", clear: 'Esborrar conversa', suggestions: 'Preguntes suggerides', related: 'També et pot servir',
+    clarify: "No estic segur d'haver-te entès.", clarifyOptions: "Vols dir alguna d'aquestes?",
     fallback: "No tinc resposta per a això. Prova de preguntar-ho d'una altra manera o tria un d'aquests suggeriments; si vols, escriu-nos i t'ajudem.", helpful: "T'ha servit?", yes: 'Sí', no: 'No', thanks: 'Gràcies per avisar!', privacyNote: "Tot passa al teu navegador: el que escrius no s'envia enlloc.",
     aiBadge: "✨ Redactada per la IA del teu navegador a partir de la nostra base",
     sendQuestion: "Envia aquesta pregunta",

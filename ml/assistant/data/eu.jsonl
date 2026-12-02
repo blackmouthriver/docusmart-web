@@ -1,0 +1,1204 @@
+{"text":"kaixo","intent":"hola","source":"base","split":"train"}
+{"text":"egun on","intent":"hola","source":"base","split":"train"}
+{"text":"arratsalde on","intent":"hola","source":"base","split":"train"}
+{"text":"aupa","intent":"hola","source":"base","split":"train"}
+{"text":"eskerrik asko","intent":"gracias","source":"base","split":"train"}
+{"text":"mila esker","intent":"gracias","source":"base","split":"train"}
+{"text":"primeran","intent":"gracias","source":"base","split":"train"}
+{"text":"bikain","intent":"gracias","source":"base","split":"train"}
+{"text":"zer egin dezakezu","intent":"ayuda","source":"base","split":"train"}
+{"text":"laguntza","intent":"ayuda","source":"base","split":"train"}
+{"text":"nola lagun zaitzaket","intent":"ayuda","source":"base","split":"train"}
+{"text":"zer da DocuSmart","intent":"que-es","source":"base","split":"train"}
+{"text":"zer egiten du DocuSmartek","intent":"que-es","source":"base","split":"train"}
+{"text":"zertarako da DocuSmart","intent":"que-es","source":"base","split":"train"}
+{"text":"webaren eta aplikazioaren arteko aldea","intent":"web-vs-app","source":"base","split":"train"}
+{"text":"weba edo aplikazioa","intent":"web-vs-app","source":"base","split":"train"}
+{"text":"zergatik instalatu aplikazioa","intent":"web-vs-app","source":"base","split":"train"}
+{"text":"nire fitxategiak zerbitzari batera igotzen dira","intent":"privacidad","source":"base","split":"train"}
+{"text":"segurua da","intent":"privacidad","source":"base","split":"train"}
+{"text":"pribatutasuna","intent":"privacidad","source":"base","split":"train"}
+{"text":"nire dokumentuak ikusten dituzue","intent":"privacidad","source":"base","split":"train"}
+{"text":"nire datuak seguru daude","intent":"privacidad","source":"base","split":"train"}
+{"text":"segurua da nortasun agiriekin","intent":"privacidad","source":"base","split":"train"}
+{"text":"cookieak erabiltzen dituzue","intent":"analitica","source":"base","split":"train"}
+{"text":"analitika","intent":"analitica","source":"base","split":"train"}
+{"text":"jarraitzen nauzue","intent":"analitica","source":"base","split":"train"}
+{"text":"zer datu biltzen dituzue","intent":"analitica","source":"base","split":"train"}
+{"text":"zer gordetzen du nabigatzaileak","intent":"datos-guardados","source":"base","split":"train"}
+{"text":"historia","intent":"datos-guardados","source":"base","split":"train"}
+{"text":"nola ezabatu nire datuak","intent":"datos-guardados","source":"base","split":"train"}
+{"text":"kontu bat behar dut","intent":"sin-cuenta","source":"base","split":"train"}
+{"text":"erregistratu behar naiz","intent":"sin-cuenta","source":"base","split":"train"}
+{"text":"saioa hasi","intent":"sin-cuenta","source":"base","split":"train"}
+{"text":"kontua sortu behar al da","intent":"sin-cuenta","source":"base","split":"train"}
+{"text":"erabiltzailea eta pasahitza eskatzen dute","intent":"sin-cuenta","source":"base","split":"train"}
+{"text":"izena eman behar al dut","intent":"sin-cuenta","source":"base","split":"train"}
+{"text":"loginik gabe erabil daiteke","intent":"sin-cuenta","source":"base","split":"train"}
+{"text":"doan da","intent":"precio","source":"base","split":"train"}
+{"text":"zenbat balio du","intent":"precio","source":"base","split":"train"}
+{"text":"prezioa","intent":"precio","source":"base","split":"train"}
+{"text":"ordaindu behar da","intent":"precio","source":"base","split":"train"}
+{"text":"zer dakar premiumek","intent":"premium","source":"base","split":"train"}
+{"text":"premium","intent":"premium","source":"base","split":"train"}
+{"text":"harpidetza","intent":"premium","source":"base","split":"train"}
+{"text":"doako proba","intent":"prueba","source":"base","split":"train"}
+{"text":"premium proba","intent":"prueba","source":"base","split":"train"}
+{"text":"doako egunak","intent":"prueba","source":"base","split":"train"}
+{"text":"nola utzi harpidetza","intent":"cancelar","source":"base","split":"train"}
+{"text":"premium bertan behera utzi","intent":"cancelar","source":"base","split":"train"}
+{"text":"itzulketa","intent":"cancelar","source":"base","split":"train"}
+{"text":"erabilera-muga","intent":"limites","source":"base","split":"train"}
+{"text":"zenbat aldiz erabil dezaket","intent":"limites","source":"base","split":"train"}
+{"text":"eguneko muga","intent":"limites","source":"base","split":"train"}
+{"text":"gehienezko tamaina","intent":"tamano","source":"base","split":"train"}
+{"text":"fitxategi handiegia","intent":"tamano","source":"base","split":"train"}
+{"text":"tamaina-muga","intent":"tamano","source":"base","split":"train"}
+{"text":"fitxategia handiegia da","intent":"tamano","source":"base","split":"train"}
+{"text":"zein da pisu muga","intent":"tamano","source":"base","split":"train"}
+{"text":"pisu handiegia du","intent":"tamano","source":"base","split":"train"}
+{"text":"fitxategi handiak ez ditu onartzen","intent":"tamano","source":"base","split":"train"}
+{"text":"motel doa","intent":"lento","source":"base","split":"train"}
+{"text":"asko tardatzen du","intent":"lento","source":"base","split":"train"}
+{"text":"trabatu da","intent":"lento","source":"base","split":"train"}
+{"text":"ez du erantzuten","intent":"lento","source":"base","split":"train"}
+{"text":"kargatzen geratzen da","intent":"lento","source":"base","split":"train"}
+{"text":"oso motel dabil orria","intent":"lento","source":"base","split":"train"}
+{"text":"izoztu egin da","intent":"lento","source":"base","split":"train"}
+{"text":"ez da inoiz amaitzen","intent":"lento","source":"base","split":"train"}
+{"text":"internetik gabe dabil","intent":"offline","source":"base","split":"train"}
+{"text":"internet behar dut","intent":"offline","source":"base","split":"train"}
+{"text":"konexiorik gabe","intent":"offline","source":"base","split":"train"}
+{"text":"konexiorik gabe erabil daiteke","intent":"offline","source":"base","split":"train"}
+{"text":"datu mugikorrik gabe","intent":"offline","source":"base","split":"train"}
+{"text":"interneta gabe funtzionatzen du","intent":"offline","source":"base","split":"train"}
+{"text":"wifirik gabe dabil","intent":"offline","source":"base","split":"train"}
+{"text":"mugikorrean dabil","intent":"celular","source":"base","split":"train"}
+{"text":"telefonoan erabil dezaket","intent":"celular","source":"base","split":"train"}
+{"text":"tableta","intent":"celular","source":"base","split":"train"}
+{"text":"iphonerako aplikaziorik badago","intent":"iphone","source":"base","split":"train"}
+{"text":"ios","intent":"iphone","source":"base","split":"train"}
+{"text":"ipad","intent":"iphone","source":"base","split":"train"}
+{"text":"app store","intent":"iphone","source":"base","split":"train"}
+{"text":"iphonen dabil","intent":"iphone","source":"base","split":"train"}
+{"text":"ipadean balio du","intent":"iphone","source":"base","split":"train"}
+{"text":"iosrako aplikaziorik badago","intent":"iphone","source":"base","split":"train"}
+{"text":"appleren mugikorrean erabil daiteke","intent":"iphone","source":"base","split":"train"}
+{"text":"aplikazioa deskargatu","intent":"app-android","source":"base","split":"train"}
+{"text":"non deskargatzen da aplikazioa","intent":"app-android","source":"base","split":"train"}
+{"text":"google play","intent":"app-android","source":"base","split":"train"}
+{"text":"androiderako aplikazioa","intent":"app-android","source":"base","split":"train"}
+{"text":"play storen dago","intent":"app-android","source":"base","split":"train"}
+{"text":"mugikorrerako aplikazioa","intent":"app-android","source":"base","split":"train"}
+{"text":"nola instalatu aplikazioa","intent":"app-android","source":"base","split":"train"}
+{"text":"androiderako app bat badago","intent":"app-android","source":"base","split":"train"}
+{"text":"karpeta segurua","intent":"carpeta-segura","source":"base","split":"train"}
+{"text":"fitxategiak pinarekin gorde","intent":"carpeta-segura","source":"base","split":"train"}
+{"text":"dokumentuak ezkutatu","intent":"carpeta-segura","source":"base","split":"train"}
+{"text":"zein nabigatzaile erabili","intent":"navegador","source":"base","split":"train"}
+{"text":"nabigatzaile bateragarriak","intent":"navegador","source":"base","split":"train"}
+{"text":"ez dabil nire nabigatzailean","intent":"navegador","source":"base","split":"train"}
+{"text":"hizkuntza aldatu","intent":"idiomas","source":"base","split":"train"}
+{"text":"zein hizkuntzatan dago","intent":"idiomas","source":"base","split":"train"}
+{"text":"hizkuntza","intent":"idiomas","source":"base","split":"train"}
+{"text":"modu iluna","intent":"apariencia","source":"base","split":"train"}
+{"text":"gaia aldatu","intent":"apariencia","source":"base","split":"train"}
+{"text":"nabarmentze-kolorea","intent":"apariencia","source":"base","split":"train"}
+{"text":"letra-tamaina","intent":"apariencia","source":"base","split":"train"}
+{"text":"atzeko plano animatua","intent":"apariencia","source":"base","split":"train"}
+{"text":"zein formatu bihur ditzaket","intent":"formatos","source":"base","split":"train"}
+{"text":"formatu bateragarriak","intent":"formatos","source":"base","split":"train"}
+{"text":"zer bihur dezaket","intent":"formatos","source":"base","split":"train"}
+{"text":"dokumentu bat ireki","intent":"abrir-documento","source":"base","split":"train"}
+{"text":"pdf bat ikusi","intent":"abrir-documento","source":"base","split":"train"}
+{"text":"ikustailea","intent":"abrir-documento","source":"base","split":"train"}
+{"text":"fitxategia ireki","intent":"abrir-documento","source":"base","split":"train"}
+{"text":"ikasketa modua","intent":"estudio","source":"base","split":"train"}
+{"text":"ikasi","intent":"estudio","source":"base","split":"train"}
+{"text":"ozen irakurri","intent":"lectura","source":"base","split":"train"}
+{"text":"dokumentu bat entzun","intent":"lectura","source":"base","split":"train"}
+{"text":"pdfa irakur diezadala","intent":"lectura","source":"base","split":"train"}
+{"text":"ez da ahotsa entzuten","intent":"voz-no-funciona","source":"base","split":"train"}
+{"text":"ez du ozen irakurtzen","intent":"voz-no-funciona","source":"base","split":"train"}
+{"text":"ez da soinurik","intent":"voz-no-funciona","source":"base","split":"train"}
+{"text":"ahotsak ez du ezer esaten","intent":"voz-no-funciona","source":"base","split":"train"}
+{"text":"ozen irakurtzeak ez du funtzionatzen","intent":"voz-no-funciona","source":"base","split":"train"}
+{"text":"ez dago ahotsik","intent":"voz-no-funciona","source":"base","split":"train"}
+{"text":"isilik geratzen da","intent":"voz-no-funciona","source":"base","split":"train"}
+{"text":"oharrak hartu","intent":"notas","source":"base","split":"train"}
+{"text":"oharrak","intent":"notas","source":"base","split":"train"}
+{"text":"pomodoro","intent":"pomodoro","source":"base","split":"train"}
+{"text":"tenporizadorea","intent":"pomodoro","source":"base","split":"train"}
+{"text":"kontzentratu","intent":"pomodoro","source":"base","split":"train"}
+{"text":"qr bat irakurri","intent":"qr-leer","source":"base","split":"train"}
+{"text":"qr kode bat eskaneatu","intent":"qr-leer","source":"base","split":"train"}
+{"text":"qr irakurgailua","intent":"qr-leer","source":"base","split":"train"}
+{"text":"qr pasahitzarekin","intent":"qr-protegido","source":"base","split":"train"}
+{"text":"qr babestua","intent":"qr-protegido","source":"base","split":"train"}
+{"text":"qr pribatua","intent":"qr-protegido","source":"base","split":"train"}
+{"text":"qr historia","intent":"qr-historial","source":"base","split":"train"}
+{"text":"sortu ditudan qr-ak","intent":"qr-historial","source":"base","split":"train"}
+{"text":"pdfak pasahitza du","intent":"pdf-protegido","source":"base","split":"train"}
+{"text":"pdf blokeatua","intent":"pdf-protegido","source":"base","split":"train"}
+{"text":"ezin dut pdfa ireki","intent":"pdf-protegido","source":"base","split":"train"}
+{"text":"pdfak pasahitza eskatzen du","intent":"pdf-protegido","source":"base","split":"train"}
+{"text":"pdf giltzaz itxia","intent":"pdf-protegido","source":"base","split":"train"}
+{"text":"pasahitzak ez dit uzten irekitzen","intent":"pdf-protegido","source":"base","split":"train"}
+{"text":"pdf hondatua","intent":"pdf-danado","source":"base","split":"train"}
+{"text":"pdfa ez da irekitzen","intent":"pdf-danado","source":"base","split":"train"}
+{"text":"pdf kaltetua","intent":"pdf-danado","source":"base","split":"train"}
+{"text":"pdf apurtua","intent":"pdf-danado","source":"base","split":"train"}
+{"text":"fitxategia ez da irekitzen","intent":"pdf-danado","source":"base","split":"train"}
+{"text":"errorea ematen du pdfa irekitzean","intent":"pdf-danado","source":"base","split":"train"}
+{"text":"pdfa ezin da kargatu","intent":"pdf-danado","source":"base","split":"train"}
+{"text":"ez da deskargatzen","intent":"descarga","source":"base","split":"train"}
+{"text":"non dago fitxategia","intent":"descarga","source":"base","split":"train"}
+{"text":"nola gorde emaitza","intent":"descarga","source":"base","split":"train"}
+{"text":"ez du deskargatzen","intent":"descarga","source":"base","split":"train"}
+{"text":"non gorde da fitxategia","intent":"descarga","source":"base","split":"train"}
+{"text":"deskargatu botoiak ez du ezer egiten","intent":"descarga","source":"base","split":"train"}
+{"text":"ez dut deskargetan aurkitzen","intent":"descarga","source":"base","split":"train"}
+{"text":"fitxategia partekatu","intent":"compartir","source":"base","split":"train"}
+{"text":"whatsapp bidez bidali","intent":"compartir","source":"base","split":"train"}
+{"text":"posta bidez bidali","intent":"compartir","source":"base","split":"train"}
+{"text":"zer da DocuSmart Desktop","intent":"desktop","source":"base","split":"train"}
+{"text":"ordenagailuan instalatu","intent":"desktop","source":"base","split":"train"}
+{"text":"pcrako deskargatu","intent":"desktop","source":"base","split":"train"}
+{"text":"windowserako programa","intent":"desktop","source":"base","split":"train"}
+{"text":"mahaigaineko aplikazioa","intent":"desktop","source":"base","split":"train"}
+{"text":"mahaigaineko bertsioa","intent":"desktop","source":"base","split":"train"}
+{"text":"nola instalatu DocuSmart Desktop","intent":"desktop","source":"base","split":"train"}
+{"text":"mac-erako programa","intent":"desktop","source":"base","split":"train"}
+{"text":"linuxerako aplikazioa","intent":"desktop","source":"base","split":"train"}
+{"text":"mac-ean instalatu","intent":"desktop","source":"base","split":"train"}
+{"text":"mahaigainean ikonoa sortu","intent":"desktop-icono","source":"base","split":"train"}
+{"text":"lasterbidea mahaigainean","intent":"desktop-icono","source":"base","split":"train"}
+{"text":"ataza-barran ainguratu","intent":"desktop-icono","source":"base","split":"train"}
+{"text":"ez da agertzen mahaigaineko ikonoaren aukera","intent":"desktop-icono","source":"base","split":"train"}
+{"text":"gehitu dockera","intent":"desktop-icono","source":"base","split":"train"}
+{"text":"ikonoa dockean","intent":"desktop-icono","source":"base","split":"train"}
+{"text":"finkatu linuxeko panelean","intent":"desktop-icono","source":"base","split":"train"}
+{"text":"nola eguneratzen da DocuSmart Desktop","intent":"desktop-actualizar","source":"base","split":"train"}
+{"text":"mahaigaineko bertsioa eguneratu","intent":"desktop-actualizar","source":"base","split":"train"}
+{"text":"bi aldiz instalatu da","intent":"desktop-actualizar","source":"base","split":"train"}
+{"text":"hainbat leiho irekitzen dira","intent":"desktop-actualizar","source":"base","split":"train"}
+{"text":"DocuSmart Desktop desinstalatu","intent":"desktop-actualizar","source":"base","split":"train"}
+{"text":"bertsio berri bat dago","intent":"desktop-actualizar","source":"base","split":"train"}
+{"text":"badago gidarik","intent":"guias","source":"base","split":"train"}
+{"text":"tutorialak","intent":"guias","source":"base","split":"train"}
+{"text":"urratsez urratseko gida","intent":"guias","source":"base","split":"train"}
+{"text":"argibideak","intent":"guias","source":"base","split":"train"}
+{"text":"erabiltzailearen eskuliburua","intent":"guias","source":"base","split":"train"}
+{"text":"nola erabiltzen da DocuSmart","intent":"guias","source":"base","split":"train"}
+{"text":"DocuSmart erabiltzen ikasi","intent":"guias","source":"base","split":"train"}
+{"text":"non daude gidak","intent":"guias","source":"base","split":"train"}
+{"text":"gorde google drive-n","intent":"guardar-nube","source":"base","split":"train"}
+{"text":"gorde dropbox-en","intent":"guardar-nube","source":"base","split":"train"}
+{"text":"hodeira igo","intent":"guardar-nube","source":"base","split":"train"}
+{"text":"gorde drive-n","intent":"guardar-nube","source":"base","split":"train"}
+{"text":"bidali dropbox-era","intent":"guardar-nube","source":"base","split":"train"}
+{"text":"non geratzen da fitxategia drive-n","intent":"guardar-nube","source":"base","split":"train"}
+{"text":"DocuSmart karpeta","intent":"guardar-nube","source":"base","split":"train"}
+{"text":"gorde nire google kontuan","intent":"guardar-nube","source":"base","split":"train"}
+{"text":"kendu DocuSmart-i google drive-rako sarbidea","intent":"nube-permisos","source":"base","split":"train"}
+{"text":"baliogabetu dropbox-en baimena","intent":"nube-permisos","source":"base","split":"train"}
+{"text":"DocuSmart-ek nire drive osoa ikusten du","intent":"nube-permisos","source":"base","split":"train"}
+{"text":"zer baimen eskatzen ditu","intent":"nube-permisos","source":"base","split":"train"}
+{"text":"deskonektatu google drive","intent":"nube-permisos","source":"base","split":"train"}
+{"text":"dropbox-en abisua aplikazioa lotu aurretik","intent":"nube-permisos","source":"base","split":"train"}
+{"text":"fitxategi bati izena aldatu","intent":"renombrar","source":"base","split":"train"}
+{"text":"aldatu fitxategiaren izena","intent":"renombrar","source":"base","split":"train"}
+{"text":"berrizendatu pdfa","intent":"renombrar","source":"base","split":"train"}
+{"text":"jarri izena fitxategiari","intent":"renombrar","source":"base","split":"train"}
+{"text":"fitxategia beste izen batekin deskargatzen da","intent":"renombrar","source":"base","split":"train"}
+{"text":"nola berrizendatu emaitza","intent":"renombrar","source":"base","split":"train"}
+{"text":"aukeratu fitxategiaren izena","intent":"renombrar","source":"base","split":"train"}
+{"text":"estekek aplikazioa irekitzen dute","intent":"abrir-en-app","source":"base","split":"train"}
+{"text":"ireki esteka aplikazioan","intent":"abrir-en-app","source":"base","split":"train"}
+{"text":"ez dut nahi aplikazioa irekitzea","intent":"abrir-en-app","source":"base","split":"train"}
+{"text":"ireki nabigatzailean aplikazioaren ordez","intent":"abrir-en-app","source":"base","split":"train"}
+{"text":"estekak aplikaziora eramaten nau","intent":"abrir-en-app","source":"base","split":"train"}
+{"text":"zergatik daude iragarkiak","intent":"publicidad","source":"base","split":"train"}
+{"text":"publizitatea","intent":"publicidad","source":"base","split":"train"}
+{"text":"kendu iragarkiak","intent":"publicidad","source":"base","split":"train"}
+{"text":"iragarkiek nire fitxategiak ikusten dituzte","intent":"publicidad","source":"base","split":"train"}
+{"text":"pribatutasuna eta cookieak","intent":"publicidad","source":"base","split":"train"}
+{"text":"adsense","intent":"publicidad","source":"base","split":"train"}
+{"text":"hasha kalkulatu","intent":"tool:calcular-hash","source":"base","split":"train"}
+{"text":"sha256","intent":"tool:calcular-hash","source":"base","split":"train"}
+{"text":"md5","intent":"tool:calcular-hash","source":"base","split":"train"}
+{"text":"checksum","intent":"tool:calcular-hash","source":"base","split":"train"}
+{"text":"egiaztapen-batura","intent":"tool:calcular-hash","source":"base","split":"train"}
+{"text":"fitxategi baten osotasuna egiaztatu","intent":"tool:calcular-hash","source":"base","split":"train"}
+{"text":"fitxategi bat aldatu den jakin","intent":"tool:calcular-hash","source":"base","split":"train"}
+{"text":"bi fitxategi alderatu","intent":"tool:calcular-hash","source":"base","split":"train"}
+{"text":"dokumentu baten hatz-marka digitala","intent":"tool:calcular-hash","source":"base","split":"train"}
+{"text":"osotasun-ziurtagiria","intent":"tool:calcular-hash","source":"base","split":"train"}
+{"text":"Kalkulatu eta egiaztatu hasha (SHA-256, MD5)","intent":"tool:calcular-hash","source":"base","split":"train"}
+{"text":"Fitxategien hatz-marka digitala","intent":"tool:calcular-hash","source":"base","split":"train"}
+{"text":"Nola kalkulatu edo egiaztatu fitxategi baten hasha 3 urratsetan","intent":"tool:calcular-hash","source":"base","split":"train"}
+{"text":"Kalkulatu edozein fitxategiren SHA-256, SHA-512, SHA-1 edo MD5 hasha, egiaztatu bat datorren edo alderatu bi fitxategi. Doan eta ezer igo gabe: dena zure nabigatzailean gertatzen da.","intent":"tool:calcular-hash","source":"base","split":"train"}
+{"text":"fitxategi bat aldatu ez dutela egiaztatu","intent":"tool:calcular-hash","source":"base","split":"train"}
+{"text":"fitxategi baten SHA256 edo MD5 kodea lortu","intent":"tool:calcular-hash","source":"base","split":"train"}
+{"text":"argazki baten atzeko planoa kendu","intent":"tool:quitar-fondo","source":"base","split":"train"}
+{"text":"atzeko planoa ezabatu","intent":"tool:quitar-fondo","source":"base","split":"train"}
+{"text":"atzeko plano gardena","intent":"tool:quitar-fondo","source":"base","split":"train"}
+{"text":"pertsona bat argazkitik moztu","intent":"tool:quitar-fondo","source":"base","split":"train"}
+{"text":"png atzeko planorik gabe","intent":"tool:quitar-fondo","source":"base","split":"train"}
+{"text":"argazki bati atzeko plano zuria jarri","intent":"tool:quitar-fondo","source":"base","split":"train"}
+{"text":"irudiaren fondoa kendu","intent":"tool:quitar-fondo","source":"base","split":"train"}
+{"text":"remove background","intent":"tool:quitar-fondo","source":"base","split":"train"}
+{"text":"Kendu irudi baten atzeko planoa","intent":"tool:quitar-fondo","source":"base","split":"train"}
+{"text":"Moztu AArekin, argazkia igo gabe","intent":"tool:quitar-fondo","source":"base","split":"train"}
+{"text":"Nola kendu irudi baten atzeko planoa 3 urratsetan","intent":"tool:quitar-fondo","source":"base","split":"train"}
+{"text":"Ezabatu pertsonen, produktuen edo animalien argazkien atzeko planoa zure nabigatzailean dabilen AArekin. PNG gardena edo koloretako atzeko planoa, doan eta ezer igo gabe.","intent":"tool:quitar-fondo","source":"base","split":"train"}
+{"text":"argazki bat hondorik gabe utzi","intent":"tool:quitar-fondo","source":"base","split":"train"}
+{"text":"logo edo produktu baterako hondo gardena","intent":"tool:quitar-fondo","source":"base","split":"train"}
+{"text":"irudi baten atzealdea ezabatu","intent":"tool:quitar-fondo","source":"base","split":"train"}
+{"text":"pasaporte argazkia","intent":"tool:foto-tamano-documento","source":"base","split":"train"}
+{"text":"nortasun-agiriaren argazkia","intent":"tool:foto-tamano-documento","source":"base","split":"train"}
+{"text":"bisaturako argazkia","intent":"tool:foto-tamano-documento","source":"base","split":"train"}
+{"text":"NANerako argazkia","intent":"tool:foto-tamano-documento","source":"base","split":"train"}
+{"text":"atzeko plano zuria duen argazkia","intent":"tool:foto-tamano-documento","source":"base","split":"train"}
+{"text":"3x4 argazkia","intent":"tool:foto-tamano-documento","source":"base","split":"train"}
+{"text":"2x2 argazkia","intent":"tool:foto-tamano-documento","source":"base","split":"train"}
+{"text":"passport photo","intent":"tool:foto-tamano-documento","source":"base","split":"train"}
+{"text":"Pasaporte eta nortasun-agiriaren argazkia","intent":"tool:foto-tamano-documento","source":"base","split":"train"}
+{"text":"Pasaportea, bisatua edo nortasun-agiria","intent":"tool:foto-tamano-documento","source":"base","split":"train"}
+{"text":"Nola egin pasaporte-argazki bat 3 urratsetan","intent":"tool:foto-tamano-documento","source":"base","split":"train"}
+{"text":"Egin zure pasaporte, bisatu edo nortasun-agiriaren argazkia: 3,5 × 4,5 cm, 2 × 2 in, 3 × 4 cm edo beste edozein neurri, atzeko plano zuriarekin eta 10 × 15 cm-ko inprimatze-orriarekin. Ezer igo gabe.","intent":"tool:foto-tamano-documento","source":"base","split":"train"}
+{"text":"izapide baterako hondo zuriko argazkia","intent":"tool:foto-tamano-documento","source":"base","split":"train"}
+{"text":"karnet motako argazkia","intent":"tool:foto-tamano-documento","source":"base","split":"train"}
+{"text":"heic jpgra","intent":"tool:heic-a-jpg","source":"base","split":"train"}
+{"text":"heic bihurtu","intent":"tool:heic-a-jpg","source":"base","split":"train"}
+{"text":"heic fitxategia ireki","intent":"tool:heic-a-jpg","source":"base","split":"train"}
+{"text":"iPhoneko argazkiak Windowsen","intent":"tool:heic-a-jpg","source":"base","split":"train"}
+{"text":"iPhoneko argazkiak jpgra bihurtu","intent":"tool:heic-a-jpg","source":"base","split":"train"}
+{"text":"heif fitxategia","intent":"tool:heic-a-jpg","source":"base","split":"train"}
+{"text":"ezin ditut iPhoneko argazkiak ireki","intent":"tool:heic-a-jpg","source":"base","split":"train"}
+{"text":"heic to jpg","intent":"tool:heic-a-jpg","source":"base","split":"train"}
+{"text":"HEICtik JPGra","intent":"tool:heic-a-jpg","source":"base","split":"train"}
+{"text":"iPhoneko argazkiak JPG formatura","intent":"tool:heic-a-jpg","source":"base","split":"train"}
+{"text":"Nola bihurtu HEIC JPG 3 urratsetan","intent":"tool:heic-a-jpg","source":"base","split":"train"}
+{"text":"Pasatu zure iPhoneko HEIC argazkiak JPG edo PNG formatura nabigatzailean. Hainbat batera, kalitate doigarria, doan eta argazkiak igo gabe.","intent":"tool:heic-a-jpg","source":"base","split":"train"}
+{"text":"iPhoneko argazkiak ez dira ordenagailuan irekitzen","intent":"tool:heic-a-jpg","source":"base","split":"train"}
+{"text":"atariak ez ditu HEIC argazkiak onartzen","intent":"tool:heic-a-jpg","source":"base","split":"train"}
+{"text":"ur-marka argazkietan","intent":"tool:marca-de-agua-imagen","source":"base","split":"train"}
+{"text":"nire logoa argazki batean jarri","intent":"tool:marca-de-agua-imagen","source":"base","split":"train"}
+{"text":"irudi ur-marka","intent":"tool:marca-de-agua-imagen","source":"base","split":"train"}
+{"text":"nire argazkiak babestu","intent":"tool:marca-de-agua-imagen","source":"base","split":"train"}
+{"text":"nire izena argazkietan jarri","intent":"tool:marca-de-agua-imagen","source":"base","split":"train"}
+{"text":"ur-marka hainbat argazkitan","intent":"tool:marca-de-agua-imagen","source":"base","split":"train"}
+{"text":"watermark","intent":"tool:marca-de-agua-imagen","source":"base","split":"train"}
+{"text":"Ur-marka irudietan","intent":"tool:marca-de-agua-imagen","source":"base","split":"train"}
+{"text":"Testua edo logoa zure argazkietan","intent":"tool:marca-de-agua-imagen","source":"base","split":"train"}
+{"text":"Nola jarri ur-marka argazki bati 3 urratsetan","intent":"tool:marca-de-agua-imagen","source":"base","split":"train"}
+{"text":"Jarri zure izena edo logoa argazkietan nabigatzailean: kokapena, tamaina, opakutasuna edo mosaikoan, askotan aldi berean. Doan eta irudiak igo gabe.","intent":"tool:marca-de-agua-imagen","source":"base","split":"train"}
+{"text":"nire izena edo logoa argazki baten gainean jarri","intent":"tool:marca-de-agua-imagen","source":"base","split":"train"}
+{"text":"nire argazkiak kopiatzetik babestu","intent":"tool:marca-de-agua-imagen","source":"base","split":"train"}
+{"text":"argazki baten distira doitu","intent":"tool:ajustar-imagen","source":"base","split":"train"}
+{"text":"argazki ilun bat argitu","intent":"tool:ajustar-imagen","source":"base","split":"train"}
+{"text":"kontrastea igo","intent":"tool:ajustar-imagen","source":"base","split":"train"}
+{"text":"argazkia zuri-beltzean","intent":"tool:ajustar-imagen","source":"base","split":"train"}
+{"text":"argazki oker bat zuzendu","intent":"tool:ajustar-imagen","source":"base","split":"train"}
+{"text":"irudiaren saturazioa","intent":"tool:ajustar-imagen","source":"base","split":"train"}
+{"text":"argazki bat hobetu","intent":"tool:ajustar-imagen","source":"base","split":"train"}
+{"text":"Doitu irudia","intent":"tool:ajustar-imagen","source":"base","split":"train"}
+{"text":"Distira, kontrastea, kolorea eta zuzendu","intent":"tool:ajustar-imagen","source":"base","split":"train"}
+{"text":"Nola doitu argazki baten distira eta kolorea 3 urratsetan","intent":"tool:ajustar-imagen","source":"base","split":"train"}
+{"text":"Hobetu zure argazkiak nabigatzailean: distira, kontrastea, saturazioa, zuri-beltza eta zuzendu, aurrebistarekin eta askotan batera. Doan eta igo gabe.","intent":"tool:ajustar-imagen","source":"base","split":"train"}
+{"text":"distira edo kontrastea igo","intent":"tool:ajustar-imagen","source":"base","split":"train"}
+{"text":"argazkia gris-eskalan jarri","intent":"tool:ajustar-imagen","source":"base","split":"train"}
+{"text":"gif bihurtu","intent":"tool:imagen-a-gif","source":"base","split":"train"}
+{"text":"png gifera","intent":"tool:imagen-a-gif","source":"base","split":"train"}
+{"text":"jpg gifera","intent":"tool:imagen-a-gif","source":"base","split":"train"}
+{"text":"irudia gif","intent":"tool:imagen-a-gif","source":"base","split":"train"}
+{"text":"argazkia gif bihurtu","intent":"tool:imagen-a-gif","source":"base","split":"train"}
+{"text":"Iruditik GIFera","intent":"tool:imagen-a-gif","source":"base","split":"train"}
+{"text":"Bihurtu irudiak GIF","intent":"tool:imagen-a-gif","source":"base","split":"train"}
+{"text":"Nola bihurtu irudi bat GIF 3 urratsetan","intent":"tool:imagen-a-gif","source":"base","split":"train"}
+{"text":"Bihurtu zure JPG, PNG edo WebP irudiak GIF nabigatzailean, gardentasuna mantenduz. Hainbat batera, doan eta argazkiak igo gabe.","intent":"tool:imagen-a-gif","source":"base","split":"train"}
+{"text":"argazkiekin GIF animatu bat egin","intent":"tool:imagen-a-gif","source":"base","split":"train"}
+{"text":"argazkiak GIF batean bildu","intent":"tool:imagen-a-gif","source":"base","split":"train"}
+{"text":"avif bihurtu","intent":"tool:imagen-a-avif","source":"base","split":"train"}
+{"text":"jpg avifera","intent":"tool:imagen-a-avif","source":"base","split":"train"}
+{"text":"png avifera","intent":"tool:imagen-a-avif","source":"base","split":"train"}
+{"text":"irudia avif","intent":"tool:imagen-a-avif","source":"base","split":"train"}
+{"text":"avif formatua","intent":"tool:imagen-a-avif","source":"base","split":"train"}
+{"text":"Iruditik AVIFera","intent":"tool:imagen-a-avif","source":"base","split":"train"}
+{"text":"Bihurtu irudiak AVIF","intent":"tool:imagen-a-avif","source":"base","split":"train"}
+{"text":"Nola bihurtu irudi bat AVIF 3 urratsetan","intent":"tool:imagen-a-avif","source":"base","split":"train"}
+{"text":"Bihurtu zure irudiak AVIF, webeko formaturik arinena, nabigatzailean. Hainbat batera, gardentasunarekin, doan eta igo gabe.","intent":"tool:imagen-a-avif","source":"base","split":"train"}
+{"text":"irudi bat AVIF bihurtu","intent":"tool:imagen-a-avif","source":"base","split":"train"}
+{"text":"AVIF formatua nire webgunerako","intent":"tool:imagen-a-avif","source":"base","split":"train"}
+{"text":"favicon sortu","intent":"tool:png-a-ico","source":"base","split":"train"}
+{"text":"png icora","intent":"tool:png-a-ico","source":"base","split":"train"}
+{"text":"ico bihurtu","intent":"tool:png-a-ico","source":"base","split":"train"}
+{"text":"nire webgunerako ikonoa","intent":"tool:png-a-ico","source":"base","split":"train"}
+{"text":"favicon.ico","intent":"tool:png-a-ico","source":"base","split":"train"}
+{"text":"PNGtik ICOra (favicon)","intent":"tool:png-a-ico","source":"base","split":"train"}
+{"text":"Sortu .ico favicon bat","intent":"tool:png-a-ico","source":"base","split":"train"}
+{"text":"Nola sortu .ico favicon bat 3 urratsetan","intent":"tool:png-a-ico","source":"base","split":"train"}
+{"text":"Sortu zure webgunearen favicona PNG, JPG edo SVG batetik: 16tik 256 px-rako tamainak dituen .ico bat, nabigatzailean, doan eta logoa igo gabe.","intent":"tool:png-a-ico","source":"base","split":"train"}
+{"text":"favicon bat sortu","intent":"tool:png-a-ico","source":"base","split":"train"}
+{"text":"webgune baterako .ico ikonoa","intent":"tool:png-a-ico","source":"base","split":"train"}
+{"text":"svg pngra","intent":"tool:svg-a-png","source":"base","split":"train"}
+{"text":"svg bihurtu","intent":"tool:svg-a-png","source":"base","split":"train"}
+{"text":"svg fitxategia ireki","intent":"tool:svg-a-png","source":"base","split":"train"}
+{"text":"svg irudira","intent":"tool:svg-a-png","source":"base","split":"train"}
+{"text":"svg logoa pngra","intent":"tool:svg-a-png","source":"base","split":"train"}
+{"text":"SVGtik PNGra","intent":"tool:svg-a-png","source":"base","split":"train"}
+{"text":"Bihurtu SVG PNG","intent":"tool:svg-a-png","source":"base","split":"train"}
+{"text":"Nola bihurtu SVG bat PNG 3 urratsetan","intent":"tool:svg-a-png","source":"base","split":"train"}
+{"text":"Bihurtu zure SVG marrazkiak eta logoak bereizmen handiko PNG, atzeko plano gardenarekin, nabigatzailean. Hainbat batera, doan eta igo gabe.","intent":"tool:svg-a-png","source":"base","split":"train"}
+{"text":"SVG bat PNG irudi bihurtu","intent":"tool:svg-a-png","source":"base","split":"train"}
+{"text":"SVG logo bat PNGra pasatu","intent":"tool:svg-a-png","source":"base","split":"train"}
+{"text":"tiff jpgra","intent":"tool:tiff-a-jpg","source":"base","split":"train"}
+{"text":"tif jpgra","intent":"tool:tiff-a-jpg","source":"base","split":"train"}
+{"text":"tiff bihurtu","intent":"tool:tiff-a-jpg","source":"base","split":"train"}
+{"text":"tif fitxategia ireki","intent":"tool:tiff-a-jpg","source":"base","split":"train"}
+{"text":"tiff eskaneatzea","intent":"tool:tiff-a-jpg","source":"base","split":"train"}
+{"text":"TIFFetik JPGra","intent":"tool:tiff-a-jpg","source":"base","split":"train"}
+{"text":"Bihurtu TIFF JPG","intent":"tool:tiff-a-jpg","source":"base","split":"train"}
+{"text":"Nola bihurtu TIFF bat JPG 3 urratsetan","intent":"tool:tiff-a-jpg","source":"base","split":"train"}
+{"text":"Bihurtu zure TIFF eskaneatzeak eta argazkiak JPG nabigatzailean, edonon irekitzeko eta bidaltzeko. Hainbat batera, doan eta fitxategiak igo gabe.","intent":"tool:tiff-a-jpg","source":"base","split":"train"}
+{"text":"TIFF fitxategi bat ireki","intent":"tool:tiff-a-jpg","source":"base","split":"train"}
+{"text":"TIF bat JPG bihurtu","intent":"tool:tiff-a-jpg","source":"base","split":"train"}
+{"text":"agenda","intent":"agenda","source":"base","split":"train"}
+{"text":"egutegia","intent":"agenda","source":"base","split":"train"}
+{"text":"azterketaren oroigarria","intent":"agenda","source":"base","split":"train"}
+{"text":"entrega bat apuntatu","intent":"agenda","source":"base","split":"train"}
+{"text":"gertaerak","intent":"agenda","source":"base","split":"train"}
+{"text":"outlookera esportatu","intent":"agenda","source":"base","split":"train"}
+{"text":"ics fitxategia","intent":"agenda","source":"base","split":"train"}
+{"text":"eskola bat gogorarazi","intent":"agenda","source":"base","split":"train"}
+{"text":"kobrantza-agiria","intent":"tool:cuenta-de-cobro","source":"base","split":"train"}
+{"text":"aurrekontua egin","intent":"tool:cuenta-de-cobro","source":"base","split":"train"}
+{"text":"ordainagiria","intent":"tool:cuenta-de-cobro","source":"base","split":"train"}
+{"text":"lan bat kobratu","intent":"tool:cuenta-de-cobro","source":"base","split":"train"}
+{"text":"aurrekontu eredua","intent":"tool:cuenta-de-cobro","source":"base","split":"train"}
+{"text":"aurrekontua pdfn","intent":"tool:cuenta-de-cobro","source":"base","split":"train"}
+{"text":"autonomoentzako faktura","intent":"tool:cuenta-de-cobro","source":"base","split":"train"}
+{"text":"Kobrantza-agiria, aurrekontua eta ordainagiria","intent":"tool:cuenta-de-cobro","source":"base","split":"train"}
+{"text":"Kobrantza-agiriak eta aurrekontuak PDFn","intent":"tool:cuenta-de-cobro","source":"base","split":"train"}
+{"text":"Nola egin aurrekontu bat 3 urratsetan","intent":"tool:cuenta-de-cobro","source":"base","split":"train"}
+{"text":"Egin zure kobrantza-agiria, aurrekontua edo ordainagiria minutu gutxitan: zenbakiak, BEZa eta atxikipena, totalak eta sinadura, PDFn. Doan eta datuak igo gabe.","intent":"tool:cuenta-de-cobro","source":"base","split":"train"}
+{"text":"autonomo gisa lan bat kobratu","intent":"tool:cuenta-de-cobro","source":"base","split":"train"}
+{"text":"ordainketa-agiri bat egin","intent":"tool:cuenta-de-cobro","source":"base","split":"train"}
+{"text":"bezero baterako aurrekontua","intent":"tool:cuenta-de-cobro","source":"base","split":"train"}
+{"text":"faktura bat egin","intent":"tool:cuenta-de-cobro","source":"base","split":"train"}
+{"text":"curriculuma","intent":"tool:hoja-de-vida","source":"base","split":"train"}
+{"text":"nire curriculuma egin","intent":"tool:hoja-de-vida","source":"base","split":"train"}
+{"text":"cv","intent":"tool:hoja-de-vida","source":"base","split":"train"}
+{"text":"curriculum argazkiarekin","intent":"tool:hoja-de-vida","source":"base","split":"train"}
+{"text":"curriculum eredua","intent":"tool:hoja-de-vida","source":"base","split":"train"}
+{"text":"curriculuma worden","intent":"tool:hoja-de-vida","source":"base","split":"train"}
+{"text":"curriculum vitae","intent":"tool:hoja-de-vida","source":"base","split":"train"}
+{"text":"resume","intent":"tool:hoja-de-vida","source":"base","split":"train"}
+{"text":"Curriculuma PDFn edo Worden","intent":"tool:hoja-de-vida","source":"base","split":"train"}
+{"text":"Zure curriculuma PDFn edo Worden","intent":"tool:hoja-de-vida","source":"base","split":"train"}
+{"text":"Nola egin zure curriculuma 3 urratsetan","intent":"tool:hoja-de-vida","source":"base","split":"train"}
+{"text":"Egin zure curriculuma minutu gutxitan: txantiloi klasikoa (ATS) edo argazkiarekin, esperientzia, prestakuntza, trebetasunak eta hizkuntzak, PDFn edo Worden. Doan.","intent":"tool:hoja-de-vida","source":"base","split":"train"}
+{"text":"lan bat eskatzeko curriculuma","intent":"tool:hoja-de-vida","source":"base","split":"train"}
+{"text":"CVa PDFn","intent":"tool:hoja-de-vida","source":"base","split":"train"}
+{"text":"audioa testura","intent":"tool:audio-a-texto","source":"base","split":"train"}
+{"text":"audioa transkribatu","intent":"tool:audio-a-texto","source":"base","split":"train"}
+{"text":"ahots-oharra testura","intent":"tool:audio-a-texto","source":"base","split":"train"}
+{"text":"bilera transkribatu","intent":"tool:audio-a-texto","source":"base","split":"train"}
+{"text":"bideoa testura","intent":"tool:audio-a-texto","source":"base","split":"train"}
+{"text":"azpitituluak sortu","intent":"tool:audio-a-texto","source":"base","split":"train"}
+{"text":"srt azpitituluak","intent":"tool:audio-a-texto","source":"base","split":"train"}
+{"text":"ahots bidezko diktaketa","intent":"tool:audio-a-texto","source":"base","split":"train"}
+{"text":"audio to text","intent":"tool:audio-a-texto","source":"base","split":"train"}
+{"text":"Audioa testura (transkripzioa)","intent":"tool:audio-a-texto","source":"base","split":"train"}
+{"text":"Ahots-oharrak eta bideoak testura","intent":"tool:audio-a-texto","source":"base","split":"train"}
+{"text":"Nola bihurtu audio bat testu 3 urratsetan","intent":"tool:audio-a-texto","source":"base","split":"train"}
+{"text":"Transkribatu ahots-oharrak, bilerak, klaseak eta bideoak testura, eta sortu SRT azpitituluak audioa igo gabe: ahots-ezagutza zure nabigatzailean doa.","intent":"tool:audio-a-texto","source":"base","split":"train"}
+{"text":"ahots-ohar bat testu bihurtu","intent":"tool:audio-a-texto","source":"base","split":"train"}
+{"text":"grabazio bat transkribatu","intent":"tool:audio-a-texto","source":"base","split":"train"}
+{"text":"powerpoint pdfra","intent":"tool:powerpoint-a-pdf","source":"base","split":"train"}
+{"text":"bihurtu pptx pdfra","intent":"tool:powerpoint-a-pdf","source":"base","split":"train"}
+{"text":"aurkezpena pdfra","intent":"tool:powerpoint-a-pdf","source":"base","split":"train"}
+{"text":"diapositibak pdfra","intent":"tool:powerpoint-a-pdf","source":"base","split":"train"}
+{"text":"ppt pdfra","intent":"tool:powerpoint-a-pdf","source":"base","split":"train"}
+{"text":"powerpoint to pdf","intent":"tool:powerpoint-a-pdf","source":"base","split":"train"}
+{"text":".pptx aurkezpenak PDFra","intent":"tool:powerpoint-a-pdf","source":"base","split":"train"}
+{"text":"Nola bihurtu PowerPoint PDFra 3 urratsetan","intent":"tool:powerpoint-a-pdf","source":"base","split":"train"}
+{"text":"Bihurtu PowerPoint aurkezpen bat (.pptx) PDF, orrialde bat diapositiba bakoitzeko, bere testu, irudi, forma eta taulekin. Doan, eta fitxategia igo gabe.","intent":"tool:powerpoint-a-pdf","source":"base","split":"train"}
+{"text":"aurkezpen bat PDFra pasatu","intent":"tool:powerpoint-a-pdf","source":"base","split":"train"}
+{"text":"PowerPointeko diapositibak PDFn","intent":"tool:powerpoint-a-pdf","source":"base","split":"train"}
+{"text":"pdf powerpointera","intent":"tool:pdf-a-powerpoint","source":"base","split":"train"}
+{"text":"bihurtu pdf pptxra","intent":"tool:pdf-a-powerpoint","source":"base","split":"train"}
+{"text":"pdf diapositibetara","intent":"tool:pdf-a-powerpoint","source":"base","split":"train"}
+{"text":"pdf pptra","intent":"tool:pdf-a-powerpoint","source":"base","split":"train"}
+{"text":"pdf bat aurkeztu","intent":"tool:pdf-a-powerpoint","source":"base","split":"train"}
+{"text":"pdf to powerpoint","intent":"tool:pdf-a-powerpoint","source":"base","split":"train"}
+{"text":"Orrialde bakoitza, diapositiba bat","intent":"tool:pdf-a-powerpoint","source":"base","split":"train"}
+{"text":"Nola bihurtu PDF bat PowerPointera 3 urratsetan","intent":"tool:pdf-a-powerpoint","source":"base","split":"train"}
+{"text":"Bihurtu PDF baten orrialde bakoitza PowerPoint diapositiba (.pptx), aurkezteko edo oharrak gehitzeko prest. Doan, erregistrorik gabe eta fitxategia igo gabe.","intent":"tool:pdf-a-powerpoint","source":"base","split":"train"}
+{"text":"PDF bat diapositiba bihurtu","intent":"tool:pdf-a-powerpoint","source":"base","split":"train"}
+{"text":"PDFtik aurkezpen editagarria","intent":"tool:pdf-a-powerpoint","source":"base","split":"train"}
+{"text":"csv excelera","intent":"tool:csv-a-excel","source":"base","split":"train"}
+{"text":"bihurtu csv xlsxra","intent":"tool:csv-a-excel","source":"base","split":"train"}
+{"text":"ireki csv excelen","intent":"tool:csv-a-excel","source":"base","split":"train"}
+{"text":"csv azentuak gaizki","intent":"tool:csv-a-excel","source":"base","split":"train"}
+{"text":"csv kalkulu-orrira","intent":"tool:csv-a-excel","source":"base","split":"train"}
+{"text":"csv to excel","intent":"tool:csv-a-excel","source":"base","split":"train"}
+{"text":"CSV datuak .xlsx orri batean","intent":"tool:csv-a-excel","source":"base","split":"train"}
+{"text":"Nola bihurtu CSV Excelera 3 urratsetan","intent":"tool:csv-a-excel","source":"base","split":"train"}
+{"text":"Bihurtu CSV fitxategi bat Excel orri (.xlsx), zutabeak bereizita, zenbakiak zenbaki gisa eta azentuak ondo. Doan, eta fitxategia igo gabe.","intent":"tool:csv-a-excel","source":"base","split":"train"}
+{"text":"CSV bat Excelen ireki hondatu gabe","intent":"tool:csv-a-excel","source":"base","split":"train"}
+{"text":"CSV fitxategia kalkulu-orri bihurtu","intent":"tool:csv-a-excel","source":"base","split":"train"}
+{"text":"excel csvra","intent":"tool:excel-a-csv","source":"base","split":"train"}
+{"text":"bihurtu xlsx csvra","intent":"tool:excel-a-csv","source":"base","split":"train"}
+{"text":"esportatu excel csvra","intent":"tool:excel-a-csv","source":"base","split":"train"}
+{"text":"puntu eta komaz bereizitako csv","intent":"tool:excel-a-csv","source":"base","split":"train"}
+{"text":"gorde excel csv gisa","intent":"tool:excel-a-csv","source":"base","split":"train"}
+{"text":"excel to csv","intent":"tool:excel-a-csv","source":"base","split":"train"}
+{"text":".xlsx orriak CSVra","intent":"tool:excel-a-csv","source":"base","split":"train"}
+{"text":"Nola bihurtu Excel CSVra 3 urratsetan","intent":"tool:excel-a-csv","source":"base","split":"train"}
+{"text":"Esportatu Excel liburu baten (.xlsx) orriak CSVra koma, puntu eta koma edo tabulazioarekin, UTF-8 kodeketan azentuak ondo ikus daitezen. Doan, ezer igo gabe.","intent":"tool:excel-a-csv","source":"base","split":"train"}
+{"text":"Excel orri bat CSVra esportatu","intent":"tool:excel-a-csv","source":"base","split":"train"}
+{"text":"Excel bat CSV gisa gorde","intent":"tool:excel-a-csv","source":"base","split":"train"}
+{"text":"hitzak zenbatu","intent":"tool:contador-de-palabras","source":"base","split":"train"}
+{"text":"hitz-kontagailua","intent":"tool:contador-de-palabras","source":"base","split":"train"}
+{"text":"karaktereak zenbatu","intent":"tool:contador-de-palabras","source":"base","split":"train"}
+{"text":"zenbat hitz","intent":"tool:contador-de-palabras","source":"base","split":"train"}
+{"text":"karaktere-kontagailua","intent":"tool:contador-de-palabras","source":"base","split":"train"}
+{"text":"irakurketa-denbora","intent":"tool:contador-de-palabras","source":"base","split":"train"}
+{"text":"karaktereak zuriunerik gabe","intent":"tool:contador-de-palabras","source":"base","split":"train"}
+{"text":"word counter","intent":"tool:contador-de-palabras","source":"base","split":"train"}
+{"text":"Hitz eta karaktere kontagailua","intent":"tool:contador-de-palabras","source":"base","split":"train"}
+{"text":"Hitzak, karaktereak eta irakurketa-denbora","intent":"tool:contador-de-palabras","source":"base","split":"train"}
+{"text":"Nola zenbatu testu baten hitzak 3 urratsetan","intent":"tool:contador-de-palabras","source":"base","split":"train"}
+{"text":"Zenbatu hitzak, karaktereak zuriuneekin eta gabe, esaldiak eta paragrafoak, eta kalkulatu irakurketa-denbora berehala. Doan eta testua bidali gabe.","intent":"tool:contador-de-palabras","source":"base","split":"train"}
+{"text":"nire testuak zenbat hitz dituen","intent":"tool:contador-de-palabras","source":"base","split":"train"}
+{"text":"saiakera baten karaktereak zenbatu","intent":"tool:contador-de-palabras","source":"base","split":"train"}
+{"text":"testuak alderatu","intent":"tool:comparar-textos","source":"base","split":"train"}
+{"text":"bi testuren arteko desberdintasunak","intent":"tool:comparar-textos","source":"base","split":"train"}
+{"text":"bi bertsio alderatu","intent":"tool:comparar-textos","source":"base","split":"train"}
+{"text":"testu bateko aldaketak aurkitu","intent":"tool:comparar-textos","source":"base","split":"train"}
+{"text":"testu diff","intent":"tool:comparar-textos","source":"base","split":"train"}
+{"text":"testu-dokumentuak alderatu","intent":"tool:comparar-textos","source":"base","split":"train"}
+{"text":"compare texts","intent":"tool:comparar-textos","source":"base","split":"train"}
+{"text":"Gehitutakoa eta ezabatutakoa, markatuta","intent":"tool:comparar-textos","source":"base","split":"train"}
+{"text":"Nola alderatu bi testu 3 urratsetan","intent":"tool:comparar-textos","source":"base","split":"train"}
+{"text":"Itsatsi testu baten bi bertsio eta ikusi berehala zer gehitu eta zer ezabatu den, hitzez hitz edo lerroz lerro. Doan eta zure testuak inora bidali gabe.","intent":"tool:comparar-textos","source":"base","split":"train"}
+{"text":"bi testuren arteko ezberdintasunak ikusi","intent":"tool:comparar-textos","source":"base","split":"train"}
+{"text":"bi paragrafo konparatu","intent":"tool:comparar-textos","source":"base","split":"train"}
+{"text":"pasahitza sortu","intent":"tool:generador-de-contrasenas","source":"base","split":"train"}
+{"text":"pasahitz-sortzailea","intent":"tool:generador-de-contrasenas","source":"base","split":"train"}
+{"text":"pasahitz sendoa","intent":"tool:generador-de-contrasenas","source":"base","split":"train"}
+{"text":"pasahitz segurua","intent":"tool:generador-de-contrasenas","source":"base","split":"train"}
+{"text":"ausazko pasahitza","intent":"tool:generador-de-contrasenas","source":"base","split":"train"}
+{"text":"gako segurua","intent":"tool:generador-de-contrasenas","source":"base","split":"train"}
+{"text":"password generator","intent":"tool:generador-de-contrasenas","source":"base","split":"train"}
+{"text":"Pasahitz sendoen sortzailea","intent":"tool:generador-de-contrasenas","source":"base","split":"train"}
+{"text":"Pasahitz sendo eta ausazkoak","intent":"tool:generador-de-contrasenas","source":"base","split":"train"}
+{"text":"Nola sortu pasahitz sendo bat 3 urratsetan","intent":"tool:generador-de-contrasenas","source":"base","split":"train"}
+{"text":"Sortu pasahitz sendo eta ausazkoak letra, zenbaki eta ikurrekin, nahi duzun luzeran. Zure nabigatzailean sortzen dira, eta ez dira gordetzen ez bidaltzen.","intent":"tool:generador-de-contrasenas","source":"base","split":"train"}
+{"text":"pasahitz seguru bat sortu","intent":"tool:generador-de-contrasenas","source":"base","split":"train"}
+{"text":"asmatzeko zaila den gako bat","intent":"tool:generador-de-contrasenas","source":"base","split":"train"}
+{"text":"iruditik testura","intent":"tool:imagen-a-texto","source":"base","split":"train"}
+{"text":"argazki baten testua atera","intent":"tool:imagen-a-texto","source":"base","split":"train"}
+{"text":"irudi baten testua kopiatu","intent":"tool:imagen-a-texto","source":"base","split":"train"}
+{"text":"irudi ocr","intent":"tool:imagen-a-texto","source":"base","split":"train"}
+{"text":"argazkitik testura","intent":"tool:imagen-a-texto","source":"base","split":"train"}
+{"text":"pantaila-argazkitik testura","intent":"tool:imagen-a-texto","source":"base","split":"train"}
+{"text":"iruditik wordera","intent":"tool:imagen-a-texto","source":"base","split":"train"}
+{"text":"argazkia testu bihurtu","intent":"tool:imagen-a-texto","source":"base","split":"train"}
+{"text":"image to text","intent":"tool:imagen-a-texto","source":"base","split":"train"}
+{"text":"Iruditik testura (OCR)","intent":"tool:imagen-a-texto","source":"base","split":"train"}
+{"text":"Kopiatu edozein argazkiren testua","intent":"tool:imagen-a-texto","source":"base","split":"train"}
+{"text":"Nola pasatu irudi bat testura 3 urratsetan","intent":"tool:imagen-a-texto","source":"base","split":"train"}
+{"text":"Atera testua argazki, pantaila-argazki eta eskaneatutako dokumentuetatik, kopiatu, editatu edo Word edo .txt-ra pasatzeko. Doan eta erregistrorik gabe.","intent":"tool:imagen-a-texto","source":"base","split":"train"}
+{"text":"argazki bateko testua kopiatu","intent":"tool:imagen-a-texto","source":"base","split":"train"}
+{"text":"pantaila-argazki bateko letrak atera","intent":"tool:imagen-a-texto","source":"base","split":"train"}
+{"text":"metadatuak kendu","intent":"tool:quitar-metadatos","source":"base","split":"train"}
+{"text":"metadatuak ezabatu","intent":"tool:quitar-metadatos","source":"base","split":"train"}
+{"text":"exif kendu","intent":"tool:quitar-metadatos","source":"base","split":"train"}
+{"text":"argazkiaren kokapena kendu","intent":"tool:quitar-metadatos","source":"base","split":"train"}
+{"text":"argazkiaren gps-a ezabatu","intent":"tool:quitar-metadatos","source":"base","split":"train"}
+{"text":"pdf-aren egilea kendu","intent":"tool:quitar-metadatos","source":"base","split":"train"}
+{"text":"word metadatuak","intent":"tool:quitar-metadatos","source":"base","split":"train"}
+{"text":"fitxategiaren datu ezkutuak","intent":"tool:quitar-metadatos","source":"base","split":"train"}
+{"text":"remove metadata","intent":"tool:quitar-metadatos","source":"base","split":"train"}
+{"text":"Metadatuak kendu (EXIF, GPS eta egilea)","intent":"tool:quitar-metadatos","source":"base","split":"train"}
+{"text":"Ezabatu datu ezkutuak partekatu aurretik","intent":"tool:quitar-metadatos","source":"base","split":"train"}
+{"text":"Nola kendu metadatuak 3 urratsetan","intent":"tool:quitar-metadatos","source":"base","split":"train"}
+{"text":"Ikusi eta ezabatu zure fitxategietako datu ezkutuak: argazkien GPS kokapena eta kamera, PDF, Word eta Excel-en egilea eta datak. Doan eta igo gabe.","intent":"tool:quitar-metadatos","source":"base","split":"train"}
+{"text":"argitaratu aurretik argazki baten kokapena kendu","intent":"tool:quitar-metadatos","source":"base","split":"train"}
+{"text":"dokumentu baten egilea ezabatu","intent":"tool:quitar-metadatos","source":"base","split":"train"}
+{"text":"argazki baten datu ezkutuak","intent":"tool:quitar-metadatos","source":"base","split":"train"}
+{"text":"bideoa mp3ra","intent":"tool:video-a-mp3","source":"base","split":"train"}
+{"text":"bideo baten audioa atera","intent":"tool:video-a-mp3","source":"base","split":"train"}
+{"text":"bideotik audioa atera","intent":"tool:video-a-mp3","source":"base","split":"train"}
+{"text":"bideoa mp3ra bihurtu","intent":"tool:video-a-mp3","source":"base","split":"train"}
+{"text":"audioa mp3ra bihurtu","intent":"tool:video-a-mp3","source":"base","split":"train"}
+{"text":"mp4 mp3ra","intent":"tool:video-a-mp3","source":"base","split":"train"}
+{"text":"m4a mp3ra","intent":"tool:video-a-mp3","source":"base","split":"train"}
+{"text":"video to mp3","intent":"tool:video-a-mp3","source":"base","split":"train"}
+{"text":"Bideoa MP3ra: atera audioa","intent":"tool:video-a-mp3","source":"base","split":"train"}
+{"text":"Zure bideoaren audioa MP3an","intent":"tool:video-a-mp3","source":"base","split":"train"}
+{"text":"Nola pasatu bideo bat MP3ra 3 urratsetan","intent":"tool:video-a-mp3","source":"base","split":"train"}
+{"text":"Atera bideo baten audioa MP3, M4A, WAV edo OGG formatuan, edo bihurtu audio bat beste formatu batera. Doan, erregistrorik gabe eta fitxategiak igo gabe.","intent":"tool:video-a-mp3","source":"base","split":"train"}
+{"text":"bideo bateko musika atera","intent":"tool:video-a-mp3","source":"base","split":"train"}
+{"text":"bideo baten audioa bakarrik gorde","intent":"tool:video-a-mp3","source":"base","split":"train"}
+{"text":"bideoa bihurtu","intent":"tool:convertir-video","source":"base","split":"train"}
+{"text":"mov mp4ra","intent":"tool:convertir-video","source":"base","split":"train"}
+{"text":"webm mp4ra","intent":"tool:convertir-video","source":"base","split":"train"}
+{"text":"mkv mp4ra","intent":"tool:convertir-video","source":"base","split":"train"}
+{"text":"bideoa mp4ra","intent":"tool:convertir-video","source":"base","split":"train"}
+{"text":"bideoari soinua kendu","intent":"tool:convertir-video","source":"base","split":"train"}
+{"text":"convert video","intent":"tool:convertir-video","source":"base","split":"train"}
+{"text":"Bihurtu bideoa MP4 edo WebM formatura","intent":"tool:convertir-video","source":"base","split":"train"}
+{"text":"Zure bideoa MP4 edo WebM formatuan","intent":"tool:convertir-video","source":"base","split":"train"}
+{"text":"Nola bihurtu bideo bat 3 urratsetan","intent":"tool:convertir-video","source":"base","split":"train"}
+{"text":"Pasatu MOV, WebM edo MKV bideoak MP4ra (edo WebMra) zure nabigatzailean, soinuarekin edo gabe. Doan, ur-markarik gabe eta fitxategiak igo gabe.","intent":"tool:convertir-video","source":"base","split":"train"}
+{"text":"bideo bat MP4ra pasatu","intent":"tool:convertir-video","source":"base","split":"train"}
+{"text":"bideoa ez da beste mugikor batean ikusten, formatua aldatu","intent":"tool:convertir-video","source":"base","split":"train"}
+{"text":"bideoa moztu","intent":"tool:recortar-audio-video","source":"base","split":"train"}
+{"text":"audioa moztu","intent":"tool:recortar-audio-video","source":"base","split":"train"}
+{"text":"abesti bat moztu","intent":"tool:recortar-audio-video","source":"base","split":"train"}
+{"text":"ahots-oharra moztu","intent":"tool:recortar-audio-video","source":"base","split":"train"}
+{"text":"mp3 moztu","intent":"tool:recortar-audio-video","source":"base","split":"train"}
+{"text":"bideoa laburtu","intent":"tool:recortar-audio-video","source":"base","split":"train"}
+{"text":"trim video","intent":"tool:recortar-audio-video","source":"base","split":"train"}
+{"text":"Audioa edo bideoa moztu","intent":"tool:recortar-audio-video","source":"base","split":"train"}
+{"text":"Moztu hasiera eta amaiera","intent":"tool:recortar-audio-video","source":"base","split":"train"}
+{"text":"Nola moztu bideo edo audio bat 3 urratsetan","intent":"tool:recortar-audio-video","source":"base","split":"train"}
+{"text":"Moztu bideo edo audio baten (MP4, MOV, WebM, MP3, M4A, WAV) hasiera eta amaiera segundo hamarren batera arte, zure nabigatzailean. Doan eta erregistrorik gabe.","intent":"tool:recortar-audio-video","source":"base","split":"train"}
+{"text":"bideo baten zati bat moztu","intent":"tool:recortar-audio-video","source":"base","split":"train"}
+{"text":"abesti edo audio bat laburtu","intent":"tool:recortar-audio-video","source":"base","split":"train"}
+{"text":"bideo baten hasiera edo amaiera kendu","intent":"tool:recortar-audio-video","source":"base","split":"train"}
+{"text":"bideoa konprimitu","intent":"tool:comprimir-video","source":"base","split":"train"}
+{"text":"bideoaren pisua txikitu","intent":"tool:comprimir-video","source":"base","split":"train"}
+{"text":"bideo arinagoa","intent":"tool:comprimir-video","source":"base","split":"train"}
+{"text":"bideoa whatsapperako","intent":"tool:comprimir-video","source":"base","split":"train"}
+{"text":"bideoaren tamaina txikitu","intent":"tool:comprimir-video","source":"base","split":"train"}
+{"text":"mp4 konprimitu","intent":"tool:comprimir-video","source":"base","split":"train"}
+{"text":"compress video","intent":"tool:comprimir-video","source":"base","split":"train"}
+{"text":"Bideo arinagoak, MP4an","intent":"tool:comprimir-video","source":"base","split":"train"}
+{"text":"Nola konprimitu bideo bat 3 urratsetan","intent":"tool:comprimir-video","source":"base","split":"train"}
+{"text":"Txikitu bideo baten pisua zure nabigatzailean: aukeratu konpresioa eta tamaina (1080p, 720p edo 480p) eta deskargatu MP4an. Doan eta igo gabe.","intent":"tool:comprimir-video","source":"base","split":"train"}
+{"text":"bideoa astunegia da WhatsApperako","intent":"tool:comprimir-video","source":"base","split":"train"}
+{"text":"bideo bati pisua jaitsi","intent":"tool:comprimir-video","source":"base","split":"train"}
+{"text":"harremana","intent":"contacto","source":"base","split":"train"}
+{"text":"laguntza teknikoa","intent":"contacto","source":"base","split":"train"}
+{"text":"norbaitekin hitz egin","intent":"contacto","source":"base","split":"train"}
+{"text":"arazo bat dut","intent":"contacto","source":"base","split":"train"}
+{"text":"akats baten berri eman","intent":"contacto","source":"base","split":"train"}
+{"text":"Batu PDFak","intent":"tool:unir-pdf","source":"base","split":"train"}
+{"text":"Hainbat PDF bakar batean","intent":"tool:unir-pdf","source":"base","split":"train"}
+{"text":"Nola batu PDFak 3 urratsetan","intent":"tool:unir-pdf","source":"base","split":"train"}
+{"text":"Batu hainbat PDF bakar batean nabigatzailetik. Doan, erregistratu gabe eta fitxategiak igo gabe: dena zure gailuan prozesatzen da.","intent":"tool:unir-pdf","source":"base","split":"train"}
+{"text":"hainbat dokumentu fitxategi bakarrean jarri","intent":"tool:unir-pdf","source":"base","split":"train"}
+{"text":"NANa eta ordainagiria PDF batean elkartu","intent":"tool:unir-pdf","source":"base","split":"train"}
+{"text":"dena PDF bakar batean bidali","intent":"tool:unir-pdf","source":"base","split":"train"}
+{"text":"dokumentu guztiak fitxategi batean eskatzen dizkidate","intent":"tool:unir-pdf","source":"base","split":"train"}
+{"text":"Zatitu PDFa","intent":"tool:dividir-pdf","source":"base","split":"train"}
+{"text":"Atera edo banatu orriak","intent":"tool:dividir-pdf","source":"base","split":"train"}
+{"text":"Nola zatitu PDF bat 3 urratsetan","intent":"tool:dividir-pdf","source":"base","split":"train"}
+{"text":"Banatu PDF bat hainbat fitxategitan edo atera behar dituzun orriak soilik. Doan, erregistratu gabe eta dokumentua igo gabe.","intent":"tool:dividir-pdf","source":"base","split":"train"}
+{"text":"PDF batetik orri bat atera","intent":"tool:dividir-pdf","source":"base","split":"train"}
+{"text":"orri batzuk bakarrik gorde","intent":"tool:dividir-pdf","source":"base","split":"train"}
+{"text":"PDF baten orriak bereizi","intent":"tool:dividir-pdf","source":"base","split":"train"}
+{"text":"PDF bati orriak kendu","intent":"tool:dividir-pdf","source":"base","split":"train"}
+{"text":"Biratu PDFa","intent":"tool:rotar-pdf","source":"base","split":"train"}
+{"text":"Zuzendu biratutako orriak","intent":"tool:rotar-pdf","source":"base","split":"train"}
+{"text":"Nola biratu PDF bat 3 urratsetan","intent":"tool:rotar-pdf","source":"base","split":"train"}
+{"text":"Biratu alboz edo buruz behera geratu diren PDF orriak. Biratu orri bat edo guztiak, doan eta fitxategia igo gabe.","intent":"tool:rotar-pdf","source":"base","split":"train"}
+{"text":"PDFa buruz behera geratu da","intent":"tool:rotar-pdf","source":"base","split":"train"}
+{"text":"eskaneatutako PDFa alboz atera da","intent":"tool:rotar-pdf","source":"base","split":"train"}
+{"text":"PDFko orriak okertuta edo hankaz gora","intent":"tool:rotar-pdf","source":"base","split":"train"}
+{"text":"Eskaneatu dokumentua","intent":"tool:escanear-documento","source":"base","split":"train"}
+{"text":"Argazkia → PDF garbia","intent":"tool:escanear-documento","source":"base","split":"train"}
+{"text":"Nola eskaneatu dokumentu bat 3 urratsetan","intent":"tool:escanear-documento","source":"base","split":"train"}
+{"text":"Bihurtu dokumentuen argazkiak eskaneatutako itxura duen PDF batean: orria detektatu, perspektiba zuzendu eta papera zuritu. Hainbat orri eta aukerako OCR. Ezer instalatu gabe.","intent":"tool:escanear-documento","source":"base","split":"train"}
+{"text":"mugikorrarekin eskaneatu","intent":"tool:escanear-documento","source":"base","split":"train"}
+{"text":"dokumentu bati argazkia atera eta eskaneatuta bezala geratzea","intent":"tool:escanear-documento","source":"base","split":"train"}
+{"text":"paperak digitalizatu eskanerrik gabe","intent":"tool:escanear-documento","source":"base","split":"train"}
+{"text":"Bete PDF inprimakia","intent":"tool:llenar-formulario-pdf","source":"base","split":"train"}
+{"text":"Bete PDF betegarriak","intent":"tool:llenar-formulario-pdf","source":"base","split":"train"}
+{"text":"Nola bete PDF inprimaki bat 3 urratsetan","intent":"tool:llenar-formulario-pdf","source":"base","split":"train"}
+{"text":"Bete PDF inprimaki baten eremuak nabigatzailetik: testuak, laukitxoak, aukerak eta zerrendak, orria begi-bistan duzula. Berdindu bidaltzeko. Doan eta fitxategia igo gabe.","intent":"tool:llenar-formulario-pdf","source":"base","split":"train"}
+{"text":"inprimaki bat bete inprimatu gabe","intent":"tool:llenar-formulario-pdf","source":"base","split":"train"}
+{"text":"PDF baten laukietan idatzi","intent":"tool:llenar-formulario-pdf","source":"base","split":"train"}
+{"text":"eskabide-orri bat mugikorretik bete","intent":"tool:llenar-formulario-pdf","source":"base","split":"train"}
+{"text":"Editatu PDFa","intent":"tool:editar-pdf","source":"base","split":"train"}
+{"text":"Testua, irudiak eta formak","intent":"tool:editar-pdf","source":"base","split":"train"}
+{"text":"Nola editatu PDF bat 3 urratsetan","intent":"tool:editar-pdf","source":"base","split":"train"}
+{"text":"Idatzi PDF baten gainean, gehitu irudiak, laukizuzenak eta zirkuluak, nabarmendu testua edo estali ikustea nahi ez duzuna. Doan, erregistratu gabe eta fitxategia igo gabe.","intent":"tool:editar-pdf","source":"base","split":"train"}
+{"text":"PDF bateko datu bat zuzendu","intent":"tool:editar-pdf","source":"base","split":"train"}
+{"text":"PDF baten gainean idatzi","intent":"tool:editar-pdf","source":"base","split":"train"}
+{"text":"PDF bateko testu bat aldatu","intent":"tool:editar-pdf","source":"base","split":"train"}
+{"text":"Atera PDF bateko irudiak","intent":"tool:extraer-imagenes-pdf","source":"base","split":"train"}
+{"text":"Argazkiak jatorrizko kalitatean","intent":"tool:extraer-imagenes-pdf","source":"base","split":"train"}
+{"text":"Nola atera PDF bateko irudiak 3 urratsetan","intent":"tool:extraer-imagenes-pdf","source":"base","split":"train"}
+{"text":"Atera PDF bateko argazki eta grafiko guztiak jatorrizko bereizmenarekin: JPEGak berdin-berdin ateratzen dira eta gainerakoak PNG gisa. Deskargatu banan-banan edo ZIPean, fitxategia igo gabe.","intent":"tool:extraer-imagenes-pdf","source":"base","split":"train"}
+{"text":"PDF batek dituen argazkiak atera","intent":"tool:extraer-imagenes-pdf","source":"base","split":"train"}
+{"text":"PDF bateko irudiak gorde","intent":"tool:extraer-imagenes-pdf","source":"base","split":"train"}
+{"text":"Alderatu PDFak","intent":"tool:comparar-pdf","source":"base","split":"train"}
+{"text":"Zer aldatu den bi bertsioren artean","intent":"tool:comparar-pdf","source":"base","split":"train"}
+{"text":"Nola alderatu bi PDF 3 urratsetan","intent":"tool:comparar-pdf","source":"base","split":"train"}
+{"text":"Alderatu PDF baten bi bertsio eta ikusi hitzez hitz zer gehitu eta zer kendu den, aldaketa bakoitzaren orriarekin. Doan eta fitxategiak igo gabe.","intent":"tool:comparar-pdf","source":"base","split":"train"}
+{"text":"bi PDFren artean zer aldatu den ikusi","intent":"tool:comparar-pdf","source":"base","split":"train"}
+{"text":"dokumentu baten bi bertsioen arteko ezberdintasunak","intent":"tool:comparar-pdf","source":"base","split":"train"}
+{"text":"Ezabatu PDFko datuak","intent":"tool:censurar-pdf","source":"base","split":"train"}
+{"text":"Ezabatu datu sentikorrak","intent":"tool:censurar-pdf","source":"base","split":"train"}
+{"text":"Nola ezabatu PDF bateko datuak 3 urratsetan","intent":"tool:censurar-pdf","source":"base","split":"train"}
+{"text":"Estali izenak, NANak, telefonoak edo posta elektronikoak PDF batean eta ezabatu benetan, ez gainean lauki bat jarrita soilik. Bilatu eta markatu dena batera. Doan eta fitxategia igo gabe.","intent":"tool:censurar-pdf","source":"base","split":"train"}
+{"text":"nire NAN zenbakia ezkutatu PDF batean","intent":"tool:censurar-pdf","source":"base","split":"train"}
+{"text":"PDF bateko datu pertsonalak estali","intent":"tool:censurar-pdf","source":"base","split":"train"}
+{"text":"Sinatu PDFa","intent":"tool:firmar-pdf","source":"base","split":"train"}
+{"text":"Marraztu edo igo zure sinadura","intent":"tool:firmar-pdf","source":"base","split":"train"}
+{"text":"Nola sinatu PDF bat 3 urratsetan","intent":"tool:firmar-pdf","source":"base","split":"train"}
+{"text":"Sinatu PDF bat nabigatzailetik: marraztu sinadura hatzarekin edo saguarekin, idatzi edo igo argazki bat, eta jarri nahi duzun lekuan. Doan eta fitxategia igo gabe.","intent":"tool:firmar-pdf","source":"base","split":"train"}
+{"text":"kontratu bat sinatu inprimatu gabe","intent":"tool:firmar-pdf","source":"base","split":"train"}
+{"text":"nire sinadura hatzarekin jarri","intent":"tool:firmar-pdf","source":"base","split":"train"}
+{"text":"Moztu PDFa","intent":"tool:recortar-pdf","source":"base","split":"train"}
+{"text":"Kendu marjinak edo utzi eremu bat","intent":"tool:recortar-pdf","source":"base","split":"train"}
+{"text":"Nola moztu PDF bat 3 urratsetan","intent":"tool:recortar-pdf","source":"base","split":"train"}
+{"text":"Moztu PDF baten orriak: kendu marjina zuriak ukitu batekin edo aukeratu eskuz gorde nahi duzun eremua. Doan eta fitxategia igo gabe.","intent":"tool:recortar-pdf","source":"base","split":"train"}
+{"text":"PDF baten ertz zuriak kendu","intent":"tool:recortar-pdf","source":"base","split":"train"}
+{"text":"PDF orrien marjinak murriztu","intent":"tool:recortar-pdf","source":"base","split":"train"}
+{"text":"Konprimitu PDFa","intent":"tool:comprimir-pdf","source":"base","split":"train"}
+{"text":"Murriztu PDF baten pisua","intent":"tool:comprimir-pdf","source":"base","split":"train"}
+{"text":"Nola konprimitu PDF bat 3 urratsetan","intent":"tool:comprimir-pdf","source":"base","split":"train"}
+{"text":"Murriztu PDF baten pisua nabigatzailetik: kalitaterik galdu gabe edo gehienez eskaneatuentzat. Doan, erregistratu gabe eta fitxategia igo gabe.","intent":"tool:comprimir-pdf","source":"base","split":"train"}
+{"text":"PDFak gehiegi pisatzen du bidaltzeko","intent":"tool:comprimir-pdf","source":"base","split":"train"}
+{"text":"egoitza elektronikoak dio fitxategia handiegia dela","intent":"tool:comprimir-pdf","source":"base","split":"train"}
+{"text":"ezin dut PDFa igo tamainagatik","intent":"tool:comprimir-pdf","source":"base","split":"train"}
+{"text":"PDFa 2 MB baino gutxiagora utzi","intent":"tool:comprimir-pdf","source":"base","split":"train"}
+{"text":"PDF bati megak jaitsi","intent":"tool:comprimir-pdf","source":"base","split":"train"}
+{"text":"posta elektronikoak ez du PDFa eransten uzten","intent":"tool:comprimir-pdf","source":"base","split":"train"}
+{"text":"Babestu PDFa pasahitzarekin","intent":"tool:proteger-pdf","source":"base","split":"train"}
+{"text":"Jarri pasahitza PDF bati","intent":"tool:proteger-pdf","source":"base","split":"train"}
+{"text":"Nola babestu PDF bat pasahitzarekin 3 urratsetan","intent":"tool:proteger-pdf","source":"base","split":"train"}
+{"text":"Jarri pasahitza PDF bati AES-256 zifratzearekin eta erabaki inprimatu, kopiatu edo aldatu daitekeen. Doan, erregistratu gabe eta fitxategia igo gabe.","intent":"tool:proteger-pdf","source":"base","split":"train"}
+{"text":"inork ezin izatea nire PDFa gakorik gabe ireki","intent":"tool:proteger-pdf","source":"base","split":"train"}
+{"text":"PDF bati pasahitza jarri","intent":"tool:proteger-pdf","source":"base","split":"train"}
+{"text":"PDFa pasahitzarekin babestu","intent":"tool:proteger-pdf","source":"base","split":"train"}
+{"text":"Desblokeatu PDFa","intent":"tool:desbloquear-pdf","source":"base","split":"train"}
+{"text":"Kendu PDF baten pasahitza","intent":"tool:desbloquear-pdf","source":"base","split":"train"}
+{"text":"Nola desblokeatu PDF bat 3 urratsetan","intent":"tool:desbloquear-pdf","source":"base","split":"train"}
+{"text":"Kendu pasahitza edo inprimatzeko eta kopiatzeko murrizketak gakoa ezagutzen duzun PDF bati. Doan, erregistratu gabe eta fitxategia igo gabe.","intent":"tool:desbloquear-pdf","source":"base","split":"train"}
+{"text":"PDFak pasahitza eskatzen du eta badakit","intent":"tool:desbloquear-pdf","source":"base","split":"train"}
+{"text":"bidali didaten PDF bati gakoa kendu","intent":"tool:desbloquear-pdf","source":"base","split":"train"}
+{"text":"Konpondu PDFa","intent":"tool:reparar-pdf","source":"base","split":"train"}
+{"text":"Berreskuratu irekitzen ez diren PDFak","intent":"tool:reparar-pdf","source":"base","split":"train"}
+{"text":"Nola konpondu PDF bat 3 urratsetan","intent":"tool:reparar-pdf","source":"base","split":"train"}
+{"text":"Berreskuratu irekitzen ez diren edo errorea ematen duten PDF hondatuak: barne-egitura berreraikitzen du nabigatzailetik. Doan, erregistratu gabe eta fitxategia igo gabe.","intent":"tool:reparar-pdf","source":"base","split":"train"}
+{"text":"PDFa zuri ateratzen da","intent":"tool:reparar-pdf","source":"base","split":"train"}
+{"text":"PDFa beltz edo errorearekin ikusten da","intent":"tool:reparar-pdf","source":"base","split":"train"}
+{"text":"hondatutako PDF bat konpondu","intent":"tool:reparar-pdf","source":"base","split":"train"}
+{"text":"PDFtik PDF/Ara","intent":"tool:pdf-a-pdfa","source":"base","split":"train"}
+{"text":"Epe luzerako artxibo-formatua","intent":"tool:pdf-a-pdfa","source":"base","split":"train"}
+{"text":"Nola bihurtu PDF bat PDF/A formatura 3 urratsetan","intent":"tool:pdf-a-pdfa","source":"base","split":"train"}
+{"text":"Bihurtu PDF bat erakunde publiko, epaitegi eta unibertsitateek eskatzen duten PDF/A-2b artxibo-formatura: letra-tipoak eta koloreak barne. Doan, erregistratu gabe eta fitxategia igo gabe.","intent":"tool:pdf-a-pdfa","source":"base","split":"train"}
+{"text":"epaitegiak PDF/A eskatzen du","intent":"tool:pdf-a-pdfa","source":"base","split":"train"}
+{"text":"Ogasunera edo administraziora aurkezteko PDFa","intent":"tool:pdf-a-pdfa","source":"base","split":"train"}
+{"text":"Konprimitu irudia","intent":"tool:comprimir-imagen","source":"base","split":"train"}
+{"text":"Argazki arinagoak","intent":"tool:comprimir-imagen","source":"base","split":"train"}
+{"text":"Nola konprimitu irudiak 3 urratsetan","intent":"tool:comprimir-imagen","source":"base","split":"train"}
+{"text":"Murriztu zure argazki eta irudien pisua nabaritu gabe: JPG, PNG eta WebP, hainbat batera. Doan, erregistratu gabe eta irudiak inongo zerbitzarira igo gabe.","intent":"tool:comprimir-imagen","source":"base","split":"train"}
+{"text":"argazki baten pisua txikitu","intent":"tool:comprimir-imagen","source":"base","split":"train"}
+{"text":"argazkiak gehiegi pisatzen du inprimakirako","intent":"tool:comprimir-imagen","source":"base","split":"train"}
+{"text":"argazkia 200 KB baino gutxiagora utzi","intent":"tool:comprimir-imagen","source":"base","split":"train"}
+{"text":"atariak ez du argazkia onartzen astunegia delako","intent":"tool:comprimir-imagen","source":"base","split":"train"}
+{"text":"Aldatu irudiaren tamaina","intent":"tool:redimensionar-imagen","source":"base","split":"train"}
+{"text":"Aldatu argazkien tamaina","intent":"tool:redimensionar-imagen","source":"base","split":"train"}
+{"text":"Nola aldatu irudien tamaina 3 urratsetan","intent":"tool:redimensionar-imagen","source":"base","split":"train"}
+{"text":"Aldatu irudi baten edo gehiagoren tamaina pixel zehatzetara edo ehuneko batera, proportzioa gordez. Doan eta argazkiak igo gabe.","intent":"tool:redimensionar-imagen","source":"base","split":"train"}
+{"text":"argazki baten neurriak aldatu","intent":"tool:redimensionar-imagen","source":"base","split":"train"}
+{"text":"irudi bati pixeletan zabalera jakin bat eman","intent":"tool:redimensionar-imagen","source":"base","split":"train"}
+{"text":"Moztu irudia","intent":"tool:recortar-imagen","source":"base","split":"train"}
+{"text":"Librea edo 1:1, 4:3, 16:9…","intent":"tool:recortar-imagen","source":"base","split":"train"}
+{"text":"Nola moztu irudi bat 3 urratsetan","intent":"tool:recortar-imagen","source":"base","split":"train"}
+{"text":"Moztu argazki bat koadroa arrastatuz edo proportzio finko batekin (karratua profilerako, 16:9 azaletarako). Doan, azkar eta irudia igo gabe.","intent":"tool:recortar-imagen","source":"base","split":"train"}
+{"text":"argazki bat moztu","intent":"tool:recortar-imagen","source":"base","split":"train"}
+{"text":"argazkia karratu utzi","intent":"tool:recortar-imagen","source":"base","split":"train"}
+{"text":"argazkia enkoadratu","intent":"tool:recortar-imagen","source":"base","split":"train"}
+{"text":"Biratu eta irauli irudia","intent":"tool:rotar-imagen","source":"base","split":"train"}
+{"text":"Biratu 90° edo irauli","intent":"tool:rotar-imagen","source":"base","split":"train"}
+{"text":"Nola biratu irudi bat 3 urratsetan","intent":"tool:rotar-imagen","source":"base","split":"train"}
+{"text":"Biratu argazkiak 90° ezkerrera edo eskuinera, edo irauli ispilu batean bezala, bat edo hainbat batera. Doan eta irudiak igo gabe.","intent":"tool:rotar-imagen","source":"base","split":"train"}
+{"text":"argazkia etzanda edo alboz atera da","intent":"tool:rotar-imagen","source":"base","split":"train"}
+{"text":"argazki bat zuzendu","intent":"tool:rotar-imagen","source":"base","split":"train"}
+{"text":"irudi bat biratu","intent":"tool:rotar-imagen","source":"base","split":"train"}
+{"text":"QR kodea irakurri","intent":"tool:leer-codigo-qr","source":"base","split":"train"}
+{"text":"Eskaneatu QR bat kamerarekin edo argazki batekin","intent":"tool:leer-codigo-qr","source":"base","split":"train"}
+{"text":"Nola irakurri QR kode bat 3 urratsetan","intent":"tool:leer-codigo-qr","source":"base","split":"train"}
+{"text":"Eskaneatu QR kode bat kamerarekin edo argazki edo pantaila-argazki batetik: ireki estekak, kopiatu testuak, gorde kontaktuak eta ikusi Wi-Fi gakoa. Doan.","intent":"tool:leer-codigo-qr","source":"base","split":"train"}
+{"text":"QR bat aplikaziorik gabe eskaneatu","intent":"tool:leer-codigo-qr","source":"base","split":"train"}
+{"text":"argazki bateko QR kodea irakurri","intent":"tool:leer-codigo-qr","source":"base","split":"train"}
+{"text":"PDFa laburtu","intent":"tool:resumir-pdf","source":"base","split":"train"}
+{"text":"PDF edo testu baten ideia nagusiak","intent":"tool:resumir-pdf","source":"base","split":"train"}
+{"text":"Nola laburtu PDF bat 3 urratsetan","intent":"tool:resumir-pdf","source":"base","split":"train"}
+{"text":"Laburtu PDF, Word edo testu bat segundotan eta lortu haren ideia nagusiak eta gako-hitzak, 12 hizkuntzatan. Doan, erregistrorik gabe eta fitxategia igo gabe.","intent":"tool:resumir-pdf","source":"base","split":"train"}
+{"text":"dokumentu luze baten laburpena","intent":"tool:resumir-pdf","source":"base","split":"train"}
+{"text":"PDF baten ideia nagusiak","intent":"tool:resumir-pdf","source":"base","split":"train"}
+{"text":"Konprimitu fitxategiak (ZIP eta 7Z)","intent":"tool:comprimir-archivos","source":"base","split":"train"}
+{"text":"Sortu ZIP edo 7Z bat","intent":"tool:comprimir-archivos","source":"base","split":"train"}
+{"text":"Nola konprimitu fitxategiak ZIP edo 7Z batean 3 urratsetan","intent":"tool:comprimir-archivos","source":"base","split":"train"}
+{"text":"Sortu ZIP edo 7Z bat zure fitxategi edo karpetekin nabigatzailetik, aukerako AES-256 pasahitzarekin. Doan, erregistratu gabe eta ezer igo gabe.","intent":"tool:comprimir-archivos","source":"base","split":"train"}
+{"text":"hainbat fitxategi ZIP batean sartu","intent":"tool:comprimir-archivos","source":"base","split":"train"}
+{"text":"karpeta oso bat paketatuta bidali","intent":"tool:comprimir-archivos","source":"base","split":"train"}
+{"text":"Deskonprimitu RAR, ZIP eta 7Z","intent":"tool:descomprimir-archivos","source":"base","split":"train"}
+{"text":"Ireki RAR, ZIP eta 7Z","intent":"tool:descomprimir-archivos","source":"base","split":"train"}
+{"text":"Nola deskonprimitu RAR, ZIP edo 7Z bat 3 urratsetan","intent":"tool:descomprimir-archivos","source":"base","split":"train"}
+{"text":"Deskonprimitu RAR, ZIP, 7Z, TAR eta GZ fitxategiak nabigatzailetik, pasahitzarekin ere bai. Doan, ezer instalatu gabe eta fitxategia igo gabe.","intent":"tool:descomprimir-archivos","source":"base","split":"train"}
+{"text":"ZIP bat mugikorrean ireki","intent":"tool:descomprimir-archivos","source":"base","split":"train"}
+{"text":"RAR edo 7z bateko fitxategiak atera","intent":"tool:descomprimir-archivos","source":"base","split":"train"}
+{"text":"OCR: ezagutu testua","intent":"tool:ocr-pdf","source":"base","split":"train"}
+{"text":"Eskaneatu eta argazkietako testua","intent":"tool:ocr-pdf","source":"base","split":"train"}
+{"text":"Nola ezagutu testua OCRrekin 3 urratsetan","intent":"tool:ocr-pdf","source":"base","split":"train"}
+{"text":"Ezagutu PDF eskaneatu baten edo argazki baten testua eta bihurtu testu editagarri edo PDF bilagarri. 12 hizkuntzatan, doan eta fitxategia igo gabe.","intent":"tool:ocr-pdf","source":"base","split":"train"}
+{"text":"eskaneatutako PDFak ez du testua kopiatzen uzten","intent":"tool:ocr-pdf","source":"base","split":"train"}
+{"text":"eskaneatutako PDF batean bilatu ahal izatea","intent":"tool:ocr-pdf","source":"base","split":"train"}
+{"text":"Iruditik PDFra","intent":"tool:imagen-a-pdf","source":"base","split":"train"}
+{"text":"Bildu argazkiak PDF batean","intent":"tool:imagen-a-pdf","source":"base","split":"train"}
+{"text":"Nola bihurtu irudiak PDF 3 urratsetan","intent":"tool:imagen-a-pdf","source":"base","split":"train"}
+{"text":"Bihurtu JPG, PNG edo WebP argazki eta irudiak PDF eta bildu hainbat dokumentu bakar batean. Doan, erregistratu gabe eta argazkiak igo gabe.","intent":"tool:imagen-a-pdf","source":"base","split":"train"}
+{"text":"NANaren argazkiak PDF bihurtu","intent":"tool:imagen-a-pdf","source":"base","split":"train"}
+{"text":"hainbat argazkirekin PDF bat egin","intent":"tool:imagen-a-pdf","source":"base","split":"train"}
+{"text":"mugikorreko argazkiak PDF dokumentu bihurtu","intent":"tool:imagen-a-pdf","source":"base","split":"train"}
+{"text":"PDFtik JPGra","intent":"tool:pdf-a-jpg","source":"base","split":"train"}
+{"text":"Orri bakoitza irudi gisa","intent":"tool:pdf-a-jpg","source":"base","split":"train"}
+{"text":"Nola bihurtu PDF bat JPG 3 urratsetan","intent":"tool:pdf-a-jpg","source":"base","split":"train"}
+{"text":"Bihurtu PDF baten orri bakoitza kalitate handiko JPG edo PNG irudi. Doan, erregistratu gabe eta dokumentua igo gabe.","intent":"tool:pdf-a-jpg","source":"base","split":"train"}
+{"text":"PDF baten orriak argazki bihurtu","intent":"tool:pdf-a-jpg","source":"base","split":"train"}
+{"text":"PDF bat irudi gisa gorde","intent":"tool:pdf-a-jpg","source":"base","split":"train"}
+{"text":"PDFa JPG bihurtu","intent":"tool:pdf-a-jpg","source":"base","split":"train"}
+{"text":"PDFa irudi bihurtu","intent":"tool:pdf-a-jpg","source":"base","split":"train"}
+{"text":"PDFtik Wordera","intent":"tool:pdf-a-word","source":"base","split":"train"}
+{"text":"Dokumentu editagarria (.docx)","intent":"tool:pdf-a-word","source":"base","split":"train"}
+{"text":"Nola bihurtu PDF bat Word 3 urratsetan","intent":"tool:pdf-a-word","source":"base","split":"train"}
+{"text":"Bihurtu PDF bat Word dokumentu (.docx) editagarri: izenburuak, letra lodiak, zerrendak, taulak eta irudiak gordetzen ditu. Doan, erregistratu gabe eta fitxategia igo gabe.","intent":"tool:pdf-a-word","source":"base","split":"train"}
+{"text":"PDF bat Worden landu","intent":"tool:pdf-a-word","source":"base","split":"train"}
+{"text":"PDF bat dokumentu editagarri bihurtu","intent":"tool:pdf-a-word","source":"base","split":"train"}
+{"text":"PDFtik Excelera","intent":"tool:pdf-a-excel","source":"base","split":"train"}
+{"text":"Taulak kalkulu-orri batera","intent":"tool:pdf-a-excel","source":"base","split":"train"}
+{"text":"Nola bihurtu PDF bat Excel 3 urratsetan","intent":"tool:pdf-a-excel","source":"base","split":"train"}
+{"text":"Bihurtu PDF baten taulak Excel orri (.xlsx): zutabeak bere lekuan eta zenbakiak batzeko prest. Laburpen, faktura eta txostenetarako aproposa. Doan eta fitxategia igo gabe.","intent":"tool:pdf-a-excel","source":"base","split":"train"}
+{"text":"PDF bateko taula Excelera atera","intent":"tool:pdf-a-excel","source":"base","split":"train"}
+{"text":"PDFko banku-estraktua kalkulu-orri bihurtu","intent":"tool:pdf-a-excel","source":"base","split":"train"}
+{"text":"Wordetik PDFra","intent":"tool:word-a-pdf","source":"base","split":"train"}
+{"text":".docx dokumentua PDFra","intent":"tool:word-a-pdf","source":"base","split":"train"}
+{"text":"Nola bihurtu Word PDF 3 urratsetan","intent":"tool:word-a-pdf","source":"base","split":"train"}
+{"text":"Bihurtu Word dokumentu bat (.docx) PDF nabigatzailetik: izenburuak, letra lodiak, zerrendak, taulak eta irudiak. Doan, erregistratu gabe eta fitxategia igo gabe.","intent":"tool:word-a-pdf","source":"base","split":"train"}
+{"text":"Word dokumentu bat PDF gisa gorde","intent":"tool:word-a-pdf","source":"base","split":"train"}
+{"text":"docx bat PDFra pasatu","intent":"tool:word-a-pdf","source":"base","split":"train"}
+{"text":"Exceletik PDFra","intent":"tool:excel-a-pdf","source":"base","split":"train"}
+{"text":".xlsx orriak PDFra","intent":"tool:excel-a-pdf","source":"base","split":"train"}
+{"text":"Nola bihurtu Excel PDF 3 urratsetan","intent":"tool:excel-a-pdf","source":"base","split":"train"}
+{"text":"Bihurtu Excel liburu bat (.xlsx) PDF: orri bakoitza taula gisa, goiburua orri bakoitzean errepikatuta eta orri horizontala zutabe asko badaude. Doan eta fitxategia igo gabe.","intent":"tool:excel-a-pdf","source":"base","split":"train"}
+{"text":"kalkulu-orri bat PDF gisa gorde","intent":"tool:excel-a-pdf","source":"base","split":"train"}
+{"text":"xlsx bat PDFra pasatu","intent":"tool:excel-a-pdf","source":"base","split":"train"}
+{"text":"PDFtik testura","intent":"tool:pdf-a-texto","source":"base","split":"train"}
+{"text":"Atera PDF bateko testua","intent":"tool:pdf-a-texto","source":"base","split":"train"}
+{"text":"Nola atera PDF bateko testua 3 urratsetan","intent":"tool:pdf-a-texto","source":"base","split":"train"}
+{"text":"Atera PDF bateko testua eta deskargatu TXT gisa edo kopiatu klik batekin. Doan, erregistratu gabe eta fitxategia igo gabe.","intent":"tool:pdf-a-texto","source":"base","split":"train"}
+{"text":"PDF bateko testu guztia atera","intent":"tool:pdf-a-texto","source":"base","split":"train"}
+{"text":"PDF baten testua txt batera kopiatu","intent":"tool:pdf-a-texto","source":"base","split":"train"}
+{"text":"Sortu eta irakurri QR kodeak","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
+{"text":"Sortu eta eskaneatu QRak","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
+{"text":"Nola sortu QR kode bat 3 urratsetan","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
+{"text":"Sortu QR kodeak esteka edo testuetarako, babestu pasahitzarekin eta irakurri kamerarekin edo irudi batetik. Doan eta erregistratu gabe.","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
+{"text":"nire dendarako QR bat egin","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
+{"text":"esteka edo menu baterako QR kodea","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
+{"text":"wifirako QR bat","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
+{"text":"Ordenatu PDF orriak","intent":"tool:ordenar-paginas-pdf","source":"base","split":"train"}
+{"text":"Aldatu orrien ordena","intent":"tool:ordenar-paginas-pdf","source":"base","split":"train"}
+{"text":"Nola ordenatu PDF baten orriak 3 urratsetan","intent":"tool:ordenar-paginas-pdf","source":"base","split":"train"}
+{"text":"Aldatu PDF baten orrien ordena eta kendu soberan daudenak, orri bakoitza ikusiz. Doan, erregistrorik gabe eta dokumentua igo gabe.","intent":"tool:ordenar-paginas-pdf","source":"base","split":"train"}
+{"text":"PDF baten orrien ordena aldatu","intent":"tool:ordenar-paginas-pdf","source":"base","split":"train"}
+{"text":"PDFko orriak beste ordena batean jarri","intent":"tool:ordenar-paginas-pdf","source":"base","split":"train"}
+{"text":"Zenbakitu PDF orriak","intent":"tool:numerar-paginas-pdf","source":"base","split":"train"}
+{"text":"Gehitu orri-zenbakiak","intent":"tool:numerar-paginas-pdf","source":"base","split":"train"}
+{"text":"Nola zenbakitu PDF baten orriak 3 urratsetan","intent":"tool:numerar-paginas-pdf","source":"base","split":"train"}
+{"text":"Gehitu orri-zenbakiak PDF bati, behean erdian edo eskuinean, «1, 2, 3» edo «1 / 10» formatuan. Doan, erregistrorik gabe eta fitxategia igo gabe.","intent":"tool:numerar-paginas-pdf","source":"base","split":"train"}
+{"text":"PDF bati orri-zenbakiak jarri","intent":"tool:numerar-paginas-pdf","source":"base","split":"train"}
+{"text":"dokumentu baten orriak zenbakitu","intent":"tool:numerar-paginas-pdf","source":"base","split":"train"}
+{"text":"Ur-marka PDFan","intent":"tool:marca-de-agua-pdf","source":"base","split":"train"}
+{"text":"Jarri testu bat orri bakoitzean","intent":"tool:marca-de-agua-pdf","source":"base","split":"train"}
+{"text":"Nola jarri ur-marka PDF bati 3 urratsetan","intent":"tool:marca-de-agua-pdf","source":"base","split":"train"}
+{"text":"Jarri testu bat ur-marka gisa PDF baten orri guztietan, adibidez «KONFIDENTZIALA» edo «KOPIA». Doan, erregistrorik gabe eta dokumentua igo gabe.","intent":"tool:marca-de-agua-pdf","source":"base","split":"train"}
+{"text":"PDF baten gainean «zirriborroa» edo «kopia» jarri","intent":"tool:marca-de-agua-pdf","source":"base","split":"train"}
+{"text":"PDF dokumentu batean ur-marka","intent":"tool:marca-de-agua-pdf","source":"base","split":"train"}
+{"text":"PDFari ur-marka jarri","intent":"tool:marca-de-agua-pdf","source":"base","split":"train"}
+{"text":"PDF bati ur-marka gehitu","intent":"tool:marca-de-agua-pdf","source":"base","split":"train"}
+{"text":"JPGtik PNGra","intent":"tool:jpg-a-png","source":"base","split":"train"}
+{"text":"Bihurtu irudiak PNG","intent":"tool:jpg-a-png","source":"base","split":"train"}
+{"text":"Nola bihurtu JPG PNG 3 urratsetan","intent":"tool:jpg-a-png","source":"base","split":"train"}
+{"text":"Bihurtu JPG irudiak (eta WebP, GIF edo BMP) PNG kalitaterik galdu gabe. Hainbat batera, doan, erregistrorik gabe eta argazkiak igo gabe.","intent":"tool:jpg-a-png","source":"base","split":"train"}
+{"text":"argazki bat PNG bihurtu","intent":"tool:jpg-a-png","source":"base","split":"train"}
+{"text":"JPG bat PNGra pasatu","intent":"tool:jpg-a-png","source":"base","split":"train"}
+{"text":"PNGtik JPGra","intent":"tool:png-a-jpg","source":"base","split":"train"}
+{"text":"Bihurtu irudiak JPG","intent":"tool:png-a-jpg","source":"base","split":"train"}
+{"text":"Nola bihurtu PNG JPG 3 urratsetan","intent":"tool:png-a-jpg","source":"base","split":"train"}
+{"text":"Bihurtu PNG irudiak (eta WebP, GIF edo BMP) JPG, gutxiago pisa dezaten eta edonon ireki daitezen. Hainbat batera, doan eta igo gabe.","intent":"tool:png-a-jpg","source":"base","split":"train"}
+{"text":"PNG bat JPG bihurtu","intent":"tool:png-a-jpg","source":"base","split":"train"}
+{"text":"PNG pantaila-argazki bat JPGra pasatu","intent":"tool:png-a-jpg","source":"base","split":"train"}
+{"text":"Iruditik WebPra","intent":"tool:imagen-a-webp","source":"base","split":"train"}
+{"text":"Bihurtu irudiak WebP","intent":"tool:imagen-a-webp","source":"base","split":"train"}
+{"text":"Nola bihurtu irudiak WebP 3 urratsetan","intent":"tool:imagen-a-webp","source":"base","split":"train"}
+{"text":"Bihurtu JPG, PNG eta beste irudi batzuk WebP, gutxiago pisatzen duen eta zure webgunea azkarrago kargatzen duen formatu modernora. Doan eta igo gabe.","intent":"tool:imagen-a-webp","source":"base","split":"train"}
+{"text":"argazkiak WebP bihurtu","intent":"tool:imagen-a-webp","source":"base","split":"train"}
+{"text":"blogerako WebP irudiak","intent":"tool:imagen-a-webp","source":"base","split":"train"}
+{"text":"Bideoa biratu","intent":"tool:girar-video","source":"base","split":"train"}
+{"text":"Zuzendu edo ispilutu bideo bat","intent":"tool:girar-video","source":"base","split":"train"}
+{"text":"Nola biratu bideo bat 3 urratsetan","intent":"tool:girar-video","source":"base","split":"train"}
+{"text":"Zuzendu alboz edo buruz behera grabatutako bideo bat: biratu 90° edo ispilutu, berriro konprimitu gabe. Doan eta bideoa igo gabe.","intent":"tool:girar-video","source":"base","split":"train"}
+{"text":"Bideotik GIFera","intent":"tool:video-a-gif","source":"base","split":"train"}
+{"text":"Bideo zati bat GIF gisa","intent":"tool:video-a-gif","source":"base","split":"train"}
+{"text":"Nola bihurtu bideo bat GIF 3 urratsetan","intent":"tool:video-a-gif","source":"base","split":"train"}
+{"text":"Bihurtu bideo baten zati bat GIF animatu: aukeratu hasiera, amaiera, zabalera eta jariotasuna. Doan, ur-markarik gabe eta bideoa igo gabe.","intent":"tool:video-a-gif","source":"base","split":"train"}
+{"text":"Bideoak elkartu","intent":"tool:unir-videos","source":"base","split":"train"}
+{"text":"Hainbat bideo bakar batean","intent":"tool:unir-videos","source":"base","split":"train"}
+{"text":"Nola elkartu bideoak 3 urratsetan","intent":"tool:unir-videos","source":"base","split":"train"}
+{"text":"Elkartu bi bideo edo gehiago bakar batean eta ordenatu geziekin, aldi berean 20 arte. Doan, ur-markarik gabe eta zure bideoak inongo zerbitzarira igo gabe.","intent":"tool:unir-videos","source":"base","split":"train"}
+{"text":"Fitxategiak berrizendatu","intent":"tool:renombrar-archivos","source":"base","split":"train"}
+{"text":"Aldatu fitxategi askoren izena","intent":"tool:renombrar-archivos","source":"base","split":"train"}
+{"text":"Nola berrizendatu hainbat fitxategi 3 urratsetan","intent":"tool:renombrar-archivos","source":"base","split":"train"}
+{"text":"Aldatu fitxategi askoren izena batera: bilatu eta ordeztu, testua hasieran edo amaieran, zenbakitzea eta maiuskulak. Doan eta fitxategiak igo gabe.","intent":"tool:renombrar-archivos","source":"base","split":"train"}
+{"text":"Irudia BMPra","intent":"tool:imagen-a-bmp","source":"base","split":"train"}
+{"text":"Konprimitu gabeko bit-mapa","intent":"tool:imagen-a-bmp","source":"base","split":"train"}
+{"text":"Nola bihurtu irudi bat BMP 3 urratsetan","intent":"tool:imagen-a-bmp","source":"base","split":"train"}
+{"text":"Bihurtu JPG, PNG edo WebP irudiak BMP, programa eta makina batzuek eskatzen duten konprimitu gabeko bit-mapa. Hainbat batera, doan eta igo gabe.","intent":"tool:imagen-a-bmp","source":"base","split":"train"}
+{"text":"nola elkartu hainbat pdf","intent":"tool:unir-pdf","source":"manual","split":"train"}
+{"text":"hiru pdf bakar batean","intent":"tool:unir-pdf","source":"manual","split":"train"}
+{"text":"pdf fitxategiak konbinatu","intent":"tool:unir-pdf","source":"manual","split":"train"}
+{"text":"pdf bat bestearen atzean jarri","intent":"tool:unir-pdf","source":"manual","split":"train"}
+{"text":"pdf bat bitan zatitu","intent":"tool:dividir-pdf","source":"manual","split":"train"}
+{"text":"pdfaren zati bat bakarrik behar dut","intent":"tool:dividir-pdf","source":"manual","split":"eval"}
+{"text":"2tik 4ra bitarteko orriak bereiz gorde","intent":"tool:dividir-pdf","source":"manual","split":"eval"}
+{"text":"orri bakoitza pdf banatan","intent":"tool:dividir-pdf","source":"manual","split":"train"}
+{"text":"pdfaren orriak biratu","intent":"tool:rotar-pdf","source":"manual","split":"train"}
+{"text":"dokumentua alboz dago","intent":"tool:rotar-pdf","source":"manual","split":"train"}
+{"text":"pdfa buruz behera dago","intent":"tool:rotar-pdf","source":"manual","split":"train"}
+{"text":"orri bakar bat biratu","intent":"tool:rotar-pdf","source":"manual","split":"train"}
+{"text":"paper bati argazkia atera eskaneatua balitz bezala","intent":"tool:escanear-documento","source":"manual","split":"train"}
+{"text":"mugikorraren kamerarekin eskaneatu","intent":"tool:escanear-documento","source":"manual","split":"train"}
+{"text":"eskanerrik ez daukat zer egin","intent":"tool:escanear-documento","source":"manual","split":"train"}
+{"text":"tiket bat eskaneatu","intent":"tool:escanear-documento","source":"manual","split":"train"}
+{"text":"pdf inprimaki bat bete","intent":"tool:llenar-formulario-pdf","source":"manual","split":"train"}
+{"text":"pdfaren eremuetan idatzi","intent":"tool:llenar-formulario-pdf","source":"manual","split":"eval"}
+{"text":"eskaera bat bete inprimatu gabe","intent":"tool:llenar-formulario-pdf","source":"manual","split":"train"}
+{"text":"pdf bati testua gehitu","intent":"tool:editar-pdf","source":"manual","split":"train"}
+{"text":"pdf bat aldatu","intent":"tool:editar-pdf","source":"manual","split":"train"}
+{"text":"pdfaren gainean data idatzi","intent":"tool:editar-pdf","source":"manual","split":"train"}
+{"text":"pdfan oharrak jarri","intent":"tool:editar-pdf","source":"manual","split":"train"}
+{"text":"pdfko argazkiak atera","intent":"tool:extraer-imagenes-pdf","source":"manual","split":"train"}
+{"text":"pdfaren irudiak gorde","intent":"tool:extraer-imagenes-pdf","source":"manual","split":"eval"}
+{"text":"pdf bateko marrazkiak atera","intent":"tool:extraer-imagenes-pdf","source":"manual","split":"train"}
+{"text":"kontratuaren bi bertsio alderatu","intent":"tool:comparar-pdf","source":"manual","split":"train"}
+{"text":"bi dokumenturen arteko aldeak","intent":"tool:comparar-pdf","source":"manual","split":"eval"}
+{"text":"pdfko informazioa estali","intent":"tool:censurar-pdf","source":"manual","split":"train"}
+{"text":"nanaren zenbakia beltzez estali","intent":"tool:censurar-pdf","source":"manual","split":"train"}
+{"text":"datu sentikorrak ezkutatu","intent":"tool:censurar-pdf","source":"manual","split":"train"}
+{"text":"pdf bat sinatu","intent":"tool:firmar-pdf","source":"manual","split":"train"}
+{"text":"kontratuan nire sinadura jarri","intent":"tool:firmar-pdf","source":"manual","split":"train"}
+{"text":"inprimagailurik gabe sinatu","intent":"tool:firmar-pdf","source":"manual","split":"train"}
+{"text":"sinadura elektronikoa pdfan","intent":"tool:firmar-pdf","source":"manual","split":"train"}
+{"text":"pdfaren marjinak kendu","intent":"tool:recortar-pdf","source":"manual","split":"eval"}
+{"text":"orrien ertzak moztu","intent":"tool:recortar-pdf","source":"manual","split":"train"}
+{"text":"pdfaren ertz zuria moztu","intent":"tool:recortar-pdf","source":"manual","split":"train"}
+{"text":"pdfak gehiegi pisatzen du","intent":"tool:comprimir-pdf","source":"manual","split":"train"}
+{"text":"pdfaren tamaina txikitu","intent":"tool:comprimir-pdf","source":"manual","split":"eval"}
+{"text":"pdfa 1 mb baino gutxiagora utzi","intent":"tool:comprimir-pdf","source":"manual","split":"train"}
+{"text":"pdfa konprimitu bidaltzeko","intent":"tool:comprimir-pdf","source":"manual","split":"train"}
+{"text":"pdf bat blokeatu","intent":"tool:proteger-pdf","source":"manual","split":"train"}
+{"text":"pdf dokumentua zifratu","intent":"tool:proteger-pdf","source":"manual","split":"train"}
+{"text":"pdfaren pasahitza kendu","intent":"tool:desbloquear-pdf","source":"manual","split":"train"}
+{"text":"gakoa badakit eta babesa kendu nahi dut","intent":"tool:desbloquear-pdf","source":"manual","split":"train"}
+{"text":"pdf bat desblokeatu","intent":"tool:desbloquear-pdf","source":"manual","split":"eval"}
+{"text":"pdf hondatua konpondu","intent":"tool:reparar-pdf","source":"manual","split":"train"}
+{"text":"pdfa kaltetuta dago","intent":"tool:reparar-pdf","source":"manual","split":"train"}
+{"text":"irekitzen ez den pdf bat berreskuratu","intent":"tool:reparar-pdf","source":"manual","split":"train"}
+{"text":"fitxategi baten sha256 kalkulatu","intent":"tool:calcular-hash","source":"manual","split":"train"}
+{"text":"fitxategia aldatu ez dela egiaztatu","intent":"tool:calcular-hash","source":"manual","split":"eval"}
+{"text":"dokumentu baten aztarna","intent":"tool:calcular-hash","source":"manual","split":"train"}
+{"text":"pdf/a formatura bihurtu","intent":"tool:pdf-a-pdfa","source":"manual","split":"train"}
+{"text":"artxibatzeko pdfa","intent":"tool:pdf-a-pdfa","source":"manual","split":"train"}
+{"text":"dokumentua pdfa formatuan eskatzen didate","intent":"tool:pdf-a-pdfa","source":"manual","split":"train"}
+{"text":"pdf bat laburtu","intent":"tool:resumir-pdf","source":"manual","split":"train"}
+{"text":"pdfaren ideia nagusiak","intent":"tool:resumir-pdf","source":"manual","split":"eval"}
+{"text":"pdf eskaneatuan ezin dut testua hautatu","intent":"tool:ocr-pdf","source":"manual","split":"eval"}
+{"text":"eskaneatua bilagarri egin","intent":"tool:ocr-pdf","source":"manual","split":"train"}
+{"text":"pdfaren testua ezagutu","intent":"tool:ocr-pdf","source":"manual","split":"train"}
+{"text":"orrien ordena aldatu","intent":"tool:ordenar-paginas-pdf","source":"manual","split":"train"}
+{"text":"pdfko orriak mugitu","intent":"tool:ordenar-paginas-pdf","source":"manual","split":"train"}
+{"text":"azken orria lehena jarri","intent":"tool:ordenar-paginas-pdf","source":"manual","split":"train"}
+{"text":"orri zenbakiak gehitu","intent":"tool:numerar-paginas-pdf","source":"manual","split":"train"}
+{"text":"pdf bat orrikatu","intent":"tool:numerar-paginas-pdf","source":"manual","split":"eval"}
+{"text":"zenbakiak orri oinean","intent":"tool:numerar-paginas-pdf","source":"manual","split":"train"}
+{"text":"orri guztietan konfidentziala idatzi","intent":"tool:marca-de-agua-pdf","source":"manual","split":"train"}
+{"text":"pdf bat zigilatu","intent":"tool:marca-de-agua-pdf","source":"manual","split":"train"}
+{"text":"argazkiak pdf bihurtu","intent":"tool:imagen-a-pdf","source":"manual","split":"train"}
+{"text":"irudia pdfra","intent":"tool:imagen-a-pdf","source":"manual","split":"train"}
+{"text":"hainbat argazki pdf bakarrean","intent":"tool:imagen-a-pdf","source":"manual","split":"eval"}
+{"text":"jpg pdfra","intent":"tool:imagen-a-pdf","source":"manual","split":"eval"}
+{"text":"pdf bat irudi bihurtu","intent":"tool:pdf-a-jpg","source":"manual","split":"train"}
+{"text":"pdfaren orri bat jpg gisa gorde","intent":"tool:pdf-a-jpg","source":"manual","split":"train"}
+{"text":"pdf pngra","intent":"tool:pdf-a-jpg","source":"manual","split":"eval"}
+{"text":"pdf bat wordera pasatu","intent":"tool:pdf-a-word","source":"manual","split":"train"}
+{"text":"pdf docxra","intent":"tool:pdf-a-word","source":"manual","split":"train"}
+{"text":"pdfa worden ireki editatzeko","intent":"tool:pdf-a-word","source":"manual","split":"train"}
+{"text":"pdfaren taula excelera","intent":"tool:pdf-a-excel","source":"manual","split":"train"}
+{"text":"bankuko laburpena pdfan excelera","intent":"tool:pdf-a-excel","source":"manual","split":"train"}
+{"text":"pdf kalkulu orrira","intent":"tool:pdf-a-excel","source":"manual","split":"train"}
+{"text":"word pdfra","intent":"tool:word-a-pdf","source":"manual","split":"train"}
+{"text":"docx bat pdf gisa gorde","intent":"tool:word-a-pdf","source":"manual","split":"train"}
+{"text":"nire curriculuma wordetik pdfra","intent":"tool:word-a-pdf","source":"manual","split":"eval"}
+{"text":"excel pdfra","intent":"tool:excel-a-pdf","source":"manual","split":"eval"}
+{"text":"kalkulu orria pdfra","intent":"tool:excel-a-pdf","source":"manual","split":"eval"}
+{"text":"xlsx pdfra","intent":"tool:excel-a-pdf","source":"manual","split":"train"}
+{"text":"pptx pdfra","intent":"tool:powerpoint-a-pdf","source":"manual","split":"train"}
+{"text":"aurkezpena pdf gisa gorde","intent":"tool:powerpoint-a-pdf","source":"manual","split":"train"}
+{"text":"pdf pptxra","intent":"tool:pdf-a-powerpoint","source":"manual","split":"train"}
+{"text":"pdf batetik aurkezpen bat egin","intent":"tool:pdf-a-powerpoint","source":"manual","split":"train"}
+{"text":"csv bat excelen ireki","intent":"tool:csv-a-excel","source":"manual","split":"eval"}
+{"text":"csv xlsxra","intent":"tool:csv-a-excel","source":"manual","split":"train"}
+{"text":"csva zutabe bakarrean ateratzen da","intent":"tool:csv-a-excel","source":"manual","split":"train"}
+{"text":"excel csv gisa gorde","intent":"tool:excel-a-csv","source":"manual","split":"eval"}
+{"text":"xlsx csvra","intent":"tool:excel-a-csv","source":"manual","split":"train"}
+{"text":"orria csvra esportatu","intent":"tool:excel-a-csv","source":"manual","split":"train"}
+{"text":"pdf bateko testua atera","intent":"tool:pdf-a-texto","source":"manual","split":"train"}
+{"text":"pdfaren testu guztia kopiatu","intent":"tool:pdf-a-texto","source":"manual","split":"eval"}
+{"text":"pdf txtra","intent":"tool:pdf-a-texto","source":"manual","split":"train"}
+{"text":"argazki baten pisua jaitsi","intent":"tool:comprimir-imagen","source":"manual","split":"train"}
+{"text":"irudiak gehiegi pisatzen du","intent":"tool:comprimir-imagen","source":"manual","split":"train"}
+{"text":"argazkiak konprimitu bidaltzeko","intent":"tool:comprimir-imagen","source":"manual","split":"train"}
+{"text":"argazkiaren tamaina pixeletan aldatu","intent":"tool:redimensionar-imagen","source":"manual","split":"train"}
+{"text":"irudia txikiagoa egin","intent":"tool:redimensionar-imagen","source":"manual","split":"train"}
+{"text":"irudia handitu","intent":"tool:redimensionar-imagen","source":"manual","split":"train"}
+{"text":"irudiaren zati bat moztu","intent":"tool:recortar-imagen","source":"manual","split":"train"}
+{"text":"aurpegia bakarrik utzi","intent":"tool:recortar-imagen","source":"manual","split":"train"}
+{"text":"argazki bat biratu","intent":"tool:rotar-imagen","source":"manual","split":"train"}
+{"text":"argazkia alboz atera da","intent":"tool:rotar-imagen","source":"manual","split":"train"}
+{"text":"irudia irauli","intent":"tool:rotar-imagen","source":"manual","split":"train"}
+{"text":"argazkiaren atzealdea ezabatu","intent":"tool:quitar-fondo","source":"manual","split":"train"}
+{"text":"atzealde gardena","intent":"tool:quitar-fondo","source":"manual","split":"train"}
+{"text":"atzealde zuria produktu argazkirako","intent":"tool:quitar-fondo","source":"manual","split":"train"}
+{"text":"nortasun agiriko argazkia","intent":"tool:foto-tamano-documento","source":"manual","split":"train"}
+{"text":"pasaporterako edo bisarako argazkia","intent":"tool:foto-tamano-documento","source":"manual","split":"train"}
+{"text":"argazkia eskatutako tamainara egokitu","intent":"tool:foto-tamano-documento","source":"manual","split":"train"}
+{"text":"nire logoa argazkian jarri","intent":"tool:marca-de-agua-imagen","source":"manual","split":"eval"}
+{"text":"irudiei ur marka","intent":"tool:marca-de-agua-imagen","source":"manual","split":"train"}
+{"text":"nire izena argazkiaren gainean idatzi","intent":"tool:marca-de-agua-imagen","source":"manual","split":"train"}
+{"text":"argazki bat argitu","intent":"tool:ajustar-imagen","source":"manual","split":"train"}
+{"text":"irudia zuri beltzean jarri","intent":"tool:ajustar-imagen","source":"manual","split":"train"}
+{"text":"argazki bateko testua atera","intent":"tool:imagen-a-texto","source":"manual","split":"train"}
+{"text":"pantaila argazki bateko testua kopiatu","intent":"tool:imagen-a-texto","source":"manual","split":"train"}
+{"text":"irudia testura","intent":"tool:imagen-a-texto","source":"manual","split":"train"}
+{"text":"jpg pngra","intent":"tool:jpg-a-png","source":"manual","split":"train"}
+{"text":"jpeg png bihurtu","intent":"tool:jpg-a-png","source":"manual","split":"train"}
+{"text":"irudia png gisa gorde","intent":"tool:jpg-a-png","source":"manual","split":"train"}
+{"text":"png jpgra","intent":"tool:png-a-jpg","source":"manual","split":"eval"}
+{"text":"png jpeg bihurtu","intent":"tool:png-a-jpg","source":"manual","split":"train"}
+{"text":"atariak ez du png onartzen","intent":"tool:png-a-jpg","source":"manual","split":"train"}
+{"text":"heic jpegra","intent":"tool:heic-a-jpg","source":"manual","split":"train"}
+{"text":"heic argazkiak ireki","intent":"tool:heic-a-jpg","source":"manual","split":"train"}
+{"text":"argazkiekin gif bat egin","intent":"tool:imagen-a-gif","source":"manual","split":"train"}
+{"text":"irudia gifera","intent":"tool:imagen-a-gif","source":"manual","split":"train"}
+{"text":"irudiekin gif animatua","intent":"tool:imagen-a-gif","source":"manual","split":"eval"}
+{"text":"irudia avifera","intent":"tool:imagen-a-avif","source":"manual","split":"train"}
+{"text":"webgunerako avif argazkiak","intent":"tool:imagen-a-avif","source":"manual","split":"train"}
+{"text":"favicon bat egin","intent":"tool:png-a-ico","source":"manual","split":"train"}
+{"text":"nire webgunerako ikonoa sortu","intent":"tool:png-a-ico","source":"manual","split":"train"}
+{"text":"bektoriala irudira","intent":"tool:svg-a-png","source":"manual","split":"eval"}
+{"text":"svg png gisa esportatu","intent":"tool:svg-a-png","source":"manual","split":"train"}
+{"text":"tiff jpegra","intent":"tool:tiff-a-jpg","source":"manual","split":"train"}
+{"text":"irudia webpera","intent":"tool:imagen-a-webp","source":"manual","split":"train"}
+{"text":"jpg webpera","intent":"tool:imagen-a-webp","source":"manual","split":"train"}
+{"text":"nire webgunerako webp argazkiak","intent":"tool:imagen-a-webp","source":"manual","split":"train"}
+{"text":"jpg bmpra","intent":"tool:imagen-a-bmp","source":"manual","split":"train"}
+{"text":"bit mapa gisa gorde","intent":"tool:imagen-a-bmp","source":"manual","split":"train"}
+{"text":"kamerarekin qr bat eskaneatu","intent":"tool:leer-codigo-qr","source":"manual","split":"train"}
+{"text":"zer dio qr honek","intent":"tool:leer-codigo-qr","source":"manual","split":"train"}
+{"text":"qr kode bat egin","intent":"tool:crear-codigo-qr","source":"manual","split":"train"}
+{"text":"esteka baten qr kodea","intent":"tool:crear-codigo-qr","source":"manual","split":"train"}
+{"text":"wifirako qr","intent":"tool:crear-codigo-qr","source":"manual","split":"eval"}
+{"text":"dendarako qr bat","intent":"tool:crear-codigo-qr","source":"manual","split":"train"}
+{"text":"bideoaren soinua bakarrik","intent":"tool:video-a-mp3","source":"manual","split":"eval"}
+{"text":"bideo baten formatua aldatu","intent":"tool:convertir-video","source":"manual","split":"train"}
+{"text":"bideoa ez dabil mugikorrean","intent":"tool:convertir-video","source":"manual","split":"train"}
+{"text":"abesti bat laburtu","intent":"tool:recortar-audio-video","source":"manual","split":"train"}
+{"text":"audio baten hasiera kendu","intent":"tool:recortar-audio-video","source":"manual","split":"train"}
+{"text":"bideoak gehiegi pisatzen du whatsapperako","intent":"tool:comprimir-video","source":"manual","split":"train"}
+{"text":"mp4 bat konprimitu","intent":"tool:comprimir-video","source":"manual","split":"train"}
+{"text":"bideo baten tamaina txikitu","intent":"tool:comprimir-video","source":"manual","split":"train"}
+{"text":"bideo bat biratu","intent":"tool:girar-video","source":"manual","split":"train"}
+{"text":"bideoa alboz dago","intent":"tool:girar-video","source":"manual","split":"train"}
+{"text":"bertikalean grabatutako bideoa biratu","intent":"tool:girar-video","source":"manual","split":"train"}
+{"text":"bideoa gifera","intent":"tool:video-a-gif","source":"manual","split":"train"}
+{"text":"klip batekin gif bat egin","intent":"tool:video-a-gif","source":"manual","split":"train"}
+{"text":"mp4 gifera","intent":"tool:video-a-gif","source":"manual","split":"train"}
+{"text":"bi bideo elkartu","intent":"tool:unir-videos","source":"manual","split":"train"}
+{"text":"klipak bata bestearen atzean jarri","intent":"tool:unir-videos","source":"manual","split":"train"}
+{"text":"bideoak bakar batean batu","intent":"tool:unir-videos","source":"manual","split":"train"}
+{"text":"audio bat transkribatu","intent":"tool:audio-a-texto","source":"manual","split":"train"}
+{"text":"ahots mezua testura","intent":"tool:audio-a-texto","source":"manual","split":"train"}
+{"text":"grabazio bat testu bihurtu","intent":"tool:audio-a-texto","source":"manual","split":"train"}
+{"text":"zip bat egin","intent":"tool:comprimir-archivos","source":"manual","split":"train"}
+{"text":"karpeta bat konprimitu","intent":"tool:comprimir-archivos","source":"manual","split":"train"}
+{"text":"fitxategi asko artxibo batean sartu","intent":"tool:comprimir-archivos","source":"manual","split":"train"}
+{"text":"zip fitxategi bat ireki","intent":"tool:descomprimir-archivos","source":"manual","split":"eval"}
+{"text":"rar bat deskonprimitu","intent":"tool:descomprimir-archivos","source":"manual","split":"train"}
+{"text":"artxibo bat atera","intent":"tool:descomprimir-archivos","source":"manual","split":"train"}
+{"text":"fitxategi askoren izena batera aldatu","intent":"tool:renombrar-archivos","source":"manual","split":"train"}
+{"text":"argazkiei izena multzoka aldatu","intent":"tool:renombrar-archivos","source":"manual","split":"train"}
+{"text":"fitxategiak ordenan zenbakitu","intent":"tool:renombrar-archivos","source":"manual","split":"eval"}
+{"text":"argazki baten datu ezkutuak ezabatu","intent":"tool:quitar-metadatos","source":"manual","split":"train"}
+{"text":"irudiaren gps kokapena kendu","intent":"tool:quitar-metadatos","source":"manual","split":"train"}
+{"text":"metadatuak garbitu","intent":"tool:quitar-metadatos","source":"manual","split":"eval"}
+{"text":"testu bateko hitzak zenbatu","intent":"tool:contador-de-palabras","source":"manual","split":"train"}
+{"text":"zenbat karaktere ditu nire testuak","intent":"tool:contador-de-palabras","source":"manual","split":"train"}
+{"text":"lanaren hitz kopurua","intent":"tool:contador-de-palabras","source":"manual","split":"train"}
+{"text":"bi testu alderatu","intent":"tool:comparar-textos","source":"manual","split":"train"}
+{"text":"bi paragraforen arteko aldeak aurkitu","intent":"tool:comparar-textos","source":"manual","split":"train"}
+{"text":"zer aldatu da testuan","intent":"tool:comparar-textos","source":"manual","split":"eval"}
+{"text":"ausazko pasahitza sortu","intent":"tool:generador-de-contrasenas","source":"manual","split":"train"}
+{"text":"pasahitz zail bat asmatu","intent":"tool:generador-de-contrasenas","source":"manual","split":"eval"}
+{"text":"cuenta de cobro bat egin","intent":"tool:cuenta-de-cobro","source":"manual","split":"train"}
+{"text":"kontratistaren faktura kolonbian","intent":"tool:cuenta-de-cobro","source":"manual","split":"train"}
+{"text":"ordainsariak kobratzeko dokumentua","intent":"tool:cuenta-de-cobro","source":"manual","split":"train"}
+{"text":"cv bat sortu","intent":"tool:hoja-de-vida","source":"manual","split":"train"}
+{"text":"doako cv txantiloia","intent":"tool:hoja-de-vida","source":"manual","split":"train"}
+{"text":"gabon","intent":"hola","source":"manual","split":"train"}
+{"text":"egun on denoi","intent":"hola","source":"manual","split":"train"}
+{"text":"kaixo zer moduz","intent":"hola","source":"manual","split":"eval"}
+{"text":"eskerrik asko benetan","intent":"gracias","source":"manual","split":"train"}
+{"text":"eskerrik asko laguntzagatik","intent":"gracias","source":"manual","split":"eval"}
+{"text":"ondo eskerrik asko","intent":"gracias","source":"manual","split":"train"}
+{"text":"zer egiten dakizu","intent":"ayuda","source":"manual","split":"train"}
+{"text":"lagunduko didazu","intent":"ayuda","source":"manual","split":"train"}
+{"text":"laguntza behar dut","intent":"ayuda","source":"manual","split":"train"}
+{"text":"nola funtzionatzen du honek","intent":"ayuda","source":"manual","split":"train"}
+{"text":"zer da webgune hau","intent":"que-es","source":"manual","split":"train"}
+{"text":"zer eskaintzen du orri honek","intent":"que-es","source":"manual","split":"eval"}
+{"text":"hobe aplikazioa ala webgunea","intent":"web-vs-app","source":"manual","split":"train"}
+{"text":"webguneak aplikazioak bezala egiten du","intent":"web-vs-app","source":"manual","split":"train"}
+{"text":"zergatik instalatu aplikazioa webgunea badago","intent":"web-vs-app","source":"manual","split":"train"}
+{"text":"ikusten duzue igotzen dudana","intent":"privacidad","source":"manual","split":"train"}
+{"text":"nire dokumentuak nonbait gordetzen dira","intent":"privacidad","source":"manual","split":"train"}
+{"text":"segurua da nana igotzea","intent":"privacidad","source":"manual","split":"train"}
+{"text":"nora doaz nire fitxategiak","intent":"privacidad","source":"manual","split":"train"}
+{"text":"jarraipen cookierik erabiltzen duzue","intent":"analitica","source":"manual","split":"train"}
+{"text":"zelatatzen nauzue","intent":"analitica","source":"manual","split":"train"}
+{"text":"nola ezabatu webguneak gordetakoa","intent":"datos-guardados","source":"manual","split":"train"}
+{"text":"arrastorik geratzen da nabigatzailean","intent":"datos-guardados","source":"manual","split":"train"}
+{"text":"gunearen datuak ezabatu","intent":"datos-guardados","source":"manual","split":"train"}
+{"text":"kontu bat behar da","intent":"sin-cuenta","source":"manual","split":"train"}
+{"text":"posta behar da erabiltzeko","intent":"sin-cuenta","source":"manual","split":"eval"}
+{"text":"benetan doakoa da","intent":"precio","source":"manual","split":"train"}
+{"text":"kobratzen duzue","intent":"precio","source":"manual","split":"eval"}
+{"text":"zer lortzen dut ordainduz gero","intent":"premium","source":"manual","split":"train"}
+{"text":"zertarako da premium","intent":"premium","source":"manual","split":"train"}
+{"text":"doako proba badago","intent":"prueba","source":"manual","split":"train"}
+{"text":"premium doan probatu dezaket","intent":"prueba","source":"manual","split":"train"}
+{"text":"zenbat proba egun","intent":"prueba","source":"manual","split":"train"}
+{"text":"harpidetza utzi nahi dut","intent":"cancelar","source":"manual","split":"train"}
+{"text":"nola utzi ordaintzeari","intent":"cancelar","source":"manual","split":"train"}
+{"text":"berritze automatikoa kendu","intent":"cancelar","source":"manual","split":"train"}
+{"text":"egunean zenbat fitxategi bihur ditzaket","intent":"limites","source":"manual","split":"eval"}
+{"text":"erabilera mugarik badago","intent":"limites","source":"manual","split":"train"}
+{"text":"mugara iritsi naizela dio","intent":"limites","source":"manual","split":"train"}
+{"text":"zenbat mb arte","intent":"tamano","source":"manual","split":"train"}
+{"text":"fitxategiaren gehieneko tamaina","intent":"tamano","source":"manual","split":"train"}
+{"text":"500 mbko fitxategia onartzen du","intent":"tamano","source":"manual","split":"train"}
+{"text":"oso motel doa","intent":"lento","source":"manual","split":"train"}
+{"text":"kargatzen jarraitzen du","intent":"lento","source":"manual","split":"train"}
+{"text":"zintzilik geratu da","intent":"lento","source":"manual","split":"eval"}
+{"text":"wifirik gabe erabil daiteke","intent":"offline","source":"manual","split":"train"}
+{"text":"lineaz kanpo dabil","intent":"offline","source":"manual","split":"train"}
+{"text":"androiden dabil","intent":"celular","source":"manual","split":"train"}
+{"text":"mugikorrean erabil dezaket","intent":"celular","source":"manual","split":"train"}
+{"text":"tabletan dabil","intent":"celular","source":"manual","split":"train"}
+{"text":"iphonerako badago","intent":"iphone","source":"manual","split":"eval"}
+{"text":"iosentzako bertsiorik badago","intent":"iphone","source":"manual","split":"train"}
+{"text":"app storen dago","intent":"iphone","source":"manual","split":"train"}
+{"text":"non deskargatu aplikazioa","intent":"app-android","source":"manual","split":"train"}
+{"text":"aplikazioaren esteka","intent":"app-android","source":"manual","split":"train"}
+{"text":"docusmart androiden instalatu","intent":"app-android","source":"manual","split":"train"}
+{"text":"fitxategiak pasahitzarekin ezkutatu","intent":"carpeta-segura","source":"manual","split":"train"}
+{"text":"dokumentu pribatuak pinarekin gorde","intent":"carpeta-segura","source":"manual","split":"train"}
+{"text":"nire paperentzako kutxa gotorra","intent":"carpeta-segura","source":"manual","split":"train"}
+{"text":"zein nabigatzailetan dabil","intent":"navegador","source":"manual","split":"train"}
+{"text":"firefoxen dabil","intent":"navegador","source":"manual","split":"train"}
+{"text":"safarin dabil","intent":"navegador","source":"manual","split":"train"}
+{"text":"ingelesez jarri","intent":"idiomas","source":"manual","split":"train"}
+{"text":"gaztelaniaz badago","intent":"idiomas","source":"manual","split":"train"}
+{"text":"webgunea ilun jarri","intent":"apariencia","source":"manual","split":"train"}
+{"text":"koloreak aldatu","intent":"apariencia","source":"manual","split":"eval"}
+{"text":"letra handiagoa","intent":"apariencia","source":"manual","split":"train"}
+{"text":"zer fitxategi onartzen ditu","intent":"formatos","source":"manual","split":"train"}
+{"text":"zer bihurketa daude","intent":"formatos","source":"manual","split":"train"}
+{"text":"formatuen zerrenda","intent":"formatos","source":"manual","split":"train"}
+{"text":"pdf bat ikusi nahi dut","intent":"abrir-documento","source":"manual","split":"train"}
+{"text":"fitxategi bat ireki irakurtzeko","intent":"abrir-documento","source":"manual","split":"train"}
+{"text":"dokumentu ikustailea","intent":"abrir-documento","source":"manual","split":"train"}
+{"text":"ikasleentzako tresnak","intent":"estudio","source":"manual","split":"train"}
+{"text":"zer dago ikasketa moduan","intent":"estudio","source":"manual","split":"train"}
+{"text":"hobeto ikasteko zerbait","intent":"estudio","source":"manual","split":"eval"}
+{"text":"dokumentu bat ozen irakurri","intent":"lectura","source":"manual","split":"eval"}
+{"text":"pdf bat entzun","intent":"lectura","source":"manual","split":"train"}
+{"text":"testua audio bihurtu","intent":"lectura","source":"manual","split":"train"}
+{"text":"irakurtzean ez da ezer entzuten","intent":"voz-no-funciona","source":"manual","split":"eval"}
+{"text":"irakurketak ez du soinurik","intent":"voz-no-funciona","source":"manual","split":"train"}
+{"text":"non idatzi nire apunteak","intent":"notas","source":"manual","split":"train"}
+{"text":"klaseko apunteak hartu","intent":"notas","source":"manual","split":"train"}
+{"text":"ohar koadernoa","intent":"notas","source":"manual","split":"train"}
+{"text":"ikasteko tenporizadorea","intent":"pomodoro","source":"manual","split":"train"}
+{"text":"pomodoro teknika","intent":"pomodoro","source":"manual","split":"eval"}
+{"text":"25 minutuko erlojua","intent":"pomodoro","source":"manual","split":"eval"}
+{"text":"azterketa baten data idatzi","intent":"agenda","source":"manual","split":"train"}
+{"text":"etxeko lanen oroigarria","intent":"agenda","source":"manual","split":"train"}
+{"text":"entregen egutegia","intent":"agenda","source":"manual","split":"train"}
+{"text":"nola irakurri qr bat hemen","intent":"qr-leer","source":"manual","split":"train"}
+{"text":"non dago qr irakurgailua","intent":"qr-leer","source":"manual","split":"train"}
+{"text":"webgunean qr bat eskaneatu","intent":"qr-leer","source":"manual","split":"eval"}
+{"text":"pasahitza duen qr","intent":"qr-protegido","source":"manual","split":"train"}
+{"text":"nire qr batzuek bakarrik irakurtzea","intent":"qr-protegido","source":"manual","split":"train"}
+{"text":"qr kode bat babestu","intent":"qr-protegido","source":"manual","split":"train"}
+{"text":"non daude egin ditudan qrak","intent":"qr-historial","source":"manual","split":"train"}
+{"text":"lehengo qrak ikusi","intent":"qr-historial","source":"manual","split":"train"}
+{"text":"gordetako qrak","intent":"qr-historial","source":"manual","split":"train"}
+{"text":"pdfa blokeatuta dago eta ez da irekitzen","intent":"pdf-protegido","source":"manual","split":"train"}
+{"text":"fitxategiak gakoa duela dio","intent":"pdf-protegido","source":"manual","split":"eval"}
+{"text":"pdfa kaltetuta dagoela dio","intent":"pdf-danado","source":"manual","split":"train"}
+{"text":"fitxategia ezin da irakurri","intent":"pdf-danado","source":"manual","split":"train"}
+{"text":"errorea pdfa irekitzean","intent":"pdf-danado","source":"manual","split":"train"}
+{"text":"ez da ezer deskargatzen","intent":"descarga","source":"manual","split":"train"}
+{"text":"ez dut aurkitzen bihurtutako pdfa","intent":"descarga","source":"manual","split":"train"}
+{"text":"emaitza whatsappez bidali","intent":"compartir","source":"manual","split":"train"}
+{"text":"fitxategia postaz bidali","intent":"compartir","source":"manual","split":"eval"}
+{"text":"pdfa partekatu","intent":"compartir","source":"manual","split":"eval"}
+{"text":"ordenagailurako programarik badago","intent":"desktop","source":"manual","split":"train"}
+{"text":"docusmart windowsen instalatu","intent":"desktop","source":"manual","split":"train"}
+{"text":"ikonoa mahaigainean jarri","intent":"desktop-icono","source":"manual","split":"train"}
+{"text":"lasterbide bat sortu","intent":"desktop-icono","source":"manual","split":"train"}
+{"text":"nola eguneratu programa","intent":"desktop-actualizar","source":"manual","split":"train"}
+{"text":"mahaigaineko bertsioa bere kabuz eguneratzen da","intent":"desktop-actualizar","source":"manual","split":"train"}
+{"text":"azken bertsioa daukat","intent":"desktop-actualizar","source":"manual","split":"train"}
+{"text":"non daude tutorialak","intent":"guias","source":"manual","split":"train"}
+{"text":"urratsez urrats nola erabili","intent":"guias","source":"manual","split":"eval"}
+{"text":"erabilera eskuliburua","intent":"guias","source":"manual","split":"eval"}
+{"text":"emaitza drivera igo","intent":"guardar-nube","source":"manual","split":"train"}
+{"text":"google driven gorde","intent":"guardar-nube","source":"manual","split":"train"}
+{"text":"dropboxera bidali","intent":"guardar-nube","source":"manual","split":"train"}
+{"text":"zer ikusten du docusmartek nire driven","intent":"nube-permisos","source":"manual","split":"train"}
+{"text":"docusmarti baimenak kendu","intent":"nube-permisos","source":"manual","split":"train"}
+{"text":"dropbox deskonektatu","intent":"nube-permisos","source":"manual","split":"eval"}
+{"text":"deskargatutako fitxategiari beste izen bat jarri","intent":"renombrar","source":"manual","split":"train"}
+{"text":"nola aldatu emaitzaren izena","intent":"renombrar","source":"manual","split":"train"}
+{"text":"fitxategia izen arraro batekin ateratzen da","intent":"renombrar","source":"manual","split":"train"}
+{"text":"estekak aplikazioa irekitzen du","intent":"abrir-en-app","source":"manual","split":"train"}
+{"text":"nabigatzailean ireki nahi dut ez aplikazioan","intent":"abrir-en-app","source":"manual","split":"train"}
+{"text":"aplikazioa ez irekitzeko","intent":"abrir-en-app","source":"manual","split":"train"}
+{"text":"publizitatea kendu","intent":"publicidad","source":"manual","split":"train"}
+{"text":"iragarkirik badu","intent":"publicidad","source":"manual","split":"train"}
+{"text":"nola jarri zuekin harremanetan","intent":"contacto","source":"manual","split":"eval"}
+{"text":"laguntzako posta","intent":"contacto","source":"manual","split":"train"}
+{"text":"pertsona batekin hitz egin nahi dut","intent":"contacto","source":"manual","split":"train"}

@@ -3,6 +3,7 @@ export default {
   labels: { openTool: 'Ireki: {tool}', privacy: 'Ikusi pribatutasun-politika', tools: 'Ikusi tresna guztiak', app: 'Ireki DocuSmart Web', home: 'Joan hasierara', study: 'Ireki Ikasketa modua', qr: 'Ireki QR kodeak', viewer: 'Ireki dokumentu bat', convert: 'Ireki bihurgailua', play: 'Deskargatu Google Play-n', mail: 'Idatzi laguntzari', guides: 'Ikusi gidak', facebook: 'Facebook', instagram: 'Instagram' },
   ui: {
     title: 'DocuSmart laguntzailea', greeting: 'Kaixo! DocuSmart-en laguntzailea naiz. Galdetu tresna bat nola erabili edo aplikazioari eta webari buruz jakin nahi duzuna.', placeholder: 'Idatzi zure galdera…', send: 'Bidali', open: 'Ireki laguntzailea', close: 'Itxi laguntzailea', clear: 'Ezabatu elkarrizketa', suggestions: 'Iradokitako galderak', related: 'Hau ere lagungarri izan daiteke',
+    clarify: "Ez nago ziur ulertu dudan.", clarifyOptions: "Hauetako bat esan nahi duzu?",
     fallback: 'Ez daukat horren erantzunik. Saiatu beste modu batera galdetzen edo aukeratu iradokizun hauetako bat; nahi baduzu, idatzi iezaguzu eta lagunduko dizugu.', helpful: 'Lagungarria izan da?', yes: 'Bai', no: 'Ez', thanks: 'Eskerrik asko abisatzeagatik!', privacyNote: 'Dena zure nabigatzailean gertatzen da: idazten duzuna ez da inora bidaltzen.',
     aiBadge: "✨ Zure nabigatzailearen AAk idatzia, gure oinarritik abiatuta",
     sendQuestion: "Bidali galdera hau",

@@ -1,0 +1,1191 @@
+{"text":"hola","intent":"hola","source":"base","split":"train"}
+{"text":"bon dia","intent":"hola","source":"base","split":"train"}
+{"text":"bona tarda","intent":"hola","source":"base","split":"train"}
+{"text":"ei","intent":"hola","source":"base","split":"train"}
+{"text":"gràcies","intent":"gracias","source":"base","split":"train"}
+{"text":"moltes gràcies","intent":"gracias","source":"base","split":"train"}
+{"text":"perfecte","intent":"gracias","source":"base","split":"train"}
+{"text":"genial","intent":"gracias","source":"base","split":"train"}
+{"text":"què pots fer","intent":"ayuda","source":"base","split":"train"}
+{"text":"ajuda","intent":"ayuda","source":"base","split":"train"}
+{"text":"en què m'ajudes","intent":"ayuda","source":"base","split":"train"}
+{"text":"què és DocuSmart","intent":"que-es","source":"base","split":"train"}
+{"text":"què fa DocuSmart","intent":"que-es","source":"base","split":"train"}
+{"text":"per a què serveix DocuSmart","intent":"que-es","source":"base","split":"train"}
+{"text":"diferència entre el web i l'app","intent":"web-vs-app","source":"base","split":"train"}
+{"text":"web o app","intent":"web-vs-app","source":"base","split":"train"}
+{"text":"per què instal·lar l'app","intent":"web-vs-app","source":"base","split":"train"}
+{"text":"els meus fitxers es pugen a algun servidor","intent":"privacidad","source":"base","split":"train"}
+{"text":"és segur","intent":"privacidad","source":"base","split":"train"}
+{"text":"privacitat","intent":"privacidad","source":"base","split":"train"}
+{"text":"veieu els meus documents","intent":"privacidad","source":"base","split":"train"}
+{"text":"les meves dades estan segures","intent":"privacidad","source":"base","split":"train"}
+{"text":"és segur amb el meu dni o documents d'identitat","intent":"privacidad","source":"base","split":"train"}
+{"text":"feu servir galetes","intent":"analitica","source":"base","split":"train"}
+{"text":"analítica","intent":"analitica","source":"base","split":"train"}
+{"text":"em rastregeu","intent":"analitica","source":"base","split":"train"}
+{"text":"quines dades recolliu","intent":"analitica","source":"base","split":"train"}
+{"text":"què guarda el navegador","intent":"datos-guardados","source":"base","split":"train"}
+{"text":"historial","intent":"datos-guardados","source":"base","split":"train"}
+{"text":"com esborro les meves dades","intent":"datos-guardados","source":"base","split":"train"}
+{"text":"necessito un compte","intent":"sin-cuenta","source":"base","split":"train"}
+{"text":"m'he de registrar","intent":"sin-cuenta","source":"base","split":"train"}
+{"text":"iniciar sessió","intent":"sin-cuenta","source":"base","split":"train"}
+{"text":"cal crear un compte","intent":"sin-cuenta","source":"base","split":"train"}
+{"text":"s'ha de fer registre","intent":"sin-cuenta","source":"base","split":"train"}
+{"text":"em demana el correu","intent":"sin-cuenta","source":"base","split":"train"}
+{"text":"es pot fer servir sense compte","intent":"sin-cuenta","source":"base","split":"train"}
+{"text":"és gratis","intent":"precio","source":"base","split":"train"}
+{"text":"quant costa","intent":"precio","source":"base","split":"train"}
+{"text":"preu","intent":"precio","source":"base","split":"train"}
+{"text":"cal pagar","intent":"precio","source":"base","split":"train"}
+{"text":"què inclou premium","intent":"premium","source":"base","split":"train"}
+{"text":"premium","intent":"premium","source":"base","split":"train"}
+{"text":"subscripció","intent":"premium","source":"base","split":"train"}
+{"text":"prova gratuïta","intent":"prueba","source":"base","split":"train"}
+{"text":"prova de premium","intent":"prueba","source":"base","split":"train"}
+{"text":"dies gratis","intent":"prueba","source":"base","split":"train"}
+{"text":"com cancel·lo la subscripció","intent":"cancelar","source":"base","split":"train"}
+{"text":"cancel·lar premium","intent":"cancelar","source":"base","split":"train"}
+{"text":"reemborsament","intent":"cancelar","source":"base","split":"train"}
+{"text":"límit d'ús","intent":"limites","source":"base","split":"train"}
+{"text":"quantes vegades la puc fer servir","intent":"limites","source":"base","split":"train"}
+{"text":"límit diari","intent":"limites","source":"base","split":"train"}
+{"text":"mida màxima","intent":"tamano","source":"base","split":"train"}
+{"text":"fitxer massa gran","intent":"tamano","source":"base","split":"train"}
+{"text":"límit de mida","intent":"tamano","source":"base","split":"train"}
+{"text":"el fitxer pesa massa","intent":"tamano","source":"base","split":"train"}
+{"text":"pes màxim del fitxer","intent":"tamano","source":"base","split":"train"}
+{"text":"límit en megues","intent":"tamano","source":"base","split":"train"}
+{"text":"accepta fitxers grossos","intent":"tamano","source":"base","split":"train"}
+{"text":"va lent","intent":"lento","source":"base","split":"train"}
+{"text":"triga molt","intent":"lento","source":"base","split":"train"}
+{"text":"s'encalla","intent":"lento","source":"base","split":"train"}
+{"text":"no respon","intent":"lento","source":"base","split":"train"}
+{"text":"es queda carregant","intent":"lento","source":"base","split":"train"}
+{"text":"va molt a poc a poc","intent":"lento","source":"base","split":"train"}
+{"text":"s'ha penjat","intent":"lento","source":"base","split":"train"}
+{"text":"no acaba mai","intent":"lento","source":"base","split":"train"}
+{"text":"la pàgina va lentíssima","intent":"lento","source":"base","split":"train"}
+{"text":"funciona sense internet","intent":"offline","source":"base","split":"train"}
+{"text":"necessito internet","intent":"offline","source":"base","split":"train"}
+{"text":"sense connexió","intent":"offline","source":"base","split":"train"}
+{"text":"funciona fora de línia","intent":"offline","source":"base","split":"train"}
+{"text":"va sense wifi","intent":"offline","source":"base","split":"train"}
+{"text":"funciona sense dades mòbils","intent":"offline","source":"base","split":"train"}
+{"text":"he d'estar connectat","intent":"offline","source":"base","split":"train"}
+{"text":"funciona al mòbil","intent":"celular","source":"base","split":"train"}
+{"text":"la puc fer servir al telèfon","intent":"celular","source":"base","split":"train"}
+{"text":"tauleta","intent":"celular","source":"base","split":"train"}
+{"text":"hi ha app per a iphone","intent":"iphone","source":"base","split":"train"}
+{"text":"ios","intent":"iphone","source":"base","split":"train"}
+{"text":"ipad","intent":"iphone","source":"base","split":"train"}
+{"text":"app store","intent":"iphone","source":"base","split":"train"}
+{"text":"funciona a l'iphone","intent":"iphone","source":"base","split":"train"}
+{"text":"hi ha versió per a ios","intent":"iphone","source":"base","split":"train"}
+{"text":"es pot fer servir a l'ipad","intent":"iphone","source":"base","split":"train"}
+{"text":"és a l'app store","intent":"iphone","source":"base","split":"train"}
+{"text":"descarregar l'app","intent":"app-android","source":"base","split":"train"}
+{"text":"on descarrego l'app","intent":"app-android","source":"base","split":"train"}
+{"text":"google play","intent":"app-android","source":"base","split":"train"}
+{"text":"app per a android","intent":"app-android","source":"base","split":"train"}
+{"text":"hi ha app per al mòbil","intent":"app-android","source":"base","split":"train"}
+{"text":"és a la play store","intent":"app-android","source":"base","split":"train"}
+{"text":"com instal·lo l'app","intent":"app-android","source":"base","split":"train"}
+{"text":"aplicació per a android","intent":"app-android","source":"base","split":"train"}
+{"text":"carpeta segura","intent":"carpeta-segura","source":"base","split":"train"}
+{"text":"guardar fitxers amb pin","intent":"carpeta-segura","source":"base","split":"train"}
+{"text":"amagar documents","intent":"carpeta-segura","source":"base","split":"train"}
+{"text":"quin navegador faig servir","intent":"navegador","source":"base","split":"train"}
+{"text":"navegadors compatibles","intent":"navegador","source":"base","split":"train"}
+{"text":"no funciona al meu navegador","intent":"navegador","source":"base","split":"train"}
+{"text":"canviar l'idioma","intent":"idiomas","source":"base","split":"train"}
+{"text":"en quins idiomes és","intent":"idiomas","source":"base","split":"train"}
+{"text":"idioma","intent":"idiomas","source":"base","split":"train"}
+{"text":"mode fosc","intent":"apariencia","source":"base","split":"train"}
+{"text":"canviar el tema","intent":"apariencia","source":"base","split":"train"}
+{"text":"color d'accent","intent":"apariencia","source":"base","split":"train"}
+{"text":"mida de la lletra","intent":"apariencia","source":"base","split":"train"}
+{"text":"fons animat","intent":"apariencia","source":"base","split":"train"}
+{"text":"quins formats puc convertir","intent":"formatos","source":"base","split":"train"}
+{"text":"formats compatibles","intent":"formatos","source":"base","split":"train"}
+{"text":"què puc convertir","intent":"formatos","source":"base","split":"train"}
+{"text":"obrir un document","intent":"abrir-documento","source":"base","split":"train"}
+{"text":"veure un pdf","intent":"abrir-documento","source":"base","split":"train"}
+{"text":"visor","intent":"abrir-documento","source":"base","split":"train"}
+{"text":"obrir un fitxer","intent":"abrir-documento","source":"base","split":"train"}
+{"text":"mode estudi","intent":"estudio","source":"base","split":"train"}
+{"text":"estudiar","intent":"estudio","source":"base","split":"train"}
+{"text":"llegir en veu alta","intent":"lectura","source":"base","split":"train"}
+{"text":"escoltar un document","intent":"lectura","source":"base","split":"train"}
+{"text":"que em llegeixi el pdf","intent":"lectura","source":"base","split":"train"}
+{"text":"no se sent la veu","intent":"voz-no-funciona","source":"base","split":"train"}
+{"text":"no llegeix en veu alta","intent":"voz-no-funciona","source":"base","split":"train"}
+{"text":"no sona","intent":"voz-no-funciona","source":"base","split":"train"}
+{"text":"la veu no funciona","intent":"voz-no-funciona","source":"base","split":"train"}
+{"text":"no surt so","intent":"voz-no-funciona","source":"base","split":"train"}
+{"text":"no hi ha veus","intent":"voz-no-funciona","source":"base","split":"train"}
+{"text":"la lectura no fa soroll","intent":"voz-no-funciona","source":"base","split":"train"}
+{"text":"prendre notes","intent":"notas","source":"base","split":"train"}
+{"text":"notes","intent":"notas","source":"base","split":"train"}
+{"text":"apunts","intent":"notas","source":"base","split":"train"}
+{"text":"pomodoro","intent":"pomodoro","source":"base","split":"train"}
+{"text":"temporitzador","intent":"pomodoro","source":"base","split":"train"}
+{"text":"concentrar-me","intent":"pomodoro","source":"base","split":"train"}
+{"text":"llegir un qr","intent":"qr-leer","source":"base","split":"train"}
+{"text":"escanejar un codi qr","intent":"qr-leer","source":"base","split":"train"}
+{"text":"lector de qr","intent":"qr-leer","source":"base","split":"train"}
+{"text":"qr amb contrasenya","intent":"qr-protegido","source":"base","split":"train"}
+{"text":"qr protegit","intent":"qr-protegido","source":"base","split":"train"}
+{"text":"qr privat","intent":"qr-protegido","source":"base","split":"train"}
+{"text":"historial de qr","intent":"qr-historial","source":"base","split":"train"}
+{"text":"qr que he creat","intent":"qr-historial","source":"base","split":"train"}
+{"text":"el pdf té contrasenya","intent":"pdf-protegido","source":"base","split":"train"}
+{"text":"pdf bloquejat","intent":"pdf-protegido","source":"base","split":"train"}
+{"text":"no puc obrir el pdf","intent":"pdf-protegido","source":"base","split":"train"}
+{"text":"el pdf demana contrasenya","intent":"pdf-protegido","source":"base","split":"train"}
+{"text":"pdf bloquejat amb clau","intent":"pdf-protegido","source":"base","split":"train"}
+{"text":"em demana una contrasenya per obrir-lo","intent":"pdf-protegido","source":"base","split":"train"}
+{"text":"pdf malmès","intent":"pdf-danado","source":"base","split":"train"}
+{"text":"el pdf no s'obre","intent":"pdf-danado","source":"base","split":"train"}
+{"text":"pdf corrupte","intent":"pdf-danado","source":"base","split":"train"}
+{"text":"el pdf està espatllat","intent":"pdf-danado","source":"base","split":"train"}
+{"text":"dona error en obrir el pdf","intent":"pdf-danado","source":"base","split":"train"}
+{"text":"fitxer pdf trencat","intent":"pdf-danado","source":"base","split":"train"}
+{"text":"el pdf no es pot llegir","intent":"pdf-danado","source":"base","split":"train"}
+{"text":"no es descarrega","intent":"descarga","source":"base","split":"train"}
+{"text":"on és el fitxer","intent":"descarga","source":"base","split":"train"}
+{"text":"com deso el resultat","intent":"descarga","source":"base","split":"train"}
+{"text":"la descàrrega no comença","intent":"descarga","source":"base","split":"train"}
+{"text":"no trobo el fitxer descarregat","intent":"descarga","source":"base","split":"train"}
+{"text":"el botó de descarregar no fa res","intent":"descarga","source":"base","split":"train"}
+{"text":"no surt a baixades","intent":"descarga","source":"base","split":"train"}
+{"text":"compartir el fitxer","intent":"compartir","source":"base","split":"train"}
+{"text":"enviar per whatsapp","intent":"compartir","source":"base","split":"train"}
+{"text":"enviar per correu","intent":"compartir","source":"base","split":"train"}
+{"text":"què és DocuSmart Desktop","intent":"desktop","source":"base","split":"train"}
+{"text":"instal·lar a l’ordinador","intent":"desktop","source":"base","split":"train"}
+{"text":"descarregar per a pc","intent":"desktop","source":"base","split":"train"}
+{"text":"programa per a windows","intent":"desktop","source":"base","split":"train"}
+{"text":"app d’escriptori","intent":"desktop","source":"base","split":"train"}
+{"text":"versió d’escriptori","intent":"desktop","source":"base","split":"train"}
+{"text":"com instal·lo DocuSmart Desktop","intent":"desktop","source":"base","split":"train"}
+{"text":"programa per a mac","intent":"desktop","source":"base","split":"train"}
+{"text":"app per a linux","intent":"desktop","source":"base","split":"train"}
+{"text":"instal·lar al mac","intent":"desktop","source":"base","split":"train"}
+{"text":"crear una icona a l’escriptori","intent":"desktop-icono","source":"base","split":"train"}
+{"text":"drecera a l’escriptori","intent":"desktop-icono","source":"base","split":"train"}
+{"text":"ancorar a la barra de tasques","intent":"desktop-icono","source":"base","split":"train"}
+{"text":"no surt l’opció d’icona a l’escriptori","intent":"desktop-icono","source":"base","split":"train"}
+{"text":"afegir al dock","intent":"desktop-icono","source":"base","split":"train"}
+{"text":"icona al dock","intent":"desktop-icono","source":"base","split":"train"}
+{"text":"fixar al tauler de linux","intent":"desktop-icono","source":"base","split":"train"}
+{"text":"com s’actualitza DocuSmart Desktop","intent":"desktop-actualizar","source":"base","split":"train"}
+{"text":"actualitzar la versió d’escriptori","intent":"desktop-actualizar","source":"base","split":"train"}
+{"text":"s’ha instal·lat dues vegades","intent":"desktop-actualizar","source":"base","split":"train"}
+{"text":"s’obren diverses finestres","intent":"desktop-actualizar","source":"base","split":"train"}
+{"text":"desinstal·lar DocuSmart Desktop","intent":"desktop-actualizar","source":"base","split":"train"}
+{"text":"hi ha una versió nova","intent":"desktop-actualizar","source":"base","split":"train"}
+{"text":"hi ha guies","intent":"guias","source":"base","split":"train"}
+{"text":"tutorials","intent":"guias","source":"base","split":"train"}
+{"text":"guia pas a pas","intent":"guias","source":"base","split":"train"}
+{"text":"instruccions","intent":"guias","source":"base","split":"train"}
+{"text":"manual d'ús","intent":"guias","source":"base","split":"train"}
+{"text":"com es fa servir DocuSmart","intent":"guias","source":"base","split":"train"}
+{"text":"aprendre a fer servir DocuSmart","intent":"guias","source":"base","split":"train"}
+{"text":"on són les guies","intent":"guias","source":"base","split":"train"}
+{"text":"desar a google drive","intent":"guardar-nube","source":"base","split":"train"}
+{"text":"desar a dropbox","intent":"guardar-nube","source":"base","split":"train"}
+{"text":"pujar al núvol","intent":"guardar-nube","source":"base","split":"train"}
+{"text":"guardar a drive","intent":"guardar-nube","source":"base","split":"train"}
+{"text":"enviar a dropbox","intent":"guardar-nube","source":"base","split":"train"}
+{"text":"on queda el fitxer a drive","intent":"guardar-nube","source":"base","split":"train"}
+{"text":"carpeta DocuSmart","intent":"guardar-nube","source":"base","split":"train"}
+{"text":"desar al meu compte de google","intent":"guardar-nube","source":"base","split":"train"}
+{"text":"treure l'accés de DocuSmart a google drive","intent":"nube-permisos","source":"base","split":"train"}
+{"text":"revocar el permís de dropbox","intent":"nube-permisos","source":"base","split":"train"}
+{"text":"DocuSmart veu tot el meu drive","intent":"nube-permisos","source":"base","split":"train"}
+{"text":"quins permisos demana","intent":"nube-permisos","source":"base","split":"train"}
+{"text":"desconnectar google drive","intent":"nube-permisos","source":"base","split":"train"}
+{"text":"avís de dropbox abans de vincular l'aplicació","intent":"nube-permisos","source":"base","split":"train"}
+{"text":"canviar el nom a un fitxer","intent":"renombrar","source":"base","split":"train"}
+{"text":"canviar el nom del fitxer","intent":"renombrar","source":"base","split":"train"}
+{"text":"reanomenar el pdf","intent":"renombrar","source":"base","split":"train"}
+{"text":"posar nom al fitxer","intent":"renombrar","source":"base","split":"train"}
+{"text":"el fitxer es descarrega amb un altre nom","intent":"renombrar","source":"base","split":"train"}
+{"text":"com canvio el nom del resultat","intent":"renombrar","source":"base","split":"train"}
+{"text":"triar el nom del fitxer","intent":"renombrar","source":"base","split":"train"}
+{"text":"els enllaços obren l'aplicació","intent":"abrir-en-app","source":"base","split":"train"}
+{"text":"obrir l'enllaç a l'app","intent":"abrir-en-app","source":"base","split":"train"}
+{"text":"no vull que s'obri l'app","intent":"abrir-en-app","source":"base","split":"train"}
+{"text":"obrir al navegador en lloc de l'app","intent":"abrir-en-app","source":"base","split":"train"}
+{"text":"l'enllaç em porta a l'app","intent":"abrir-en-app","source":"base","split":"train"}
+{"text":"per què hi ha anuncis","intent":"publicidad","source":"base","split":"train"}
+{"text":"publicitat","intent":"publicidad","source":"base","split":"train"}
+{"text":"treure els anuncis","intent":"publicidad","source":"base","split":"train"}
+{"text":"els anuncis veuen els meus fitxers","intent":"publicidad","source":"base","split":"train"}
+{"text":"privacitat i galetes","intent":"publicidad","source":"base","split":"train"}
+{"text":"cookies","intent":"publicidad","source":"base","split":"train"}
+{"text":"adsense","intent":"publicidad","source":"base","split":"train"}
+{"text":"calcular hash","intent":"tool:calcular-hash","source":"base","split":"train"}
+{"text":"sha256","intent":"tool:calcular-hash","source":"base","split":"train"}
+{"text":"md5","intent":"tool:calcular-hash","source":"base","split":"train"}
+{"text":"checksum","intent":"tool:calcular-hash","source":"base","split":"train"}
+{"text":"suma de verificació","intent":"tool:calcular-hash","source":"base","split":"train"}
+{"text":"verificar la integritat d'un fitxer","intent":"tool:calcular-hash","source":"base","split":"train"}
+{"text":"saber si un fitxer s'ha modificat","intent":"tool:calcular-hash","source":"base","split":"train"}
+{"text":"comparar dos fitxers","intent":"tool:calcular-hash","source":"base","split":"train"}
+{"text":"empremta digital d'un document","intent":"tool:calcular-hash","source":"base","split":"train"}
+{"text":"certificat d'integritat","intent":"tool:calcular-hash","source":"base","split":"train"}
+{"text":"Calcular i verificar hash (SHA-256, MD5)","intent":"tool:calcular-hash","source":"base","split":"train"}
+{"text":"Empremta digital de fitxers","intent":"tool:calcular-hash","source":"base","split":"train"}
+{"text":"Com calcular o verificar el hash d’un fitxer en 3 passos","intent":"tool:calcular-hash","source":"base","split":"train"}
+{"text":"Calcula el hash SHA-256, SHA-512, SHA-1 o MD5 de qualsevol fitxer, verifica que coincideixi o compara dos fitxers. Gratis i sense pujar res: tot passa al navegador.","intent":"tool:calcular-hash","source":"base","split":"train"}
+{"text":"comprovar que un fitxer no s'ha modificat","intent":"tool:calcular-hash","source":"base","split":"train"}
+{"text":"obtenir el sha256 o l'md5 d'un fitxer","intent":"tool:calcular-hash","source":"base","split":"train"}
+{"text":"treure el fons d'una foto","intent":"tool:quitar-fondo","source":"base","split":"train"}
+{"text":"eliminar el fons","intent":"tool:quitar-fondo","source":"base","split":"train"}
+{"text":"fons transparent","intent":"tool:quitar-fondo","source":"base","split":"train"}
+{"text":"retallar una persona d'una foto","intent":"tool:quitar-fondo","source":"base","split":"train"}
+{"text":"png sense fons","intent":"tool:quitar-fondo","source":"base","split":"train"}
+{"text":"posar fons blanc a una foto","intent":"tool:quitar-fondo","source":"base","split":"train"}
+{"text":"esborrar el fons d'una imatge","intent":"tool:quitar-fondo","source":"base","split":"train"}
+{"text":"remove background","intent":"tool:quitar-fondo","source":"base","split":"train"}
+{"text":"Treure el fons d'una imatge","intent":"tool:quitar-fondo","source":"base","split":"train"}
+{"text":"Retalla amb IA, sense pujar la foto","intent":"tool:quitar-fondo","source":"base","split":"train"}
+{"text":"Com treure el fons d'una imatge en 3 passos","intent":"tool:quitar-fondo","source":"base","split":"train"}
+{"text":"Elimina el fons de fotos de persones, productes o animals amb una IA que funciona al teu navegador. PNG transparent o fons de color, gratis i sense pujar res.","intent":"tool:quitar-fondo","source":"base","split":"train"}
+{"text":"foto sense fons","intent":"tool:quitar-fondo","source":"base","split":"train"}
+{"text":"fons transparent per a un logo o un producte","intent":"tool:quitar-fondo","source":"base","split":"train"}
+{"text":"esborrar el fons d'una foto","intent":"tool:quitar-fondo","source":"base","split":"train"}
+{"text":"foto carnet","intent":"tool:foto-tamano-documento","source":"base","split":"train"}
+{"text":"foto per al passaport","intent":"tool:foto-tamano-documento","source":"base","split":"train"}
+{"text":"foto per al visat","intent":"tool:foto-tamano-documento","source":"base","split":"train"}
+{"text":"foto per al DNI","intent":"tool:foto-tamano-documento","source":"base","split":"train"}
+{"text":"foto amb fons blanc","intent":"tool:foto-tamano-documento","source":"base","split":"train"}
+{"text":"foto 2x2","intent":"tool:foto-tamano-documento","source":"base","split":"train"}
+{"text":"foto 35x45","intent":"tool:foto-tamano-documento","source":"base","split":"train"}
+{"text":"passport photo","intent":"tool:foto-tamano-documento","source":"base","split":"train"}
+{"text":"foto carnet en línia","intent":"tool:foto-tamano-documento","source":"base","split":"train"}
+{"text":"Passaport, visat o DNI","intent":"tool:foto-tamano-documento","source":"base","split":"train"}
+{"text":"Com fer una foto carnet en 3 passos","intent":"tool:foto-tamano-documento","source":"base","split":"train"}
+{"text":"Fes la foto del passaport, visat o DNI: 35 × 45 mm, 2 × 2 in, 30 × 40 mm o una altra mida, amb fons blanc i full de 10 × 15 cm. Sense pujar res.","intent":"tool:foto-tamano-documento","source":"base","split":"train"}
+{"text":"foto amb fons blanc per a un tràmit","intent":"tool:foto-tamano-documento","source":"base","split":"train"}
+{"text":"foto mida carnet","intent":"tool:foto-tamano-documento","source":"base","split":"train"}
+{"text":"heic a jpg","intent":"tool:heic-a-jpg","source":"base","split":"train"}
+{"text":"convertir heic","intent":"tool:heic-a-jpg","source":"base","split":"train"}
+{"text":"obrir fitxer heic","intent":"tool:heic-a-jpg","source":"base","split":"train"}
+{"text":"fotos iphone a windows","intent":"tool:heic-a-jpg","source":"base","split":"train"}
+{"text":"convertir fotos iphone a jpg","intent":"tool:heic-a-jpg","source":"base","split":"train"}
+{"text":"fitxer heif","intent":"tool:heic-a-jpg","source":"base","split":"train"}
+{"text":"no puc obrir les fotos de l'iphone","intent":"tool:heic-a-jpg","source":"base","split":"train"}
+{"text":"heic to jpg","intent":"tool:heic-a-jpg","source":"base","split":"train"}
+{"text":"Fotos d'iPhone a JPG","intent":"tool:heic-a-jpg","source":"base","split":"train"}
+{"text":"Com convertir HEIC a JPG en 3 passos","intent":"tool:heic-a-jpg","source":"base","split":"train"}
+{"text":"Converteix les teves fotos HEIC d'iPhone a JPG o PNG al navegador. Diverses alhora, qualitat ajustable, gratis i sense pujar les teves fotos.","intent":"tool:heic-a-jpg","source":"base","split":"train"}
+{"text":"les fotos de l'iphone no s'obren a l'ordinador","intent":"tool:heic-a-jpg","source":"base","split":"train"}
+{"text":"la web no accepta fotos heic","intent":"tool:heic-a-jpg","source":"base","split":"train"}
+{"text":"marca d'aigua a fotos","intent":"tool:marca-de-agua-imagen","source":"base","split":"train"}
+{"text":"posar el meu logo en una foto","intent":"tool:marca-de-agua-imagen","source":"base","split":"train"}
+{"text":"marca d'aigua a imatge","intent":"tool:marca-de-agua-imagen","source":"base","split":"train"}
+{"text":"protegir les meves fotos","intent":"tool:marca-de-agua-imagen","source":"base","split":"train"}
+{"text":"posar el meu nom a les fotos","intent":"tool:marca-de-agua-imagen","source":"base","split":"train"}
+{"text":"marca d'aigua a diverses fotos","intent":"tool:marca-de-agua-imagen","source":"base","split":"train"}
+{"text":"watermark","intent":"tool:marca-de-agua-imagen","source":"base","split":"train"}
+{"text":"Marca d'aigua a imatges","intent":"tool:marca-de-agua-imagen","source":"base","split":"train"}
+{"text":"Text o logo sobre les teves fotos","intent":"tool:marca-de-agua-imagen","source":"base","split":"train"}
+{"text":"Com posar una marca d'aigua a una foto en 3 passos","intent":"tool:marca-de-agua-imagen","source":"base","split":"train"}
+{"text":"Posa el teu nom o el teu logo a les fotos al navegador: posició, mida, opacitat o en mosaic, a moltes alhora. Gratis i sense pujar les teves imatges.","intent":"tool:marca-de-agua-imagen","source":"base","split":"train"}
+{"text":"posar el meu nom o logo sobre una foto","intent":"tool:marca-de-agua-imagen","source":"base","split":"train"}
+{"text":"evitar que copiïn les meves fotos","intent":"tool:marca-de-agua-imagen","source":"base","split":"train"}
+{"text":"ajustar la brillantor d'una foto","intent":"tool:ajustar-imagen","source":"base","split":"train"}
+{"text":"aclarir una foto fosca","intent":"tool:ajustar-imagen","source":"base","split":"train"}
+{"text":"pujar el contrast","intent":"tool:ajustar-imagen","source":"base","split":"train"}
+{"text":"foto en blanc i negre","intent":"tool:ajustar-imagen","source":"base","split":"train"}
+{"text":"redreçar una foto torta","intent":"tool:ajustar-imagen","source":"base","split":"train"}
+{"text":"saturació d'una imatge","intent":"tool:ajustar-imagen","source":"base","split":"train"}
+{"text":"millorar una foto","intent":"tool:ajustar-imagen","source":"base","split":"train"}
+{"text":"Ajustar imatge","intent":"tool:ajustar-imagen","source":"base","split":"train"}
+{"text":"Brillantor, contrast, color i redreçar","intent":"tool:ajustar-imagen","source":"base","split":"train"}
+{"text":"Com ajustar la brillantor i el color d'una foto en 3 passos","intent":"tool:ajustar-imagen","source":"base","split":"train"}
+{"text":"Millora les teves fotos al navegador: brillantor, contrast, saturació, blanc i negre i redreçar, amb previsualització i a moltes alhora. Gratis i sense pujar-les.","intent":"tool:ajustar-imagen","source":"base","split":"train"}
+{"text":"fer una foto més lluminosa","intent":"tool:ajustar-imagen","source":"base","split":"train"}
+{"text":"adreçar una foto torta","intent":"tool:ajustar-imagen","source":"base","split":"train"}
+{"text":"convertir a gif","intent":"tool:imagen-a-gif","source":"base","split":"train"}
+{"text":"png a gif","intent":"tool:imagen-a-gif","source":"base","split":"train"}
+{"text":"jpg a gif","intent":"tool:imagen-a-gif","source":"base","split":"train"}
+{"text":"imatge a gif","intent":"tool:imagen-a-gif","source":"base","split":"train"}
+{"text":"foto a gif","intent":"tool:imagen-a-gif","source":"base","split":"train"}
+{"text":"Converteix imatges a GIF","intent":"tool:imagen-a-gif","source":"base","split":"train"}
+{"text":"Com convertir una imatge a GIF en 3 passos","intent":"tool:imagen-a-gif","source":"base","split":"train"}
+{"text":"Passa les teves imatges JPG, PNG o WebP a GIF al navegador, conservant la transparència. Diverses alhora, gratis i sense pujar les fotos.","intent":"tool:imagen-a-gif","source":"base","split":"train"}
+{"text":"fer un gif animat amb fotos","intent":"tool:imagen-a-gif","source":"base","split":"train"}
+{"text":"ajuntar fotos en un gif","intent":"tool:imagen-a-gif","source":"base","split":"train"}
+{"text":"convertir a avif","intent":"tool:imagen-a-avif","source":"base","split":"train"}
+{"text":"jpg a avif","intent":"tool:imagen-a-avif","source":"base","split":"train"}
+{"text":"png a avif","intent":"tool:imagen-a-avif","source":"base","split":"train"}
+{"text":"imatge a avif","intent":"tool:imagen-a-avif","source":"base","split":"train"}
+{"text":"format avif","intent":"tool:imagen-a-avif","source":"base","split":"train"}
+{"text":"Converteix imatges a AVIF","intent":"tool:imagen-a-avif","source":"base","split":"train"}
+{"text":"Com convertir una imatge a AVIF en 3 passos","intent":"tool:imagen-a-avif","source":"base","split":"train"}
+{"text":"Passa les teves imatges a AVIF, el format més lleuger per al web, al navegador. Diverses alhora, amb transparència, gratis i sense pujar-les.","intent":"tool:imagen-a-avif","source":"base","split":"train"}
+{"text":"desar una imatge en avif","intent":"tool:imagen-a-avif","source":"base","split":"train"}
+{"text":"format avif per al meu web","intent":"tool:imagen-a-avif","source":"base","split":"train"}
+{"text":"crear favicon","intent":"tool:png-a-ico","source":"base","split":"train"}
+{"text":"png a ico","intent":"tool:png-a-ico","source":"base","split":"train"}
+{"text":"convertir a ico","intent":"tool:png-a-ico","source":"base","split":"train"}
+{"text":"icona per al meu web","intent":"tool:png-a-ico","source":"base","split":"train"}
+{"text":"favicon.ico","intent":"tool:png-a-ico","source":"base","split":"train"}
+{"text":"PNG a ICO (favicon)","intent":"tool:png-a-ico","source":"base","split":"train"}
+{"text":"Crea un favicon .ico","intent":"tool:png-a-ico","source":"base","split":"train"}
+{"text":"Com crear un favicon .ico en 3 passos","intent":"tool:png-a-ico","source":"base","split":"train"}
+{"text":"Crea el favicon del teu web a partir d'un PNG, JPG o SVG: un .ico amb les mides de 16 a 256 px, al navegador, gratis i sense pujar el teu logo.","intent":"tool:png-a-ico","source":"base","split":"train"}
+{"text":"fer la icona del meu web","intent":"tool:png-a-ico","source":"base","split":"train"}
+{"text":"icona .ico per a una pàgina web","intent":"tool:png-a-ico","source":"base","split":"train"}
+{"text":"svg a png","intent":"tool:svg-a-png","source":"base","split":"train"}
+{"text":"convertir svg","intent":"tool:svg-a-png","source":"base","split":"train"}
+{"text":"obrir fitxer svg","intent":"tool:svg-a-png","source":"base","split":"train"}
+{"text":"svg a imatge","intent":"tool:svg-a-png","source":"base","split":"train"}
+{"text":"logo svg a png","intent":"tool:svg-a-png","source":"base","split":"train"}
+{"text":"Converteix SVG a PNG","intent":"tool:svg-a-png","source":"base","split":"train"}
+{"text":"Com convertir un SVG a PNG en 3 passos","intent":"tool:svg-a-png","source":"base","split":"train"}
+{"text":"Passa els teus dibuixos i logos SVG a PNG en alta resolució, amb fons transparent, al navegador. Diversos alhora, gratis i sense pujar fitxers.","intent":"tool:svg-a-png","source":"base","split":"train"}
+{"text":"passar un logo svg a png","intent":"tool:svg-a-png","source":"base","split":"train"}
+{"text":"desar un svg com a imatge png","intent":"tool:svg-a-png","source":"base","split":"train"}
+{"text":"tiff a jpg","intent":"tool:tiff-a-jpg","source":"base","split":"train"}
+{"text":"tif a jpg","intent":"tool:tiff-a-jpg","source":"base","split":"train"}
+{"text":"convertir tiff","intent":"tool:tiff-a-jpg","source":"base","split":"train"}
+{"text":"obrir fitxer tif","intent":"tool:tiff-a-jpg","source":"base","split":"train"}
+{"text":"escaneig tiff","intent":"tool:tiff-a-jpg","source":"base","split":"train"}
+{"text":"Converteix TIFF a JPG","intent":"tool:tiff-a-jpg","source":"base","split":"train"}
+{"text":"Com convertir un TIFF a JPG en 3 passos","intent":"tool:tiff-a-jpg","source":"base","split":"train"}
+{"text":"Passa els teus escanejos i fotos TIFF a JPG al navegador, per obrir-los i enviar-los arreu. Diversos alhora, gratis i sense pujar fitxers.","intent":"tool:tiff-a-jpg","source":"base","split":"train"}
+{"text":"obrir un fitxer tif","intent":"tool:tiff-a-jpg","source":"base","split":"train"}
+{"text":"passar un tif a jpeg","intent":"tool:tiff-a-jpg","source":"base","split":"train"}
+{"text":"agenda","intent":"agenda","source":"base","split":"train"}
+{"text":"calendari","intent":"agenda","source":"base","split":"train"}
+{"text":"recordatori d'examen","intent":"agenda","source":"base","split":"train"}
+{"text":"apuntar un lliurament","intent":"agenda","source":"base","split":"train"}
+{"text":"esdeveniments","intent":"agenda","source":"base","split":"train"}
+{"text":"exportar a outlook","intent":"agenda","source":"base","split":"train"}
+{"text":"fitxer ics","intent":"agenda","source":"base","split":"train"}
+{"text":"recordar-me una classe","intent":"agenda","source":"base","split":"train"}
+{"text":"compte de cobrament","intent":"tool:cuenta-de-cobro","source":"base","split":"train"}
+{"text":"fer un pressupost","intent":"tool:cuenta-de-cobro","source":"base","split":"train"}
+{"text":"rebut de pagament","intent":"tool:cuenta-de-cobro","source":"base","split":"train"}
+{"text":"cobrar una feina","intent":"tool:cuenta-de-cobro","source":"base","split":"train"}
+{"text":"model de pressupost","intent":"tool:cuenta-de-cobro","source":"base","split":"train"}
+{"text":"pressupost en pdf","intent":"tool:cuenta-de-cobro","source":"base","split":"train"}
+{"text":"factura per a autònoms","intent":"tool:cuenta-de-cobro","source":"base","split":"train"}
+{"text":"Compte de cobrament, pressupost i rebut","intent":"tool:cuenta-de-cobro","source":"base","split":"train"}
+{"text":"Comptes de cobrament i pressupostos en PDF","intent":"tool:cuenta-de-cobro","source":"base","split":"train"}
+{"text":"Com fer un pressupost en 3 passos","intent":"tool:cuenta-de-cobro","source":"base","split":"train"}
+{"text":"Fes el teu compte de cobrament, pressupost o rebut en minuts: numeració, IVA i retenció, totals i signatura, en PDF. Gratis i sense pujar les teves dades.","intent":"tool:cuenta-de-cobro","source":"base","split":"train"}
+{"text":"fer una factura com a autònom","intent":"tool:cuenta-de-cobro","source":"base","split":"train"}
+{"text":"fer un rebut de pagament","intent":"tool:cuenta-de-cobro","source":"base","split":"train"}
+{"text":"pressupost per a un client","intent":"tool:cuenta-de-cobro","source":"base","split":"train"}
+{"text":"currículum","intent":"tool:hoja-de-vida","source":"base","split":"train"}
+{"text":"fer el meu currículum","intent":"tool:hoja-de-vida","source":"base","split":"train"}
+{"text":"cv","intent":"tool:hoja-de-vida","source":"base","split":"train"}
+{"text":"currículum amb foto","intent":"tool:hoja-de-vida","source":"base","split":"train"}
+{"text":"model de currículum","intent":"tool:hoja-de-vida","source":"base","split":"train"}
+{"text":"currículum en word","intent":"tool:hoja-de-vida","source":"base","split":"train"}
+{"text":"curriculum vitae","intent":"tool:hoja-de-vida","source":"base","split":"train"}
+{"text":"resume","intent":"tool:hoja-de-vida","source":"base","split":"train"}
+{"text":"Currículum en PDF o Word","intent":"tool:hoja-de-vida","source":"base","split":"train"}
+{"text":"El teu currículum en PDF o Word","intent":"tool:hoja-de-vida","source":"base","split":"train"}
+{"text":"Com fer el teu currículum en 3 passos","intent":"tool:hoja-de-vida","source":"base","split":"train"}
+{"text":"Fes el teu currículum en minuts: plantilla clàssica (ATS) o amb foto, experiència, formació, habilitats i idiomes, en PDF o Word. Gratis i sense registre.","intent":"tool:hoja-de-vida","source":"base","split":"train"}
+{"text":"cv per presentar-me a una feina","intent":"tool:hoja-de-vida","source":"base","split":"train"}
+{"text":"cv en pdf","intent":"tool:hoja-de-vida","source":"base","split":"train"}
+{"text":"àudio a text","intent":"tool:audio-a-texto","source":"base","split":"train"}
+{"text":"transcriure àudio","intent":"tool:audio-a-texto","source":"base","split":"train"}
+{"text":"nota de veu a text","intent":"tool:audio-a-texto","source":"base","split":"train"}
+{"text":"transcriure reunió","intent":"tool:audio-a-texto","source":"base","split":"train"}
+{"text":"vídeo a text","intent":"tool:audio-a-texto","source":"base","split":"train"}
+{"text":"crear subtítols","intent":"tool:audio-a-texto","source":"base","split":"train"}
+{"text":"subtítols srt","intent":"tool:audio-a-texto","source":"base","split":"train"}
+{"text":"dictat per veu","intent":"tool:audio-a-texto","source":"base","split":"train"}
+{"text":"audio to text","intent":"tool:audio-a-texto","source":"base","split":"train"}
+{"text":"Àudio a text (transcripció)","intent":"tool:audio-a-texto","source":"base","split":"train"}
+{"text":"Notes de veu i vídeos a text","intent":"tool:audio-a-texto","source":"base","split":"train"}
+{"text":"Com passar un àudio a text en 3 passos","intent":"tool:audio-a-texto","source":"base","split":"train"}
+{"text":"Transcriu a text notes de veu, reunions, classes i vídeos, i crea subtítols SRT sense pujar l'àudio: el reconeixement de veu funciona al teu navegador.","intent":"tool:audio-a-texto","source":"base","split":"train"}
+{"text":"passar un missatge de veu a text","intent":"tool:audio-a-texto","source":"base","split":"train"}
+{"text":"transcriure una gravació","intent":"tool:audio-a-texto","source":"base","split":"train"}
+{"text":"powerpoint a pdf","intent":"tool:powerpoint-a-pdf","source":"base","split":"train"}
+{"text":"convertir pptx a pdf","intent":"tool:powerpoint-a-pdf","source":"base","split":"train"}
+{"text":"presentació a pdf","intent":"tool:powerpoint-a-pdf","source":"base","split":"train"}
+{"text":"passar diapositives a pdf","intent":"tool:powerpoint-a-pdf","source":"base","split":"train"}
+{"text":"ppt a pdf","intent":"tool:powerpoint-a-pdf","source":"base","split":"train"}
+{"text":"desar powerpoint com a pdf","intent":"tool:powerpoint-a-pdf","source":"base","split":"train"}
+{"text":"powerpoint to pdf","intent":"tool:powerpoint-a-pdf","source":"base","split":"train"}
+{"text":"Presentacions .pptx a PDF","intent":"tool:powerpoint-a-pdf","source":"base","split":"train"}
+{"text":"Com convertir PowerPoint a PDF en 3 passos","intent":"tool:powerpoint-a-pdf","source":"base","split":"train"}
+{"text":"Converteix una presentació de PowerPoint (.pptx) en PDF, una pàgina per diapositiva, amb text, imatges, formes i taules. Gratis i sense pujar el fitxer.","intent":"tool:powerpoint-a-pdf","source":"base","split":"train"}
+{"text":"enviar les diapositives en pdf","intent":"tool:powerpoint-a-pdf","source":"base","split":"train"}
+{"text":"passar una presentació a pdf","intent":"tool:powerpoint-a-pdf","source":"base","split":"train"}
+{"text":"pdf a powerpoint","intent":"tool:pdf-a-powerpoint","source":"base","split":"train"}
+{"text":"convertir pdf a pptx","intent":"tool:pdf-a-powerpoint","source":"base","split":"train"}
+{"text":"pdf a diapositives","intent":"tool:pdf-a-powerpoint","source":"base","split":"train"}
+{"text":"pdf a ppt","intent":"tool:pdf-a-powerpoint","source":"base","split":"train"}
+{"text":"presentar un pdf","intent":"tool:pdf-a-powerpoint","source":"base","split":"train"}
+{"text":"passar pdf a presentació","intent":"tool:pdf-a-powerpoint","source":"base","split":"train"}
+{"text":"pdf to powerpoint","intent":"tool:pdf-a-powerpoint","source":"base","split":"train"}
+{"text":"Cada pàgina, una diapositiva","intent":"tool:pdf-a-powerpoint","source":"base","split":"train"}
+{"text":"Com convertir un PDF a PowerPoint en 3 passos","intent":"tool:pdf-a-powerpoint","source":"base","split":"train"}
+{"text":"Converteix cada pàgina d'un PDF en una diapositiva de PowerPoint (.pptx), a punt per presentar o afegir-hi notes. Gratis, sense registre ni pujar el fitxer.","intent":"tool:pdf-a-powerpoint","source":"base","split":"train"}
+{"text":"convertir un pdf en diapositives","intent":"tool:pdf-a-powerpoint","source":"base","split":"train"}
+{"text":"pdf a presentació editable","intent":"tool:pdf-a-powerpoint","source":"base","split":"train"}
+{"text":"csv a excel","intent":"tool:csv-a-excel","source":"base","split":"train"}
+{"text":"convertir csv a xlsx","intent":"tool:csv-a-excel","source":"base","split":"train"}
+{"text":"obrir csv a excel","intent":"tool:csv-a-excel","source":"base","split":"train"}
+{"text":"csv amb accents estranys","intent":"tool:csv-a-excel","source":"base","split":"train"}
+{"text":"csv a full de càlcul","intent":"tool:csv-a-excel","source":"base","split":"train"}
+{"text":"importar csv a excel","intent":"tool:csv-a-excel","source":"base","split":"train"}
+{"text":"csv to excel","intent":"tool:csv-a-excel","source":"base","split":"train"}
+{"text":"Dades CSV en un full .xlsx","intent":"tool:csv-a-excel","source":"base","split":"train"}
+{"text":"Com convertir CSV a Excel en 3 passos","intent":"tool:csv-a-excel","source":"base","split":"train"}
+{"text":"Converteix un fitxer CSV en un full d'Excel (.xlsx) amb les columnes separades, els números com a números i els accents bé. Gratis i sense pujar el fitxer.","intent":"tool:csv-a-excel","source":"base","split":"train"}
+{"text":"obrir un csv a l'excel sense que es desquadri","intent":"tool:csv-a-excel","source":"base","split":"train"}
+{"text":"passar un csv a xlsx","intent":"tool:csv-a-excel","source":"base","split":"train"}
+{"text":"excel a csv","intent":"tool:excel-a-csv","source":"base","split":"train"}
+{"text":"convertir xlsx a csv","intent":"tool:excel-a-csv","source":"base","split":"train"}
+{"text":"exportar excel a csv","intent":"tool:excel-a-csv","source":"base","split":"train"}
+{"text":"csv separat per punt i coma","intent":"tool:excel-a-csv","source":"base","split":"train"}
+{"text":"desar excel com a csv","intent":"tool:excel-a-csv","source":"base","split":"train"}
+{"text":"full d'excel a csv","intent":"tool:excel-a-csv","source":"base","split":"train"}
+{"text":"excel to csv","intent":"tool:excel-a-csv","source":"base","split":"train"}
+{"text":"Fulls .xlsx a CSV","intent":"tool:excel-a-csv","source":"base","split":"train"}
+{"text":"Com convertir Excel a CSV en 3 passos","intent":"tool:excel-a-csv","source":"base","split":"train"}
+{"text":"Exporta els fulls d'un llibre d'Excel (.xlsx) a CSV amb coma, punt i coma o tabulació, en UTF-8 perquè els accents es vegin bé. Gratis i sense pujar res.","intent":"tool:excel-a-csv","source":"base","split":"train"}
+{"text":"exportar un full d'excel a csv","intent":"tool:excel-a-csv","source":"base","split":"train"}
+{"text":"desar un excel com a csv","intent":"tool:excel-a-csv","source":"base","split":"train"}
+{"text":"comptar paraules","intent":"tool:contador-de-palabras","source":"base","split":"train"}
+{"text":"comptador de paraules","intent":"tool:contador-de-palabras","source":"base","split":"train"}
+{"text":"comptar caràcters","intent":"tool:contador-de-palabras","source":"base","split":"train"}
+{"text":"quantes paraules té","intent":"tool:contador-de-palabras","source":"base","split":"train"}
+{"text":"comptador de caràcters","intent":"tool:contador-de-palabras","source":"base","split":"train"}
+{"text":"temps de lectura","intent":"tool:contador-de-palabras","source":"base","split":"train"}
+{"text":"caràcters sense espais","intent":"tool:contador-de-palabras","source":"base","split":"train"}
+{"text":"word counter","intent":"tool:contador-de-palabras","source":"base","split":"train"}
+{"text":"Comptador de paraules i caràcters","intent":"tool:contador-de-palabras","source":"base","split":"train"}
+{"text":"Paraules, caràcters i temps de lectura","intent":"tool:contador-de-palabras","source":"base","split":"train"}
+{"text":"Com comptar les paraules d'un text en 3 passos","intent":"tool:contador-de-palabras","source":"base","split":"train"}
+{"text":"Compta paraules, caràcters amb espais i sense, frases i paràgrafs, i calcula a l'instant el temps de lectura del teu text. Gratis i sense enviar el text.","intent":"tool:contador-de-palabras","source":"base","split":"train"}
+{"text":"quantes paraules té el meu treball","intent":"tool:contador-de-palabras","source":"base","split":"train"}
+{"text":"comptar lletres d'un text","intent":"tool:contador-de-palabras","source":"base","split":"train"}
+{"text":"comparar textos","intent":"tool:comparar-textos","source":"base","split":"train"}
+{"text":"diferències entre dos textos","intent":"tool:comparar-textos","source":"base","split":"train"}
+{"text":"comparar dues versions","intent":"tool:comparar-textos","source":"base","split":"train"}
+{"text":"trobar canvis en un text","intent":"tool:comparar-textos","source":"base","split":"train"}
+{"text":"diff de text","intent":"tool:comparar-textos","source":"base","split":"train"}
+{"text":"comparar documents de text","intent":"tool:comparar-textos","source":"base","split":"train"}
+{"text":"compare texts","intent":"tool:comparar-textos","source":"base","split":"train"}
+{"text":"El que s'ha afegit i esborrat, marcat","intent":"tool:comparar-textos","source":"base","split":"train"}
+{"text":"Com comparar dos textos en 3 passos","intent":"tool:comparar-textos","source":"base","split":"train"}
+{"text":"Enganxa dues versions d'un text i mira a l'instant què s'ha afegit i què s'ha esborrat, paraula per paraula o línia per línia. Gratis i sense enviar res.","intent":"tool:comparar-textos","source":"base","split":"train"}
+{"text":"veure què canvia entre dos paràgrafs","intent":"tool:comparar-textos","source":"base","split":"train"}
+{"text":"diferències entre dues versions d'un text","intent":"tool:comparar-textos","source":"base","split":"train"}
+{"text":"generar contrasenya","intent":"tool:generador-de-contrasenas","source":"base","split":"train"}
+{"text":"generador de contrasenyes","intent":"tool:generador-de-contrasenas","source":"base","split":"train"}
+{"text":"contrasenya segura","intent":"tool:generador-de-contrasenas","source":"base","split":"train"}
+{"text":"crear una contrasenya","intent":"tool:generador-de-contrasenas","source":"base","split":"train"}
+{"text":"contrasenya aleatòria","intent":"tool:generador-de-contrasenas","source":"base","split":"train"}
+{"text":"clau segura","intent":"tool:generador-de-contrasenas","source":"base","split":"train"}
+{"text":"password generator","intent":"tool:generador-de-contrasenas","source":"base","split":"train"}
+{"text":"Generador de contrasenyes segures","intent":"tool:generador-de-contrasenas","source":"base","split":"train"}
+{"text":"Contrasenyes fortes i aleatòries","intent":"tool:generador-de-contrasenas","source":"base","split":"train"}
+{"text":"Com crear una contrasenya segura en 3 passos","intent":"tool:generador-de-contrasenas","source":"base","split":"train"}
+{"text":"Crea contrasenyes fortes i aleatòries amb lletres, números i símbols, de la llargada que vulguis. Es generen al teu navegador i no es desen ni s'envien.","intent":"tool:generador-de-contrasenas","source":"base","split":"train"}
+{"text":"crear una clau segura","intent":"tool:generador-de-contrasenas","source":"base","split":"train"}
+{"text":"inventar una contrasenya difícil","intent":"tool:generador-de-contrasenas","source":"base","split":"train"}
+{"text":"imatge a text","intent":"tool:imagen-a-texto","source":"base","split":"train"}
+{"text":"treure text d'una foto","intent":"tool:imagen-a-texto","source":"base","split":"train"}
+{"text":"copiar text d'una imatge","intent":"tool:imagen-a-texto","source":"base","split":"train"}
+{"text":"ocr d'imatge","intent":"tool:imagen-a-texto","source":"base","split":"train"}
+{"text":"foto a text","intent":"tool:imagen-a-texto","source":"base","split":"train"}
+{"text":"captura a text","intent":"tool:imagen-a-texto","source":"base","split":"train"}
+{"text":"imatge a word","intent":"tool:imagen-a-texto","source":"base","split":"train"}
+{"text":"convertir foto en text","intent":"tool:imagen-a-texto","source":"base","split":"train"}
+{"text":"image to text","intent":"tool:imagen-a-texto","source":"base","split":"train"}
+{"text":"Imatge a text (OCR)","intent":"tool:imagen-a-texto","source":"base","split":"train"}
+{"text":"Copia el text de qualsevol foto","intent":"tool:imagen-a-texto","source":"base","split":"train"}
+{"text":"Com passar una imatge a text en 3 passos","intent":"tool:imagen-a-texto","source":"base","split":"train"}
+{"text":"Treu el text de fotos, captures i documents escanejats per copiar-lo, editar-lo o desar-lo en Word o .txt. Gratis, sense registre i sense pujar imatges.","intent":"tool:imagen-a-texto","source":"base","split":"train"}
+{"text":"copiar el text d'una foto","intent":"tool:imagen-a-texto","source":"base","split":"train"}
+{"text":"treure les lletres d'una captura de pantalla","intent":"tool:imagen-a-texto","source":"base","split":"train"}
+{"text":"treure metadades","intent":"tool:quitar-metadatos","source":"base","split":"train"}
+{"text":"esborrar metadades","intent":"tool:quitar-metadatos","source":"base","split":"train"}
+{"text":"treure exif","intent":"tool:quitar-metadatos","source":"base","split":"train"}
+{"text":"treure la ubicació d'una foto","intent":"tool:quitar-metadatos","source":"base","split":"train"}
+{"text":"esborrar gps de la foto","intent":"tool:quitar-metadatos","source":"base","split":"train"}
+{"text":"treure l'autor d'un pdf","intent":"tool:quitar-metadatos","source":"base","split":"train"}
+{"text":"metadades de word","intent":"tool:quitar-metadatos","source":"base","split":"train"}
+{"text":"dades ocultes d'un fitxer","intent":"tool:quitar-metadatos","source":"base","split":"train"}
+{"text":"remove metadata","intent":"tool:quitar-metadatos","source":"base","split":"train"}
+{"text":"Treure metadades (EXIF, GPS i autor)","intent":"tool:quitar-metadatos","source":"base","split":"train"}
+{"text":"Esborra les dades ocultes abans de compartir","intent":"tool:quitar-metadatos","source":"base","split":"train"}
+{"text":"Com treure les metadades en 3 passos","intent":"tool:quitar-metadatos","source":"base","split":"train"}
+{"text":"Mira i esborra les dades ocultes dels teus fitxers: ubicació GPS i càmera de les fotos, autor i dates de PDF, Word i Excel. Gratis i sense pujar-los.","intent":"tool:quitar-metadatos","source":"base","split":"train"}
+{"text":"treure la ubicació d'una foto abans de publicar-la","intent":"tool:quitar-metadatos","source":"base","split":"train"}
+{"text":"esborrar l'autor d'un document","intent":"tool:quitar-metadatos","source":"base","split":"train"}
+{"text":"dades amagades d'una foto","intent":"tool:quitar-metadatos","source":"base","split":"train"}
+{"text":"video a mp3","intent":"tool:video-a-mp3","source":"base","split":"train"}
+{"text":"extreure audio d'un video","intent":"tool:video-a-mp3","source":"base","split":"train"}
+{"text":"treure l'audio d'un video","intent":"tool:video-a-mp3","source":"base","split":"train"}
+{"text":"convertir video a mp3","intent":"tool:video-a-mp3","source":"base","split":"train"}
+{"text":"convertir audio a mp3","intent":"tool:video-a-mp3","source":"base","split":"train"}
+{"text":"mp4 a mp3","intent":"tool:video-a-mp3","source":"base","split":"train"}
+{"text":"m4a a mp3","intent":"tool:video-a-mp3","source":"base","split":"train"}
+{"text":"video to mp3","intent":"tool:video-a-mp3","source":"base","split":"train"}
+{"text":"Vídeo a MP3: extreure l'àudio","intent":"tool:video-a-mp3","source":"base","split":"train"}
+{"text":"L'àudio del teu vídeo en MP3","intent":"tool:video-a-mp3","source":"base","split":"train"}
+{"text":"Com passar un vídeo a MP3 en 3 passos","intent":"tool:video-a-mp3","source":"base","split":"train"}
+{"text":"Extreu l'àudio d'un vídeo en MP3, M4A, WAV o OGG, o converteix un àudio a un altre format. Gratis, sense registre i sense pujar els teus fitxers.","intent":"tool:video-a-mp3","source":"base","split":"train"}
+{"text":"treure la música d'un vídeo","intent":"tool:video-a-mp3","source":"base","split":"train"}
+{"text":"quedar-me només amb el so d'un vídeo","intent":"tool:video-a-mp3","source":"base","split":"train"}
+{"text":"convertir video","intent":"tool:convertir-video","source":"base","split":"train"}
+{"text":"mov a mp4","intent":"tool:convertir-video","source":"base","split":"train"}
+{"text":"webm a mp4","intent":"tool:convertir-video","source":"base","split":"train"}
+{"text":"mkv a mp4","intent":"tool:convertir-video","source":"base","split":"train"}
+{"text":"video a mp4","intent":"tool:convertir-video","source":"base","split":"train"}
+{"text":"treure el so d'un video","intent":"tool:convertir-video","source":"base","split":"train"}
+{"text":"convert video","intent":"tool:convertir-video","source":"base","split":"train"}
+{"text":"Convertir vídeo a MP4 o WebM","intent":"tool:convertir-video","source":"base","split":"train"}
+{"text":"El teu vídeo en MP4 o WebM","intent":"tool:convertir-video","source":"base","split":"train"}
+{"text":"Com convertir un vídeo en 3 passos","intent":"tool:convertir-video","source":"base","split":"train"}
+{"text":"Passa vídeos MOV, WebM o MKV a MP4 (o a WebM) al navegador, amb so o sense. Gratis, sense marques d'aigua i sense pujar els teus fitxers.","intent":"tool:convertir-video","source":"base","split":"train"}
+{"text":"el vídeo no es reprodueix a l'altre mòbil","intent":"tool:convertir-video","source":"base","split":"train"}
+{"text":"canviar el format d'un vídeo","intent":"tool:convertir-video","source":"base","split":"train"}
+{"text":"retallar video","intent":"tool:recortar-audio-video","source":"base","split":"train"}
+{"text":"tallar video","intent":"tool:recortar-audio-video","source":"base","split":"train"}
+{"text":"retallar audio","intent":"tool:recortar-audio-video","source":"base","split":"train"}
+{"text":"tallar una cançó","intent":"tool:recortar-audio-video","source":"base","split":"train"}
+{"text":"retallar nota de veu","intent":"tool:recortar-audio-video","source":"base","split":"train"}
+{"text":"tallar mp3","intent":"tool:recortar-audio-video","source":"base","split":"train"}
+{"text":"escurçar video","intent":"tool:recortar-audio-video","source":"base","split":"train"}
+{"text":"trim video","intent":"tool:recortar-audio-video","source":"base","split":"train"}
+{"text":"Retallar àudio o vídeo","intent":"tool:recortar-audio-video","source":"base","split":"train"}
+{"text":"Talla l'inici i el final","intent":"tool:recortar-audio-video","source":"base","split":"train"}
+{"text":"Com retallar un vídeo o un àudio en 3 passos","intent":"tool:recortar-audio-video","source":"base","split":"train"}
+{"text":"Talla l'inici i el final d'un vídeo o d'un àudio (MP4, MOV, WebM, MP3, M4A, WAV) a la dècima de segon, al navegador. Gratis i sense registre.","intent":"tool:recortar-audio-video","source":"base","split":"train"}
+{"text":"tallar un tros d'un vídeo","intent":"tool:recortar-audio-video","source":"base","split":"train"}
+{"text":"escurçar una cançó o un àudio","intent":"tool:recortar-audio-video","source":"base","split":"train"}
+{"text":"treure el principi d'un vídeo","intent":"tool:recortar-audio-video","source":"base","split":"train"}
+{"text":"comprimir video","intent":"tool:comprimir-video","source":"base","split":"train"}
+{"text":"reduir el pes d'un video","intent":"tool:comprimir-video","source":"base","split":"train"}
+{"text":"video mes lleuger","intent":"tool:comprimir-video","source":"base","split":"train"}
+{"text":"video per a whatsapp","intent":"tool:comprimir-video","source":"base","split":"train"}
+{"text":"reduir la mida d'un video","intent":"tool:comprimir-video","source":"base","split":"train"}
+{"text":"comprimir mp4","intent":"tool:comprimir-video","source":"base","split":"train"}
+{"text":"compress video","intent":"tool:comprimir-video","source":"base","split":"train"}
+{"text":"Vídeos més lleugers, en MP4","intent":"tool:comprimir-video","source":"base","split":"train"}
+{"text":"Com comprimir un vídeo en 3 passos","intent":"tool:comprimir-video","source":"base","split":"train"}
+{"text":"Redueix el pes d'un vídeo al navegador: tria la compressió i la mida (1080p, 720p o 480p) i descarrega'l en MP4. Gratis i sense pujar-lo.","intent":"tool:comprimir-video","source":"base","split":"train"}
+{"text":"el vídeo pesa massa per al whatsapp","intent":"tool:comprimir-video","source":"base","split":"train"}
+{"text":"contacte","intent":"contacto","source":"base","split":"train"}
+{"text":"suport","intent":"contacto","source":"base","split":"train"}
+{"text":"parlar amb algú","intent":"contacto","source":"base","split":"train"}
+{"text":"tinc un problema","intent":"contacto","source":"base","split":"train"}
+{"text":"informar d’un error","intent":"contacto","source":"base","split":"train"}
+{"text":"Unir PDF","intent":"tool:unir-pdf","source":"base","split":"train"}
+{"text":"Combina diversos PDF en un","intent":"tool:unir-pdf","source":"base","split":"train"}
+{"text":"Com unir PDF en 3 passos","intent":"tool:unir-pdf","source":"base","split":"train"}
+{"text":"Uneix diversos PDF en un de sol des del navegador. Gratis, sense registre i sense pujar els teus fitxers: tot es processa al teu equip.","intent":"tool:unir-pdf","source":"base","split":"train"}
+{"text":"posar diversos documents en un sol fitxer","intent":"tool:unir-pdf","source":"base","split":"train"}
+{"text":"ajuntar el dni i el rebut en un pdf","intent":"tool:unir-pdf","source":"base","split":"train"}
+{"text":"enviar-ho tot en un sol pdf","intent":"tool:unir-pdf","source":"base","split":"train"}
+{"text":"em demanen tots els documents en un fitxer","intent":"tool:unir-pdf","source":"base","split":"train"}
+{"text":"Dividir PDF","intent":"tool:dividir-pdf","source":"base","split":"train"}
+{"text":"Extreu o separa pàgines","intent":"tool:dividir-pdf","source":"base","split":"train"}
+{"text":"Com dividir un PDF en 3 passos","intent":"tool:dividir-pdf","source":"base","split":"train"}
+{"text":"Separa un PDF en diversos fitxers o extreu només les pàgines que necessites. Gratis, sense registre i sense pujar el document.","intent":"tool:dividir-pdf","source":"base","split":"train"}
+{"text":"treure una pàgina d'un pdf","intent":"tool:dividir-pdf","source":"base","split":"train"}
+{"text":"quedar-me només amb algunes pàgines","intent":"tool:dividir-pdf","source":"base","split":"train"}
+{"text":"separar els fulls d'un pdf","intent":"tool:dividir-pdf","source":"base","split":"train"}
+{"text":"esborrar pàgines d'un pdf","intent":"tool:dividir-pdf","source":"base","split":"train"}
+{"text":"Girar PDF","intent":"tool:rotar-pdf","source":"base","split":"train"}
+{"text":"Endreça pàgines girades","intent":"tool:rotar-pdf","source":"base","split":"train"}
+{"text":"Com girar un PDF en 3 passos","intent":"tool:rotar-pdf","source":"base","split":"train"}
+{"text":"Gira les pàgines d’un PDF que han quedat de costat o del revés. Gira’n una o totes, gratis i sense pujar el fitxer.","intent":"tool:rotar-pdf","source":"base","split":"train"}
+{"text":"el pdf ha quedat al revés","intent":"tool:rotar-pdf","source":"base","split":"train"}
+{"text":"l'escaneig ha sortit de costat","intent":"tool:rotar-pdf","source":"base","split":"train"}
+{"text":"pàgines del pdf girades o cap per avall","intent":"tool:rotar-pdf","source":"base","split":"train"}
+{"text":"Escanejar document","intent":"tool:escanear-documento","source":"base","split":"train"}
+{"text":"Foto → PDF net","intent":"tool:escanear-documento","source":"base","split":"train"}
+{"text":"Com escanejar un document en 3 passos","intent":"tool:escanear-documento","source":"base","split":"train"}
+{"text":"Converteix fotos de documents en un PDF que sembla escanejat: detecta el full, redreça la perspectiva i blanqueja el paper. Diverses pàgines i OCR opcional. Sense instal·lar res.","intent":"tool:escanear-documento","source":"base","split":"train"}
+{"text":"escanejar amb el mòbil","intent":"tool:escanear-documento","source":"base","split":"train"}
+{"text":"fer una foto a un document i que sembli escanejat","intent":"tool:escanear-documento","source":"base","split":"train"}
+{"text":"digitalitzar papers sense escàner","intent":"tool:escanear-documento","source":"base","split":"train"}
+{"text":"escaneja un document","intent":"tool:escanear-documento","source":"base","split":"train"}
+{"text":"escanejar un document en paper","intent":"tool:escanear-documento","source":"base","split":"train"}
+{"text":"Omplir formulari PDF","intent":"tool:llenar-formulario-pdf","source":"base","split":"train"}
+{"text":"Completa PDF emplenables","intent":"tool:llenar-formulario-pdf","source":"base","split":"train"}
+{"text":"Com omplir un formulari PDF en 3 passos","intent":"tool:llenar-formulario-pdf","source":"base","split":"train"}
+{"text":"Omple els camps d’un formulari PDF des del navegador: textos, caselles, opcions i llistes, amb la pàgina a la vista. Aplana’l per enviar-lo. Gratis i sense pujar el fitxer.","intent":"tool:llenar-formulario-pdf","source":"base","split":"train"}
+{"text":"omplir una sol·licitud sense imprimir-la","intent":"tool:llenar-formulario-pdf","source":"base","split":"train"}
+{"text":"escriure a les caselles d'un pdf","intent":"tool:llenar-formulario-pdf","source":"base","split":"train"}
+{"text":"marcar les caselles d'un formulari","intent":"tool:llenar-formulario-pdf","source":"base","split":"train"}
+{"text":"Editar PDF","intent":"tool:editar-pdf","source":"base","split":"train"}
+{"text":"Text, imatges i formes","intent":"tool:editar-pdf","source":"base","split":"train"}
+{"text":"Com editar un PDF en 3 passos","intent":"tool:editar-pdf","source":"base","split":"train"}
+{"text":"Escriu sobre un PDF, afegeix imatges, rectangles i cercles, ressalta text o tapa el que no vols que es vegi. Gratis, sense registre i sense pujar el fitxer.","intent":"tool:editar-pdf","source":"base","split":"train"}
+{"text":"corregir una dada en un pdf","intent":"tool:editar-pdf","source":"base","split":"train"}
+{"text":"escriure a sobre d'un pdf","intent":"tool:editar-pdf","source":"base","split":"train"}
+{"text":"canviar un text d'un pdf","intent":"tool:editar-pdf","source":"base","split":"train"}
+{"text":"Extreure imatges d’un PDF","intent":"tool:extraer-imagenes-pdf","source":"base","split":"train"}
+{"text":"Fotos en qualitat original","intent":"tool:extraer-imagenes-pdf","source":"base","split":"train"}
+{"text":"Com extreure les imatges d’un PDF en 3 passos","intent":"tool:extraer-imagenes-pdf","source":"base","split":"train"}
+{"text":"Treu totes les fotos i gràfics d’un PDF amb la resolució original: els JPEG surten idèntics i la resta com a PNG. Baixa-les una per una o en ZIP, sense pujar el fitxer.","intent":"tool:extraer-imagenes-pdf","source":"base","split":"train"}
+{"text":"treure les fotos que hi ha dins d'un pdf","intent":"tool:extraer-imagenes-pdf","source":"base","split":"train"}
+{"text":"desar les imatges d'un pdf","intent":"tool:extraer-imagenes-pdf","source":"base","split":"train"}
+{"text":"Comparar PDF","intent":"tool:comparar-pdf","source":"base","split":"train"}
+{"text":"Què ha canviat entre dues versions","intent":"tool:comparar-pdf","source":"base","split":"train"}
+{"text":"Com comparar dos PDF en 3 passos","intent":"tool:comparar-pdf","source":"base","split":"train"}
+{"text":"Compara dues versions d’un PDF i mira paraula per paraula què s’ha afegit i què s’ha tret, amb la pàgina de cada canvi. Gratis i sense pujar els fitxers.","intent":"tool:comparar-pdf","source":"base","split":"train"}
+{"text":"veure què han modificat al document revisat","intent":"tool:comparar-pdf","source":"base","split":"train"}
+{"text":"trobar les diferències entre dos pdf","intent":"tool:comparar-pdf","source":"base","split":"train"}
+{"text":"Tatxar PDF","intent":"tool:censurar-pdf","source":"base","split":"train"}
+{"text":"Elimina dades sensibles","intent":"tool:censurar-pdf","source":"base","split":"train"}
+{"text":"Com tatxar un PDF en 3 passos","intent":"tool:censurar-pdf","source":"base","split":"train"}
+{"text":"Tapa noms, DNI, telèfons o correus en un PDF i elimina’ls de debò, no només amb un requadre a sobre. Cerca i marca-ho tot d’una vegada. Gratis i sense pujar el fitxer.","intent":"tool:censurar-pdf","source":"base","split":"train"}
+{"text":"amagar el meu dni en un pdf","intent":"tool:censurar-pdf","source":"base","split":"train"}
+{"text":"ratllar dades personals d'un pdf","intent":"tool:censurar-pdf","source":"base","split":"train"}
+{"text":"Signar PDF","intent":"tool:firmar-pdf","source":"base","split":"train"}
+{"text":"Dibuixa o puja la teva signatura","intent":"tool:firmar-pdf","source":"base","split":"train"}
+{"text":"Com signar un PDF en 3 passos","intent":"tool:firmar-pdf","source":"base","split":"train"}
+{"text":"Signa un PDF des del navegador: dibuixa la signatura amb el dit o el ratolí, escriu-la o puja una foto, i col·loca-la on vulguis. Gratis i sense pujar el fitxer.","intent":"tool:firmar-pdf","source":"base","split":"train"}
+{"text":"signar un contracte sense imprimir-lo","intent":"tool:firmar-pdf","source":"base","split":"train"}
+{"text":"firmar amb el dit al mòbil","intent":"tool:firmar-pdf","source":"base","split":"train"}
+{"text":"Retallar PDF","intent":"tool:recortar-pdf","source":"base","split":"train"}
+{"text":"Treu marges o deixa una zona","intent":"tool:recortar-pdf","source":"base","split":"train"}
+{"text":"Com retallar un PDF en 3 passos","intent":"tool:recortar-pdf","source":"base","split":"train"}
+{"text":"Retalla les pàgines d’un PDF: treu els marges en blanc amb un toc o tria a mà la zona que vols conservar. Gratis i sense pujar el fitxer.","intent":"tool:recortar-pdf","source":"base","split":"train"}
+{"text":"treure les vores blanques d'un pdf","intent":"tool:recortar-pdf","source":"base","split":"train"}
+{"text":"escapçar la pàgina del pdf","intent":"tool:recortar-pdf","source":"base","split":"train"}
+{"text":"Comprimir PDF","intent":"tool:comprimir-pdf","source":"base","split":"train"}
+{"text":"Redueix el pes d’un PDF","intent":"tool:comprimir-pdf","source":"base","split":"train"}
+{"text":"Com comprimir un PDF en 3 passos","intent":"tool:comprimir-pdf","source":"base","split":"train"}
+{"text":"Redueix el pes d’un PDF des del navegador: sense pèrdua de qualitat o al màxim per a escaneigs. Gratis, sense registre i sense pujar el fitxer.","intent":"tool:comprimir-pdf","source":"base","split":"train"}
+{"text":"el pdf pesa massa per enviar-lo","intent":"tool:comprimir-pdf","source":"base","split":"train"}
+{"text":"la seu electrònica diu que el fitxer és massa gran","intent":"tool:comprimir-pdf","source":"base","split":"train"}
+{"text":"no em deixa pujar el pdf per la mida","intent":"tool:comprimir-pdf","source":"base","split":"train"}
+{"text":"deixar el pdf en menys de 2 mb","intent":"tool:comprimir-pdf","source":"base","split":"train"}
+{"text":"fer més lleuger un pdf","intent":"tool:comprimir-pdf","source":"base","split":"train"}
+{"text":"el correu no em deixa adjuntar el pdf","intent":"tool:comprimir-pdf","source":"base","split":"train"}
+{"text":"comprimeix el pdf","intent":"tool:comprimir-pdf","source":"base","split":"train"}
+{"text":"comprimir un pdf","intent":"tool:comprimir-pdf","source":"base","split":"train"}
+{"text":"Protegir PDF amb contrasenya","intent":"tool:proteger-pdf","source":"base","split":"train"}
+{"text":"Posa contrasenya a un PDF","intent":"tool:proteger-pdf","source":"base","split":"train"}
+{"text":"Com protegir un PDF amb contrasenya en 3 passos","intent":"tool:proteger-pdf","source":"base","split":"train"}
+{"text":"Posa contrasenya a un PDF amb xifratge AES-256 i decideix si es pot imprimir, copiar o modificar. Gratis, sense registre i sense pujar el fitxer.","intent":"tool:proteger-pdf","source":"base","split":"train"}
+{"text":"que ningú pugui obrir el meu pdf sense clau","intent":"tool:proteger-pdf","source":"base","split":"train"}
+{"text":"Desbloquejar PDF","intent":"tool:desbloquear-pdf","source":"base","split":"train"}
+{"text":"Treu la contrasenya d’un PDF","intent":"tool:desbloquear-pdf","source":"base","split":"train"}
+{"text":"Com desbloquejar un PDF en 3 passos","intent":"tool:desbloquear-pdf","source":"base","split":"train"}
+{"text":"Treu la contrasenya o les restriccions d’impressió i còpia d’un PDF del qual coneixes la clau. Gratis, sense registre i sense pujar el fitxer.","intent":"tool:desbloquear-pdf","source":"base","split":"train"}
+{"text":"el pdf demana contrasenya i la sé","intent":"tool:desbloquear-pdf","source":"base","split":"train"}
+{"text":"treure la clau a un pdf que m'han enviat","intent":"tool:desbloquear-pdf","source":"base","split":"train"}
+{"text":"Reparar PDF","intent":"tool:reparar-pdf","source":"base","split":"train"}
+{"text":"Recupera PDF que no s’obren","intent":"tool:reparar-pdf","source":"base","split":"train"}
+{"text":"Com reparar un PDF en 3 passos","intent":"tool:reparar-pdf","source":"base","split":"train"}
+{"text":"Recupera PDF malmesos que no s’obren o donen error: en reconstrueix l’estructura interna des del navegador. Gratis, sense registre i sense pujar el fitxer.","intent":"tool:reparar-pdf","source":"base","split":"train"}
+{"text":"el pdf surt en blanc","intent":"tool:reparar-pdf","source":"base","split":"train"}
+{"text":"el pdf es veu negre o dona error","intent":"tool:reparar-pdf","source":"base","split":"train"}
+{"text":"arreglar un pdf malmès","intent":"tool:reparar-pdf","source":"base","split":"train"}
+{"text":"PDF a PDF/A","intent":"tool:pdf-a-pdfa","source":"base","split":"train"}
+{"text":"Format d’arxiu a llarg termini","intent":"tool:pdf-a-pdfa","source":"base","split":"train"}
+{"text":"Com convertir un PDF a PDF/A en 3 passos","intent":"tool:pdf-a-pdfa","source":"base","split":"train"}
+{"text":"Converteix un PDF al format d’arxiu PDF/A-2b que demanen entitats públiques, jutjats i universitats: lletres i colors inclosos. Gratis, sense registre i sense pujar el fitxer.","intent":"tool:pdf-a-pdfa","source":"base","split":"train"}
+{"text":"el jutjat demana pdf/a","intent":"tool:pdf-a-pdfa","source":"base","split":"train"}
+{"text":"pdf per presentar a la seu electrònica o arxivar","intent":"tool:pdf-a-pdfa","source":"base","split":"train"}
+{"text":"Comprimir imatge","intent":"tool:comprimir-imagen","source":"base","split":"train"}
+{"text":"Fotos més lleugeres","intent":"tool:comprimir-imagen","source":"base","split":"train"}
+{"text":"Com comprimir imatges en 3 passos","intent":"tool:comprimir-imagen","source":"base","split":"train"}
+{"text":"Redueix el pes de les teves fotos i imatges sense que es noti: JPG, PNG i WebP, diverses alhora. Gratis, sense registre i sense pujar les imatges a cap servidor.","intent":"tool:comprimir-imagen","source":"base","split":"train"}
+{"text":"reduir el pes d'una foto","intent":"tool:comprimir-imagen","source":"base","split":"train"}
+{"text":"la foto pesa massa per al formulari","intent":"tool:comprimir-imagen","source":"base","split":"train"}
+{"text":"deixar una foto en menys de 200 kb","intent":"tool:comprimir-imagen","source":"base","split":"train"}
+{"text":"la web no accepta la foto perquè pesa massa","intent":"tool:comprimir-imagen","source":"base","split":"train"}
+{"text":"Redimensionar imatge","intent":"tool:redimensionar-imagen","source":"base","split":"train"}
+{"text":"Canvia la mida de les fotos","intent":"tool:redimensionar-imagen","source":"base","split":"train"}
+{"text":"Com redimensionar imatges en 3 passos","intent":"tool:redimensionar-imagen","source":"base","split":"train"}
+{"text":"Canvia la mida d’una o diverses imatges als píxels exactes o a un percentatge, conservant la proporció. Gratis i sense pujar les fotos.","intent":"tool:redimensionar-imagen","source":"base","split":"train"}
+{"text":"canviar les mides d'una foto","intent":"tool:redimensionar-imagen","source":"base","split":"train"}
+{"text":"posar una imatge a una amplada concreta en píxels","intent":"tool:redimensionar-imagen","source":"base","split":"train"}
+{"text":"Retallar imatge","intent":"tool:recortar-imagen","source":"base","split":"train"}
+{"text":"Lliure o en 1:1, 4:3, 16:9…","intent":"tool:recortar-imagen","source":"base","split":"train"}
+{"text":"Com retallar una imatge en 3 passos","intent":"tool:recortar-imagen","source":"base","split":"train"}
+{"text":"Retalla una foto arrossegant el requadre o amb una proporció fixa (quadrada per al perfil, 16:9 per a portades). Gratis, ràpid i sense pujar la imatge.","intent":"tool:recortar-imagen","source":"base","split":"train"}
+{"text":"deixar una foto quadrada","intent":"tool:recortar-imagen","source":"base","split":"train"}
+{"text":"escapçar una foto","intent":"tool:recortar-imagen","source":"base","split":"train"}
+{"text":"tallar un tros de la foto","intent":"tool:recortar-imagen","source":"base","split":"train"}
+{"text":"Girar i capgirar imatge","intent":"tool:rotar-imagen","source":"base","split":"train"}
+{"text":"Gira 90° o capgira","intent":"tool:rotar-imagen","source":"base","split":"train"}
+{"text":"Com girar una imatge en 3 passos","intent":"tool:rotar-imagen","source":"base","split":"train"}
+{"text":"Gira fotos 90° a l’esquerra o a la dreta, o capgira-les com en un mirall, una o diverses alhora. Gratis i sense pujar les imatges.","intent":"tool:rotar-imagen","source":"base","split":"train"}
+{"text":"la foto ha sortit de costat","intent":"tool:rotar-imagen","source":"base","split":"train"}
+{"text":"posar dreta una foto","intent":"tool:rotar-imagen","source":"base","split":"train"}
+{"text":"girar una imatge","intent":"tool:rotar-imagen","source":"base","split":"train"}
+{"text":"Llegir codi QR","intent":"tool:leer-codigo-qr","source":"base","split":"train"}
+{"text":"Escaneja un QR amb la càmera o una foto","intent":"tool:leer-codigo-qr","source":"base","split":"train"}
+{"text":"Com llegir un codi QR en 3 passos","intent":"tool:leer-codigo-qr","source":"base","split":"train"}
+{"text":"Escaneja un codi QR amb la càmera o des d'una foto o captura: obre enllaços, copia textos, desa contactes i mira la contrasenya Wi-Fi. Gratis i sense apps.","intent":"tool:leer-codigo-qr","source":"base","split":"train"}
+{"text":"llegir un qr sense app","intent":"tool:leer-codigo-qr","source":"base","split":"train"}
+{"text":"obrir un qr d'una captura","intent":"tool:leer-codigo-qr","source":"base","split":"train"}
+{"text":"Resumir PDF","intent":"tool:resumir-pdf","source":"base","split":"train"}
+{"text":"Idees principals d'un PDF o un text","intent":"tool:resumir-pdf","source":"base","split":"train"}
+{"text":"Com resumir un PDF en 3 passos","intent":"tool:resumir-pdf","source":"base","split":"train"}
+{"text":"Resumeix un PDF, un Word o un text en segons i obtén-ne les idees principals i les paraules clau, en 12 idiomes. Gratis, sense registre i sense pujar el fitxer.","intent":"tool:resumir-pdf","source":"base","split":"train"}
+{"text":"resum d'un document llarg","intent":"tool:resumir-pdf","source":"base","split":"train"}
+{"text":"punts principals d'un informe","intent":"tool:resumir-pdf","source":"base","split":"train"}
+{"text":"Comprimir fitxers (ZIP i 7Z)","intent":"tool:comprimir-archivos","source":"base","split":"train"}
+{"text":"Crea un ZIP o 7Z","intent":"tool:comprimir-archivos","source":"base","split":"train"}
+{"text":"Com comprimir fitxers en ZIP o 7Z en 3 passos","intent":"tool:comprimir-archivos","source":"base","split":"train"}
+{"text":"Crea un ZIP o 7Z amb els teus fitxers o carpetes des del navegador, amb contrasenya AES-256 opcional. Gratis, sense registre i sense pujar res.","intent":"tool:comprimir-archivos","source":"base","split":"train"}
+{"text":"posar diversos fitxers en un zip","intent":"tool:comprimir-archivos","source":"base","split":"train"}
+{"text":"enviar una carpeta sencera en un sol fitxer","intent":"tool:comprimir-archivos","source":"base","split":"train"}
+{"text":"Descomprimir RAR, ZIP i 7Z","intent":"tool:descomprimir-archivos","source":"base","split":"train"}
+{"text":"Obre RAR, ZIP i 7Z","intent":"tool:descomprimir-archivos","source":"base","split":"train"}
+{"text":"Com descomprimir un RAR, ZIP o 7Z en 3 passos","intent":"tool:descomprimir-archivos","source":"base","split":"train"}
+{"text":"Descomprimeix fitxers RAR, ZIP, 7Z, TAR i GZ des del navegador, també amb contrasenya. Gratis, sense instal·lar res i sense pujar el fitxer.","intent":"tool:descomprimir-archivos","source":"base","split":"train"}
+{"text":"obrir un zip al mòbil","intent":"tool:descomprimir-archivos","source":"base","split":"train"}
+{"text":"extreure els fitxers d'un rar","intent":"tool:descomprimir-archivos","source":"base","split":"train"}
+{"text":"OCR: reconèixer text","intent":"tool:ocr-pdf","source":"base","split":"train"}
+{"text":"Text d’escaneigs i fotos","intent":"tool:ocr-pdf","source":"base","split":"train"}
+{"text":"Com reconèixer el text amb OCR en 3 passos","intent":"tool:ocr-pdf","source":"base","split":"train"}
+{"text":"Reconeix el text d’un PDF escanejat o d’una foto i converteix-lo en text editable o en un PDF cercable. En 12 idiomes, gratis i sense pujar el fitxer.","intent":"tool:ocr-pdf","source":"base","split":"train"}
+{"text":"pdf escanejat que no deixa copiar el text","intent":"tool:ocr-pdf","source":"base","split":"train"}
+{"text":"fer que un pdf escanejat es pugui cercar","intent":"tool:ocr-pdf","source":"base","split":"train"}
+{"text":"Imatge a PDF","intent":"tool:imagen-a-pdf","source":"base","split":"train"}
+{"text":"Ajunta fotos en un PDF","intent":"tool:imagen-a-pdf","source":"base","split":"train"}
+{"text":"Com convertir imatges a PDF en 3 passos","intent":"tool:imagen-a-pdf","source":"base","split":"train"}
+{"text":"Converteix fotos i imatges JPG, PNG o WebP a PDF i ajunta’n diverses en un sol document. Gratis, sense registre i sense pujar les teves fotos.","intent":"tool:imagen-a-pdf","source":"base","split":"train"}
+{"text":"passar les fotos del dni a pdf","intent":"tool:imagen-a-pdf","source":"base","split":"train"}
+{"text":"fer un pdf amb diverses fotos","intent":"tool:imagen-a-pdf","source":"base","split":"train"}
+{"text":"convertir fotos del mòbil en un document pdf","intent":"tool:imagen-a-pdf","source":"base","split":"train"}
+{"text":"PDF a JPG","intent":"tool:pdf-a-jpg","source":"base","split":"train"}
+{"text":"Cada pàgina com a imatge","intent":"tool:pdf-a-jpg","source":"base","split":"train"}
+{"text":"Com convertir un PDF a JPG en 3 passos","intent":"tool:pdf-a-jpg","source":"base","split":"train"}
+{"text":"Converteix cada pàgina d’un PDF en una imatge JPG o PNG d’alta qualitat. Gratis, sense registre i sense pujar el document.","intent":"tool:pdf-a-jpg","source":"base","split":"train"}
+{"text":"convertir les pàgines d'un pdf en fotos","intent":"tool:pdf-a-jpg","source":"base","split":"train"}
+{"text":"desar un pdf com a imatge","intent":"tool:pdf-a-jpg","source":"base","split":"train"}
+{"text":"PDF a Word","intent":"tool:pdf-a-word","source":"base","split":"train"}
+{"text":"Document editable (.docx)","intent":"tool:pdf-a-word","source":"base","split":"train"}
+{"text":"Com convertir un PDF a Word en 3 passos","intent":"tool:pdf-a-word","source":"base","split":"train"}
+{"text":"Converteix un PDF en un document de Word (.docx) editable: conserva títols, negretes, llistes, taules i imatges. Gratis, sense registre i sense pujar el fitxer.","intent":"tool:pdf-a-word","source":"base","split":"train"}
+{"text":"editar un pdf amb el word","intent":"tool:pdf-a-word","source":"base","split":"train"}
+{"text":"passar un pdf a docx","intent":"tool:pdf-a-word","source":"base","split":"train"}
+{"text":"PDF a Excel","intent":"tool:pdf-a-excel","source":"base","split":"train"}
+{"text":"Taules a un full de càlcul","intent":"tool:pdf-a-excel","source":"base","split":"train"}
+{"text":"Com convertir un PDF a Excel en 3 passos","intent":"tool:pdf-a-excel","source":"base","split":"train"}
+{"text":"Converteix les taules d’un PDF en un full d’Excel (.xlsx): columnes al seu lloc i números a punt per sumar. Ideal per a extractes, factures i informes. Gratis i sense pujar el fitxer.","intent":"tool:pdf-a-excel","source":"base","split":"train"}
+{"text":"passar una taula d'un pdf a l'excel","intent":"tool:pdf-a-excel","source":"base","split":"train"}
+{"text":"extracte del banc en pdf a full de càlcul","intent":"tool:pdf-a-excel","source":"base","split":"train"}
+{"text":"Word a PDF","intent":"tool:word-a-pdf","source":"base","split":"train"}
+{"text":"Document .docx a PDF","intent":"tool:word-a-pdf","source":"base","split":"train"}
+{"text":"Com convertir Word a PDF en 3 passos","intent":"tool:word-a-pdf","source":"base","split":"train"}
+{"text":"Converteix un document de Word (.docx) a PDF des del navegador: títols, negretes, llistes, taules i imatges. Gratis, sense registre i sense pujar el fitxer.","intent":"tool:word-a-pdf","source":"base","split":"train"}
+{"text":"desar un document de word com a pdf","intent":"tool:word-a-pdf","source":"base","split":"train"}
+{"text":"passar un docx a pdf","intent":"tool:word-a-pdf","source":"base","split":"train"}
+{"text":"Excel a PDF","intent":"tool:excel-a-pdf","source":"base","split":"train"}
+{"text":"Fulls .xlsx a PDF","intent":"tool:excel-a-pdf","source":"base","split":"train"}
+{"text":"Com convertir Excel a PDF en 3 passos","intent":"tool:excel-a-pdf","source":"base","split":"train"}
+{"text":"Converteix un llibre d’Excel (.xlsx) a PDF: cada full com una taula, amb la capçalera repetida a cada pàgina i pàgina horitzontal si hi ha moltes columnes. Gratis i sense pujar el fitxer.","intent":"tool:excel-a-pdf","source":"base","split":"train"}
+{"text":"desar un full de càlcul com a pdf","intent":"tool:excel-a-pdf","source":"base","split":"train"}
+{"text":"passar un xlsx a pdf","intent":"tool:excel-a-pdf","source":"base","split":"train"}
+{"text":"PDF a text","intent":"tool:pdf-a-texto","source":"base","split":"train"}
+{"text":"Extreu el text d’un PDF","intent":"tool:pdf-a-texto","source":"base","split":"train"}
+{"text":"Com extreure el text d’un PDF en 3 passos","intent":"tool:pdf-a-texto","source":"base","split":"train"}
+{"text":"Extreu el text d’un PDF i baixa’l com a TXT o copia’l amb un clic. Gratis, sense registre i sense pujar el fitxer.","intent":"tool:pdf-a-texto","source":"base","split":"train"}
+{"text":"copiar tot el text d'un pdf","intent":"tool:pdf-a-texto","source":"base","split":"train"}
+{"text":"desar un pdf com a txt","intent":"tool:pdf-a-texto","source":"base","split":"train"}
+{"text":"Crear i llegir codis QR","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
+{"text":"Genera i escaneja QR","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
+{"text":"Com crear un codi QR en 3 passos","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
+{"text":"Genera codis QR per a enllaços o text, protegeix-los amb contrasenya i llegeix-los amb la càmera o des d’una imatge. Gratis i sense registre.","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
+{"text":"fer un qr per a la meva botiga","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
+{"text":"qr per a un enllaç o una carta","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
+{"text":"qr amb la clau del wifi","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
+{"text":"Ordenar pàgines PDF","intent":"tool:ordenar-paginas-pdf","source":"base","split":"train"}
+{"text":"Canvia l’ordre de les pàgines","intent":"tool:ordenar-paginas-pdf","source":"base","split":"train"}
+{"text":"Com ordenar les pàgines d’un PDF en 3 passos","intent":"tool:ordenar-paginas-pdf","source":"base","split":"train"}
+{"text":"Canvia l’ordre de les pàgines d’un PDF i treu les que sobren, veient cada pàgina. Gratis, sense registre i sense pujar el document.","intent":"tool:ordenar-paginas-pdf","source":"base","split":"train"}
+{"text":"canviar l'ordre dels fulls d'un pdf","intent":"tool:ordenar-paginas-pdf","source":"base","split":"train"}
+{"text":"posar les pàgines del pdf en una altra seqüència","intent":"tool:ordenar-paginas-pdf","source":"base","split":"train"}
+{"text":"Numerar pàgines PDF","intent":"tool:numerar-paginas-pdf","source":"base","split":"train"}
+{"text":"Afegeix números de pàgina","intent":"tool:numerar-paginas-pdf","source":"base","split":"train"}
+{"text":"Com numerar les pàgines d’un PDF en 3 passos","intent":"tool:numerar-paginas-pdf","source":"base","split":"train"}
+{"text":"Afegeix números de pàgina a un PDF, a baix al centre o a la dreta, com \"1, 2, 3\" o \"1 / 10\". Gratis, sense registre i sense pujar el fitxer.","intent":"tool:numerar-paginas-pdf","source":"base","split":"train"}
+{"text":"posar número a les pàgines d'un pdf","intent":"tool:numerar-paginas-pdf","source":"base","split":"train"}
+{"text":"paginar un document","intent":"tool:numerar-paginas-pdf","source":"base","split":"train"}
+{"text":"Marca d’aigua en PDF","intent":"tool:marca-de-agua-pdf","source":"base","split":"train"}
+{"text":"Posa un text a cada pàgina","intent":"tool:marca-de-agua-pdf","source":"base","split":"train"}
+{"text":"Com posar una marca d’aigua en un PDF en 3 passos","intent":"tool:marca-de-agua-pdf","source":"base","split":"train"}
+{"text":"Posa un text com a marca d’aigua a totes les pàgines d’un PDF, per exemple \"CONFIDENCIAL\" o \"CÒPIA\". Gratis, sense registre i sense pujar el document.","intent":"tool:marca-de-agua-pdf","source":"base","split":"train"}
+{"text":"escriure esborrany o còpia sobre un pdf","intent":"tool:marca-de-agua-pdf","source":"base","split":"train"}
+{"text":"segell de confidencial en un pdf","intent":"tool:marca-de-agua-pdf","source":"base","split":"train"}
+{"text":"JPG a PNG","intent":"tool:jpg-a-png","source":"base","split":"train"}
+{"text":"Converteix imatges a PNG","intent":"tool:jpg-a-png","source":"base","split":"train"}
+{"text":"Com convertir JPG a PNG en 3 passos","intent":"tool:jpg-a-png","source":"base","split":"train"}
+{"text":"Converteix imatges JPG (i WebP, GIF o BMP) a PNG sense perdre qualitat. Diverses alhora, gratis, sense registre i sense pujar les teves fotos.","intent":"tool:jpg-a-png","source":"base","split":"train"}
+{"text":"passar una foto jpg a png","intent":"tool:jpg-a-png","source":"base","split":"train"}
+{"text":"desar un jpeg com a png","intent":"tool:jpg-a-png","source":"base","split":"train"}
+{"text":"PNG a JPG","intent":"tool:png-a-jpg","source":"base","split":"train"}
+{"text":"Converteix imatges a JPG","intent":"tool:png-a-jpg","source":"base","split":"train"}
+{"text":"Com convertir PNG a JPG en 3 passos","intent":"tool:png-a-jpg","source":"base","split":"train"}
+{"text":"Converteix imatges PNG (i WebP, GIF o BMP) a JPG perquè pesin menys i s’obrin a tot arreu. Diverses alhora, gratis i sense pujar-les.","intent":"tool:png-a-jpg","source":"base","split":"train"}
+{"text":"desar una captura png com a jpg","intent":"tool:png-a-jpg","source":"base","split":"train"}
+{"text":"passar un png a jpeg","intent":"tool:png-a-jpg","source":"base","split":"train"}
+{"text":"Imatge a WebP","intent":"tool:imagen-a-webp","source":"base","split":"train"}
+{"text":"Converteix imatges a WebP","intent":"tool:imagen-a-webp","source":"base","split":"train"}
+{"text":"Com convertir imatges a WebP en 3 passos","intent":"tool:imagen-a-webp","source":"base","split":"train"}
+{"text":"Converteix JPG, PNG i altres imatges a WebP, el format modern que pesa menys i fa que el teu web carregui més de pressa. Gratis i sense pujar-les.","intent":"tool:imagen-a-webp","source":"base","split":"train"}
+{"text":"desar fotos en webp","intent":"tool:imagen-a-webp","source":"base","split":"train"}
+{"text":"imatges més lleugeres per a un web","intent":"tool:imagen-a-webp","source":"base","split":"train"}
+{"text":"Girar vídeo","intent":"tool:girar-video","source":"base","split":"train"}
+{"text":"Endreça o capgira un vídeo","intent":"tool:girar-video","source":"base","split":"train"}
+{"text":"Com girar un vídeo en 3 passos","intent":"tool:girar-video","source":"base","split":"train"}
+{"text":"Endreça un vídeo gravat de costat o del revés: gira’l 90° o capgira’l com un mirall, sense recomprimir-lo. Gratis i sense pujar el vídeo.","intent":"tool:girar-video","source":"base","split":"train"}
+{"text":"Vídeo a GIF","intent":"tool:video-a-gif","source":"base","split":"train"}
+{"text":"Un tram del vídeo com a GIF","intent":"tool:video-a-gif","source":"base","split":"train"}
+{"text":"Com convertir un vídeo en GIF en 3 passos","intent":"tool:video-a-gif","source":"base","split":"train"}
+{"text":"Converteix un tram d’un vídeo en un GIF animat: tria l’inici, el final, l’amplada i la fluïdesa. Gratis, sense marques d’aigua i sense pujar el vídeo.","intent":"tool:video-a-gif","source":"base","split":"train"}
+{"text":"Unir vídeos","intent":"tool:unir-videos","source":"base","split":"train"}
+{"text":"Diversos vídeos en un","intent":"tool:unir-videos","source":"base","split":"train"}
+{"text":"Com unir vídeos en 3 passos","intent":"tool:unir-videos","source":"base","split":"train"}
+{"text":"Ajunta dos o més vídeos en un de sol i ordena’ls amb les fletxes, fins a 20 alhora. Gratis, sense marques d’aigua i sense pujar els teus vídeos.","intent":"tool:unir-videos","source":"base","split":"train"}
+{"text":"Canviar el nom de fitxers","intent":"tool:renombrar-archivos","source":"base","split":"train"}
+{"text":"Canvia el nom de molts fitxers","intent":"tool:renombrar-archivos","source":"base","split":"train"}
+{"text":"Com canviar el nom de diversos fitxers en 3 passos","intent":"tool:renombrar-archivos","source":"base","split":"train"}
+{"text":"Canvia el nom de molts fitxers d’un cop: cercar i substituir, text a l’inici o al final, numeració i majúscules. Gratis i sense pujar-los.","intent":"tool:renombrar-archivos","source":"base","split":"train"}
+{"text":"Imatge a BMP","intent":"tool:imagen-a-bmp","source":"base","split":"train"}
+{"text":"Mapa de bits sense compressió","intent":"tool:imagen-a-bmp","source":"base","split":"train"}
+{"text":"Com convertir una imatge a BMP en 3 passos","intent":"tool:imagen-a-bmp","source":"base","split":"train"}
+{"text":"Converteix imatges JPG, PNG o WebP a BMP, el mapa de bits sense compressió que demanen alguns programes i màquines. Diverses alhora i sense pujar-les.","intent":"tool:imagen-a-bmp","source":"base","split":"train"}
+{"text":"com ajunto diversos pdf","intent":"tool:unir-pdf","source":"manual","split":"train"}
+{"text":"fer un sol pdf amb tres","intent":"tool:unir-pdf","source":"manual","split":"train"}
+{"text":"combinar fitxers pdf","intent":"tool:unir-pdf","source":"manual","split":"train"}
+{"text":"enganxar un pdf darrere un altre","intent":"tool:unir-pdf","source":"manual","split":"train"}
+{"text":"partir un pdf en dos","intent":"tool:dividir-pdf","source":"manual","split":"train"}
+{"text":"nomes necessito una part del pdf","intent":"tool:dividir-pdf","source":"manual","split":"train"}
+{"text":"desar les pagines 2 a 4 a part","intent":"tool:dividir-pdf","source":"manual","split":"train"}
+{"text":"cada pagina en un pdf separat","intent":"tool:dividir-pdf","source":"manual","split":"train"}
+{"text":"girar les pagines d un pdf","intent":"tool:rotar-pdf","source":"manual","split":"train"}
+{"text":"el document esta de costat","intent":"tool:rotar-pdf","source":"manual","split":"eval"}
+{"text":"el pdf esta cap per avall","intent":"tool:rotar-pdf","source":"manual","split":"train"}
+{"text":"girar nomes una pagina","intent":"tool:rotar-pdf","source":"manual","split":"eval"}
+{"text":"fer foto a un paper com si fos escanejat","intent":"tool:escanear-documento","source":"manual","split":"train"}
+{"text":"escanejar amb la camera del mobil","intent":"tool:escanear-documento","source":"manual","split":"train"}
+{"text":"no tinc escaner com ho faig","intent":"tool:escanear-documento","source":"manual","split":"train"}
+{"text":"escanejar un tiquet","intent":"tool:escanear-documento","source":"manual","split":"train"}
+{"text":"omplir un formulari pdf","intent":"tool:llenar-formulario-pdf","source":"manual","split":"train"}
+{"text":"escriure als camps del pdf","intent":"tool:llenar-formulario-pdf","source":"manual","split":"train"}
+{"text":"completar una sollicitud sense imprimir","intent":"tool:llenar-formulario-pdf","source":"manual","split":"train"}
+{"text":"afegir text a un pdf","intent":"tool:editar-pdf","source":"manual","split":"train"}
+{"text":"modificar un pdf","intent":"tool:editar-pdf","source":"manual","split":"train"}
+{"text":"escriure una data sobre el pdf","intent":"tool:editar-pdf","source":"manual","split":"train"}
+{"text":"fer anotacions al pdf","intent":"tool:editar-pdf","source":"manual","split":"train"}
+{"text":"treure les fotos d un pdf","intent":"tool:extraer-imagenes-pdf","source":"manual","split":"train"}
+{"text":"desar les imatges del pdf","intent":"tool:extraer-imagenes-pdf","source":"manual","split":"train"}
+{"text":"extreure dibuixos d un pdf","intent":"tool:extraer-imagenes-pdf","source":"manual","split":"train"}
+{"text":"veure que ha canviat entre dos pdf","intent":"tool:comparar-pdf","source":"manual","split":"train"}
+{"text":"comparar dues versions del contracte","intent":"tool:comparar-pdf","source":"manual","split":"train"}
+{"text":"diferencies entre dos documents","intent":"tool:comparar-pdf","source":"manual","split":"train"}
+{"text":"tapar informacio d un pdf","intent":"tool:censurar-pdf","source":"manual","split":"eval"}
+{"text":"ennegrir el dni al pdf","intent":"tool:censurar-pdf","source":"manual","split":"train"}
+{"text":"amagar dades sensibles","intent":"tool:censurar-pdf","source":"manual","split":"train"}
+{"text":"signar un pdf","intent":"tool:firmar-pdf","source":"manual","split":"train"}
+{"text":"posar la meva signatura al contracte","intent":"tool:firmar-pdf","source":"manual","split":"train"}
+{"text":"signar sense impressora","intent":"tool:firmar-pdf","source":"manual","split":"train"}
+{"text":"signatura electronica al pdf","intent":"tool:firmar-pdf","source":"manual","split":"train"}
+{"text":"treure els marges d un pdf","intent":"tool:recortar-pdf","source":"manual","split":"eval"}
+{"text":"retallar les vores de les pagines","intent":"tool:recortar-pdf","source":"manual","split":"train"}
+{"text":"tallar la vora blanca del pdf","intent":"tool:recortar-pdf","source":"manual","split":"train"}
+{"text":"el pdf pesa massa","intent":"tool:comprimir-pdf","source":"manual","split":"train"}
+{"text":"reduir la mida del pdf","intent":"tool:comprimir-pdf","source":"manual","split":"train"}
+{"text":"deixar el pdf a menys d 1 mb","intent":"tool:comprimir-pdf","source":"manual","split":"train"}
+{"text":"comprimir un pdf per enviar lo","intent":"tool:comprimir-pdf","source":"manual","split":"eval"}
+{"text":"que el pdf demani una clau en obrir lo","intent":"tool:proteger-pdf","source":"manual","split":"train"}
+{"text":"bloquejar un pdf","intent":"tool:proteger-pdf","source":"manual","split":"train"}
+{"text":"xifrar un document pdf","intent":"tool:proteger-pdf","source":"manual","split":"train"}
+{"text":"treure la contrasenya d un pdf","intent":"tool:desbloquear-pdf","source":"manual","split":"eval"}
+{"text":"se la clau i vull treure la proteccio","intent":"tool:desbloquear-pdf","source":"manual","split":"eval"}
+{"text":"desbloquejar un pdf","intent":"tool:desbloquear-pdf","source":"manual","split":"eval"}
+{"text":"el pdf esta corrupte","intent":"tool:reparar-pdf","source":"manual","split":"train"}
+{"text":"recuperar un pdf que no s obre","intent":"tool:reparar-pdf","source":"manual","split":"eval"}
+{"text":"calcular el sha256 d un fitxer","intent":"tool:calcular-hash","source":"manual","split":"eval"}
+{"text":"comprovar que el fitxer no s ha modificat","intent":"tool:calcular-hash","source":"manual","split":"train"}
+{"text":"empremta d un document","intent":"tool:calcular-hash","source":"manual","split":"train"}
+{"text":"convertir a pdf/a","intent":"tool:pdf-a-pdfa","source":"manual","split":"train"}
+{"text":"pdf per arxivar","intent":"tool:pdf-a-pdfa","source":"manual","split":"train"}
+{"text":"em demanen el document en pdfa","intent":"tool:pdf-a-pdfa","source":"manual","split":"train"}
+{"text":"resumir un pdf","intent":"tool:resumir-pdf","source":"manual","split":"train"}
+{"text":"fer una sintesi d un document llarg","intent":"tool:resumir-pdf","source":"manual","split":"train"}
+{"text":"les idees principals del pdf","intent":"tool:resumir-pdf","source":"manual","split":"train"}
+{"text":"al pdf escanejat no puc seleccionar el text","intent":"tool:ocr-pdf","source":"manual","split":"train"}
+{"text":"fer cercable un escaneig","intent":"tool:ocr-pdf","source":"manual","split":"train"}
+{"text":"reconeixer el text del pdf","intent":"tool:ocr-pdf","source":"manual","split":"train"}
+{"text":"les pagines del pdf estan desordenades","intent":"tool:ordenar-paginas-pdf","source":"manual","split":"train"}
+{"text":"moure pagines del pdf","intent":"tool:ordenar-paginas-pdf","source":"manual","split":"train"}
+{"text":"posar l ultima pagina la primera","intent":"tool:ordenar-paginas-pdf","source":"manual","split":"train"}
+{"text":"afegir numeros de pagina","intent":"tool:numerar-paginas-pdf","source":"manual","split":"train"}
+{"text":"paginar un pdf","intent":"tool:numerar-paginas-pdf","source":"manual","split":"train"}
+{"text":"numeros al peu de pagina","intent":"tool:numerar-paginas-pdf","source":"manual","split":"train"}
+{"text":"posar una marca d aigua al pdf","intent":"tool:marca-de-agua-pdf","source":"manual","split":"train"}
+{"text":"escriure confidencial a cada pagina","intent":"tool:marca-de-agua-pdf","source":"manual","split":"train"}
+{"text":"segellar un pdf","intent":"tool:marca-de-agua-pdf","source":"manual","split":"eval"}
+{"text":"passar fotos a pdf","intent":"tool:imagen-a-pdf","source":"manual","split":"train"}
+{"text":"diverses fotos en un pdf","intent":"tool:imagen-a-pdf","source":"manual","split":"train"}
+{"text":"jpg a pdf","intent":"tool:imagen-a-pdf","source":"manual","split":"train"}
+{"text":"passar un pdf a imatge","intent":"tool:pdf-a-jpg","source":"manual","split":"train"}
+{"text":"desar una pagina del pdf com a jpg","intent":"tool:pdf-a-jpg","source":"manual","split":"eval"}
+{"text":"pdf a png","intent":"tool:pdf-a-jpg","source":"manual","split":"train"}
+{"text":"passar un pdf a word","intent":"tool:pdf-a-word","source":"manual","split":"eval"}
+{"text":"pdf a docx","intent":"tool:pdf-a-word","source":"manual","split":"train"}
+{"text":"obrir el pdf al word per editar lo","intent":"tool:pdf-a-word","source":"manual","split":"train"}
+{"text":"taula del pdf a excel","intent":"tool:pdf-a-excel","source":"manual","split":"train"}
+{"text":"extracte del banc en pdf a excel","intent":"tool:pdf-a-excel","source":"manual","split":"eval"}
+{"text":"pdf a full de calcul","intent":"tool:pdf-a-excel","source":"manual","split":"train"}
+{"text":"desar un docx com a pdf","intent":"tool:word-a-pdf","source":"manual","split":"train"}
+{"text":"el meu curriculum de word a pdf","intent":"tool:word-a-pdf","source":"manual","split":"eval"}
+{"text":"full de calcul a pdf","intent":"tool:excel-a-pdf","source":"manual","split":"train"}
+{"text":"xlsx a pdf","intent":"tool:excel-a-pdf","source":"manual","split":"eval"}
+{"text":"diapositives a pdf","intent":"tool:powerpoint-a-pdf","source":"manual","split":"train"}
+{"text":"pptx a pdf","intent":"tool:powerpoint-a-pdf","source":"manual","split":"train"}
+{"text":"desar la presentacio com a pdf","intent":"tool:powerpoint-a-pdf","source":"manual","split":"eval"}
+{"text":"pdf a pptx","intent":"tool:pdf-a-powerpoint","source":"manual","split":"train"}
+{"text":"fer una presentacio a partir d un pdf","intent":"tool:pdf-a-powerpoint","source":"manual","split":"train"}
+{"text":"obrir un csv a l excel","intent":"tool:csv-a-excel","source":"manual","split":"train"}
+{"text":"csv a xlsx","intent":"tool:csv-a-excel","source":"manual","split":"eval"}
+{"text":"el csv surt tot en una columna","intent":"tool:csv-a-excel","source":"manual","split":"train"}
+{"text":"xlsx a csv","intent":"tool:excel-a-csv","source":"manual","split":"train"}
+{"text":"exportar el full a csv","intent":"tool:excel-a-csv","source":"manual","split":"train"}
+{"text":"treure el text d un pdf","intent":"tool:pdf-a-texto","source":"manual","split":"train"}
+{"text":"copiar tot el text del pdf","intent":"tool:pdf-a-texto","source":"manual","split":"train"}
+{"text":"pdf a txt","intent":"tool:pdf-a-texto","source":"manual","split":"train"}
+{"text":"fer que una foto pesi menys","intent":"tool:comprimir-imagen","source":"manual","split":"train"}
+{"text":"la imatge pesa massa","intent":"tool:comprimir-imagen","source":"manual","split":"train"}
+{"text":"comprimir fotos per enviar les","intent":"tool:comprimir-imagen","source":"manual","split":"train"}
+{"text":"canviar la mida d una foto en pixels","intent":"tool:redimensionar-imagen","source":"manual","split":"train"}
+{"text":"fer la imatge mes petita","intent":"tool:redimensionar-imagen","source":"manual","split":"train"}
+{"text":"fer mes gran una imatge","intent":"tool:redimensionar-imagen","source":"manual","split":"train"}
+{"text":"retallar una foto","intent":"tool:recortar-imagen","source":"manual","split":"train"}
+{"text":"tallar una part de la imatge","intent":"tool:recortar-imagen","source":"manual","split":"train"}
+{"text":"deixar nomes la cara","intent":"tool:recortar-imagen","source":"manual","split":"train"}
+{"text":"girar una foto","intent":"tool:rotar-imagen","source":"manual","split":"train"}
+{"text":"capgirar una imatge","intent":"tool:rotar-imagen","source":"manual","split":"train"}
+{"text":"fons blanc per a foto de producte","intent":"tool:quitar-fondo","source":"manual","split":"train"}
+{"text":"foto de carnet","intent":"tool:foto-tamano-documento","source":"manual","split":"train"}
+{"text":"foto per al passaport o el visat","intent":"tool:foto-tamano-documento","source":"manual","split":"train"}
+{"text":"ajustar la foto a la mida que demanen","intent":"tool:foto-tamano-documento","source":"manual","split":"train"}
+{"text":"posar el meu logo a una foto","intent":"tool:marca-de-agua-imagen","source":"manual","split":"train"}
+{"text":"marca d aigua a les imatges","intent":"tool:marca-de-agua-imagen","source":"manual","split":"train"}
+{"text":"escriure el meu nom sobre la foto","intent":"tool:marca-de-agua-imagen","source":"manual","split":"train"}
+{"text":"aclarir una foto","intent":"tool:ajustar-imagen","source":"manual","split":"train"}
+{"text":"posar una imatge en blanc i negre","intent":"tool:ajustar-imagen","source":"manual","split":"train"}
+{"text":"treure el text d una foto","intent":"tool:imagen-a-texto","source":"manual","split":"train"}
+{"text":"copiar el text d una captura","intent":"tool:imagen-a-texto","source":"manual","split":"eval"}
+{"text":"convertir jpeg a png","intent":"tool:jpg-a-png","source":"manual","split":"eval"}
+{"text":"desar la imatge en png","intent":"tool:jpg-a-png","source":"manual","split":"train"}
+{"text":"convertir png a jpeg","intent":"tool:png-a-jpg","source":"manual","split":"eval"}
+{"text":"el portal no accepta png","intent":"tool:png-a-jpg","source":"manual","split":"train"}
+{"text":"heic a jpeg","intent":"tool:heic-a-jpg","source":"manual","split":"train"}
+{"text":"obrir fotos heic","intent":"tool:heic-a-jpg","source":"manual","split":"train"}
+{"text":"fer un gif amb fotos","intent":"tool:imagen-a-gif","source":"manual","split":"train"}
+{"text":"gif animat amb imatges","intent":"tool:imagen-a-gif","source":"manual","split":"train"}
+{"text":"fotos avif per al web","intent":"tool:imagen-a-avif","source":"manual","split":"train"}
+{"text":"fer un favicon","intent":"tool:png-a-ico","source":"manual","split":"train"}
+{"text":"crear una icona per al meu web","intent":"tool:png-a-ico","source":"manual","split":"train"}
+{"text":"vectorial a imatge","intent":"tool:svg-a-png","source":"manual","split":"train"}
+{"text":"exportar svg com a png","intent":"tool:svg-a-png","source":"manual","split":"train"}
+{"text":"obrir un fitxer tiff","intent":"tool:tiff-a-jpg","source":"manual","split":"train"}
+{"text":"tiff a jpeg","intent":"tool:tiff-a-jpg","source":"manual","split":"train"}
+{"text":"jpg a webp","intent":"tool:imagen-a-webp","source":"manual","split":"train"}
+{"text":"fotos webp per al meu web","intent":"tool:imagen-a-webp","source":"manual","split":"train"}
+{"text":"jpg a bmp","intent":"tool:imagen-a-bmp","source":"manual","split":"train"}
+{"text":"desar com a mapa de bits","intent":"tool:imagen-a-bmp","source":"manual","split":"train"}
+{"text":"llegir un qr d una foto","intent":"tool:leer-codigo-qr","source":"manual","split":"train"}
+{"text":"escanejar un qr amb la camera","intent":"tool:leer-codigo-qr","source":"manual","split":"train"}
+{"text":"que diu aquest qr","intent":"tool:leer-codigo-qr","source":"manual","split":"train"}
+{"text":"fer un codi qr","intent":"tool:crear-codigo-qr","source":"manual","split":"train"}
+{"text":"qr amb un enllac","intent":"tool:crear-codigo-qr","source":"manual","split":"train"}
+{"text":"qr per al wifi","intent":"tool:crear-codigo-qr","source":"manual","split":"train"}
+{"text":"qr per a la botiga","intent":"tool:crear-codigo-qr","source":"manual","split":"train"}
+{"text":"quedar me nomes amb el so","intent":"tool:video-a-mp3","source":"manual","split":"eval"}
+{"text":"el video no es reprodueix al mobil","intent":"tool:convertir-video","source":"manual","split":"eval"}
+{"text":"tallar un tros de video","intent":"tool:recortar-audio-video","source":"manual","split":"train"}
+{"text":"escurcar una canco","intent":"tool:recortar-audio-video","source":"manual","split":"train"}
+{"text":"treure l inici d un audio","intent":"tool:recortar-audio-video","source":"manual","split":"train"}
+{"text":"comprimir un mp4","intent":"tool:comprimir-video","source":"manual","split":"train"}
+{"text":"girar un video","intent":"tool:girar-video","source":"manual","split":"train"}
+{"text":"el video ha sortit de costat","intent":"tool:girar-video","source":"manual","split":"train"}
+{"text":"girar un video gravat en vertical","intent":"tool:girar-video","source":"manual","split":"train"}
+{"text":"fer un gif amb un clip","intent":"tool:video-a-gif","source":"manual","split":"eval"}
+{"text":"mp4 a gif","intent":"tool:video-a-gif","source":"manual","split":"train"}
+{"text":"ajuntar dos videos","intent":"tool:unir-videos","source":"manual","split":"eval"}
+{"text":"posar clips un darrere l altre","intent":"tool:unir-videos","source":"manual","split":"train"}
+{"text":"unir videos en un","intent":"tool:unir-videos","source":"manual","split":"eval"}
+{"text":"transcriure un audio","intent":"tool:audio-a-texto","source":"manual","split":"train"}
+{"text":"passar una gravacio a text","intent":"tool:audio-a-texto","source":"manual","split":"train"}
+{"text":"fer un zip","intent":"tool:comprimir-archivos","source":"manual","split":"train"}
+{"text":"comprimir una carpeta","intent":"tool:comprimir-archivos","source":"manual","split":"train"}
+{"text":"posar molts fitxers en un arxiu","intent":"tool:comprimir-archivos","source":"manual","split":"train"}
+{"text":"obrir un fitxer zip","intent":"tool:descomprimir-archivos","source":"manual","split":"train"}
+{"text":"descomprimir un rar","intent":"tool:descomprimir-archivos","source":"manual","split":"train"}
+{"text":"extreure un arxiu","intent":"tool:descomprimir-archivos","source":"manual","split":"train"}
+{"text":"canviar el nom de molts fitxers alhora","intent":"tool:renombrar-archivos","source":"manual","split":"train"}
+{"text":"reanomenar fotos en bloc","intent":"tool:renombrar-archivos","source":"manual","split":"train"}
+{"text":"numerar fitxers en ordre","intent":"tool:renombrar-archivos","source":"manual","split":"train"}
+{"text":"esborrar dades amagades d una foto","intent":"tool:quitar-metadatos","source":"manual","split":"train"}
+{"text":"treure la ubicacio gps d una imatge","intent":"tool:quitar-metadatos","source":"manual","split":"train"}
+{"text":"netejar metadades","intent":"tool:quitar-metadatos","source":"manual","split":"train"}
+{"text":"comptar les paraules d un text","intent":"tool:contador-de-palabras","source":"manual","split":"train"}
+{"text":"quants caracters te el meu text","intent":"tool:contador-de-palabras","source":"manual","split":"train"}
+{"text":"nombre de paraules del treball","intent":"tool:contador-de-palabras","source":"manual","split":"train"}
+{"text":"comparar dos textos","intent":"tool:comparar-textos","source":"manual","split":"train"}
+{"text":"trobar diferencies entre dos paragrafs","intent":"tool:comparar-textos","source":"manual","split":"train"}
+{"text":"que ha canviat al text","intent":"tool:comparar-textos","source":"manual","split":"train"}
+{"text":"crear una contrasenya segura","intent":"tool:generador-de-contrasenas","source":"manual","split":"train"}
+{"text":"generar una contrasenya aleatoria","intent":"tool:generador-de-contrasenas","source":"manual","split":"train"}
+{"text":"fer una cuenta de cobro","intent":"tool:cuenta-de-cobro","source":"manual","split":"train"}
+{"text":"factura de contractista a colombia","intent":"tool:cuenta-de-cobro","source":"manual","split":"train"}
+{"text":"document per cobrar honoraris","intent":"tool:cuenta-de-cobro","source":"manual","split":"train"}
+{"text":"crear un cv","intent":"tool:hoja-de-vida","source":"manual","split":"train"}
+{"text":"plantilla de cv gratis","intent":"tool:hoja-de-vida","source":"manual","split":"train"}
+{"text":"bona nit","intent":"hola","source":"manual","split":"eval"}
+{"text":"bones","intent":"hola","source":"manual","split":"train"}
+{"text":"hola a tothom","intent":"hola","source":"manual","split":"train"}
+{"text":"gracies per l ajuda","intent":"gracias","source":"manual","split":"train"}
+{"text":"d acord gracies","intent":"gracias","source":"manual","split":"train"}
+{"text":"genial gracies","intent":"gracias","source":"manual","split":"train"}
+{"text":"que saps fer","intent":"ayuda","source":"manual","split":"train"}
+{"text":"m ajudes","intent":"ayuda","source":"manual","split":"train"}
+{"text":"necessito ajuda","intent":"ayuda","source":"manual","split":"train"}
+{"text":"com funciona aixo","intent":"ayuda","source":"manual","split":"train"}
+{"text":"que es aquest web","intent":"que-es","source":"manual","split":"train"}
+{"text":"que ofereix aquesta pagina","intent":"que-es","source":"manual","split":"train"}
+{"text":"millor l app o el web","intent":"web-vs-app","source":"manual","split":"train"}
+{"text":"el web fa el mateix que l app","intent":"web-vs-app","source":"manual","split":"train"}
+{"text":"per que instal lar l app si hi ha el web","intent":"web-vs-app","source":"manual","split":"train"}
+{"text":"veieu el que pujo","intent":"privacidad","source":"manual","split":"train"}
+{"text":"els meus documents es guarden enlloc","intent":"privacidad","source":"manual","split":"train"}
+{"text":"es segur pujar el dni","intent":"privacidad","source":"manual","split":"eval"}
+{"text":"on van els meus fitxers","intent":"privacidad","source":"manual","split":"eval"}
+{"text":"feu servir galetes de seguiment","intent":"analitica","source":"manual","split":"train"}
+{"text":"m espieu","intent":"analitica","source":"manual","split":"eval"}
+{"text":"com esborro el que ha guardat el web","intent":"datos-guardados","source":"manual","split":"train"}
+{"text":"queda rastre al navegador","intent":"datos-guardados","source":"manual","split":"eval"}
+{"text":"esborrar les dades del lloc","intent":"datos-guardados","source":"manual","split":"train"}
+{"text":"cal un compte","intent":"sin-cuenta","source":"manual","split":"train"}
+{"text":"cal correu per fer lo servir","intent":"sin-cuenta","source":"manual","split":"train"}
+{"text":"es de pagament","intent":"precio","source":"manual","split":"train"}
+{"text":"de debo es gratis","intent":"precio","source":"manual","split":"train"}
+{"text":"s ha de pagar","intent":"precio","source":"manual","split":"train"}
+{"text":"que guanyo si pago","intent":"premium","source":"manual","split":"train"}
+{"text":"per a que serveix premium","intent":"premium","source":"manual","split":"train"}
+{"text":"hi ha prova gratuita","intent":"prueba","source":"manual","split":"train"}
+{"text":"puc provar premium gratis","intent":"prueba","source":"manual","split":"train"}
+{"text":"quants dies de prova","intent":"prueba","source":"manual","split":"train"}
+{"text":"vull cancellar la subscripcio","intent":"cancelar","source":"manual","split":"train"}
+{"text":"com deixo de pagar","intent":"cancelar","source":"manual","split":"train"}
+{"text":"treure la renovacio automatica","intent":"cancelar","source":"manual","split":"train"}
+{"text":"quants fitxers puc convertir al dia","intent":"limites","source":"manual","split":"train"}
+{"text":"hi ha limit d us","intent":"limites","source":"manual","split":"train"}
+{"text":"diu que he arribat al limit","intent":"limites","source":"manual","split":"train"}
+{"text":"fins a quants mb","intent":"tamano","source":"manual","split":"train"}
+{"text":"mida maxima del fitxer","intent":"tamano","source":"manual","split":"train"}
+{"text":"accepta fitxers de 500 mb","intent":"tamano","source":"manual","split":"train"}
+{"text":"va lentissim","intent":"lento","source":"manual","split":"train"}
+{"text":"no para de carregar","intent":"lento","source":"manual","split":"train"}
+{"text":"es pot fer servir sense wifi","intent":"offline","source":"manual","split":"eval"}
+{"text":"funciona a android","intent":"celular","source":"manual","split":"train"}
+{"text":"puc fer lo servir al mobil","intent":"celular","source":"manual","split":"train"}
+{"text":"funciona a la tauleta","intent":"celular","source":"manual","split":"eval"}
+{"text":"hi es per a iphone","intent":"iphone","source":"manual","split":"train"}
+{"text":"es troba a l app store","intent":"iphone","source":"manual","split":"train"}
+{"text":"on baixo l app","intent":"app-android","source":"manual","split":"train"}
+{"text":"enllac de l aplicacio","intent":"app-android","source":"manual","split":"train"}
+{"text":"instal lar docusmart a android","intent":"app-android","source":"manual","split":"train"}
+{"text":"amagar fitxers amb contrasenya","intent":"carpeta-segura","source":"manual","split":"train"}
+{"text":"guardar documents privats amb pin","intent":"carpeta-segura","source":"manual","split":"train"}
+{"text":"caixa forta per als meus papers","intent":"carpeta-segura","source":"manual","split":"train"}
+{"text":"en quin navegador funciona","intent":"navegador","source":"manual","split":"train"}
+{"text":"funciona al firefox","intent":"navegador","source":"manual","split":"train"}
+{"text":"funciona al safari","intent":"navegador","source":"manual","split":"train"}
+{"text":"posar lo en angles","intent":"idiomas","source":"manual","split":"train"}
+{"text":"canviar d idioma","intent":"idiomas","source":"manual","split":"train"}
+{"text":"hi es en castella","intent":"idiomas","source":"manual","split":"train"}
+{"text":"posar el web fosc","intent":"apariencia","source":"manual","split":"train"}
+{"text":"canviar els colors","intent":"apariencia","source":"manual","split":"train"}
+{"text":"lletra mes gran","intent":"apariencia","source":"manual","split":"train"}
+{"text":"quins fitxers accepta","intent":"formatos","source":"manual","split":"train"}
+{"text":"quines conversions hi ha","intent":"formatos","source":"manual","split":"train"}
+{"text":"llista de formats","intent":"formatos","source":"manual","split":"eval"}
+{"text":"vull veure un pdf","intent":"abrir-documento","source":"manual","split":"train"}
+{"text":"obrir un fitxer per llegir lo","intent":"abrir-documento","source":"manual","split":"train"}
+{"text":"visor de documents","intent":"abrir-documento","source":"manual","split":"eval"}
+{"text":"eines per a estudiants","intent":"estudio","source":"manual","split":"train"}
+{"text":"que hi ha al mode estudi","intent":"estudio","source":"manual","split":"train"}
+{"text":"alguna cosa per estudiar millor","intent":"estudio","source":"manual","split":"eval"}
+{"text":"llegir un document en veu alta","intent":"lectura","source":"manual","split":"train"}
+{"text":"escoltar un pdf","intent":"lectura","source":"manual","split":"train"}
+{"text":"passar text a audio","intent":"lectura","source":"manual","split":"train"}
+{"text":"no se sent res en llegir","intent":"voz-no-funciona","source":"manual","split":"train"}
+{"text":"la lectura no fa so","intent":"voz-no-funciona","source":"manual","split":"train"}
+{"text":"no surten veus","intent":"voz-no-funciona","source":"manual","split":"eval"}
+{"text":"on escric els meus apunts","intent":"notas","source":"manual","split":"train"}
+{"text":"prendre apunts de classe","intent":"notas","source":"manual","split":"train"}
+{"text":"bloc de notes","intent":"notas","source":"manual","split":"train"}
+{"text":"temporitzador per estudiar","intent":"pomodoro","source":"manual","split":"train"}
+{"text":"tecnica pomodoro","intent":"pomodoro","source":"manual","split":"eval"}
+{"text":"rellotge de 25 minuts","intent":"pomodoro","source":"manual","split":"train"}
+{"text":"apuntar la data d un examen","intent":"agenda","source":"manual","split":"train"}
+{"text":"recordatori de deures","intent":"agenda","source":"manual","split":"train"}
+{"text":"calendari d entregues","intent":"agenda","source":"manual","split":"train"}
+{"text":"com llegeixo un qr aqui","intent":"qr-leer","source":"manual","split":"train"}
+{"text":"on es el lector de qr","intent":"qr-leer","source":"manual","split":"train"}
+{"text":"escanejar qr al web","intent":"qr-leer","source":"manual","split":"train"}
+{"text":"que nomes alguns llegeixin el meu qr","intent":"qr-protegido","source":"manual","split":"train"}
+{"text":"protegir un codi qr","intent":"qr-protegido","source":"manual","split":"train"}
+{"text":"on son els qr que he fet","intent":"qr-historial","source":"manual","split":"train"}
+{"text":"veure qr anteriors","intent":"qr-historial","source":"manual","split":"train"}
+{"text":"els meus qr guardats","intent":"qr-historial","source":"manual","split":"train"}
+{"text":"el pdf esta bloquejat i no s obre","intent":"pdf-protegido","source":"manual","split":"train"}
+{"text":"diu que el fitxer te clau","intent":"pdf-protegido","source":"manual","split":"train"}
+{"text":"diu que el pdf esta malmes","intent":"pdf-danado","source":"manual","split":"train"}
+{"text":"el fitxer no es pot llegir","intent":"pdf-danado","source":"manual","split":"train"}
+{"text":"error en obrir el pdf","intent":"pdf-danado","source":"manual","split":"train"}
+{"text":"on s ha guardat el fitxer","intent":"descarga","source":"manual","split":"train"}
+{"text":"no es descarrega res","intent":"descarga","source":"manual","split":"train"}
+{"text":"no trobo el pdf convertit","intent":"descarga","source":"manual","split":"train"}
+{"text":"enviar el resultat per whatsapp","intent":"compartir","source":"manual","split":"train"}
+{"text":"enviar el fitxer per correu","intent":"compartir","source":"manual","split":"train"}
+{"text":"compartir el pdf","intent":"compartir","source":"manual","split":"train"}
+{"text":"hi ha programa per a l ordinador","intent":"desktop","source":"manual","split":"train"}
+{"text":"instal lar docusmart a windows","intent":"desktop","source":"manual","split":"train"}
+{"text":"posar la icona a l escriptori","intent":"desktop-icono","source":"manual","split":"train"}
+{"text":"crear un accés directe","intent":"desktop-icono","source":"manual","split":"train"}
+{"text":"fixar a la barra de tasques","intent":"desktop-icono","source":"manual","split":"train"}
+{"text":"com actualitzo el programa","intent":"desktop-actualizar","source":"manual","split":"train"}
+{"text":"la versio d escriptori s actualitza sola","intent":"desktop-actualizar","source":"manual","split":"train"}
+{"text":"tinc l ultima versio","intent":"desktop-actualizar","source":"manual","split":"eval"}
+{"text":"on son els tutorials","intent":"guias","source":"manual","split":"train"}
+{"text":"pas a pas per fer lo servir","intent":"guias","source":"manual","split":"train"}
+{"text":"pujar el resultat al drive","intent":"guardar-nube","source":"manual","split":"train"}
+{"text":"guardar al google drive","intent":"guardar-nube","source":"manual","split":"train"}
+{"text":"que veu docusmart al meu drive","intent":"nube-permisos","source":"manual","split":"train"}
+{"text":"treure permisos a docusmart","intent":"nube-permisos","source":"manual","split":"train"}
+{"text":"desconnectar dropbox","intent":"nube-permisos","source":"manual","split":"eval"}
+{"text":"posar un altre nom al fitxer descarregat","intent":"renombrar","source":"manual","split":"eval"}
+{"text":"el fitxer surt amb un nom estrany","intent":"renombrar","source":"manual","split":"train"}
+{"text":"l enllac m obre l app","intent":"abrir-en-app","source":"manual","split":"train"}
+{"text":"vull obrir lo al navegador i no a l app","intent":"abrir-en-app","source":"manual","split":"train"}
+{"text":"evitar que s obri l aplicacio","intent":"abrir-en-app","source":"manual","split":"eval"}
+{"text":"treure la publicitat","intent":"publicidad","source":"manual","split":"train"}
+{"text":"te anuncis","intent":"publicidad","source":"manual","split":"train"}
+{"text":"com us contacto","intent":"contacto","source":"manual","split":"train"}
+{"text":"correu de suport","intent":"contacto","source":"manual","split":"train"}
+{"text":"vull parlar amb una persona","intent":"contacto","source":"manual","split":"eval"}

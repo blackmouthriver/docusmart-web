@@ -1,0 +1,1202 @@
+{"text":"你好","intent":"hola","source":"base","split":"train"}
+{"text":"您好","intent":"hola","source":"base","split":"train"}
+{"text":"早上好","intent":"hola","source":"base","split":"train"}
+{"text":"嗨","intent":"hola","source":"base","split":"train"}
+{"text":"谢谢","intent":"gracias","source":"base","split":"train"}
+{"text":"非常感谢","intent":"gracias","source":"base","split":"train"}
+{"text":"太好了","intent":"gracias","source":"base","split":"train"}
+{"text":"完美","intent":"gracias","source":"base","split":"train"}
+{"text":"你能做什么","intent":"ayuda","source":"base","split":"train"}
+{"text":"帮助","intent":"ayuda","source":"base","split":"train"}
+{"text":"你能怎么帮我","intent":"ayuda","source":"base","split":"train"}
+{"text":"DocuSmart 是什么","intent":"que-es","source":"base","split":"train"}
+{"text":"DocuSmart 能做什么","intent":"que-es","source":"base","split":"train"}
+{"text":"DocuSmart 有什么用","intent":"que-es","source":"base","split":"train"}
+{"text":"网站和应用有什么区别","intent":"web-vs-app","source":"base","split":"train"}
+{"text":"网站还是应用","intent":"web-vs-app","source":"base","split":"train"}
+{"text":"为什么要安装应用","intent":"web-vs-app","source":"base","split":"train"}
+{"text":"我的文件会上传到服务器吗","intent":"privacidad","source":"base","split":"train"}
+{"text":"安全吗","intent":"privacidad","source":"base","split":"train"}
+{"text":"隐私","intent":"privacidad","source":"base","split":"train"}
+{"text":"你们能看到我的文档吗","intent":"privacidad","source":"base","split":"train"}
+{"text":"我的数据安全吗","intent":"privacidad","source":"base","split":"train"}
+{"text":"处理身份证件安全吗","intent":"privacidad","source":"base","split":"train"}
+{"text":"你们使用 cookie 吗","intent":"analitica","source":"base","split":"train"}
+{"text":"统计分析","intent":"analitica","source":"base","split":"train"}
+{"text":"会追踪我吗","intent":"analitica","source":"base","split":"train"}
+{"text":"收集哪些数据","intent":"analitica","source":"base","split":"train"}
+{"text":"浏览器保存了什么","intent":"datos-guardados","source":"base","split":"train"}
+{"text":"历史记录","intent":"datos-guardados","source":"base","split":"train"}
+{"text":"如何删除我的数据","intent":"datos-guardados","source":"base","split":"train"}
+{"text":"需要账号吗","intent":"sin-cuenta","source":"base","split":"train"}
+{"text":"需要注册吗","intent":"sin-cuenta","source":"base","split":"train"}
+{"text":"登录","intent":"sin-cuenta","source":"base","split":"train"}
+{"text":"要注册账号才能用吗","intent":"sin-cuenta","source":"base","split":"train"}
+{"text":"要输入用户名和密码吗","intent":"sin-cuenta","source":"base","split":"train"}
+{"text":"不登录能用吗","intent":"sin-cuenta","source":"base","split":"train"}
+{"text":"必须创建账户吗","intent":"sin-cuenta","source":"base","split":"train"}
+{"text":"免费吗","intent":"precio","source":"base","split":"train"}
+{"text":"多少钱","intent":"precio","source":"base","split":"train"}
+{"text":"价格","intent":"precio","source":"base","split":"train"}
+{"text":"需要付费吗","intent":"precio","source":"base","split":"train"}
+{"text":"Premium 包含什么","intent":"premium","source":"base","split":"train"}
+{"text":"高级版","intent":"premium","source":"base","split":"train"}
+{"text":"订阅","intent":"premium","source":"base","split":"train"}
+{"text":"免费试用","intent":"prueba","source":"base","split":"train"}
+{"text":"试用高级版","intent":"prueba","source":"base","split":"train"}
+{"text":"免费天数","intent":"prueba","source":"base","split":"train"}
+{"text":"如何取消订阅","intent":"cancelar","source":"base","split":"train"}
+{"text":"取消高级版","intent":"cancelar","source":"base","split":"train"}
+{"text":"退款","intent":"cancelar","source":"base","split":"train"}
+{"text":"使用限制","intent":"limites","source":"base","split":"train"}
+{"text":"能用多少次","intent":"limites","source":"base","split":"train"}
+{"text":"每日限额","intent":"limites","source":"base","split":"train"}
+{"text":"最大文件大小","intent":"tamano","source":"base","split":"train"}
+{"text":"文件太大","intent":"tamano","source":"base","split":"train"}
+{"text":"大小限制","intent":"tamano","source":"base","split":"train"}
+{"text":"文件太大传不上去","intent":"tamano","source":"base","split":"train"}
+{"text":"有大小上限吗","intent":"tamano","source":"base","split":"train"}
+{"text":"最大能传多大","intent":"tamano","source":"base","split":"train"}
+{"text":"大文件处理不了","intent":"tamano","source":"base","split":"train"}
+{"text":"很慢","intent":"lento","source":"base","split":"train"}
+{"text":"花太长时间","intent":"lento","source":"base","split":"train"}
+{"text":"卡住了","intent":"lento","source":"base","split":"train"}
+{"text":"没有反应","intent":"lento","source":"base","split":"train"}
+{"text":"一直在加载","intent":"lento","source":"base","split":"train"}
+{"text":"页面好卡","intent":"lento","source":"base","split":"train"}
+{"text":"浏览器卡死了","intent":"lento","source":"base","split":"train"}
+{"text":"半天处理不完","intent":"lento","source":"base","split":"train"}
+{"text":"一直转圈不动","intent":"lento","source":"base","split":"train"}
+{"text":"没有网络能用吗","intent":"offline","source":"base","split":"train"}
+{"text":"需要联网吗","intent":"offline","source":"base","split":"train"}
+{"text":"离线","intent":"offline","source":"base","split":"train"}
+{"text":"断网能用吗","intent":"offline","source":"base","split":"train"}
+{"text":"没有wifi能用吗","intent":"offline","source":"base","split":"train"}
+{"text":"不用流量能用吗","intent":"offline","source":"base","split":"train"}
+{"text":"离线可以用吗","intent":"offline","source":"base","split":"train"}
+{"text":"手机上能用吗","intent":"celular","source":"base","split":"train"}
+{"text":"可以在手机上使用吗","intent":"celular","source":"base","split":"train"}
+{"text":"平板","intent":"celular","source":"base","split":"train"}
+{"text":"有 iPhone 应用吗","intent":"iphone","source":"base","split":"train"}
+{"text":"ios","intent":"iphone","source":"base","split":"train"}
+{"text":"ipad","intent":"iphone","source":"base","split":"train"}
+{"text":"App Store","intent":"iphone","source":"base","split":"train"}
+{"text":"苹果手机能用吗","intent":"iphone","source":"base","split":"train"}
+{"text":"iPad 能用吗","intent":"iphone","source":"base","split":"train"}
+{"text":"有 iOS 版吗","intent":"iphone","source":"base","split":"train"}
+{"text":"iPhone 上能用吗","intent":"iphone","source":"base","split":"train"}
+{"text":"下载应用","intent":"app-android","source":"base","split":"train"}
+{"text":"在哪里下载应用","intent":"app-android","source":"base","split":"train"}
+{"text":"Google Play","intent":"app-android","source":"base","split":"train"}
+{"text":"安卓应用","intent":"app-android","source":"base","split":"train"}
+{"text":"应用商店有吗","intent":"app-android","source":"base","split":"train"}
+{"text":"有手机app吗","intent":"app-android","source":"base","split":"train"}
+{"text":"怎么安装应用","intent":"app-android","source":"base","split":"train"}
+{"text":"安卓版在哪下载","intent":"app-android","source":"base","split":"train"}
+{"text":"安全文件夹","intent":"carpeta-segura","source":"base","split":"train"}
+{"text":"用 PIN 保护文件","intent":"carpeta-segura","source":"base","split":"train"}
+{"text":"隐藏文档","intent":"carpeta-segura","source":"base","split":"train"}
+{"text":"用什么浏览器","intent":"navegador","source":"base","split":"train"}
+{"text":"支持的浏览器","intent":"navegador","source":"base","split":"train"}
+{"text":"我的浏览器用不了","intent":"navegador","source":"base","split":"train"}
+{"text":"更改语言","intent":"idiomas","source":"base","split":"train"}
+{"text":"支持哪些语言","intent":"idiomas","source":"base","split":"train"}
+{"text":"语言","intent":"idiomas","source":"base","split":"train"}
+{"text":"深色模式","intent":"apariencia","source":"base","split":"train"}
+{"text":"更换主题","intent":"apariencia","source":"base","split":"train"}
+{"text":"强调色","intent":"apariencia","source":"base","split":"train"}
+{"text":"字体大小","intent":"apariencia","source":"base","split":"train"}
+{"text":"动态背景","intent":"apariencia","source":"base","split":"train"}
+{"text":"可以转换哪些格式","intent":"formatos","source":"base","split":"train"}
+{"text":"支持的格式","intent":"formatos","source":"base","split":"train"}
+{"text":"能转换什么","intent":"formatos","source":"base","split":"train"}
+{"text":"打开文档","intent":"abrir-documento","source":"base","split":"train"}
+{"text":"查看 PDF","intent":"abrir-documento","source":"base","split":"train"}
+{"text":"查看器","intent":"abrir-documento","source":"base","split":"train"}
+{"text":"打开文件","intent":"abrir-documento","source":"base","split":"train"}
+{"text":"学习模式","intent":"estudio","source":"base","split":"train"}
+{"text":"学习","intent":"estudio","source":"base","split":"train"}
+{"text":"朗读","intent":"lectura","source":"base","split":"train"}
+{"text":"听文档","intent":"lectura","source":"base","split":"train"}
+{"text":"把 PDF 读给我听","intent":"lectura","source":"base","split":"train"}
+{"text":"听不到声音","intent":"voz-no-funciona","source":"base","split":"train"}
+{"text":"不朗读","intent":"voz-no-funciona","source":"base","split":"train"}
+{"text":"没有声音","intent":"voz-no-funciona","source":"base","split":"train"}
+{"text":"朗读没声音","intent":"voz-no-funciona","source":"base","split":"train"}
+{"text":"语音播放不了","intent":"voz-no-funciona","source":"base","split":"train"}
+{"text":"没有可选的语音","intent":"voz-no-funciona","source":"base","split":"train"}
+{"text":"点朗读没反应","intent":"voz-no-funciona","source":"base","split":"train"}
+{"text":"做笔记","intent":"notas","source":"base","split":"train"}
+{"text":"笔记","intent":"notas","source":"base","split":"train"}
+{"text":"番茄钟","intent":"pomodoro","source":"base","split":"train"}
+{"text":"计时器","intent":"pomodoro","source":"base","split":"train"}
+{"text":"专注","intent":"pomodoro","source":"base","split":"train"}
+{"text":"读取二维码","intent":"qr-leer","source":"base","split":"train"}
+{"text":"扫描二维码","intent":"qr-leer","source":"base","split":"train"}
+{"text":"二维码识别","intent":"qr-leer","source":"base","split":"train"}
+{"text":"带密码的二维码","intent":"qr-protegido","source":"base","split":"train"}
+{"text":"加密二维码","intent":"qr-protegido","source":"base","split":"train"}
+{"text":"私密二维码","intent":"qr-protegido","source":"base","split":"train"}
+{"text":"二维码记录","intent":"qr-historial","source":"base","split":"train"}
+{"text":"我创建的二维码","intent":"qr-historial","source":"base","split":"train"}
+{"text":"PDF 有密码","intent":"pdf-protegido","source":"base","split":"train"}
+{"text":"被锁定的 PDF","intent":"pdf-protegido","source":"base","split":"train"}
+{"text":"打不开 PDF","intent":"pdf-protegido","source":"base","split":"train"}
+{"text":"打开 PDF 要密码","intent":"pdf-protegido","source":"base","split":"train"}
+{"text":"加密的 PDF","intent":"pdf-protegido","source":"base","split":"train"}
+{"text":"PDF 被密码锁住了","intent":"pdf-protegido","source":"base","split":"train"}
+{"text":"损坏的 PDF","intent":"pdf-danado","source":"base","split":"train"}
+{"text":"PDF 打不开","intent":"pdf-danado","source":"base","split":"train"}
+{"text":"PDF 文件损坏","intent":"pdf-danado","source":"base","split":"train"}
+{"text":"PDF 坏了","intent":"pdf-danado","source":"base","split":"train"}
+{"text":"打开 PDF 报错","intent":"pdf-danado","source":"base","split":"train"}
+{"text":"文件已损坏","intent":"pdf-danado","source":"base","split":"train"}
+{"text":"PDF 显示乱码","intent":"pdf-danado","source":"base","split":"train"}
+{"text":"下载不了","intent":"descarga","source":"base","split":"train"}
+{"text":"文件在哪里","intent":"descarga","source":"base","split":"train"}
+{"text":"如何保存结果","intent":"descarga","source":"base","split":"train"}
+{"text":"下载没反应","intent":"descarga","source":"base","split":"train"}
+{"text":"下载的文件找不到","intent":"descarga","source":"base","split":"train"}
+{"text":"点下载按钮没用","intent":"descarga","source":"base","split":"train"}
+{"text":"下载文件夹里没有","intent":"descarga","source":"base","split":"train"}
+{"text":"分享文件","intent":"compartir","source":"base","split":"train"}
+{"text":"通过 WhatsApp 发送","intent":"compartir","source":"base","split":"train"}
+{"text":"通过邮件发送","intent":"compartir","source":"base","split":"train"}
+{"text":"什么是 DocuSmart Desktop","intent":"desktop","source":"base","split":"train"}
+{"text":"安装到电脑","intent":"desktop","source":"base","split":"train"}
+{"text":"下载电脑版","intent":"desktop","source":"base","split":"train"}
+{"text":"Windows 程序","intent":"desktop","source":"base","split":"train"}
+{"text":"桌面应用","intent":"desktop","source":"base","split":"train"}
+{"text":"桌面版","intent":"desktop","source":"base","split":"train"}
+{"text":"怎么安装 DocuSmart Desktop","intent":"desktop","source":"base","split":"train"}
+{"text":"mac 版程序","intent":"desktop","source":"base","split":"train"}
+{"text":"linux 版应用","intent":"desktop","source":"base","split":"train"}
+{"text":"在 mac 上安装","intent":"desktop","source":"base","split":"train"}
+{"text":"在桌面创建图标","intent":"desktop-icono","source":"base","split":"train"}
+{"text":"桌面快捷方式","intent":"desktop-icono","source":"base","split":"train"}
+{"text":"固定到任务栏","intent":"desktop-icono","source":"base","split":"train"}
+{"text":"没有创建桌面图标的选项","intent":"desktop-icono","source":"base","split":"train"}
+{"text":"添加到程序坞","intent":"desktop-icono","source":"base","split":"train"}
+{"text":"程序坞图标","intent":"desktop-icono","source":"base","split":"train"}
+{"text":"固定到 linux 面板","intent":"desktop-icono","source":"base","split":"train"}
+{"text":"DocuSmart Desktop 怎么更新","intent":"desktop-actualizar","source":"base","split":"train"}
+{"text":"更新桌面版","intent":"desktop-actualizar","source":"base","split":"train"}
+{"text":"安装了两次","intent":"desktop-actualizar","source":"base","split":"train"}
+{"text":"打开了好几个窗口","intent":"desktop-actualizar","source":"base","split":"train"}
+{"text":"卸载 DocuSmart Desktop","intent":"desktop-actualizar","source":"base","split":"train"}
+{"text":"有新版本","intent":"desktop-actualizar","source":"base","split":"train"}
+{"text":"有指南吗","intent":"guias","source":"base","split":"train"}
+{"text":"教程","intent":"guias","source":"base","split":"train"}
+{"text":"分步指南","intent":"guias","source":"base","split":"train"}
+{"text":"使用说明","intent":"guias","source":"base","split":"train"}
+{"text":"使用手册","intent":"guias","source":"base","split":"train"}
+{"text":"怎么使用 DocuSmart","intent":"guias","source":"base","split":"train"}
+{"text":"学习使用 DocuSmart","intent":"guias","source":"base","split":"train"}
+{"text":"指南在哪里","intent":"guias","source":"base","split":"train"}
+{"text":"保存到 google drive","intent":"guardar-nube","source":"base","split":"train"}
+{"text":"保存到 dropbox","intent":"guardar-nube","source":"base","split":"train"}
+{"text":"上传到云端","intent":"guardar-nube","source":"base","split":"train"}
+{"text":"保存到谷歌云端硬盘","intent":"guardar-nube","source":"base","split":"train"}
+{"text":"发送到 dropbox","intent":"guardar-nube","source":"base","split":"train"}
+{"text":"文件在 drive 的哪里","intent":"guardar-nube","source":"base","split":"train"}
+{"text":"DocuSmart 文件夹","intent":"guardar-nube","source":"base","split":"train"}
+{"text":"保存到我的谷歌账号","intent":"guardar-nube","source":"base","split":"train"}
+{"text":"取消 DocuSmart 访问 google drive 的权限","intent":"nube-permisos","source":"base","split":"train"}
+{"text":"撤销 dropbox 授权","intent":"nube-permisos","source":"base","split":"train"}
+{"text":"DocuSmart 能看到我整个云端硬盘吗","intent":"nube-permisos","source":"base","split":"train"}
+{"text":"需要哪些权限","intent":"nube-permisos","source":"base","split":"train"}
+{"text":"断开 google drive","intent":"nube-permisos","source":"base","split":"train"}
+{"text":"关联应用前 dropbox 的警告","intent":"nube-permisos","source":"base","split":"train"}
+{"text":"给文件改个名字","intent":"renombrar","source":"base","split":"train"}
+{"text":"修改文件名","intent":"renombrar","source":"base","split":"train"}
+{"text":"重命名 pdf","intent":"renombrar","source":"base","split":"train"}
+{"text":"改名","intent":"renombrar","source":"base","split":"train"}
+{"text":"给文件起名","intent":"renombrar","source":"base","split":"train"}
+{"text":"下载的文件名不对","intent":"renombrar","source":"base","split":"train"}
+{"text":"怎么重命名结果","intent":"renombrar","source":"base","split":"train"}
+{"text":"选择文件名","intent":"renombrar","source":"base","split":"train"}
+{"text":"链接会打开应用","intent":"abrir-en-app","source":"base","split":"train"}
+{"text":"在应用中打开链接","intent":"abrir-en-app","source":"base","split":"train"}
+{"text":"不想打开应用","intent":"abrir-en-app","source":"base","split":"train"}
+{"text":"用浏览器打开而不是应用","intent":"abrir-en-app","source":"base","split":"train"}
+{"text":"链接跳转到应用","intent":"abrir-en-app","source":"base","split":"train"}
+{"text":"为什么有广告","intent":"publicidad","source":"base","split":"train"}
+{"text":"广告","intent":"publicidad","source":"base","split":"train"}
+{"text":"去掉广告","intent":"publicidad","source":"base","split":"train"}
+{"text":"广告能看到我的文件吗","intent":"publicidad","source":"base","split":"train"}
+{"text":"隐私与 Cookie","intent":"publicidad","source":"base","split":"train"}
+{"text":"adsense","intent":"publicidad","source":"base","split":"train"}
+{"text":"计算哈希","intent":"tool:calcular-hash","source":"base","split":"train"}
+{"text":"sha256","intent":"tool:calcular-hash","source":"base","split":"train"}
+{"text":"md5","intent":"tool:calcular-hash","source":"base","split":"train"}
+{"text":"checksum","intent":"tool:calcular-hash","source":"base","split":"train"}
+{"text":"校验和","intent":"tool:calcular-hash","source":"base","split":"train"}
+{"text":"校验文件完整性","intent":"tool:calcular-hash","source":"base","split":"train"}
+{"text":"检查文件是否被修改","intent":"tool:calcular-hash","source":"base","split":"train"}
+{"text":"比较两个文件","intent":"tool:calcular-hash","source":"base","split":"train"}
+{"text":"文档数字指纹","intent":"tool:calcular-hash","source":"base","split":"train"}
+{"text":"完整性证书","intent":"tool:calcular-hash","source":"base","split":"train"}
+{"text":"计算和校验哈希（SHA-256、MD5）","intent":"tool:calcular-hash","source":"base","split":"train"}
+{"text":"文件的数字指纹","intent":"tool:calcular-hash","source":"base","split":"train"}
+{"text":"计算或校验文件哈希的 3 个步骤","intent":"tool:calcular-hash","source":"base","split":"train"}
+{"text":"计算任意文件的 SHA-256、SHA-512、SHA-1 或 MD5 哈希值，校验是否一致，或比较两个文件。免费且无需上传：一切都在你的浏览器中完成。","intent":"tool:calcular-hash","source":"base","split":"train"}
+{"text":"检查文件有没有被篡改","intent":"tool:calcular-hash","source":"base","split":"train"}
+{"text":"算一下文件的SHA256或MD5","intent":"tool:calcular-hash","source":"base","split":"train"}
+{"text":"去除照片背景","intent":"tool:quitar-fondo","source":"base","split":"train"}
+{"text":"抠图","intent":"tool:quitar-fondo","source":"base","split":"train"}
+{"text":"透明背景","intent":"tool:quitar-fondo","source":"base","split":"train"}
+{"text":"把人从照片中抠出来","intent":"tool:quitar-fondo","source":"base","split":"train"}
+{"text":"无背景 png","intent":"tool:quitar-fondo","source":"base","split":"train"}
+{"text":"照片换白底","intent":"tool:quitar-fondo","source":"base","split":"train"}
+{"text":"删除图片背景","intent":"tool:quitar-fondo","source":"base","split":"train"}
+{"text":"remove background","intent":"tool:quitar-fondo","source":"base","split":"train"}
+{"text":"去除图片背景","intent":"tool:quitar-fondo","source":"base","split":"train"}
+{"text":"AI 抠图，无需上传照片","intent":"tool:quitar-fondo","source":"base","split":"train"}
+{"text":"去除图片背景的 3 个步骤","intent":"tool:quitar-fondo","source":"base","split":"train"}
+{"text":"用在浏览器中运行的 AI 去除人物、商品或动物照片的背景。透明 PNG 或纯色背景，免费且无需上传任何内容。","intent":"tool:quitar-fondo","source":"base","split":"train"}
+{"text":"把照片背景去掉","intent":"tool:quitar-fondo","source":"base","split":"train"}
+{"text":"给商品图做透明背景","intent":"tool:quitar-fondo","source":"base","split":"train"}
+{"text":"证件照","intent":"tool:foto-tamano-documento","source":"base","split":"train"}
+{"text":"护照照片","intent":"tool:foto-tamano-documento","source":"base","split":"train"}
+{"text":"签证照片","intent":"tool:foto-tamano-documento","source":"base","split":"train"}
+{"text":"白底照片","intent":"tool:foto-tamano-documento","source":"base","split":"train"}
+{"text":"一寸照片","intent":"tool:foto-tamano-documento","source":"base","split":"train"}
+{"text":"二寸照片","intent":"tool:foto-tamano-documento","source":"base","split":"train"}
+{"text":"身份证照片","intent":"tool:foto-tamano-documento","source":"base","split":"train"}
+{"text":"passport photo","intent":"tool:foto-tamano-documento","source":"base","split":"train"}
+{"text":"证件照和护照照片","intent":"tool:foto-tamano-documento","source":"base","split":"train"}
+{"text":"护照、签证或身份证","intent":"tool:foto-tamano-documento","source":"base","split":"train"}
+{"text":"制作护照照片的 3 个步骤","intent":"tool:foto-tamano-documento","source":"base","split":"train"}
+{"text":"制作护照、签证或身份证照片：35 × 45 mm、2 × 2 in、30 × 40 mm 或任意尺寸，白色背景，并提供 10 × 15 cm 打印排版。免费且无需上传。","intent":"tool:foto-tamano-documento","source":"base","split":"train"}
+{"text":"办事用的白底照片","intent":"tool:foto-tamano-documento","source":"base","split":"train"}
+{"text":"一寸照 二寸照","intent":"tool:foto-tamano-documento","source":"base","split":"train"}
+{"text":"heic 转 jpg","intent":"tool:heic-a-jpg","source":"base","split":"train"}
+{"text":"转换 heic","intent":"tool:heic-a-jpg","source":"base","split":"train"}
+{"text":"打开 heic 文件","intent":"tool:heic-a-jpg","source":"base","split":"train"}
+{"text":"iphone 照片 windows","intent":"tool:heic-a-jpg","source":"base","split":"train"}
+{"text":"iphone 照片转 jpg","intent":"tool:heic-a-jpg","source":"base","split":"train"}
+{"text":"heif 文件","intent":"tool:heic-a-jpg","source":"base","split":"train"}
+{"text":"打不开 iphone 照片","intent":"tool:heic-a-jpg","source":"base","split":"train"}
+{"text":"heic to jpg","intent":"tool:heic-a-jpg","source":"base","split":"train"}
+{"text":"iPhone 照片转为 JPG","intent":"tool:heic-a-jpg","source":"base","split":"train"}
+{"text":"三步将 HEIC 转换为 JPG","intent":"tool:heic-a-jpg","source":"base","split":"train"}
+{"text":"在浏览器中将 iPhone 的 HEIC 照片转换为 JPG 或 PNG。可一次转换多张，质量可调，免费且无需上传照片。","intent":"tool:heic-a-jpg","source":"base","split":"train"}
+{"text":"苹果手机照片电脑打不开","intent":"tool:heic-a-jpg","source":"base","split":"train"}
+{"text":"网站不支持heic照片","intent":"tool:heic-a-jpg","source":"base","split":"train"}
+{"text":"照片加水印","intent":"tool:marca-de-agua-imagen","source":"base","split":"train"}
+{"text":"给照片加标志","intent":"tool:marca-de-agua-imagen","source":"base","split":"train"}
+{"text":"图片水印","intent":"tool:marca-de-agua-imagen","source":"base","split":"train"}
+{"text":"保护我的照片","intent":"tool:marca-de-agua-imagen","source":"base","split":"train"}
+{"text":"在照片上加名字","intent":"tool:marca-de-agua-imagen","source":"base","split":"train"}
+{"text":"批量加水印","intent":"tool:marca-de-agua-imagen","source":"base","split":"train"}
+{"text":"watermark","intent":"tool:marca-de-agua-imagen","source":"base","split":"train"}
+{"text":"给图片加水印","intent":"tool:marca-de-agua-imagen","source":"base","split":"train"}
+{"text":"给照片加文字或标志","intent":"tool:marca-de-agua-imagen","source":"base","split":"train"}
+{"text":"3 步给照片加水印","intent":"tool:marca-de-agua-imagen","source":"base","split":"train"}
+{"text":"在浏览器中给照片加上名字或标志：可调位置、大小、不透明度或平铺，一次处理多张。免费，无需上传图片。","intent":"tool:marca-de-agua-imagen","source":"base","split":"train"}
+{"text":"在照片上加我的名字或logo","intent":"tool:marca-de-agua-imagen","source":"base","split":"train"}
+{"text":"防止照片被盗用","intent":"tool:marca-de-agua-imagen","source":"base","split":"train"}
+{"text":"调整照片亮度","intent":"tool:ajustar-imagen","source":"base","split":"train"}
+{"text":"让暗照片变亮","intent":"tool:ajustar-imagen","source":"base","split":"train"}
+{"text":"提高对比度","intent":"tool:ajustar-imagen","source":"base","split":"train"}
+{"text":"照片转黑白","intent":"tool:ajustar-imagen","source":"base","split":"train"}
+{"text":"拉直歪斜的照片","intent":"tool:ajustar-imagen","source":"base","split":"train"}
+{"text":"图片饱和度","intent":"tool:ajustar-imagen","source":"base","split":"train"}
+{"text":"美化照片","intent":"tool:ajustar-imagen","source":"base","split":"train"}
+{"text":"调整图片","intent":"tool:ajustar-imagen","source":"base","split":"train"}
+{"text":"亮度、对比度、颜色和拉直","intent":"tool:ajustar-imagen","source":"base","split":"train"}
+{"text":"3 步调整照片的亮度和颜色","intent":"tool:ajustar-imagen","source":"base","split":"train"}
+{"text":"在浏览器中美化照片：亮度、对比度、饱和度、黑白和拉直，带预览，可一次处理多张。免费，无需上传。","intent":"tool:ajustar-imagen","source":"base","split":"train"}
+{"text":"把太暗的照片调亮","intent":"tool:ajustar-imagen","source":"base","split":"train"}
+{"text":"调高亮度或对比度","intent":"tool:ajustar-imagen","source":"base","split":"train"}
+{"text":"把照片变成灰度","intent":"tool:ajustar-imagen","source":"base","split":"train"}
+{"text":"转换为gif","intent":"tool:imagen-a-gif","source":"base","split":"train"}
+{"text":"png转gif","intent":"tool:imagen-a-gif","source":"base","split":"train"}
+{"text":"jpg转gif","intent":"tool:imagen-a-gif","source":"base","split":"train"}
+{"text":"图片转gif","intent":"tool:imagen-a-gif","source":"base","split":"train"}
+{"text":"照片转gif","intent":"tool:imagen-a-gif","source":"base","split":"train"}
+{"text":"图片转 GIF","intent":"tool:imagen-a-gif","source":"base","split":"train"}
+{"text":"把图片转换为 GIF","intent":"tool:imagen-a-gif","source":"base","split":"train"}
+{"text":"3 步将图片转换为 GIF","intent":"tool:imagen-a-gif","source":"base","split":"train"}
+{"text":"在浏览器中把 JPG、PNG 或 WebP 图片转换为 GIF，并保留透明度。可一次处理多张，免费，无需上传照片。","intent":"tool:imagen-a-gif","source":"base","split":"train"}
+{"text":"用几张照片做动图","intent":"tool:imagen-a-gif","source":"base","split":"train"}
+{"text":"图片合成会动的GIF","intent":"tool:imagen-a-gif","source":"base","split":"train"}
+{"text":"转换为avif","intent":"tool:imagen-a-avif","source":"base","split":"train"}
+{"text":"jpg转avif","intent":"tool:imagen-a-avif","source":"base","split":"train"}
+{"text":"png转avif","intent":"tool:imagen-a-avif","source":"base","split":"train"}
+{"text":"图片转avif","intent":"tool:imagen-a-avif","source":"base","split":"train"}
+{"text":"avif格式","intent":"tool:imagen-a-avif","source":"base","split":"train"}
+{"text":"图片转 AVIF","intent":"tool:imagen-a-avif","source":"base","split":"train"}
+{"text":"把图片转换为 AVIF","intent":"tool:imagen-a-avif","source":"base","split":"train"}
+{"text":"3 步将图片转换为 AVIF","intent":"tool:imagen-a-avif","source":"base","split":"train"}
+{"text":"在浏览器中把图片转换为 AVIF——最适合网页的轻量格式。支持透明度，可一次处理多张，免费，无需上传。","intent":"tool:imagen-a-avif","source":"base","split":"train"}
+{"text":"存成新一代AVIF格式","intent":"tool:imagen-a-avif","source":"base","split":"train"}
+{"text":"制作favicon","intent":"tool:png-a-ico","source":"base","split":"train"}
+{"text":"png转ico","intent":"tool:png-a-ico","source":"base","split":"train"}
+{"text":"转换为ico","intent":"tool:png-a-ico","source":"base","split":"train"}
+{"text":"网站图标","intent":"tool:png-a-ico","source":"base","split":"train"}
+{"text":"favicon.ico","intent":"tool:png-a-ico","source":"base","split":"train"}
+{"text":"PNG 转 ICO（favicon）","intent":"tool:png-a-ico","source":"base","split":"train"}
+{"text":"制作 .ico 网站图标","intent":"tool:png-a-ico","source":"base","split":"train"}
+{"text":"3 步制作 .ico 网站图标","intent":"tool:png-a-ico","source":"base","split":"train"}
+{"text":"用 PNG、JPG 或 SVG 制作网站的 favicon：一个包含 16 到 256 px 尺寸的 .ico 文件，在浏览器中完成，免费且无需上传标志。","intent":"tool:png-a-ico","source":"base","split":"train"}
+{"text":"做网站favicon","intent":"tool:png-a-ico","source":"base","split":"train"}
+{"text":"网站用的.ico图标","intent":"tool:png-a-ico","source":"base","split":"train"}
+{"text":"svg转png","intent":"tool:svg-a-png","source":"base","split":"train"}
+{"text":"转换svg","intent":"tool:svg-a-png","source":"base","split":"train"}
+{"text":"打开svg文件","intent":"tool:svg-a-png","source":"base","split":"train"}
+{"text":"svg转图片","intent":"tool:svg-a-png","source":"base","split":"train"}
+{"text":"svg标志转png","intent":"tool:svg-a-png","source":"base","split":"train"}
+{"text":"SVG 转 PNG","intent":"tool:svg-a-png","source":"base","split":"train"}
+{"text":"把 SVG 转换为 PNG","intent":"tool:svg-a-png","source":"base","split":"train"}
+{"text":"3 步将 SVG 转换为 PNG","intent":"tool:svg-a-png","source":"base","split":"train"}
+{"text":"在浏览器中把 SVG 插画和标志转换为透明背景的高分辨率 PNG。可一次处理多个文件，免费，无需上传。","intent":"tool:svg-a-png","source":"base","split":"train"}
+{"text":"SVG的logo转PNG","intent":"tool:svg-a-png","source":"base","split":"train"}
+{"text":"SVG变成普通图片","intent":"tool:svg-a-png","source":"base","split":"train"}
+{"text":"tiff转jpg","intent":"tool:tiff-a-jpg","source":"base","split":"train"}
+{"text":"tif转jpg","intent":"tool:tiff-a-jpg","source":"base","split":"train"}
+{"text":"转换tiff","intent":"tool:tiff-a-jpg","source":"base","split":"train"}
+{"text":"打开tif文件","intent":"tool:tiff-a-jpg","source":"base","split":"train"}
+{"text":"tiff扫描件","intent":"tool:tiff-a-jpg","source":"base","split":"train"}
+{"text":"TIFF 转 JPG","intent":"tool:tiff-a-jpg","source":"base","split":"train"}
+{"text":"把 TIFF 转换为 JPG","intent":"tool:tiff-a-jpg","source":"base","split":"train"}
+{"text":"3 步将 TIFF 转换为 JPG","intent":"tool:tiff-a-jpg","source":"base","split":"train"}
+{"text":"在浏览器中把 TIFF 扫描件和照片转换为 JPG，随处打开和发送。可一次处理多个文件，免费，无需上传。","intent":"tool:tiff-a-jpg","source":"base","split":"train"}
+{"text":"TIFF文件打不开","intent":"tool:tiff-a-jpg","source":"base","split":"train"}
+{"text":"日程","intent":"agenda","source":"base","split":"train"}
+{"text":"日历","intent":"agenda","source":"base","split":"train"}
+{"text":"考试提醒","intent":"agenda","source":"base","split":"train"}
+{"text":"记下作业截止","intent":"agenda","source":"base","split":"train"}
+{"text":"活动","intent":"agenda","source":"base","split":"train"}
+{"text":"导出到outlook","intent":"agenda","source":"base","split":"train"}
+{"text":"ics文件","intent":"agenda","source":"base","split":"train"}
+{"text":"提醒我上课","intent":"agenda","source":"base","split":"train"}
+{"text":"账单","intent":"tool:cuenta-de-cobro","source":"base","split":"train"}
+{"text":"做报价单","intent":"tool:cuenta-de-cobro","source":"base","split":"train"}
+{"text":"收据","intent":"tool:cuenta-de-cobro","source":"base","split":"train"}
+{"text":"向客户收款","intent":"tool:cuenta-de-cobro","source":"base","split":"train"}
+{"text":"账单模板","intent":"tool:cuenta-de-cobro","source":"base","split":"train"}
+{"text":"报价单pdf","intent":"tool:cuenta-de-cobro","source":"base","split":"train"}
+{"text":"自由职业者账单","intent":"tool:cuenta-de-cobro","source":"base","split":"train"}
+{"text":"账单、报价单和收据","intent":"tool:cuenta-de-cobro","source":"base","split":"train"}
+{"text":"账单和报价单 PDF","intent":"tool:cuenta-de-cobro","source":"base","split":"train"}
+{"text":"3 步制作账单","intent":"tool:cuenta-de-cobro","source":"base","split":"train"}
+{"text":"几分钟就能做好账单、报价单或收据：编号、税和代扣、合计和签名，生成 PDF。免费，无需上传数据。","intent":"tool:cuenta-de-cobro","source":"base","split":"train"}
+{"text":"自由职业怎么跟客户收款","intent":"tool:cuenta-de-cobro","source":"base","split":"train"}
+{"text":"开一张收款收据","intent":"tool:cuenta-de-cobro","source":"base","split":"train"}
+{"text":"给客户做报价","intent":"tool:cuenta-de-cobro","source":"base","split":"train"}
+{"text":"简历","intent":"tool:hoja-de-vida","source":"base","split":"train"}
+{"text":"制作简历","intent":"tool:hoja-de-vida","source":"base","split":"train"}
+{"text":"做简历","intent":"tool:hoja-de-vida","source":"base","split":"train"}
+{"text":"cv","intent":"tool:hoja-de-vida","source":"base","split":"train"}
+{"text":"带照片简历","intent":"tool:hoja-de-vida","source":"base","split":"train"}
+{"text":"简历模板","intent":"tool:hoja-de-vida","source":"base","split":"train"}
+{"text":"简历 word","intent":"tool:hoja-de-vida","source":"base","split":"train"}
+{"text":"resume","intent":"tool:hoja-de-vida","source":"base","split":"train"}
+{"text":"PDF 或 Word 简历","intent":"tool:hoja-de-vida","source":"base","split":"train"}
+{"text":"你的简历，PDF 或 Word","intent":"tool:hoja-de-vida","source":"base","split":"train"}
+{"text":"3 步制作简历","intent":"tool:hoja-de-vida","source":"base","split":"train"}
+{"text":"几分钟做好简历：经典（ATS）或带照片模板，填写工作经历、教育、技能和语言，导出 PDF 或 Word。免费，无需注册。","intent":"tool:hoja-de-vida","source":"base","split":"train"}
+{"text":"找工作投的简历","intent":"tool:hoja-de-vida","source":"base","split":"train"}
+{"text":"简历导出pdf","intent":"tool:hoja-de-vida","source":"base","split":"train"}
+{"text":"音频转文字","intent":"tool:audio-a-texto","source":"base","split":"train"}
+{"text":"语音转文字","intent":"tool:audio-a-texto","source":"base","split":"train"}
+{"text":"语音消息转文字","intent":"tool:audio-a-texto","source":"base","split":"train"}
+{"text":"会议转写","intent":"tool:audio-a-texto","source":"base","split":"train"}
+{"text":"视频转文字","intent":"tool:audio-a-texto","source":"base","split":"train"}
+{"text":"生成字幕","intent":"tool:audio-a-texto","source":"base","split":"train"}
+{"text":"srt 字幕","intent":"tool:audio-a-texto","source":"base","split":"train"}
+{"text":"语音听写","intent":"tool:audio-a-texto","source":"base","split":"train"}
+{"text":"audio to text","intent":"tool:audio-a-texto","source":"base","split":"train"}
+{"text":"音频转文字（语音转写）","intent":"tool:audio-a-texto","source":"base","split":"train"}
+{"text":"语音消息和视频转文字","intent":"tool:audio-a-texto","source":"base","split":"train"}
+{"text":"3 步将音频转为文字","intent":"tool:audio-a-texto","source":"base","split":"train"}
+{"text":"免费将语音消息、会议录音、课程、采访和视频转写为文字，并生成 SRT 字幕，全程无需上传音频：语音识别完全在你自己的浏览器中运行，保护隐私。","intent":"tool:audio-a-texto","source":"base","split":"train"}
+{"text":"录音整理成文字","intent":"tool:audio-a-texto","source":"base","split":"train"}
+{"text":"powerpoint 转 pdf","intent":"tool:powerpoint-a-pdf","source":"base","split":"train"}
+{"text":"pptx 转 pdf","intent":"tool:powerpoint-a-pdf","source":"base","split":"train"}
+{"text":"演示文稿转 pdf","intent":"tool:powerpoint-a-pdf","source":"base","split":"train"}
+{"text":"幻灯片转 pdf","intent":"tool:powerpoint-a-pdf","source":"base","split":"train"}
+{"text":"ppt 转 pdf","intent":"tool:powerpoint-a-pdf","source":"base","split":"train"}
+{"text":"powerpoint to pdf","intent":"tool:powerpoint-a-pdf","source":"base","split":"train"}
+{"text":".pptx 演示文稿转 PDF","intent":"tool:powerpoint-a-pdf","source":"base","split":"train"}
+{"text":"3 步将 PowerPoint 转换为 PDF","intent":"tool:powerpoint-a-pdf","source":"base","split":"train"}
+{"text":"将 PowerPoint 演示文稿 (.pptx) 转换为 PDF，每张幻灯片一页，完整保留文本、图片、形状和表格。免费使用，文件不会上传到任何服务器。","intent":"tool:powerpoint-a-pdf","source":"base","split":"train"}
+{"text":"把演示文稿转成PDF","intent":"tool:powerpoint-a-pdf","source":"base","split":"train"}
+{"text":"PPT幻灯片存成PDF","intent":"tool:powerpoint-a-pdf","source":"base","split":"train"}
+{"text":"pdf 转 powerpoint","intent":"tool:pdf-a-powerpoint","source":"base","split":"train"}
+{"text":"pdf 转 pptx","intent":"tool:pdf-a-powerpoint","source":"base","split":"train"}
+{"text":"pdf 转幻灯片","intent":"tool:pdf-a-powerpoint","source":"base","split":"train"}
+{"text":"pdf 转 ppt","intent":"tool:pdf-a-powerpoint","source":"base","split":"train"}
+{"text":"用 pdf 做演示","intent":"tool:pdf-a-powerpoint","source":"base","split":"train"}
+{"text":"pdf to powerpoint","intent":"tool:pdf-a-powerpoint","source":"base","split":"train"}
+{"text":"每页一张幻灯片","intent":"tool:pdf-a-powerpoint","source":"base","split":"train"}
+{"text":"3 步将 PDF 转换为 PowerPoint","intent":"tool:pdf-a-powerpoint","source":"base","split":"train"}
+{"text":"将 PDF 的每一页转换为 PowerPoint 幻灯片 (.pptx)，可直接用于演示或添加备注。免费使用，无需注册，文件不会上传到任何服务器。","intent":"tool:pdf-a-powerpoint","source":"base","split":"train"}
+{"text":"把PDF做成幻灯片","intent":"tool:pdf-a-powerpoint","source":"base","split":"train"}
+{"text":"PDF转PPT","intent":"tool:pdf-a-powerpoint","source":"base","split":"train"}
+{"text":"csv 转 excel","intent":"tool:csv-a-excel","source":"base","split":"train"}
+{"text":"csv 转 xlsx","intent":"tool:csv-a-excel","source":"base","split":"train"}
+{"text":"用 excel 打开 csv","intent":"tool:csv-a-excel","source":"base","split":"train"}
+{"text":"csv 中文乱码","intent":"tool:csv-a-excel","source":"base","split":"train"}
+{"text":"csv 转电子表格","intent":"tool:csv-a-excel","source":"base","split":"train"}
+{"text":"csv to excel","intent":"tool:csv-a-excel","source":"base","split":"train"}
+{"text":"CSV 数据转为 .xlsx 工作表","intent":"tool:csv-a-excel","source":"base","split":"train"}
+{"text":"3 步将 CSV 转换为 Excel","intent":"tool:csv-a-excel","source":"base","split":"train"}
+{"text":"将 CSV 文件转换为 Excel 工作表 (.xlsx)，各列自动分开，数字保持为数字，中文和特殊字符不乱码。免费使用，文件不会上传到任何服务器。","intent":"tool:csv-a-excel","source":"base","split":"train"}
+{"text":"CSV用Excel打开是乱码","intent":"tool:csv-a-excel","source":"base","split":"train"}
+{"text":"CSV文件转成Excel表","intent":"tool:csv-a-excel","source":"base","split":"train"}
+{"text":"excel 转 csv","intent":"tool:excel-a-csv","source":"base","split":"train"}
+{"text":"xlsx 转 csv","intent":"tool:excel-a-csv","source":"base","split":"train"}
+{"text":"excel 导出 csv","intent":"tool:excel-a-csv","source":"base","split":"train"}
+{"text":"分号分隔 csv","intent":"tool:excel-a-csv","source":"base","split":"train"}
+{"text":"excel 另存为 csv","intent":"tool:excel-a-csv","source":"base","split":"train"}
+{"text":"excel to csv","intent":"tool:excel-a-csv","source":"base","split":"train"}
+{"text":".xlsx 工作表转 CSV","intent":"tool:excel-a-csv","source":"base","split":"train"}
+{"text":"3 步将 Excel 转换为 CSV","intent":"tool:excel-a-csv","source":"base","split":"train"}
+{"text":"将 Excel 工作簿 (.xlsx) 的工作表导出为逗号、分号或制表符分隔的 CSV，采用 UTF-8 编码，中文不乱码。免费使用，文件不会上传到任何服务器。","intent":"tool:excel-a-csv","source":"base","split":"train"}
+{"text":"Excel工作表导出CSV","intent":"tool:excel-a-csv","source":"base","split":"train"}
+{"text":"xlsx存成CSV","intent":"tool:excel-a-csv","source":"base","split":"train"}
+{"text":"字数统计","intent":"tool:contador-de-palabras","source":"base","split":"train"}
+{"text":"统计字数","intent":"tool:contador-de-palabras","source":"base","split":"train"}
+{"text":"字符统计","intent":"tool:contador-de-palabras","source":"base","split":"train"}
+{"text":"统计字符数","intent":"tool:contador-de-palabras","source":"base","split":"train"}
+{"text":"多少个字","intent":"tool:contador-de-palabras","source":"base","split":"train"}
+{"text":"阅读时间","intent":"tool:contador-de-palabras","source":"base","split":"train"}
+{"text":"不含空格字符数","intent":"tool:contador-de-palabras","source":"base","split":"train"}
+{"text":"word counter","intent":"tool:contador-de-palabras","source":"base","split":"train"}
+{"text":"字数与字符统计","intent":"tool:contador-de-palabras","source":"base","split":"train"}
+{"text":"词数、字符数和阅读时间","intent":"tool:contador-de-palabras","source":"base","split":"train"}
+{"text":"3 步统计文本字数","intent":"tool:contador-de-palabras","source":"base","split":"train"}
+{"text":"在线统计词数、含空格与不含空格的字符数、句子和段落数，并即时计算文本的阅读时间。适用于论文、社交媒体帖子和有字数限制的表单。完全免费，文本不会被发送。","intent":"tool:contador-de-palabras","source":"base","split":"train"}
+{"text":"统计文章有多少字","intent":"tool:contador-de-palabras","source":"base","split":"train"}
+{"text":"数一下论文字数","intent":"tool:contador-de-palabras","source":"base","split":"train"}
+{"text":"文本对比","intent":"tool:comparar-textos","source":"base","split":"train"}
+{"text":"两段文本的差异","intent":"tool:comparar-textos","source":"base","split":"train"}
+{"text":"对比两个版本","intent":"tool:comparar-textos","source":"base","split":"train"}
+{"text":"查找文本修改","intent":"tool:comparar-textos","source":"base","split":"train"}
+{"text":"文本 diff","intent":"tool:comparar-textos","source":"base","split":"train"}
+{"text":"文本比较","intent":"tool:comparar-textos","source":"base","split":"train"}
+{"text":"compare texts","intent":"tool:comparar-textos","source":"base","split":"train"}
+{"text":"新增与删除，一目了然","intent":"tool:comparar-textos","source":"base","split":"train"}
+{"text":"3 步对比两段文本","intent":"tool:comparar-textos","source":"base","split":"train"}
+{"text":"粘贴同一文本的两个版本，即可按词或按行立即查看新增和删除的内容，非常适合核对合同、作业和邮件中的修改。完全免费，你的文本不会被发送到任何服务器。","intent":"tool:comparar-textos","source":"base","split":"train"}
+{"text":"看两段文字有什么不同","intent":"tool:comparar-textos","source":"base","split":"train"}
+{"text":"对比修改前后的句子","intent":"tool:comparar-textos","source":"base","split":"train"}
+{"text":"生成密码","intent":"tool:generador-de-contrasenas","source":"base","split":"train"}
+{"text":"密码生成器","intent":"tool:generador-de-contrasenas","source":"base","split":"train"}
+{"text":"强密码","intent":"tool:generador-de-contrasenas","source":"base","split":"train"}
+{"text":"创建密码","intent":"tool:generador-de-contrasenas","source":"base","split":"train"}
+{"text":"随机密码","intent":"tool:generador-de-contrasenas","source":"base","split":"train"}
+{"text":"安全密码","intent":"tool:generador-de-contrasenas","source":"base","split":"train"}
+{"text":"password generator","intent":"tool:generador-de-contrasenas","source":"base","split":"train"}
+{"text":"强密码生成器","intent":"tool:generador-de-contrasenas","source":"base","split":"train"}
+{"text":"高强度随机密码","intent":"tool:generador-de-contrasenas","source":"base","split":"train"}
+{"text":"3 步创建强密码","intent":"tool:generador-de-contrasenas","source":"base","split":"train"}
+{"text":"使用字母、数字和符号生成任意长度的高强度随机密码，一键复制，轻松为每个账户设置不同的密码。密码在你的浏览器中本地生成，绝不会被保存或发送出去。","intent":"tool:generador-de-contrasenas","source":"base","split":"train"}
+{"text":"生成一个安全的密码","intent":"tool:generador-de-contrasenas","source":"base","split":"train"}
+{"text":"想一个不容易被猜到的密码","intent":"tool:generador-de-contrasenas","source":"base","split":"train"}
+{"text":"图片转文字","intent":"tool:imagen-a-texto","source":"base","split":"train"}
+{"text":"提取照片中的文字","intent":"tool:imagen-a-texto","source":"base","split":"train"}
+{"text":"复制图片中的文字","intent":"tool:imagen-a-texto","source":"base","split":"train"}
+{"text":"图片ocr","intent":"tool:imagen-a-texto","source":"base","split":"train"}
+{"text":"照片转文字","intent":"tool:imagen-a-texto","source":"base","split":"train"}
+{"text":"截图转文字","intent":"tool:imagen-a-texto","source":"base","split":"train"}
+{"text":"图片转word","intent":"tool:imagen-a-texto","source":"base","split":"train"}
+{"text":"图片文字识别","intent":"tool:imagen-a-texto","source":"base","split":"train"}
+{"text":"image to text","intent":"tool:imagen-a-texto","source":"base","split":"train"}
+{"text":"图片转文字（OCR）","intent":"tool:imagen-a-texto","source":"base","split":"train"}
+{"text":"复制任意照片中的文字","intent":"tool:imagen-a-texto","source":"base","split":"train"}
+{"text":"3 步把图片转换成文字","intent":"tool:imagen-a-texto","source":"base","split":"train"}
+{"text":"从照片、截图和扫描文档中提取文字，可复制、编辑或保存为 Word 或 .txt。免费、无需注册，图片无需上传，识别全部在你的浏览器中本地完成。","intent":"tool:imagen-a-texto","source":"base","split":"train"}
+{"text":"复制照片里的文字","intent":"tool:imagen-a-texto","source":"base","split":"train"}
+{"text":"把截图上的字变成可复制的文本","intent":"tool:imagen-a-texto","source":"base","split":"train"}
+{"text":"删除元数据","intent":"tool:quitar-metadatos","source":"base","split":"train"}
+{"text":"清除元数据","intent":"tool:quitar-metadatos","source":"base","split":"train"}
+{"text":"删除exif","intent":"tool:quitar-metadatos","source":"base","split":"train"}
+{"text":"删除照片位置信息","intent":"tool:quitar-metadatos","source":"base","split":"train"}
+{"text":"去除照片gps","intent":"tool:quitar-metadatos","source":"base","split":"train"}
+{"text":"删除pdf作者","intent":"tool:quitar-metadatos","source":"base","split":"train"}
+{"text":"word元数据","intent":"tool:quitar-metadatos","source":"base","split":"train"}
+{"text":"文件隐藏数据","intent":"tool:quitar-metadatos","source":"base","split":"train"}
+{"text":"remove metadata","intent":"tool:quitar-metadatos","source":"base","split":"train"}
+{"text":"删除元数据（EXIF、GPS 和作者）","intent":"tool:quitar-metadatos","source":"base","split":"train"}
+{"text":"分享前清除隐藏数据","intent":"tool:quitar-metadatos","source":"base","split":"train"}
+{"text":"3 步删除元数据","intent":"tool:quitar-metadatos","source":"base","split":"train"}
+{"text":"查看并清除文件中的隐藏数据：照片的 GPS 位置和相机信息，PDF、Word 和 Excel 的作者与日期。完全免费，无需上传文件，在浏览器中即可完成。","intent":"tool:quitar-metadatos","source":"base","split":"train"}
+{"text":"发照片前删掉定位信息","intent":"tool:quitar-metadatos","source":"base","split":"train"}
+{"text":"删除文档的作者信息","intent":"tool:quitar-metadatos","source":"base","split":"train"}
+{"text":"照片里隐藏的拍摄信息","intent":"tool:quitar-metadatos","source":"base","split":"train"}
+{"text":"视频转mp3","intent":"tool:video-a-mp3","source":"base","split":"train"}
+{"text":"提取视频音频","intent":"tool:video-a-mp3","source":"base","split":"train"}
+{"text":"从视频中提取声音","intent":"tool:video-a-mp3","source":"base","split":"train"}
+{"text":"视频转换mp3","intent":"tool:video-a-mp3","source":"base","split":"train"}
+{"text":"音频转mp3","intent":"tool:video-a-mp3","source":"base","split":"train"}
+{"text":"mp4转mp3","intent":"tool:video-a-mp3","source":"base","split":"train"}
+{"text":"m4a转mp3","intent":"tool:video-a-mp3","source":"base","split":"train"}
+{"text":"video to mp3","intent":"tool:video-a-mp3","source":"base","split":"train"}
+{"text":"视频转 MP3：提取音频","intent":"tool:video-a-mp3","source":"base","split":"train"}
+{"text":"把视频的音频转成 MP3","intent":"tool:video-a-mp3","source":"base","split":"train"}
+{"text":"3 步把视频转成 MP3","intent":"tool:video-a-mp3","source":"base","split":"train"}
+{"text":"将视频中的音频提取为 MP3、M4A、WAV 或 OGG，或把音频转换为其他格式。直接在浏览器中完成，完全免费，无需注册，文件也不会被上传。","intent":"tool:video-a-mp3","source":"base","split":"train"}
+{"text":"从视频里提取音乐","intent":"tool:video-a-mp3","source":"base","split":"train"}
+{"text":"只要视频的声音","intent":"tool:video-a-mp3","source":"base","split":"train"}
+{"text":"视频格式转换","intent":"tool:convertir-video","source":"base","split":"train"}
+{"text":"mov转mp4","intent":"tool:convertir-video","source":"base","split":"train"}
+{"text":"webm转mp4","intent":"tool:convertir-video","source":"base","split":"train"}
+{"text":"mkv转mp4","intent":"tool:convertir-video","source":"base","split":"train"}
+{"text":"视频转mp4","intent":"tool:convertir-video","source":"base","split":"train"}
+{"text":"去除视频声音","intent":"tool:convertir-video","source":"base","split":"train"}
+{"text":"convert video","intent":"tool:convertir-video","source":"base","split":"train"}
+{"text":"将视频转换为 MP4 或 WebM","intent":"tool:convertir-video","source":"base","split":"train"}
+{"text":"把视频转成 MP4 或 WebM","intent":"tool:convertir-video","source":"base","split":"train"}
+{"text":"3 步转换视频","intent":"tool:convertir-video","source":"base","split":"train"}
+{"text":"在浏览器中将 MOV、WebM 或 MKV 视频转换为 MP4（或 WebM），可保留或去除声音。完全免费、不加水印，也无需上传任何文件。","intent":"tool:convertir-video","source":"base","split":"train"}
+{"text":"把视频转成MP4","intent":"tool:convertir-video","source":"base","split":"train"}
+{"text":"视频在别的手机上放不了，换个格式","intent":"tool:convertir-video","source":"base","split":"train"}
+{"text":"剪切视频","intent":"tool:recortar-audio-video","source":"base","split":"train"}
+{"text":"视频剪辑","intent":"tool:recortar-audio-video","source":"base","split":"train"}
+{"text":"剪切音频","intent":"tool:recortar-audio-video","source":"base","split":"train"}
+{"text":"剪辑歌曲","intent":"tool:recortar-audio-video","source":"base","split":"train"}
+{"text":"剪切语音消息","intent":"tool:recortar-audio-video","source":"base","split":"train"}
+{"text":"mp3剪切","intent":"tool:recortar-audio-video","source":"base","split":"train"}
+{"text":"trim video","intent":"tool:recortar-audio-video","source":"base","split":"train"}
+{"text":"剪切音频或视频","intent":"tool:recortar-audio-video","source":"base","split":"train"}
+{"text":"剪掉开头和结尾","intent":"tool:recortar-audio-video","source":"base","split":"train"}
+{"text":"3 步剪切视频或音频","intent":"tool:recortar-audio-video","source":"base","split":"train"}
+{"text":"在浏览器中剪掉视频或音频（MP4、MOV、WebM、MP3、M4A、WAV）的开头和结尾，精确到 0.1 秒。完全免费，无需注册即可使用。","intent":"tool:recortar-audio-video","source":"base","split":"train"}
+{"text":"剪掉视频的一段","intent":"tool:recortar-audio-video","source":"base","split":"train"}
+{"text":"把歌或录音剪短","intent":"tool:recortar-audio-video","source":"base","split":"train"}
+{"text":"去掉视频开头和结尾","intent":"tool:recortar-audio-video","source":"base","split":"train"}
+{"text":"压缩视频","intent":"tool:comprimir-video","source":"base","split":"train"}
+{"text":"减小视频大小","intent":"tool:comprimir-video","source":"base","split":"train"}
+{"text":"视频变小","intent":"tool:comprimir-video","source":"base","split":"train"}
+{"text":"whatsapp发送视频","intent":"tool:comprimir-video","source":"base","split":"train"}
+{"text":"视频压缩在线","intent":"tool:comprimir-video","source":"base","split":"train"}
+{"text":"mp4压缩","intent":"tool:comprimir-video","source":"base","split":"train"}
+{"text":"compress video","intent":"tool:comprimir-video","source":"base","split":"train"}
+{"text":"更小的视频，MP4 格式","intent":"tool:comprimir-video","source":"base","split":"train"}
+{"text":"3 步压缩视频","intent":"tool:comprimir-video","source":"base","split":"train"}
+{"text":"在浏览器中减小视频体积：选择压缩程度和尺寸（1080p、720p 或 480p），然后下载为 MP4 文件。完全免费，视频无需上传到任何服务器。","intent":"tool:comprimir-video","source":"base","split":"train"}
+{"text":"视频太大微信发不了","intent":"tool:comprimir-video","source":"base","split":"train"}
+{"text":"视频怎么压缩变小","intent":"tool:comprimir-video","source":"base","split":"train"}
+{"text":"联系方式","intent":"contacto","source":"base","split":"train"}
+{"text":"客服","intent":"contacto","source":"base","split":"train"}
+{"text":"找人工","intent":"contacto","source":"base","split":"train"}
+{"text":"我遇到问题","intent":"contacto","source":"base","split":"train"}
+{"text":"报告错误","intent":"contacto","source":"base","split":"train"}
+{"text":"合并 PDF","intent":"tool:unir-pdf","source":"base","split":"train"}
+{"text":"多个 PDF 合而为一","intent":"tool:unir-pdf","source":"base","split":"train"}
+{"text":"合并 PDF 的 3 个步骤","intent":"tool:unir-pdf","source":"base","split":"train"}
+{"text":"在浏览器中把多个 PDF 合并为一个。免费、无需注册、无需上传文件：一切都在你的设备上处理。","intent":"tool:unir-pdf","source":"base","split":"train"}
+{"text":"把几份文件放到一个文件里","intent":"tool:unir-pdf","source":"base","split":"train"}
+{"text":"身份证和收据合成一个pdf","intent":"tool:unir-pdf","source":"base","split":"train"}
+{"text":"全部用一个pdf发过去","intent":"tool:unir-pdf","source":"base","split":"train"}
+{"text":"要求所有材料放在一个文件里","intent":"tool:unir-pdf","source":"base","split":"train"}
+{"text":"拆分 PDF","intent":"tool:dividir-pdf","source":"base","split":"train"}
+{"text":"提取或拆分页面","intent":"tool:dividir-pdf","source":"base","split":"train"}
+{"text":"拆分 PDF 的 3 个步骤","intent":"tool:dividir-pdf","source":"base","split":"train"}
+{"text":"把 PDF 拆成多个文件，或只提取你需要的页面。免费、无需注册、无需上传文档。","intent":"tool:dividir-pdf","source":"base","split":"train"}
+{"text":"从pdf里取出一页","intent":"tool:dividir-pdf","source":"base","split":"train"}
+{"text":"只保留其中几页","intent":"tool:dividir-pdf","source":"base","split":"train"}
+{"text":"把pdf按页分开","intent":"tool:dividir-pdf","source":"base","split":"train"}
+{"text":"删掉pdf里的几页","intent":"tool:dividir-pdf","source":"base","split":"train"}
+{"text":"提取PDF的某几页","intent":"tool:dividir-pdf","source":"base","split":"train"}
+{"text":"从PDF里提取几页","intent":"tool:dividir-pdf","source":"base","split":"train"}
+{"text":"旋转 PDF","intent":"tool:rotar-pdf","source":"base","split":"train"}
+{"text":"摆正方向不对的页面","intent":"tool:rotar-pdf","source":"base","split":"train"}
+{"text":"旋转 PDF 的 3 个步骤","intent":"tool:rotar-pdf","source":"base","split":"train"}
+{"text":"旋转横着或倒过来的 PDF 页面。可以旋转一页或全部页面，免费且无需上传文件。","intent":"tool:rotar-pdf","source":"base","split":"train"}
+{"text":"pdf是倒着的","intent":"tool:rotar-pdf","source":"base","split":"train"}
+{"text":"扫描的pdf是横的","intent":"tool:rotar-pdf","source":"base","split":"train"}
+{"text":"pdf页面方向反了","intent":"tool:rotar-pdf","source":"base","split":"train"}
+{"text":"扫描文档","intent":"tool:escanear-documento","source":"base","split":"train"}
+{"text":"照片 → 干净的 PDF","intent":"tool:escanear-documento","source":"base","split":"train"}
+{"text":"扫描文档的 3 个步骤","intent":"tool:escanear-documento","source":"base","split":"train"}
+{"text":"把文档照片变成像扫描出来的 PDF：识别纸张、校正透视、让纸张变白。支持多页和可选 OCR。无需安装。","intent":"tool:escanear-documento","source":"base","split":"train"}
+{"text":"用手机扫描","intent":"tool:escanear-documento","source":"base","split":"train"}
+{"text":"拍文件拍成扫描件的效果","intent":"tool:escanear-documento","source":"base","split":"train"}
+{"text":"没有扫描仪怎么把纸质文件电子化","intent":"tool:escanear-documento","source":"base","split":"train"}
+{"text":"填写 PDF 表单","intent":"tool:llenar-formulario-pdf","source":"base","split":"train"}
+{"text":"填写可填写的 PDF","intent":"tool:llenar-formulario-pdf","source":"base","split":"train"}
+{"text":"填写 PDF 表单的 3 个步骤","intent":"tool:llenar-formulario-pdf","source":"base","split":"train"}
+{"text":"在浏览器中填写 PDF 表单字段：文本、复选框、选项和列表，同时看着页面填写。发送前可以拼合。免费且无需上传文件。","intent":"tool:llenar-formulario-pdf","source":"base","split":"train"}
+{"text":"不打印直接填申请表","intent":"tool:llenar-formulario-pdf","source":"base","split":"train"}
+{"text":"在PDF的空格里填字","intent":"tool:llenar-formulario-pdf","source":"base","split":"train"}
+{"text":"用手机填政府表格","intent":"tool:llenar-formulario-pdf","source":"base","split":"train"}
+{"text":"编辑 PDF","intent":"tool:editar-pdf","source":"base","split":"train"}
+{"text":"文字、图片和形状","intent":"tool:editar-pdf","source":"base","split":"train"}
+{"text":"编辑 PDF 的 3 个步骤","intent":"tool:editar-pdf","source":"base","split":"train"}
+{"text":"在 PDF 上书写，添加图片、矩形和圆形，高亮文字，或遮盖不想被看到的内容。免费、无需注册、无需上传文件。","intent":"tool:editar-pdf","source":"base","split":"train"}
+{"text":"改pdf里的一个信息","intent":"tool:editar-pdf","source":"base","split":"train"}
+{"text":"在pdf上写字","intent":"tool:editar-pdf","source":"base","split":"train"}
+{"text":"修改pdf里的文字","intent":"tool:editar-pdf","source":"base","split":"train"}
+{"text":"提取 PDF 中的图片","intent":"tool:extraer-imagenes-pdf","source":"base","split":"train"}
+{"text":"原始画质的照片","intent":"tool:extraer-imagenes-pdf","source":"base","split":"train"}
+{"text":"提取 PDF 图片的 3 个步骤","intent":"tool:extraer-imagenes-pdf","source":"base","split":"train"}
+{"text":"以原始分辨率取出 PDF 中的所有照片和图形：JPEG 原样输出，其余为 PNG。可逐个下载或打包成 ZIP，无需上传文件。","intent":"tool:extraer-imagenes-pdf","source":"base","split":"train"}
+{"text":"把PDF里的照片保存下来","intent":"tool:extraer-imagenes-pdf","source":"base","split":"train"}
+{"text":"只要PDF里的图片","intent":"tool:extraer-imagenes-pdf","source":"base","split":"train"}
+{"text":"比较 PDF","intent":"tool:comparar-pdf","source":"base","split":"train"}
+{"text":"两个版本之间的改动","intent":"tool:comparar-pdf","source":"base","split":"train"}
+{"text":"比较两个 PDF 的 3 个步骤","intent":"tool:comparar-pdf","source":"base","split":"train"}
+{"text":"比较 PDF 的两个版本，逐词查看新增和删除的内容，并标出每处改动所在的页面。免费且无需上传文件。","intent":"tool:comparar-pdf","source":"base","split":"train"}
+{"text":"看两个PDF哪里改了","intent":"tool:comparar-pdf","source":"base","split":"train"}
+{"text":"核对合同新旧版本的差别","intent":"tool:comparar-pdf","source":"base","split":"train"}
+{"text":"涂黑 PDF","intent":"tool:censurar-pdf","source":"base","split":"train"}
+{"text":"删除敏感信息","intent":"tool:censurar-pdf","source":"base","split":"train"}
+{"text":"涂黑 PDF 的 3 个步骤","intent":"tool:censurar-pdf","source":"base","split":"train"}
+{"text":"遮盖 PDF 中的姓名、身份证号、电话或邮箱，并真正删除它们，而不只是在上面盖个方块。可一次性搜索并标记全部。免费且无需上传文件。","intent":"tool:censurar-pdf","source":"base","split":"train"}
+{"text":"把pdf里的身份证号遮住","intent":"tool:censurar-pdf","source":"base","split":"train"}
+{"text":"pdf里的个人信息打码","intent":"tool:censurar-pdf","source":"base","split":"train"}
+{"text":"签署 PDF","intent":"tool:firmar-pdf","source":"base","split":"train"}
+{"text":"手写或上传签名","intent":"tool:firmar-pdf","source":"base","split":"train"}
+{"text":"签署 PDF 的 3 个步骤","intent":"tool:firmar-pdf","source":"base","split":"train"}
+{"text":"在浏览器中签署 PDF：用手指或鼠标手写签名、打字输入或上传照片，并放到任意位置。免费且无需上传文件。","intent":"tool:firmar-pdf","source":"base","split":"train"}
+{"text":"不打印直接签合同","intent":"tool:firmar-pdf","source":"base","split":"train"}
+{"text":"用手指签名","intent":"tool:firmar-pdf","source":"base","split":"train"}
+{"text":"裁剪 PDF","intent":"tool:recortar-pdf","source":"base","split":"train"}
+{"text":"去除边距或保留区域","intent":"tool:recortar-pdf","source":"base","split":"train"}
+{"text":"裁剪 PDF 的 3 个步骤","intent":"tool:recortar-pdf","source":"base","split":"train"}
+{"text":"裁剪 PDF 页面：一键去除空白边距，或手动选择要保留的区域。免费且无需上传文件。","intent":"tool:recortar-pdf","source":"base","split":"train"}
+{"text":"去掉PDF的白边","intent":"tool:recortar-pdf","source":"base","split":"train"}
+{"text":"把PDF页面边缘裁掉","intent":"tool:recortar-pdf","source":"base","split":"train"}
+{"text":"压缩 PDF","intent":"tool:comprimir-pdf","source":"base","split":"train"}
+{"text":"减小 PDF 体积","intent":"tool:comprimir-pdf","source":"base","split":"train"}
+{"text":"压缩 PDF 的 3 个步骤","intent":"tool:comprimir-pdf","source":"base","split":"train"}
+{"text":"在浏览器中减小 PDF 体积：无损压缩，或针对扫描件最大限度压缩。免费、无需注册、无需上传文件。","intent":"tool:comprimir-pdf","source":"base","split":"train"}
+{"text":"pdf太大发不出去","intent":"tool:comprimir-pdf","source":"base","split":"train"}
+{"text":"电子税务局提示文件太大","intent":"tool:comprimir-pdf","source":"base","split":"train"}
+{"text":"pdf太大传不上去","intent":"tool:comprimir-pdf","source":"base","split":"train"}
+{"text":"把pdf压到2m以下","intent":"tool:comprimir-pdf","source":"base","split":"train"}
+{"text":"pdf怎么变小","intent":"tool:comprimir-pdf","source":"base","split":"train"}
+{"text":"邮箱附件放不下pdf","intent":"tool:comprimir-pdf","source":"base","split":"train"}
+{"text":"为 PDF 设置密码","intent":"tool:proteger-pdf","source":"base","split":"train"}
+{"text":"给 PDF 加密码","intent":"tool:proteger-pdf","source":"base","split":"train"}
+{"text":"为 PDF 设置密码的 3 个步骤","intent":"tool:proteger-pdf","source":"base","split":"train"}
+{"text":"用 AES-256 加密为 PDF 设置密码，并决定是否允许打印、复制或修改。免费、无需注册、无需上传文件。","intent":"tool:proteger-pdf","source":"base","split":"train"}
+{"text":"别人没有密码打不开我的pdf","intent":"tool:proteger-pdf","source":"base","split":"train"}
+{"text":"解锁 PDF","intent":"tool:desbloquear-pdf","source":"base","split":"train"}
+{"text":"移除 PDF 密码","intent":"tool:desbloquear-pdf","source":"base","split":"train"}
+{"text":"解锁 PDF 的 3 个步骤","intent":"tool:desbloquear-pdf","source":"base","split":"train"}
+{"text":"移除你知道密码的 PDF 的密码，或解除打印和复制限制。免费、无需注册、无需上传文件。","intent":"tool:desbloquear-pdf","source":"base","split":"train"}
+{"text":"pdf要输密码我知道密码","intent":"tool:desbloquear-pdf","source":"base","split":"train"}
+{"text":"去掉别人发来的pdf的密码","intent":"tool:desbloquear-pdf","source":"base","split":"train"}
+{"text":"修复 PDF","intent":"tool:reparar-pdf","source":"base","split":"train"}
+{"text":"恢复打不开的 PDF","intent":"tool:reparar-pdf","source":"base","split":"train"}
+{"text":"修复 PDF 的 3 个步骤","intent":"tool:reparar-pdf","source":"base","split":"train"}
+{"text":"修复打不开或报错的损坏 PDF：在浏览器中重建其内部结构。免费、无需注册、无需上传文件。","intent":"tool:reparar-pdf","source":"base","split":"train"}
+{"text":"pdf打不开","intent":"tool:reparar-pdf","source":"base","split":"train"}
+{"text":"pdf打开是空白","intent":"tool:reparar-pdf","source":"base","split":"train"}
+{"text":"pdf显示黑屏或报错","intent":"tool:reparar-pdf","source":"base","split":"train"}
+{"text":"修复损坏的pdf","intent":"tool:reparar-pdf","source":"base","split":"train"}
+{"text":"PDF 转 PDF/A","intent":"tool:pdf-a-pdfa","source":"base","split":"train"}
+{"text":"长期归档格式","intent":"tool:pdf-a-pdfa","source":"base","split":"train"}
+{"text":"将 PDF 转为 PDF/A 的 3 个步骤","intent":"tool:pdf-a-pdfa","source":"base","split":"train"}
+{"text":"把 PDF 转换为政府机构、法院和大学要求的 PDF/A-2b 归档格式：嵌入字体和颜色。免费、无需注册、无需上传文件。","intent":"tool:pdf-a-pdfa","source":"base","split":"train"}
+{"text":"法院要求提交pdf/a","intent":"tool:pdf-a-pdfa","source":"base","split":"train"}
+{"text":"归档或网上提交用的pdf","intent":"tool:pdf-a-pdfa","source":"base","split":"train"}
+{"text":"压缩图片","intent":"tool:comprimir-imagen","source":"base","split":"train"}
+{"text":"更轻巧的照片","intent":"tool:comprimir-imagen","source":"base","split":"train"}
+{"text":"压缩图片的 3 个步骤","intent":"tool:comprimir-imagen","source":"base","split":"train"}
+{"text":"在看不出差别的情况下减小照片和图片体积：支持 JPG、PNG 和 WebP，可批量处理。免费、无需注册，不会上传到任何服务器。","intent":"tool:comprimir-imagen","source":"base","split":"train"}
+{"text":"照片太大怎么变小","intent":"tool:comprimir-imagen","source":"base","split":"train"}
+{"text":"照片太大填表传不上去","intent":"tool:comprimir-imagen","source":"base","split":"train"}
+{"text":"照片压到200k以内","intent":"tool:comprimir-imagen","source":"base","split":"train"}
+{"text":"网站提示照片太大不收","intent":"tool:comprimir-imagen","source":"base","split":"train"}
+{"text":"调整图片尺寸","intent":"tool:redimensionar-imagen","source":"base","split":"train"}
+{"text":"更改照片尺寸","intent":"tool:redimensionar-imagen","source":"base","split":"train"}
+{"text":"调整图片尺寸的 3 个步骤","intent":"tool:redimensionar-imagen","source":"base","split":"train"}
+{"text":"按精确像素或百分比调整一张或多张图片的尺寸，并保持比例。免费且无需上传照片。","intent":"tool:redimensionar-imagen","source":"base","split":"train"}
+{"text":"改照片的长宽","intent":"tool:redimensionar-imagen","source":"base","split":"train"}
+{"text":"把图片改成指定像素宽度","intent":"tool:redimensionar-imagen","source":"base","split":"train"}
+{"text":"裁剪图片","intent":"tool:recortar-imagen","source":"base","split":"train"}
+{"text":"自由或 1:1、4:3、16:9…","intent":"tool:recortar-imagen","source":"base","split":"train"}
+{"text":"裁剪图片的 3 个步骤","intent":"tool:recortar-imagen","source":"base","split":"train"}
+{"text":"拖动裁剪框，或使用固定比例（头像用正方形，封面用 16:9）裁剪照片。免费、快速，无需上传图片。","intent":"tool:recortar-imagen","source":"base","split":"train"}
+{"text":"把照片裁成正方形","intent":"tool:recortar-imagen","source":"base","split":"train"}
+{"text":"只保留照片中间的部分","intent":"tool:recortar-imagen","source":"base","split":"train"}
+{"text":"照片构图不好想裁一下","intent":"tool:recortar-imagen","source":"base","split":"train"}
+{"text":"旋转和翻转图片","intent":"tool:rotar-imagen","source":"base","split":"train"}
+{"text":"旋转 90° 或翻转","intent":"tool:rotar-imagen","source":"base","split":"train"}
+{"text":"旋转图片的 3 个步骤","intent":"tool:rotar-imagen","source":"base","split":"train"}
+{"text":"把照片向左或向右旋转 90°，或像镜子一样翻转，可以处理一张或多张。免费且无需上传图片。","intent":"tool:rotar-imagen","source":"base","split":"train"}
+{"text":"照片是横的","intent":"tool:rotar-imagen","source":"base","split":"train"}
+{"text":"把照片摆正","intent":"tool:rotar-imagen","source":"base","split":"train"}
+{"text":"图片转个方向","intent":"tool:rotar-imagen","source":"base","split":"train"}
+{"text":"二维码识别器","intent":"tool:leer-codigo-qr","source":"base","split":"train"}
+{"text":"用相机或照片扫描二维码","intent":"tool:leer-codigo-qr","source":"base","split":"train"}
+{"text":"3 步读取二维码","intent":"tool:leer-codigo-qr","source":"base","split":"train"}
+{"text":"用手机或电脑的相机，或从照片、截图在线扫描二维码：打开链接、复制文本、保存联系人、查看 Wi-Fi 密码。完全免费，无需下载或安装任何应用。","intent":"tool:leer-codigo-qr","source":"base","split":"train"}
+{"text":"不用App扫二维码","intent":"tool:leer-codigo-qr","source":"base","split":"train"}
+{"text":"识别截图里的二维码","intent":"tool:leer-codigo-qr","source":"base","split":"train"}
+{"text":"PDF 摘要","intent":"tool:resumir-pdf","source":"base","split":"train"}
+{"text":"PDF 或文本的要点","intent":"tool:resumir-pdf","source":"base","split":"train"}
+{"text":"3 步生成 PDF 摘要","intent":"tool:resumir-pdf","source":"base","split":"train"}
+{"text":"几秒钟内为 PDF、Word 或文本生成摘要，提取要点和关键词，支持 12 种语言。免费、无需注册、无需上传文件。","intent":"tool:resumir-pdf","source":"base","split":"train"}
+{"text":"长文档帮我总结一下","intent":"tool:resumir-pdf","source":"base","split":"train"}
+{"text":"PDF的主要内容","intent":"tool:resumir-pdf","source":"base","split":"train"}
+{"text":"压缩文件（ZIP 和 7Z）","intent":"tool:comprimir-archivos","source":"base","split":"train"}
+{"text":"创建 ZIP 或 7Z","intent":"tool:comprimir-archivos","source":"base","split":"train"}
+{"text":"将文件压缩为 ZIP 或 7Z 的 3 个步骤","intent":"tool:comprimir-archivos","source":"base","split":"train"}
+{"text":"在浏览器中用你的文件或文件夹创建 ZIP 或 7Z，可选 AES-256 密码。免费、无需注册、无需上传任何内容。","intent":"tool:comprimir-archivos","source":"base","split":"train"}
+{"text":"打包成ZIP压缩包","intent":"tool:comprimir-archivos","source":"base","split":"train"}
+{"text":"整个文件夹打包发送","intent":"tool:comprimir-archivos","source":"base","split":"train"}
+{"text":"解压 RAR、ZIP 和 7Z","intent":"tool:descomprimir-archivos","source":"base","split":"train"}
+{"text":"打开 RAR、ZIP 和 7Z","intent":"tool:descomprimir-archivos","source":"base","split":"train"}
+{"text":"解压 RAR、ZIP 或 7Z 的 3 个步骤","intent":"tool:descomprimir-archivos","source":"base","split":"train"}
+{"text":"在浏览器中解压 RAR、ZIP、7Z、TAR 和 GZ 文件，包括有密码的文件。免费、无需安装、无需上传文件。","intent":"tool:descomprimir-archivos","source":"base","split":"train"}
+{"text":"手机上打开ZIP","intent":"tool:descomprimir-archivos","source":"base","split":"train"}
+{"text":"解开RAR或7z","intent":"tool:descomprimir-archivos","source":"base","split":"train"}
+{"text":"OCR：识别文字","intent":"tool:ocr-pdf","source":"base","split":"train"}
+{"text":"识别扫描件和照片中的文字","intent":"tool:ocr-pdf","source":"base","split":"train"}
+{"text":"用 OCR 识别文字的 3 个步骤","intent":"tool:ocr-pdf","source":"base","split":"train"}
+{"text":"识别扫描 PDF 或照片中的文字，转换为可编辑文本或可搜索的 PDF。支持中文在内的 12 种语言，免费且无需上传文件。","intent":"tool:ocr-pdf","source":"base","split":"train"}
+{"text":"扫描的PDF复制不了文字","intent":"tool:ocr-pdf","source":"base","split":"train"}
+{"text":"让扫描版PDF可以搜索","intent":"tool:ocr-pdf","source":"base","split":"train"}
+{"text":"图片转 PDF","intent":"tool:imagen-a-pdf","source":"base","split":"train"}
+{"text":"把照片合成一个 PDF","intent":"tool:imagen-a-pdf","source":"base","split":"train"}
+{"text":"图片转 PDF 的 3 个步骤","intent":"tool:imagen-a-pdf","source":"base","split":"train"}
+{"text":"把 JPG、PNG 或 WebP 照片和图片转换为 PDF，并把多张合成一个文档。免费、无需注册、无需上传照片。","intent":"tool:imagen-a-pdf","source":"base","split":"train"}
+{"text":"身份证照片转成pdf","intent":"tool:imagen-a-pdf","source":"base","split":"train"}
+{"text":"几张照片做成一个pdf","intent":"tool:imagen-a-pdf","source":"base","split":"train"}
+{"text":"手机照片转成pdf文档","intent":"tool:imagen-a-pdf","source":"base","split":"train"}
+{"text":"PDF 转 JPG","intent":"tool:pdf-a-jpg","source":"base","split":"train"}
+{"text":"每页转为一张图片","intent":"tool:pdf-a-jpg","source":"base","split":"train"}
+{"text":"PDF 转 JPG 的 3 个步骤","intent":"tool:pdf-a-jpg","source":"base","split":"train"}
+{"text":"把 PDF 的每一页转换为高质量的 JPG 或 PNG 图片。免费、无需注册、无需上传文档。","intent":"tool:pdf-a-jpg","source":"base","split":"train"}
+{"text":"把pdf每页变成图片","intent":"tool:pdf-a-jpg","source":"base","split":"train"}
+{"text":"pdf保存成图片","intent":"tool:pdf-a-jpg","source":"base","split":"train"}
+{"text":"PDF 转 Word","intent":"tool:pdf-a-word","source":"base","split":"train"}
+{"text":"可编辑文档（.docx）","intent":"tool:pdf-a-word","source":"base","split":"train"}
+{"text":"PDF 转 Word 的 3 个步骤","intent":"tool:pdf-a-word","source":"base","split":"train"}
+{"text":"把 PDF 转换为可编辑的 Word 文档（.docx）：保留标题、粗体、列表、表格和图片。免费、无需注册、无需上传文件。","intent":"tool:pdf-a-word","source":"base","split":"train"}
+{"text":"PDF转成Word来改","intent":"tool:pdf-a-word","source":"base","split":"train"}
+{"text":"PDF变成docx","intent":"tool:pdf-a-word","source":"base","split":"train"}
+{"text":"PDF 转 Excel","intent":"tool:pdf-a-excel","source":"base","split":"train"}
+{"text":"表格转为电子表格","intent":"tool:pdf-a-excel","source":"base","split":"train"}
+{"text":"PDF 转 Excel 的 3 个步骤","intent":"tool:pdf-a-excel","source":"base","split":"train"}
+{"text":"把 PDF 中的表格转换为 Excel 工作表（.xlsx）：列各就其位，数字可直接求和。非常适合对账单、发票和报表。免费且无需上传文件。","intent":"tool:pdf-a-excel","source":"base","split":"train"}
+{"text":"把PDF里的表格弄到Excel","intent":"tool:pdf-a-excel","source":"base","split":"train"}
+{"text":"银行流水PDF转表格","intent":"tool:pdf-a-excel","source":"base","split":"train"}
+{"text":"Word 转 PDF","intent":"tool:word-a-pdf","source":"base","split":"train"}
+{"text":".docx 文档转 PDF","intent":"tool:word-a-pdf","source":"base","split":"train"}
+{"text":"Word 转 PDF 的 3 个步骤","intent":"tool:word-a-pdf","source":"base","split":"train"}
+{"text":"在浏览器中把 Word 文档（.docx）转换为 PDF：支持标题、粗体、列表、表格和图片。免费、无需注册、无需上传文件。","intent":"tool:word-a-pdf","source":"base","split":"train"}
+{"text":"Word文档存成PDF","intent":"tool:word-a-pdf","source":"base","split":"train"}
+{"text":"docx转PDF","intent":"tool:word-a-pdf","source":"base","split":"train"}
+{"text":"Excel 转 PDF","intent":"tool:excel-a-pdf","source":"base","split":"train"}
+{"text":".xlsx 工作表转 PDF","intent":"tool:excel-a-pdf","source":"base","split":"train"}
+{"text":"Excel 转 PDF 的 3 个步骤","intent":"tool:excel-a-pdf","source":"base","split":"train"}
+{"text":"把 Excel 工作簿（.xlsx）转换为 PDF：每个工作表转为表格，每页重复表头，列多时使用横向页面。免费且无需上传文件。","intent":"tool:excel-a-pdf","source":"base","split":"train"}
+{"text":"Excel表格存成PDF","intent":"tool:excel-a-pdf","source":"base","split":"train"}
+{"text":"xlsx转PDF","intent":"tool:excel-a-pdf","source":"base","split":"train"}
+{"text":"PDF 转文字","intent":"tool:pdf-a-texto","source":"base","split":"train"}
+{"text":"提取 PDF 中的文字","intent":"tool:pdf-a-texto","source":"base","split":"train"}
+{"text":"提取 PDF 文字的 3 个步骤","intent":"tool:pdf-a-texto","source":"base","split":"train"}
+{"text":"提取 PDF 中的文字，下载为 TXT 或一键复制。免费、无需注册、无需上传文件。","intent":"tool:pdf-a-texto","source":"base","split":"train"}
+{"text":"把PDF全部文字导出","intent":"tool:pdf-a-texto","source":"base","split":"train"}
+{"text":"PDF内容存成txt文件","intent":"tool:pdf-a-texto","source":"base","split":"train"}
+{"text":"生成和读取二维码","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
+{"text":"生成和扫描二维码","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
+{"text":"生成二维码的 3 个步骤","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
+{"text":"为链接或文字生成二维码，用密码加以保护，并用相机或从图片中读取。免费且无需注册。","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
+{"text":"给店铺做个二维码","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
+{"text":"网址或菜单的二维码","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
+{"text":"分享WiFi的二维码","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
+{"text":"调整 PDF 页面顺序","intent":"tool:ordenar-paginas-pdf","source":"base","split":"train"}
+{"text":"调整页面顺序","intent":"tool:ordenar-paginas-pdf","source":"base","split":"train"}
+{"text":"三步调整 PDF 页面顺序","intent":"tool:ordenar-paginas-pdf","source":"base","split":"train"}
+{"text":"一边预览每一页，一边调整 PDF 页面顺序并删除多余页面。免费、无需注册、无需上传文档。","intent":"tool:ordenar-paginas-pdf","source":"base","split":"train"}
+{"text":"调整PDF页面顺序","intent":"tool:ordenar-paginas-pdf","source":"base","split":"train"}
+{"text":"把PDF的页重新排列","intent":"tool:ordenar-paginas-pdf","source":"base","split":"train"}
+{"text":"为 PDF 添加页码","intent":"tool:numerar-paginas-pdf","source":"base","split":"train"}
+{"text":"添加页码","intent":"tool:numerar-paginas-pdf","source":"base","split":"train"}
+{"text":"三步为 PDF 添加页码","intent":"tool:numerar-paginas-pdf","source":"base","split":"train"}
+{"text":"为 PDF 添加页码，位置可选底部居中或右下，格式可选“1, 2, 3”或“1 / 10”。免费、无需注册、无需上传文件。","intent":"tool:numerar-paginas-pdf","source":"base","split":"train"}
+{"text":"给PDF加页码","intent":"tool:numerar-paginas-pdf","source":"base","split":"train"}
+{"text":"文档每页标上编号","intent":"tool:numerar-paginas-pdf","source":"base","split":"train"}
+{"text":"PDF 添加水印","intent":"tool:marca-de-agua-pdf","source":"base","split":"train"}
+{"text":"在每页加上文字","intent":"tool:marca-de-agua-pdf","source":"base","split":"train"}
+{"text":"三步为 PDF 添加水印","intent":"tool:marca-de-agua-pdf","source":"base","split":"train"}
+{"text":"在 PDF 的每一页加上文字水印，例如“CONFIDENTIAL”或“COPY”。免费、无需注册、无需上传文档。","intent":"tool:marca-de-agua-pdf","source":"base","split":"train"}
+{"text":"在PDF上加“草稿”或“复印件”字样","intent":"tool:marca-de-agua-pdf","source":"base","split":"train"}
+{"text":"PDF文件加水印","intent":"tool:marca-de-agua-pdf","source":"base","split":"train"}
+{"text":"JPG 转 PNG","intent":"tool:jpg-a-png","source":"base","split":"train"}
+{"text":"将图片转为 PNG","intent":"tool:jpg-a-png","source":"base","split":"train"}
+{"text":"三步将 JPG 转换为 PNG","intent":"tool:jpg-a-png","source":"base","split":"train"}
+{"text":"将 JPG 图片（以及 WebP、GIF、BMP）无损转换为 PNG。可一次转换多张，免费、无需注册、无需上传照片。","intent":"tool:jpg-a-png","source":"base","split":"train"}
+{"text":"JPG照片转PNG","intent":"tool:jpg-a-png","source":"base","split":"train"}
+{"text":"jpeg存成png","intent":"tool:jpg-a-png","source":"base","split":"train"}
+{"text":"PNG 转 JPG","intent":"tool:png-a-jpg","source":"base","split":"train"}
+{"text":"将图片转为 JPG","intent":"tool:png-a-jpg","source":"base","split":"train"}
+{"text":"三步将 PNG 转换为 JPG","intent":"tool:png-a-jpg","source":"base","split":"train"}
+{"text":"将 PNG 图片（以及 WebP、GIF、BMP）转换为 JPG，体积更小、随处都能打开。可一次转换多张，免费且无需上传。","intent":"tool:png-a-jpg","source":"base","split":"train"}
+{"text":"PNG转JPG","intent":"tool:png-a-jpg","source":"base","split":"train"}
+{"text":"截图PNG存成JPG","intent":"tool:png-a-jpg","source":"base","split":"train"}
+{"text":"图片转 WebP","intent":"tool:imagen-a-webp","source":"base","split":"train"}
+{"text":"将图片转为 WebP","intent":"tool:imagen-a-webp","source":"base","split":"train"}
+{"text":"三步将图片转换为 WebP","intent":"tool:imagen-a-webp","source":"base","split":"train"}
+{"text":"将 JPG、PNG 等图片转换为 WebP——更轻巧、让网站加载更快的现代格式。免费且无需上传。","intent":"tool:imagen-a-webp","source":"base","split":"train"}
+{"text":"照片转WebP","intent":"tool:imagen-a-webp","source":"base","split":"train"}
+{"text":"博客用WebP格式保存","intent":"tool:imagen-a-webp","source":"base","split":"train"}
+{"text":"旋转视频","intent":"tool:girar-video","source":"base","split":"train"}
+{"text":"转正或翻转视频","intent":"tool:girar-video","source":"base","split":"train"}
+{"text":"三步旋转视频","intent":"tool:girar-video","source":"base","split":"train"}
+{"text":"把横着拍或倒着拍的视频旋转 90° 或水平翻转，不重新编码，画质不变。免费，无需上传视频。","intent":"tool:girar-video","source":"base","split":"train"}
+{"text":"视频转 GIF","intent":"tool:video-a-gif","source":"base","split":"train"}
+{"text":"把一段视频做成 GIF","intent":"tool:video-a-gif","source":"base","split":"train"}
+{"text":"三步把视频做成 GIF","intent":"tool:video-a-gif","source":"base","split":"train"}
+{"text":"把视频中的一段做成 GIF 动图：可选开始、结束、宽度和流畅度。免费、无水印，也无需上传视频。","intent":"tool:video-a-gif","source":"base","split":"train"}
+{"text":"合并视频","intent":"tool:unir-videos","source":"base","split":"train"}
+{"text":"多个视频合成一个","intent":"tool:unir-videos","source":"base","split":"train"}
+{"text":"三步合并视频","intent":"tool:unir-videos","source":"base","split":"train"}
+{"text":"把两个或更多视频合成一个，用箭头调整顺序，一次最多 20 个。免费、无水印，不会把视频上传到任何服务器。","intent":"tool:unir-videos","source":"base","split":"train"}
+{"text":"批量重命名文件","intent":"tool:renombrar-archivos","source":"base","split":"train"}
+{"text":"一次改很多文件名","intent":"tool:renombrar-archivos","source":"base","split":"train"}
+{"text":"三步批量重命名文件","intent":"tool:renombrar-archivos","source":"base","split":"train"}
+{"text":"一次给大量文件改名：查找替换、在开头或结尾加文字、编号以及大小写转换。免费，无需上传文件。","intent":"tool:renombrar-archivos","source":"base","split":"train"}
+{"text":"图片转 BMP","intent":"tool:imagen-a-bmp","source":"base","split":"train"}
+{"text":"无压缩位图","intent":"tool:imagen-a-bmp","source":"base","split":"train"}
+{"text":"三步把图片转成 BMP","intent":"tool:imagen-a-bmp","source":"base","split":"train"}
+{"text":"把 JPG、PNG 或 WebP 图片转成 BMP，即一些软件和设备要求的无压缩位图。可多张同时转换，免费，无需上传。","intent":"tool:imagen-a-bmp","source":"base","split":"train"}
+{"text":"几个pdf怎么合成一个","intent":"tool:unir-pdf","source":"manual","split":"train"}
+{"text":"把三个pdf拼在一起","intent":"tool:unir-pdf","source":"manual","split":"train"}
+{"text":"合并pdf文件","intent":"tool:unir-pdf","source":"manual","split":"train"}
+{"text":"多个pdf变成一个文件","intent":"tool:unir-pdf","source":"manual","split":"train"}
+{"text":"把两份pdf接起来","intent":"tool:unir-pdf","source":"manual","split":"train"}
+{"text":"把pdf拆成两个","intent":"tool:dividir-pdf","source":"manual","split":"train"}
+{"text":"pdf太长只要一部分","intent":"tool:dividir-pdf","source":"manual","split":"train"}
+{"text":"把第2到4页单独存","intent":"tool:dividir-pdf","source":"manual","split":"train"}
+{"text":"每一页分别保存成pdf","intent":"tool:dividir-pdf","source":"manual","split":"train"}
+{"text":"pdf页面是横的","intent":"tool:rotar-pdf","source":"manual","split":"train"}
+{"text":"把pdf转个方向","intent":"tool:rotar-pdf","source":"manual","split":"train"}
+{"text":"pdf倒了怎么转过来","intent":"tool:rotar-pdf","source":"manual","split":"train"}
+{"text":"旋转pdf的某一页","intent":"tool:rotar-pdf","source":"manual","split":"train"}
+{"text":"用手机拍纸质文件变成扫描件","intent":"tool:escanear-documento","source":"manual","split":"train"}
+{"text":"没有扫描仪怎么办","intent":"tool:escanear-documento","source":"manual","split":"train"}
+{"text":"用相机扫描文件","intent":"tool:escanear-documento","source":"manual","split":"train"}
+{"text":"把收据扫描一下","intent":"tool:escanear-documento","source":"manual","split":"train"}
+{"text":"填写pdf表格","intent":"tool:llenar-formulario-pdf","source":"manual","split":"train"}
+{"text":"在pdf的空格里打字","intent":"tool:llenar-formulario-pdf","source":"manual","split":"train"}
+{"text":"在pdf上加文字","intent":"tool:editar-pdf","source":"manual","split":"train"}
+{"text":"修改pdf内容","intent":"tool:editar-pdf","source":"manual","split":"train"}
+{"text":"在pdf上写日期","intent":"tool:editar-pdf","source":"manual","split":"train"}
+{"text":"给pdf做批注","intent":"tool:editar-pdf","source":"manual","split":"train"}
+{"text":"把pdf里的图片拿出来","intent":"tool:extraer-imagenes-pdf","source":"manual","split":"train"}
+{"text":"保存pdf中的照片","intent":"tool:extraer-imagenes-pdf","source":"manual","split":"train"}
+{"text":"导出pdf里的图","intent":"tool:extraer-imagenes-pdf","source":"manual","split":"train"}
+{"text":"两个pdf有什么不同","intent":"tool:comparar-pdf","source":"manual","split":"train"}
+{"text":"对比两版合同","intent":"tool:comparar-pdf","source":"manual","split":"train"}
+{"text":"看看pdf被改了哪里","intent":"tool:comparar-pdf","source":"manual","split":"train"}
+{"text":"涂黑pdf上的敏感信息","intent":"tool:censurar-pdf","source":"manual","split":"eval"}
+{"text":"隐藏pdf中的银行卡号","intent":"tool:censurar-pdf","source":"manual","split":"train"}
+{"text":"在pdf上签名","intent":"tool:firmar-pdf","source":"manual","split":"train"}
+{"text":"合同上加我的签名","intent":"tool:firmar-pdf","source":"manual","split":"train"}
+{"text":"不用打印机签字","intent":"tool:firmar-pdf","source":"manual","split":"train"}
+{"text":"给pdf加电子签名","intent":"tool:firmar-pdf","source":"manual","split":"train"}
+{"text":"裁掉页面边缘","intent":"tool:recortar-pdf","source":"manual","split":"train"}
+{"text":"裁剪pdf页面","intent":"tool:recortar-pdf","source":"manual","split":"train"}
+{"text":"pdf太大了怎么变小","intent":"tool:comprimir-pdf","source":"manual","split":"train"}
+{"text":"减小pdf文件大小","intent":"tool:comprimir-pdf","source":"manual","split":"train"}
+{"text":"把pdf压到1mb以下","intent":"tool:comprimir-pdf","source":"manual","split":"eval"}
+{"text":"pdf体积太大上传不了","intent":"tool:comprimir-pdf","source":"manual","split":"train"}
+{"text":"压缩pdf","intent":"tool:comprimir-pdf","source":"manual","split":"eval"}
+{"text":"给pdf设置密码","intent":"tool:proteger-pdf","source":"manual","split":"train"}
+{"text":"锁住pdf","intent":"tool:proteger-pdf","source":"manual","split":"train"}
+{"text":"加密pdf文件","intent":"tool:proteger-pdf","source":"manual","split":"train"}
+{"text":"pdf的密码不想要了","intent":"tool:desbloquear-pdf","source":"manual","split":"train"}
+{"text":"我知道密码想取消pdf保护","intent":"tool:desbloquear-pdf","source":"manual","split":"eval"}
+{"text":"解除pdf加密","intent":"tool:desbloquear-pdf","source":"manual","split":"train"}
+{"text":"pdf损坏了打不开","intent":"tool:reparar-pdf","source":"manual","split":"eval"}
+{"text":"修复坏掉的pdf","intent":"tool:reparar-pdf","source":"manual","split":"train"}
+{"text":"pdf文件出错怎么恢复","intent":"tool:reparar-pdf","source":"manual","split":"train"}
+{"text":"算文件的sha256","intent":"tool:calcular-hash","source":"manual","split":"train"}
+{"text":"检查文件有没有被改过","intent":"tool:calcular-hash","source":"manual","split":"train"}
+{"text":"文件的哈希值","intent":"tool:calcular-hash","source":"manual","split":"eval"}
+{"text":"转成pdf/a格式","intent":"tool:pdf-a-pdfa","source":"manual","split":"train"}
+{"text":"长期归档用的pdf","intent":"tool:pdf-a-pdfa","source":"manual","split":"train"}
+{"text":"要求提交pdfa格式","intent":"tool:pdf-a-pdfa","source":"manual","split":"train"}
+{"text":"总结一下这个pdf","intent":"tool:resumir-pdf","source":"manual","split":"train"}
+{"text":"长文档太长帮我概括","intent":"tool:resumir-pdf","source":"manual","split":"train"}
+{"text":"提取pdf的要点","intent":"tool:resumir-pdf","source":"manual","split":"train"}
+{"text":"扫描的pdf里文字没法选","intent":"tool:ocr-pdf","source":"manual","split":"train"}
+{"text":"让扫描件可以搜索","intent":"tool:ocr-pdf","source":"manual","split":"train"}
+{"text":"识别扫描pdf中的文字","intent":"tool:ocr-pdf","source":"manual","split":"train"}
+{"text":"把最后一页放到前面","intent":"tool:ordenar-paginas-pdf","source":"manual","split":"train"}
+{"text":"重新排列pdf页面","intent":"tool:ordenar-paginas-pdf","source":"manual","split":"train"}
+{"text":"给pdf页面编号","intent":"tool:numerar-paginas-pdf","source":"manual","split":"train"}
+{"text":"页脚加页码","intent":"tool:numerar-paginas-pdf","source":"manual","split":"train"}
+{"text":"给文档加上页码","intent":"tool:numerar-paginas-pdf","source":"manual","split":"train"}
+{"text":"给pdf加水印","intent":"tool:marca-de-agua-pdf","source":"manual","split":"train"}
+{"text":"每页都写上机密","intent":"tool:marca-de-agua-pdf","source":"manual","split":"eval"}
+{"text":"在pdf上盖个章","intent":"tool:marca-de-agua-pdf","source":"manual","split":"train"}
+{"text":"照片转pdf","intent":"tool:imagen-a-pdf","source":"manual","split":"train"}
+{"text":"把图片做成pdf","intent":"tool:imagen-a-pdf","source":"manual","split":"train"}
+{"text":"几张照片合成一个pdf","intent":"tool:imagen-a-pdf","source":"manual","split":"eval"}
+{"text":"jpg转pdf","intent":"tool:imagen-a-pdf","source":"manual","split":"train"}
+{"text":"pdf转成图片","intent":"tool:pdf-a-jpg","source":"manual","split":"train"}
+{"text":"把pdf的一页存成jpg","intent":"tool:pdf-a-jpg","source":"manual","split":"eval"}
+{"text":"pdf转png","intent":"tool:pdf-a-jpg","source":"manual","split":"train"}
+{"text":"把pdf变成可以编辑的word","intent":"tool:pdf-a-word","source":"manual","split":"train"}
+{"text":"pdf转docx","intent":"tool:pdf-a-word","source":"manual","split":"train"}
+{"text":"想在word里编辑pdf","intent":"tool:pdf-a-word","source":"manual","split":"train"}
+{"text":"pdf里的表格转excel","intent":"tool:pdf-a-excel","source":"manual","split":"eval"}
+{"text":"把银行流水pdf转成表格","intent":"tool:pdf-a-excel","source":"manual","split":"train"}
+{"text":"pdf转电子表格","intent":"tool:pdf-a-excel","source":"manual","split":"train"}
+{"text":"word转pdf","intent":"tool:word-a-pdf","source":"manual","split":"train"}
+{"text":"docx保存成pdf","intent":"tool:word-a-pdf","source":"manual","split":"train"}
+{"text":"把简历从word转成pdf","intent":"tool:word-a-pdf","source":"manual","split":"train"}
+{"text":"excel转pdf","intent":"tool:excel-a-pdf","source":"manual","split":"train"}
+{"text":"表格保存为pdf","intent":"tool:excel-a-pdf","source":"manual","split":"train"}
+{"text":"幻灯片转pdf","intent":"tool:powerpoint-a-pdf","source":"manual","split":"train"}
+{"text":"pptx转成pdf","intent":"tool:powerpoint-a-pdf","source":"manual","split":"eval"}
+{"text":"把演示文稿存成pdf","intent":"tool:powerpoint-a-pdf","source":"manual","split":"train"}
+{"text":"pdf转成幻灯片","intent":"tool:pdf-a-powerpoint","source":"manual","split":"train"}
+{"text":"pdf转pptx","intent":"tool:pdf-a-powerpoint","source":"manual","split":"train"}
+{"text":"用pdf做一个演示文稿","intent":"tool:pdf-a-powerpoint","source":"manual","split":"train"}
+{"text":"csv用excel打开","intent":"tool:csv-a-excel","source":"manual","split":"train"}
+{"text":"csv转xlsx","intent":"tool:csv-a-excel","source":"manual","split":"train"}
+{"text":"csv打开全在一列","intent":"tool:csv-a-excel","source":"manual","split":"eval"}
+{"text":"excel另存为csv","intent":"tool:excel-a-csv","source":"manual","split":"train"}
+{"text":"xlsx转csv","intent":"tool:excel-a-csv","source":"manual","split":"train"}
+{"text":"把表格导出成csv","intent":"tool:excel-a-csv","source":"manual","split":"train"}
+{"text":"提取pdf里的文字","intent":"tool:pdf-a-texto","source":"manual","split":"eval"}
+{"text":"把pdf的文字全部复制出来","intent":"tool:pdf-a-texto","source":"manual","split":"train"}
+{"text":"pdf转txt","intent":"tool:pdf-a-texto","source":"manual","split":"eval"}
+{"text":"照片太大怎么压缩","intent":"tool:comprimir-imagen","source":"manual","split":"eval"}
+{"text":"减小图片的kb","intent":"tool:comprimir-imagen","source":"manual","split":"train"}
+{"text":"压缩图片方便发送","intent":"tool:comprimir-imagen","source":"manual","split":"train"}
+{"text":"修改图片像素尺寸","intent":"tool:redimensionar-imagen","source":"manual","split":"train"}
+{"text":"把图片缩小","intent":"tool:redimensionar-imagen","source":"manual","split":"train"}
+{"text":"把照片放大","intent":"tool:redimensionar-imagen","source":"manual","split":"train"}
+{"text":"裁剪照片","intent":"tool:recortar-imagen","source":"manual","split":"train"}
+{"text":"截取图片的一部分","intent":"tool:recortar-imagen","source":"manual","split":"eval"}
+{"text":"照片只保留脸","intent":"tool:recortar-imagen","source":"manual","split":"train"}
+{"text":"旋转照片","intent":"tool:rotar-imagen","source":"manual","split":"train"}
+{"text":"照片是横着的","intent":"tool:rotar-imagen","source":"manual","split":"train"}
+{"text":"把图片翻转一下","intent":"tool:rotar-imagen","source":"manual","split":"train"}
+{"text":"抠图去背景","intent":"tool:quitar-fondo","source":"manual","split":"train"}
+{"text":"照片背景变透明","intent":"tool:quitar-fondo","source":"manual","split":"train"}
+{"text":"商品图换白底","intent":"tool:quitar-fondo","source":"manual","split":"train"}
+{"text":"证件照尺寸","intent":"tool:foto-tamano-documento","source":"manual","split":"train"}
+{"text":"护照签证照片","intent":"tool:foto-tamano-documento","source":"manual","split":"train"}
+{"text":"照片上加我的logo","intent":"tool:marca-de-agua-imagen","source":"manual","split":"train"}
+{"text":"图片加水印","intent":"tool:marca-de-agua-imagen","source":"manual","split":"train"}
+{"text":"在照片上写我的名字","intent":"tool:marca-de-agua-imagen","source":"manual","split":"train"}
+{"text":"调亮照片","intent":"tool:ajustar-imagen","source":"manual","split":"train"}
+{"text":"把图片变成黑白","intent":"tool:ajustar-imagen","source":"manual","split":"train"}
+{"text":"提高照片对比度","intent":"tool:ajustar-imagen","source":"manual","split":"train"}
+{"text":"识别图片里的文字","intent":"tool:imagen-a-texto","source":"manual","split":"train"}
+{"text":"把截图上的字提取出来","intent":"tool:imagen-a-texto","source":"manual","split":"train"}
+{"text":"jpg转png","intent":"tool:jpg-a-png","source":"manual","split":"eval"}
+{"text":"jpeg转成png","intent":"tool:jpg-a-png","source":"manual","split":"train"}
+{"text":"图片保存为png","intent":"tool:jpg-a-png","source":"manual","split":"train"}
+{"text":"png转成jpeg","intent":"tool:png-a-jpg","source":"manual","split":"eval"}
+{"text":"网站不收png格式","intent":"tool:png-a-jpg","source":"manual","split":"train"}
+{"text":"heic转jpeg","intent":"tool:heic-a-jpg","source":"manual","split":"train"}
+{"text":"打开heic照片","intent":"tool:heic-a-jpg","source":"manual","split":"train"}
+{"text":"用照片做gif","intent":"tool:imagen-a-gif","source":"manual","split":"train"}
+{"text":"图片转gif动图","intent":"tool:imagen-a-gif","source":"manual","split":"train"}
+{"text":"几张图合成动图","intent":"tool:imagen-a-gif","source":"manual","split":"train"}
+{"text":"网站用的avif图片","intent":"tool:imagen-a-avif","source":"manual","split":"train"}
+{"text":"做网站图标","intent":"tool:png-a-ico","source":"manual","split":"train"}
+{"text":"矢量图转成图片","intent":"tool:svg-a-png","source":"manual","split":"train"}
+{"text":"把svg导出为png","intent":"tool:svg-a-png","source":"manual","split":"train"}
+{"text":"打开tiff文件","intent":"tool:tiff-a-jpg","source":"manual","split":"eval"}
+{"text":"tiff转jpeg","intent":"tool:tiff-a-jpg","source":"manual","split":"train"}
+{"text":"图片转webp","intent":"tool:imagen-a-webp","source":"manual","split":"eval"}
+{"text":"jpg转webp","intent":"tool:imagen-a-webp","source":"manual","split":"eval"}
+{"text":"网站用webp图片","intent":"tool:imagen-a-webp","source":"manual","split":"train"}
+{"text":"图片转bmp","intent":"tool:imagen-a-bmp","source":"manual","split":"train"}
+{"text":"jpg转bmp","intent":"tool:imagen-a-bmp","source":"manual","split":"eval"}
+{"text":"保存成位图","intent":"tool:imagen-a-bmp","source":"manual","split":"train"}
+{"text":"识别照片里的二维码","intent":"tool:leer-codigo-qr","source":"manual","split":"train"}
+{"text":"用摄像头扫二维码","intent":"tool:leer-codigo-qr","source":"manual","split":"train"}
+{"text":"这个二维码是什么内容","intent":"tool:leer-codigo-qr","source":"manual","split":"train"}
+{"text":"生成二维码","intent":"tool:crear-codigo-qr","source":"manual","split":"train"}
+{"text":"把链接做成二维码","intent":"tool:crear-codigo-qr","source":"manual","split":"train"}
+{"text":"wifi二维码","intent":"tool:crear-codigo-qr","source":"manual","split":"train"}
+{"text":"提取视频里的声音","intent":"tool:video-a-mp3","source":"manual","split":"train"}
+{"text":"只要视频的音频","intent":"tool:video-a-mp3","source":"manual","split":"eval"}
+{"text":"转换视频格式","intent":"tool:convertir-video","source":"manual","split":"train"}
+{"text":"视频在手机上放不了","intent":"tool:convertir-video","source":"manual","split":"train"}
+{"text":"截取一段音乐","intent":"tool:recortar-audio-video","source":"manual","split":"eval"}
+{"text":"去掉录音的开头","intent":"tool:recortar-audio-video","source":"manual","split":"train"}
+{"text":"视频太大发不了微信","intent":"tool:comprimir-video","source":"manual","split":"eval"}
+{"text":"压缩mp4","intent":"tool:comprimir-video","source":"manual","split":"train"}
+{"text":"视频是横的","intent":"tool:girar-video","source":"manual","split":"train"}
+{"text":"竖拍的视频转过来","intent":"tool:girar-video","source":"manual","split":"train"}
+{"text":"视频转gif","intent":"tool:video-a-gif","source":"manual","split":"train"}
+{"text":"把一段视频做成动图","intent":"tool:video-a-gif","source":"manual","split":"train"}
+{"text":"mp4转gif","intent":"tool:video-a-gif","source":"manual","split":"train"}
+{"text":"把两个视频合在一起","intent":"tool:unir-videos","source":"manual","split":"train"}
+{"text":"拼接视频片段","intent":"tool:unir-videos","source":"manual","split":"train"}
+{"text":"视频连起来","intent":"tool:unir-videos","source":"manual","split":"eval"}
+{"text":"录音转文字","intent":"tool:audio-a-texto","source":"manual","split":"train"}
+{"text":"语音消息转成文字","intent":"tool:audio-a-texto","source":"manual","split":"train"}
+{"text":"把采访录音写成文字","intent":"tool:audio-a-texto","source":"manual","split":"train"}
+{"text":"打包成zip","intent":"tool:comprimir-archivos","source":"manual","split":"eval"}
+{"text":"压缩一个文件夹","intent":"tool:comprimir-archivos","source":"manual","split":"train"}
+{"text":"多个文件放进压缩包","intent":"tool:comprimir-archivos","source":"manual","split":"train"}
+{"text":"打开zip文件","intent":"tool:descomprimir-archivos","source":"manual","split":"train"}
+{"text":"解压rar","intent":"tool:descomprimir-archivos","source":"manual","split":"train"}
+{"text":"手机上打不开压缩包","intent":"tool:descomprimir-archivos","source":"manual","split":"train"}
+{"text":"批量改文件名","intent":"tool:renombrar-archivos","source":"manual","split":"train"}
+{"text":"一次重命名很多照片","intent":"tool:renombrar-archivos","source":"manual","split":"train"}
+{"text":"给文件按顺序编号","intent":"tool:renombrar-archivos","source":"manual","split":"train"}
+{"text":"删除照片的隐藏信息","intent":"tool:quitar-metadatos","source":"manual","split":"eval"}
+{"text":"去掉图片里的位置","intent":"tool:quitar-metadatos","source":"manual","split":"train"}
+{"text":"清除文件元数据","intent":"tool:quitar-metadatos","source":"manual","split":"train"}
+{"text":"这段文字有多少字","intent":"tool:contador-de-palabras","source":"manual","split":"train"}
+{"text":"数一下作文字数","intent":"tool:contador-de-palabras","source":"manual","split":"train"}
+{"text":"对比两段文字","intent":"tool:comparar-textos","source":"manual","split":"train"}
+{"text":"看两个版本的文本哪里不同","intent":"tool:comparar-textos","source":"manual","split":"train"}
+{"text":"文本比对","intent":"tool:comparar-textos","source":"manual","split":"train"}
+{"text":"帮我想个复杂的密码","intent":"tool:generador-de-contrasenas","source":"manual","split":"train"}
+{"text":"做一份哥伦比亚的收款单","intent":"tool:cuenta-de-cobro","source":"manual","split":"train"}
+{"text":"承包人用的收费凭证","intent":"tool:cuenta-de-cobro","source":"manual","split":"train"}
+{"text":"自由职业开收费单","intent":"tool:cuenta-de-cobro","source":"manual","split":"train"}
+{"text":"制作个人简历pdf","intent":"tool:hoja-de-vida","source":"manual","split":"train"}
+{"text":"免费简历模板","intent":"tool:hoja-de-vida","source":"manual","split":"train"}
+{"text":"你好呀","intent":"hola","source":"manual","split":"eval"}
+{"text":"晚上好","intent":"hola","source":"manual","split":"train"}
+{"text":"在吗","intent":"hola","source":"manual","split":"train"}
+{"text":"太感谢了","intent":"gracias","source":"manual","split":"train"}
+{"text":"谢谢帮忙","intent":"gracias","source":"manual","split":"eval"}
+{"text":"好的谢谢","intent":"gracias","source":"manual","split":"train"}
+{"text":"辛苦了","intent":"gracias","source":"manual","split":"eval"}
+{"text":"能帮我吗","intent":"ayuda","source":"manual","split":"train"}
+{"text":"我需要帮助","intent":"ayuda","source":"manual","split":"eval"}
+{"text":"这个怎么用","intent":"ayuda","source":"manual","split":"train"}
+{"text":"这是什么网站","intent":"que-es","source":"manual","split":"train"}
+{"text":"docusmart是做什么的","intent":"que-es","source":"manual","split":"train"}
+{"text":"这个网站有什么功能","intent":"que-es","source":"manual","split":"train"}
+{"text":"用网页还是用app好","intent":"web-vs-app","source":"manual","split":"train"}
+{"text":"网页版和app功能一样吗","intent":"web-vs-app","source":"manual","split":"train"}
+{"text":"有网页为什么还要下载app","intent":"web-vs-app","source":"manual","split":"train"}
+{"text":"你们能看到我上传的文件吗","intent":"privacidad","source":"manual","split":"train"}
+{"text":"我的文件会被保存吗","intent":"privacidad","source":"manual","split":"train"}
+{"text":"上传身份证安全吗","intent":"privacidad","source":"manual","split":"train"}
+{"text":"文件传到哪里去了","intent":"privacidad","source":"manual","split":"train"}
+{"text":"你们收集我什么信息","intent":"analitica","source":"manual","split":"train"}
+{"text":"有跟踪cookie吗","intent":"analitica","source":"manual","split":"train"}
+{"text":"会不会监视我","intent":"analitica","source":"manual","split":"train"}
+{"text":"怎么删除网站保存的东西","intent":"datos-guardados","source":"manual","split":"train"}
+{"text":"浏览器里会留下记录吗","intent":"datos-guardados","source":"manual","split":"eval"}
+{"text":"清除网站数据","intent":"datos-guardados","source":"manual","split":"eval"}
+{"text":"要不要建账号","intent":"sin-cuenta","source":"manual","split":"train"}
+{"text":"使用需要邮箱吗","intent":"sin-cuenta","source":"manual","split":"train"}
+{"text":"收费吗","intent":"precio","source":"manual","split":"eval"}
+{"text":"真的免费吗","intent":"precio","source":"manual","split":"train"}
+{"text":"要付钱吗","intent":"precio","source":"manual","split":"train"}
+{"text":"高级版有什么","intent":"premium","source":"manual","split":"eval"}
+{"text":"付费有什么好处","intent":"premium","source":"manual","split":"eval"}
+{"text":"premium是干什么的","intent":"premium","source":"manual","split":"train"}
+{"text":"有免费试用吗","intent":"prueba","source":"manual","split":"train"}
+{"text":"能免费试高级版吗","intent":"prueba","source":"manual","split":"train"}
+{"text":"试用几天","intent":"prueba","source":"manual","split":"train"}
+{"text":"我要取消订阅","intent":"cancelar","source":"manual","split":"train"}
+{"text":"怎么停止扣费","intent":"cancelar","source":"manual","split":"train"}
+{"text":"关闭自动续费","intent":"cancelar","source":"manual","split":"train"}
+{"text":"每天能转换几个文件","intent":"limites","source":"manual","split":"train"}
+{"text":"有使用次数限制吗","intent":"limites","source":"manual","split":"eval"}
+{"text":"提示达到上限了","intent":"limites","source":"manual","split":"eval"}
+{"text":"最大支持多少mb","intent":"tamano","source":"manual","split":"train"}
+{"text":"文件最大能多大","intent":"tamano","source":"manual","split":"train"}
+{"text":"500mb的文件可以吗","intent":"tamano","source":"manual","split":"eval"}
+{"text":"太慢了","intent":"lento","source":"manual","split":"train"}
+{"text":"网页一直在转圈","intent":"lento","source":"manual","split":"eval"}
+{"text":"卡住不动了","intent":"lento","source":"manual","split":"train"}
+{"text":"没网能用吗","intent":"offline","source":"manual","split":"train"}
+{"text":"不连wifi可以用吗","intent":"offline","source":"manual","split":"train"}
+{"text":"离线能用吗","intent":"offline","source":"manual","split":"train"}
+{"text":"安卓手机能用吗","intent":"celular","source":"manual","split":"train"}
+{"text":"手机上可以用吗","intent":"celular","source":"manual","split":"train"}
+{"text":"平板能用吗","intent":"celular","source":"manual","split":"train"}
+{"text":"有苹果版吗","intent":"iphone","source":"manual","split":"eval"}
+{"text":"有ios版本吗","intent":"iphone","source":"manual","split":"train"}
+{"text":"app store能下载吗","intent":"iphone","source":"manual","split":"train"}
+{"text":"在哪里下载app","intent":"app-android","source":"manual","split":"train"}
+{"text":"app下载链接","intent":"app-android","source":"manual","split":"train"}
+{"text":"安卓怎么下载docusmart","intent":"app-android","source":"manual","split":"train"}
+{"text":"用密码隐藏文件","intent":"carpeta-segura","source":"manual","split":"train"}
+{"text":"用pin码保存私密文件","intent":"carpeta-segura","source":"manual","split":"train"}
+{"text":"文件保险箱","intent":"carpeta-segura","source":"manual","split":"eval"}
+{"text":"支持哪些浏览器","intent":"navegador","source":"manual","split":"train"}
+{"text":"火狐能用吗","intent":"navegador","source":"manual","split":"train"}
+{"text":"safari能用吗","intent":"navegador","source":"manual","split":"train"}
+{"text":"切换成英文","intent":"idiomas","source":"manual","split":"train"}
+{"text":"换一种语言","intent":"idiomas","source":"manual","split":"train"}
+{"text":"有西班牙语吗","intent":"idiomas","source":"manual","split":"eval"}
+{"text":"网页改成深色","intent":"apariencia","source":"manual","split":"train"}
+{"text":"换颜色","intent":"apariencia","source":"manual","split":"train"}
+{"text":"字体调大","intent":"apariencia","source":"manual","split":"train"}
+{"text":"支持哪些文件类型","intent":"formatos","source":"manual","split":"train"}
+{"text":"能做哪些转换","intent":"formatos","source":"manual","split":"train"}
+{"text":"格式列表","intent":"formatos","source":"manual","split":"train"}
+{"text":"我想看一个pdf","intent":"abrir-documento","source":"manual","split":"train"}
+{"text":"打开文件阅读","intent":"abrir-documento","source":"manual","split":"train"}
+{"text":"文档查看器","intent":"abrir-documento","source":"manual","split":"train"}
+{"text":"学生用的工具","intent":"estudio","source":"manual","split":"train"}
+{"text":"学习模式有什么","intent":"estudio","source":"manual","split":"train"}
+{"text":"帮助学习的功能","intent":"estudio","source":"manual","split":"train"}
+{"text":"把文件读出来给我听","intent":"lectura","source":"manual","split":"train"}
+{"text":"听pdf","intent":"lectura","source":"manual","split":"train"}
+{"text":"文字转语音","intent":"lectura","source":"manual","split":"train"}
+{"text":"朗读没有声音","intent":"voz-no-funciona","source":"manual","split":"eval"}
+{"text":"听不到朗读","intent":"voz-no-funciona","source":"manual","split":"train"}
+{"text":"没有可用的语音","intent":"voz-no-funciona","source":"manual","split":"train"}
+{"text":"在哪里写笔记","intent":"notas","source":"manual","split":"train"}
+{"text":"记课堂笔记","intent":"notas","source":"manual","split":"train"}
+{"text":"记事本","intent":"notas","source":"manual","split":"train"}
+{"text":"学习计时器","intent":"pomodoro","source":"manual","split":"train"}
+{"text":"番茄工作法","intent":"pomodoro","source":"manual","split":"train"}
+{"text":"25分钟倒计时","intent":"pomodoro","source":"manual","split":"eval"}
+{"text":"记下考试日期","intent":"agenda","source":"manual","split":"train"}
+{"text":"作业提醒","intent":"agenda","source":"manual","split":"eval"}
+{"text":"截止日期日历","intent":"agenda","source":"manual","split":"eval"}
+{"text":"这里怎么扫二维码","intent":"qr-leer","source":"manual","split":"eval"}
+{"text":"二维码扫描在哪里","intent":"qr-leer","source":"manual","split":"train"}
+{"text":"在网站上扫码","intent":"qr-leer","source":"manual","split":"train"}
+{"text":"只让部分人看我的二维码","intent":"qr-protegido","source":"manual","split":"train"}
+{"text":"我做过的二维码在哪","intent":"qr-historial","source":"manual","split":"train"}
+{"text":"查看以前的二维码","intent":"qr-historial","source":"manual","split":"train"}
+{"text":"保存的二维码","intent":"qr-historial","source":"manual","split":"train"}
+{"text":"pdf要输入密码","intent":"pdf-protegido","source":"manual","split":"train"}
+{"text":"pdf被锁住打不开","intent":"pdf-protegido","source":"manual","split":"train"}
+{"text":"提示文件有密码","intent":"pdf-protegido","source":"manual","split":"train"}
+{"text":"提示pdf已损坏","intent":"pdf-danado","source":"manual","split":"train"}
+{"text":"文件无法读取","intent":"pdf-danado","source":"manual","split":"train"}
+{"text":"打开pdf报错","intent":"pdf-danado","source":"manual","split":"train"}
+{"text":"文件下载到哪里了","intent":"descarga","source":"manual","split":"train"}
+{"text":"点了没反应不下载","intent":"descarga","source":"manual","split":"train"}
+{"text":"找不到转换好的pdf","intent":"descarga","source":"manual","split":"train"}
+{"text":"把结果发到微信","intent":"compartir","source":"manual","split":"train"}
+{"text":"通过邮件发送文件","intent":"compartir","source":"manual","split":"train"}
+{"text":"把pdf分享给别人","intent":"compartir","source":"manual","split":"train"}
+{"text":"有电脑版吗","intent":"desktop","source":"manual","split":"train"}
+{"text":"在windows上安装docusmart","intent":"desktop","source":"manual","split":"train"}
+{"text":"把图标放到桌面","intent":"desktop-icono","source":"manual","split":"eval"}
+{"text":"创建快捷方式","intent":"desktop-icono","source":"manual","split":"train"}
+{"text":"程序怎么更新","intent":"desktop-actualizar","source":"manual","split":"train"}
+{"text":"桌面版会自动更新吗","intent":"desktop-actualizar","source":"manual","split":"train"}
+{"text":"是不是最新版","intent":"desktop-actualizar","source":"manual","split":"train"}
+{"text":"教程在哪里","intent":"guias","source":"manual","split":"eval"}
+{"text":"使用步骤","intent":"guias","source":"manual","split":"train"}
+{"text":"保存到谷歌云盘","intent":"guardar-nube","source":"manual","split":"train"}
+{"text":"把结果传到drive","intent":"guardar-nube","source":"manual","split":"train"}
+{"text":"存到dropbox","intent":"guardar-nube","source":"manual","split":"train"}
+{"text":"docusmart能看到我云盘的什么","intent":"nube-permisos","source":"manual","split":"train"}
+{"text":"取消docusmart的权限","intent":"nube-permisos","source":"manual","split":"train"}
+{"text":"断开dropbox","intent":"nube-permisos","source":"manual","split":"train"}
+{"text":"下载的文件改个名字","intent":"renombrar","source":"manual","split":"train"}
+{"text":"怎么修改结果的文件名","intent":"renombrar","source":"manual","split":"eval"}
+{"text":"文件名很奇怪","intent":"renombrar","source":"manual","split":"eval"}
+{"text":"链接总是打开app","intent":"abrir-en-app","source":"manual","split":"train"}
+{"text":"想在浏览器里打开不要app","intent":"abrir-en-app","source":"manual","split":"train"}
+{"text":"不让它跳转到应用","intent":"abrir-en-app","source":"manual","split":"train"}
+{"text":"有广告吗","intent":"publicidad","source":"manual","split":"train"}
+{"text":"怎么联系你们","intent":"contacto","source":"manual","split":"eval"}
+{"text":"客服邮箱","intent":"contacto","source":"manual","split":"train"}
+{"text":"我想找人工","intent":"contacto","source":"manual","split":"train"}

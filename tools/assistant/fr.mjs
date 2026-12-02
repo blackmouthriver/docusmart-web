@@ -3,6 +3,7 @@ export default {
   labels: { openTool: 'Ouvrir {tool}', privacy: 'Voir la politique de confidentialité', tools: 'Voir tous les outils', app: 'Ouvrir DocuSmart Web', home: "Aller à l'accueil", study: 'Ouvrir le mode Étude', qr: 'Ouvrir les codes QR', viewer: 'Ouvrir un document', convert: 'Ouvrir le convertisseur', play: 'Télécharger sur Google Play', mail: 'Écrire au support', guides: 'Voir les guides', facebook: 'Facebook', instagram: 'Instagram' },
   ui: {
     title: 'Assistant DocuSmart', greeting: "Bonjour ! Je suis l'assistant DocuSmart. Demande-moi comment utiliser un outil ou tout ce que tu veux savoir sur l'appli et le site.", placeholder: 'Écris ta question…', send: 'Envoyer', open: "Ouvrir l'assistant", close: "Fermer l'assistant", clear: 'Effacer la conversation', suggestions: 'Questions suggérées', related: 'Ceci peut aussi t’aider',
+    clarify: "Je ne suis pas sûr d'avoir compris.", clarifyOptions: "Tu voulais dire l'une de ces options ?",
     fallback: "Je n'ai pas de réponse à cela. Essaie de reformuler ou choisis une de ces suggestions ; si tu préfères, écris-nous et nous t'aiderons.", helpful: 'Cela t’a aidé ?', yes: 'Oui', no: 'Non', thanks: 'Merci de nous le dire !', privacyNote: "Tout se passe dans ton navigateur : ce que tu écris n'est envoyé nulle part.",
     aiBadge: "✨ Rédigée par l’IA de ton navigateur à partir de notre base",
     sendQuestion: "Envoyer cette question",
