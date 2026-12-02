@@ -64,3 +64,20 @@ describe('seguimientos (memoria corta)', () => {
     expect(plan('¿y a 90 grados?', 'comprimir-pdf')).toBeNull()
   })
 })
+
+describe('formatos nombrados en la pregunta', () => {
+  const answerTo = (lang: string, last: string | undefined, q: string) => {
+    const kb = JSON.parse(readFileSync(join(process.cwd(), 'public', 'assistant', `${lang}.json`), 'utf-8')) as Kb & { parse?: Lexicon }
+    const index = buildIndex(kb)
+    const r = rememberReply(index, q, reply(index, q), last, kb.parse, (e) => answerFor(index, e))
+    return r.kind === 'answer' ? r.entry.id : r.kind
+  }
+  it('«pasar png a jpeg» después de hablar de un PDF no se vuelve una herramienta de PDF', () => {
+    expect(answerTo('es', 'comprimir-pdf', 'pasar png a jpeg')).toBe(answerTo('es', undefined, 'pasar png a jpeg'))
+    expect(answerTo('en', 'unir-pdf', 'convert png to jpeg')).toBe(answerTo('en', undefined, 'convert png to jpeg'))
+  })
+  it('un solo formato, el que entrega la herramienta: sigue siendo un seguimiento', () => {
+    expect(answerTo('es', 'pdf-a-word', '¿y a excel?')).toBe('tool:pdf-a-excel')
+    expect(answerTo('es', 'pdf-a-word', 'y a xlsx')).not.toBe('tool:pdf-a-word')
+  })
+})

@@ -26,6 +26,7 @@ const WORD_KIND: Record<string, Kind> = {
   foto: 'image',
   fondo: 'image',
   jpg: 'image',
+  jpeg: 'image',
   png: 'image',
   webp: 'image',
   gif: 'image',
@@ -41,8 +42,11 @@ const WORD_KIND: Record<string, Kind> = {
   mp3: 'audio',
   audio: 'audio',
   word: 'word',
+  docx: 'word',
   excel: 'excel',
+  xlsx: 'excel',
   powerpoint: 'powerpoint',
+  pptx: 'powerpoint',
   csv: 'csv',
   texto: 'text',
   textos: 'text',
@@ -112,8 +116,19 @@ export function followUpTool(index: Index, query: string, last: string | undefin
   // Primero lo que sigue con el resultado («ahora comprímelo»); si no, otra cosa con el mismo archivo («¿y a Excel?»).
   const pick = (kind: Kind) => candidates.find((t): t is string => !!t && toolKinds(t).input === kind)
   const tool = (prev.output !== 'other' ? pick(prev.output) : undefined) ?? (prev.input !== 'other' ? pick(prev.input) : undefined)
-  return tool && tool !== answered.tool ? tool : undefined
+  if (!tool || tool === answered.tool) return undefined
+  // Formatos nombrados en la pregunta: con dos o más («pasar png a jpeg») no es un seguimiento, es un pedido
+  // completo; con uno («¿y a Excel?»), tiene que ser el que entrega la herramienta elegida.
+  const named = normalizeForSearch(query)
+    .split(/[^\p{L}\p{N}]+/u)
+    .filter((w) => FORMAT_WORDS.has(w))
+  if (named.length > 1) return undefined
+  if (named.length === 1 && toolKinds(tool).output !== WORD_KIND[named[0]]) return undefined
+  return tool
 }
+
+/** Palabras de formato que puede escribir la persona (no las de tipo general como «imagen» o «archivos»). */
+const FORMAT_WORDS = new Set(['pdf', 'jpg', 'jpeg', 'png', 'webp', 'gif', 'avif', 'bmp', 'ico', 'svg', 'tiff', 'heic', 'mp3', 'word', 'docx', 'excel', 'xlsx', 'powerpoint', 'pptx', 'csv'])
 
 /**
  * La respuesta a un seguimiento: la herramienta que corresponde según lo anterior, o la respuesta de siempre.
