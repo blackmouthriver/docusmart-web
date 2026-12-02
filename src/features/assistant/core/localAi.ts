@@ -5,8 +5,11 @@
  * ante cualquier duda (idioma no soportado, salida vacía o rara, demora) se usa la respuesta fija.
  */
 
-/** Idiomas en los que la Prompt API redacta hoy. Los demás usan siempre la respuesta fija. */
-export const AI_LANGS = ['en', 'es', 'ja'] as const
+/**
+ * Idiomas en los que la Prompt API de Chrome redacta hoy (documentación oficial, 2026-12: en, ja, es, de y fr).
+ * Los demás usan siempre la respuesta fija. Igual se pregunta al navegador si el idioma está disponible.
+ */
+export const AI_LANGS = ['en', 'es', 'ja', 'de', 'fr'] as const
 
 export const aiLangSupported = (lang: string): boolean => (AI_LANGS as readonly string[]).includes(lang)
 
@@ -17,7 +20,7 @@ export const AI_TOTAL_MS = 9000
 /** Más largo que esto suele ser divagación: se descarta y se usa la fija. */
 export const AI_MAX_CHARS = 700
 
-const LANG_NAME: Record<string, string> = { es: 'español', en: 'English', ja: '日本語' }
+const LANG_NAME: Record<string, string> = { es: 'español', en: 'English', ja: '日本語', de: 'Deutsch', fr: 'français' }
 
 /** Instrucciones para la IA: tono, idioma, largo y, sobre todo, ceñirse al texto de referencia. */
 export function aiSystemPrompt(lang: string): string {

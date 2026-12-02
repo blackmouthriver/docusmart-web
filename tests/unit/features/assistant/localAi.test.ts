@@ -5,7 +5,9 @@ describe('IA del navegador: idiomas e instrucciones', () => {
   it('solo los idiomas que la Prompt API redacta', () => {
     expect(aiLangSupported('es')).toBe(true)
     expect(aiLangSupported('ja')).toBe(true)
-    expect(aiLangSupported('de')).toBe(false)
+    expect(aiLangSupported('de')).toBe(true)
+    expect(aiLangSupported('fr')).toBe(true)
+    expect(aiLangSupported('pt')).toBe(false)
   })
   it('las instrucciones fijan el idioma y prohíben inventar', () => {
     expect(aiSystemPrompt('es')).toContain('español')

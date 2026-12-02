@@ -209,3 +209,41 @@ test('memoria corta: «une estos pdf» y luego «ahora comprímelo» responde co
   await input.press('Enter')
   await expect(page.getByText('No tengo una respuesta para eso', { exact: false }).or(page.getByText('No estoy seguro de haberte entendido', { exact: false })).last()).toBeVisible()
 })
+
+test('pedido que nadie entiende: la IA del navegador (simulada) propone la tarjeta, marcada (W-151.14)', async ({ page }) => {
+  // Gemini Nano simulado: ya disponible; prompt() devuelve una acción del catálogo. La redacción de
+  // respuestas (promptStreaming) no se usa aquí.
+  await page.addInitScript(() => {
+    ;(window as unknown as { LanguageModel: unknown }).LanguageModel = {
+      availability: async () => 'available',
+      create: async () => ({
+        promptStreaming: () => new ReadableStream({ start: (c) => c.close() }),
+        prompt: async () => '{"kind":"chain","steps":[{"kind":"openTool","tool":"unir-pdf"},{"kind":"openTool","tool":"comprimir-pdf","options":{"targetSize":1048576}}]}',
+        destroy: () => {},
+      }),
+    }
+  })
+  await page.goto('/app/')
+  await ask(page, 'zxqw plok trumbo 1 mega')
+  const card = page.locator('.assistant-plan')
+  await expect(card).toContainText('Unir PDF')
+  await expect(card).toContainText('Tamaño máximo: 1 MB')
+  await expect(page.getByText('Lo entendió la IA de tu navegador', { exact: false })).toBeVisible()
+})
+
+test('si la IA del navegador (simulada) no da una acción válida, se responde como siempre', async ({ page }) => {
+  await page.addInitScript(() => {
+    ;(window as unknown as { LanguageModel: unknown }).LanguageModel = {
+      availability: async () => 'available',
+      create: async () => ({
+        promptStreaming: () => new ReadableStream({ start: (c) => c.close() }),
+        prompt: async () => 'Claro, puedo ayudarte con eso',
+        destroy: () => {},
+      }),
+    }
+  })
+  await page.goto('/app/')
+  await ask(page, 'zxqw plok trumbo 1 mega')
+  await expect(page.getByText('No tengo una respuesta para eso', { exact: false }).or(page.getByText('No estoy seguro de haberte entendido', { exact: false })).last()).toBeVisible()
+  await expect(page.locator('.assistant-plan')).toHaveCount(0)
+})

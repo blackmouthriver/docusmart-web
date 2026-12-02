@@ -32,7 +32,7 @@ export default {
     chainStopped: '이 단계에서 계획이 멈췄어요.',
     // De dónde salió la respuesta (W-151.16).
     sourceKb: 'DocuSmart 지식 베이스의 답변',
-    sourcePlan: '요청을 이해했어요. ‘실행’을 누르기 전에 확인해 주세요',
+    sourcePlan: '요청을 이해했어요. ‘실행’을 누르기 전에 확인해 주세요', aiPlanBadge: "✨ 브라우저의 AI가 이해했어요. ‘실행’을 누르기 전에 확인해 주세요",
     sourceScreen: '이 화면에서 일어난 일을 바탕으로 한 답변',
     optQuality: '품질',
     optFormat: '형식',

@@ -32,7 +32,7 @@ export default {
     chainStopped: '计划在这一步停止了。',
     // De dónde salió la respuesta (W-151.16).
     sourceKb: '来自 DocuSmart 知识库的回答',
-    sourcePlan: '我理解了你的请求：点“执行”前请先确认',
+    sourcePlan: '我理解了你的请求：点“执行”前请先确认', aiPlanBadge: "✨ 由你的浏览器 AI 理解：点“执行”前请先确认",
     sourceScreen: '根据此页面上发生的情况',
     optQuality: '质量',
     optFormat: '格式',
