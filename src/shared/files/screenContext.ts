@@ -8,6 +8,7 @@
  * donde ocurrió.
  */
 import { chainActive, stopChain } from './assistantChain'
+import { reportAssistedOutcome } from './toolOptions'
 
 import { signalMood } from '../platform/mood'
 
@@ -43,6 +44,7 @@ export function reportError(entry: string | null, message: string, now = Date.no
   // Si un paso de un plan del asistente falla, el plan se detiene (W-151.8).
   const chainStopped = chainActive(now)
   if (chainStopped) stopChain()
+  reportAssistedOutcome(false, entry, now)
   state = { where, files: state.where === where ? state.files : [], error: { entry, message, at: now, ...(chainStopped ? { chainStopped } : {}) }, result: null }
   signalMood('error')
 }
@@ -59,7 +61,10 @@ export function screenSnapshot(now = Date.now()): ScreenSnapshot {
 export function reportResult(result: ScreenResult | null): void {
   const where = here()
   state = { ...state, where, files: state.where === where ? state.files : [], result }
-  if (result) signalMood('success')
+  if (result) {
+    signalMood('success')
+    reportAssistedOutcome(true)
+  }
 }
 
 /** Solo para pruebas. */

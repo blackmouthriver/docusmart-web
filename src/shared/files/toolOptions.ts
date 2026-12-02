@@ -11,6 +11,7 @@
  */
 import { useEffect, useRef } from 'react'
 import type { Options } from '../../features/assistant/core/actions'
+import { track } from '../platform/analytics'
 
 const KEY = 'ds-tool-options'
 export const TOOL_OPTIONS_EVENT = 'ds-tool-options'
@@ -84,7 +85,26 @@ export function takeToolOptions(tool: string, now = Date.now()): Options | null 
   }
   if (value.tool !== tool) return null
   s?.removeItem(KEY)
-  return now - value.at <= TOOL_OPTIONS_MAX_AGE_MS ? value.options : null
+  if (now - value.at > TOOL_OPTIONS_MAX_AGE_MS) return null
+  if (Object.keys(value.options).length) assisted = { tool, at: now }
+  return value.options
+}
+
+/*
+ * ¿Terminó bien lo que dejó listo el asistente? (W-151.18) La herramienta que recibió sus opciones queda
+ * anotada; su primer resultado o error se registra en la analítica con consentimiento, solo con ids (la
+ * herramienta y el tipo de error, nunca el archivo), y una sola vez.
+ */
+let assisted: { tool: string; at: number } | null = null
+/** Pasado este tiempo, lo que haga la persona ya no se atribuye al asistente. */
+export const ASSISTED_MAX_AGE_MS = 30 * 60_000
+
+/** Llamado por el contexto de la pantalla al haber un resultado (ok) o un error (con el id de su explicación). */
+export function reportAssistedOutcome(ok: boolean, errorEntry: string | null = null, now = Date.now()): void {
+  const a = assisted
+  assisted = null
+  if (!a || now - a.at > ASSISTED_MAX_AGE_MS) return
+  track(ok ? 'assistant_plan_done' : 'assistant_plan_error', ok ? { tool: a.tool } : { tool: a.tool, error: errorEntry ?? 'otro' })
 }
 
 /**
