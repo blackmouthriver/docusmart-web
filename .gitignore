@@ -18,3 +18,7 @@ test-results/
 public/ort/
 public/heic/
 public/avif/
+
+# Entorno de Python del clasificador del asistente (W-151.10)
+ml/assistant/.venv/
+__pycache__/

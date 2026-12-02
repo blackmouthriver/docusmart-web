@@ -29,8 +29,38 @@ npm run ml:data          # escribe ml/assistant/data/
 una pregunta de la evaluación, si cambia el porcentaje separado para evaluar o si el español o el
 inglés dejan una intención sin variantes.
 
+## Entrenamiento (W-151.10)
+
+```
+python -m venv ml/assistant/.venv
+ml/assistant/.venv/Scripts/python -m pip install -r ml/assistant/requirements.txt   # Windows
+ml/assistant/.venv/Scripts/python ml/assistant/train.py [--misses] [--langs es,en]
+```
+
+`train.py` entrena un modelo por idioma: n-gramas de caracteres (2 a 4 letras dentro de cada
+palabra; 1 a 3 sobre todo el texto en chino, japonés y coreano) y de palabras (1 y 2), con regresión
+logística (C = 50). Responde solo si la primera intención es al menos **el doble** de probable que
+la segunda: con 120 intenciones la probabilidad se reparte y un umbral fijo dejaba sin respuesta al
+chino y al japonés. Mide con las variantes apartadas y con la evaluación de W-151.1, que
+`export-eval.mjs` pasa a JSON (sin guardarla).
+
+Primera medición (2026-12-02), acierto con confianza:
+
+| Conjunto | Capa 3 | Capa 1 |
+|---|---|---|
+| Total (663 preguntas) | 83,6 % | — |
+| Control es / en | 75 % / 66,7 % | 75 % / 80 % |
+| Control pt / zh / ru / de | 90 % / 90 % / 100 % / 100 % | 70 % / 100 % / 100 % / 100 % |
+| Errores frecuentes es / en | 100 % / 87,5 % | 75 % / 50 % |
+| Variantes apartadas es / en | 51,8 % / 66,7 % | — |
+
+Las preguntas de evaluación (no las de control) se usaron para ajustar la capa 1, así que ahí la
+comparación la favorece. La capa 3 todavía se equivoca con confianza entre un 3 % y un 20 % según el
+conjunto: se usará solo cuando la capa 1 no esté segura (W-151.12), y le faltan variantes en los
+otros 10 idiomas.
+
 ## Lo que sigue
 
-- W-151.10: `train.py` (n-gramas de caracteres + modelo lineal con scikit-learn) y su exportación.
-- W-151.11: medir en el CI con `split = eval` y con la evaluación de W-151.1.
-- W-151.12: usarlo en el navegador cuando no esté seguro la capa 1 o 2.
+- Exportar el modelo a JSON en `public/assistant/model/` (unos 6.000 a 9.000 rasgos por idioma).
+- W-151.11: medir en el CI y publicar solo si no empeora.
+- W-151.12: usarlo en el navegador cuando la capa 1 o 2 no esté segura.
