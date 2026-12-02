@@ -101,8 +101,35 @@ prefieren no responder antes que equivocarse. Otras reglas medidas: sin la de de
 57,7 % / 10,1 %. La regla se eligió con estas mismas preguntas, así que la mejora real puede ser
 algo menor.
 
+## Publicado en el navegador (W-151.12)
+
+```
+ml/assistant/.venv/Scripts/python ml/assistant/train.py --export
+```
+
+escribe `public/assistant/model/<idioma>.json` (pesos menores de 0,2 descartados y el resto en 8
+bits: unos 400 KB por idioma, 116 KB comprimido; el acierto no cambia) e `index.json` con lo que
+debe dar la capa 3. El entrenamiento es determinista: con los mismos datos sale el mismo archivo.
+
+- `src/features/assistant/core/classifier.ts` calcula el modelo igual que scikit-learn
+  (n-gramas, TF-IDF, regresión logística) y aplica la regla de las dos capas (`combine`).
+- `infra/kbLoader.ts` (`loadClassifier`) lo pide al abrir el asistente, después de la base; el
+  service worker lo guarda como el resto de `/assistant/` (funciona sin conexión en Desktop). Si no
+  llega, el asistente sigue con el buscador solo.
+- `core/reply.ts` usa las dos capas cuando el modelo está cargado.
+
+Pruebas (`tests/unit/features/assistant/classifier.test.ts`):
+- los n-gramas son los de scikit-learn;
+- **paridad**: la capa 3 acierta y se equivoca exactamente igual que en Python en los 32
+  conjuntos de evaluación (depende solo del modelo, no de la base);
+- **no empeorar (W-151.11)**: con la base actual, las dos capas juntas aciertan al menos lo mismo que
+  el buscador solo y se equivocan como mucho lo mismo. Si un cambio en la base lo rompe, hay que
+  reentrenar.
+
 ## Lo que sigue
 
-- Exportar el modelo a JSON en `public/assistant/model/` (unos 6.000 a 9.000 rasgos por idioma).
-- W-151.11: medir en el CI y publicar solo si no empeora.
-- W-151.12: usarlo en el navegador con la regla de las dos capas juntas.
+- W-151.11: un job de Python en el CI que reentrene y compare (hoy se reentrena a mano).
+- Revisar las variantes de es y en, y sumar las preguntas reales de «Enviar esta pregunta»
+  (W-151.13).
+- Problemas conocidos de la capa 3: confunde el sentido de la conversión («png a jpeg» frente a
+  «jpg a png») porque no ve el orden de las palabras; en ese caso la regla prefiere no responder.

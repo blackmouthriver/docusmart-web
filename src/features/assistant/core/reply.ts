@@ -2,6 +2,7 @@
  * Respuesta del asistente (W-70c): elige la entrada o el "no sé" con sugerencias, resuelve las
  * relacionadas y deduce la herramienta de la pantalla abierta para dar contexto a la búsqueda.
  */
+import { classify, combine, type Model } from './classifier'
 import { search, suggestionsFor, type Index, type KbEntry } from './engine'
 
 /** Idiomas con base propia (los 12 del sitio, W-70e); cualquier otro usa el inglés. */
@@ -29,11 +30,23 @@ export type Reply =
   | { kind: 'answer'; entry: KbEntry; related: KbEntry[] }
   | { kind: 'fallback'; suggestions: KbEntry[]; contact?: KbEntry }
 
-/** Respuesta a una pregunta escrita. */
-export function reply(index: Index, query: string, context?: string): Reply {
+/**
+ * Respuesta a una pregunta escrita. Con el clasificador entrenado (W-151.12) se usan las dos capas
+ * juntas (combine en classifier.ts); sin él, solo el buscador.
+ */
+export function reply(index: Index, query: string, context?: string, model?: Model | null): Reply {
   const out = search(index, query, { context, limit: 4 })
-  if (!out.confident) return { kind: 'fallback', suggestions: suggestionsFor(index, context, 3), contact: index.byId.get('contacto') }
-  return answerFor(index, out.results[0].entry, out.results.slice(1).map((r) => r.entry))
+  const fallback: Reply = { kind: 'fallback', suggestions: suggestionsFor(index, context, 3), contact: index.byId.get('contacto') }
+  const others = (id: string) => out.results.filter((r) => r.entry.id !== id).map((r) => r.entry)
+  if (model) {
+    const d = combine({ id: out.results[0]?.entry.id, confident: out.confident }, classify(model, query), model.rule, model.known)
+    if (!d) return fallback
+    // La base y el modelo se actualizan por separado: si la intención ya no está en la base, decide el buscador.
+    const entry = index.byId.get(d.id)
+    if (entry) return answerFor(index, entry, others(entry.id))
+  }
+  if (!out.confident) return fallback
+  return answerFor(index, out.results[0].entry, others(out.results[0].entry.id))
 }
 
 /** Respuesta a una entrada elegida (sugerencia o relacionada), con hasta 3 relacionadas. */

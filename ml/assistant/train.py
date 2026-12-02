@@ -63,6 +63,36 @@ def model(c: float, lang: str):
     return make_pipeline(features, LogisticRegression(C=c, max_iter=3000, random_state=SEED))
 
 
+MODEL_DIR = ROOT / "public" / "assistant" / "model"
+PRUNE = 0.2  # pesos menores se descartan: 14 millones → 388 000 en los 12 idiomas, sin perder acierto
+
+
+def compact(clf, lang: str, args) -> dict:
+    """Deja el modelo como se publica (pesos podados y en 8 bits, idf con 4 decimales) y lo devuelve
+    en JSON para src/features/assistant/core/classifier.ts. Se mide después de esto, así que las
+    cifras son las del modelo publicado."""
+    lr = clf[-1]
+    w = lr.coef_
+    w[np.abs(w) < PRUNE] = 0
+    scale = float(np.abs(w).max() / 127)
+    q = np.round(w / scale).astype(int)
+    lr.coef_ = q * scale
+    lr.intercept_ = np.round(lr.intercept_, 4)
+    out = {"v": 1, "lang": lang, "classes": [str(c) for c in lr.classes_], "scale": scale, "bias": lr.intercept_.tolist(),
+           "rule": {"hi": args.hi, "lo": args.lo, "dis": args.dis}}
+    offset = 0
+    for name, vec in clf[0].transformer_list:
+        vec.idf_ = np.round(vec.idf_, 4)
+        terms = sorted(vec.vocabulary_.items(), key=lambda kv: kv[1])
+        rows = []
+        for term, col in terms:
+            nz = np.nonzero(q[:, offset + col])[0]
+            rows.append([term, float(vec.idf_[col]), [int(v) for k in nz for v in (k, q[k, offset + col])]])
+        out[name] = {"analyzer": vec.analyzer, "ngram": list(vec.ngram_range), "terms": rows}
+        offset += len(terms)
+    return out
+
+
 def to_intent(kb_id: str, intents: set[str]) -> str | None:
     """Respuesta aceptada de la evaluación (id de la base) → intención del clasificador."""
     kb_id = re.sub(r"^(tool:[^:]+):faq\d+$", r"\1", kb_id)
@@ -138,6 +168,7 @@ def main() -> int:
     ap.add_argument("--lo", type=float, default=5.0, help="capas juntas: ventaja con la que la capa 3 responde si la 1 no sabe")
     ap.add_argument("--dis", type=float, default=2.0, help="capas juntas: ventaja de la capa 3 para no responder si contradice a la 1")
     ap.add_argument("--misses", action="store_true", help="muestra las preguntas falladas por las capas juntas")
+    ap.add_argument("--export", action="store_true", help=f"publica los modelos en {MODEL_DIR.relative_to(ROOT).as_posix()}/")
     args = ap.parse_args()
 
     intents = set(json.loads((DATA / "intents.json").read_text(encoding="utf8"))["intents"])
@@ -148,10 +179,14 @@ def main() -> int:
 
     print(f"C={args.c} · capa 3 sola: ventaja {args.ratio} · juntas: hi {args.hi}, lo {args.lo}, desacuerdo {args.dis}")
     print(f"{'conjunto':<22}{'n':>5}{'capa 1':>14}{'capa 3':>14}{'capas 1+3':>14}   (acierto / equivocada)")
+    expected = {}
     totals = {g: {k: {"n": 0, "top1": 0, "none": 0, "wrong": 0} for k in ("1", "3", "13")} for g in ("W-151.1", "variantes")}
     for lang in langs:
         train = [r for r in load(lang) if r["split"] == "train"]
         clf = model(args.c, lang).fit([r["text"] for r in train], [r["intent"] for r in train])
+        if args.export:
+            MODEL_DIR.mkdir(parents=True, exist_ok=True)
+            (MODEL_DIR / f"{lang}.json").write_text(json.dumps(compact(clf, lang, args), ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf8")
         for name in sorted(n for n in sets if lang_of(n) == lang):
             cases = [tuple(c) for c in sets[name]]
             tops = [top(p) for p in clf.predict_proba([q for q, _, _ in cases])]
@@ -159,6 +194,7 @@ def main() -> int:
             three = [("3", clf.classes_[b]) if r >= args.ratio else None for b, r in tops]
             both = [combine(i, sure, clf.classes_[b], r, args, intents) for (i, sure), (b, r) in zip(layer1[name], tops)]
             res = {"1": score(cases, one, intents), "3": score(cases, three, intents), "13": score(cases, both, intents)}
+            expected[name] = {k: res["3"][k] for k in ("n", "top1", "wrong")}
             group = totals["variantes" if name.startswith("variantes") else "W-151.1"]
             for k, m in res.items():
                 for f in ("n", "top1", "none", "wrong"):
@@ -168,6 +204,11 @@ def main() -> int:
             if args.misses:
                 for miss in res["13"]["misses"]:
                     print(f"    {miss}")
+    if args.export:
+        # Lo que debe dar la capa 3 sola en el navegador (la prueba de paridad lo comprueba). No depende
+        # de la base: editar sus textos no obliga a reentrenar.
+        summary = {"version": 1, "ratio": args.ratio, "expected": expected}
+        (MODEL_DIR / "index.json").write_text(json.dumps(summary, ensure_ascii=False, indent=1) + "\n", encoding="utf8")
     print()
     for g, ms in totals.items():
         print(f"{'Total ' + g:<22}{ms['1']['n']:>5}" + "".join(f"{pct(ms[k], 'top1'):>8}/{pct(ms[k], 'wrong'):>4}" for k in ("1", "3", "13")))
