@@ -128,6 +128,20 @@
 {"text":"la lettura è muta","intent":"voz-no-funciona","source":"base","split":"train"}
 {"text":"prendere appunti","intent":"notas","source":"base","split":"train"}
 {"text":"note","intent":"notas","source":"base","split":"train"}
+{"text":"flashcard","intent":"tarjetas","source":"base","split":"train"}
+{"text":"schede di studio","intent":"tarjetas","source":"base","split":"train"}
+{"text":"fare un quiz","intent":"tarjetas","source":"base","split":"train"}
+{"text":"ripassare per un esame","intent":"tarjetas","source":"base","split":"train"}
+{"text":"domande per studiare","intent":"tarjetas","source":"base","split":"train"}
+{"text":"ripetizione dilazionata","intent":"tarjetas","source":"base","split":"train"}
+{"text":"citare in apa","intent":"citas","source":"base","split":"train"}
+{"text":"citazione apa","intent":"citas","source":"base","split":"train"}
+{"text":"riferimenti bibliografici","intent":"citas","source":"base","split":"train"}
+{"text":"norme apa","intent":"citas","source":"base","split":"train"}
+{"text":"citazione ieee","intent":"citas","source":"base","split":"train"}
+{"text":"bibliografia","intent":"citas","source":"base","split":"train"}
+{"text":"come citare un libro","intent":"citas","source":"base","split":"train"}
+{"text":"come citare un sito web","intent":"citas","source":"base","split":"train"}
 {"text":"pomodoro","intent":"pomodoro","source":"base","split":"train"}
 {"text":"timer","intent":"pomodoro","source":"base","split":"train"}
 {"text":"concentrarmi","intent":"pomodoro","source":"base","split":"train"}

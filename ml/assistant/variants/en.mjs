@@ -109,6 +109,8 @@ export default {
   lectura: ['read a document out loud to me', 'listen to a pdf', 'turn text into audio'],
   'voz-no-funciona': ['i cant hear anything when it reads', 'read aloud has no sound', 'no voices show up'],
   notas: ['where do i write my notes', 'take class notes', 'notepad'],
+  tarjetas: ["i want to make study cards", "how do i make a review deck", "turn my notes into questions", "practice with questions and answers", "make a practice test"],
+  citas: ["how do i write the bibliography", "apa reference for a book", "cite a website in ieee", "make a reference list", "apa format for my paper"],
   pomodoro: ['study timer', 'pomodoro technique', '25 minute timer'],
   agenda: ['write down an exam date', 'homework reminder', 'deadline calendar'],
   'qr-leer': ['how do i read a qr here', 'where is the qr reader', 'scan qr on this site'],

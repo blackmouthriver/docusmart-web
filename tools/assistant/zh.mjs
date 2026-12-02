@@ -1,6 +1,6 @@
 // 助手知识库（W-70e），中文。与 tools/assistant/es.mjs 相同的 id。
 export default {
-  labels: { openTool: '打开{tool}', privacy: '查看隐私政策', tools: '查看全部工具', app: '打开 DocuSmart Web', home: '返回首页', study: '打开学习模式', qr: '打开二维码', viewer: '打开文档', convert: '打开转换器', play: '在 Google Play 下载', mail: '写信给客服', guides: '查看指南', facebook: 'Facebook', instagram: 'Instagram' },
+  labels: { openTool: '打开{tool}', privacy: '查看隐私政策', tools: '查看全部工具', app: '打开 DocuSmart Web', home: '返回首页', study: '打开学习模式', cards: "打开抽认卡", cite: "打开参考文献", qr: '打开二维码', viewer: '打开文档', convert: '打开转换器', play: '在 Google Play 下载', mail: '写信给客服', guides: '查看指南', facebook: 'Facebook', instagram: 'Instagram' },
   ui: {
     title: 'DocuSmart 助手', greeting: '你好！我是 DocuSmart 助手。可以问我如何使用某个工具，或关于应用和网站的任何问题。', placeholder: '输入你的问题…', send: '发送', open: '打开助手', close: '关闭助手', clear: '清除对话', suggestions: '推荐问题', related: '这些可能也有帮助',
     clarify: "我不确定是否理解了你的意思。", clarifyOptions: "你是指下面其中一个吗？",
@@ -183,6 +183,8 @@ export default {
     { id: 'lectura', q: ['朗读', '听文档', '把 PDF 读给我听'], a: '在学习模式 → 朗读中载入 PDF 或文本，点击“朗读”：它会一边高亮段落一边朗读。你可以选择声音和语速、高亮内容，并从上次的位置继续。', actions: [['page', 'study']], related: ['voz-no-funciona', 'estudio'] },
     { id: 'voz-no-funciona', q: ['听不到声音', '不朗读', '没有声音', '朗读没声音', '语音播放不了', '没有可选的语音', '点朗读没反应'], a: '朗读使用浏览器或系统自带的语音。调高音量，或换一个声音、换一个浏览器（Chrome 和 Edge 的语音更多）。部分“在线”语音需要联网。', related: ['lectura', 'navegador'] },
     { id: 'notas', q: ['做笔记', '笔记'], a: '在学习模式 → 笔记中写下你的笔记并添加图片。笔记只保存在你的浏览器中。', actions: [['page', 'study']], related: ['estudio', 'datos-guardados'] },
+    { id: 'tarjetas', q: ["抽认卡", "学习卡片", "复习卡片", "做测验", "备考复习", "复习题"], a: "在学习模式 → 抽认卡中，可以手动创建卡组，或让它根据你的笔记、PDF 或便签推荐卡片。用“再来一次”“记住了”“很简单”复习，每张卡片会在合适的时候再次出现；也可以做选择题测验。所有内容只保存在你的浏览器中。", actions: [['page', 'cards']], related: ['notas', 'citas', 'estudio'] },
+    { id: 'citas', q: ["apa 引用", "参考文献格式", "apa 格式", "ieee 引用", "参考书目", "怎么引用书", "怎么引用网页"], a: "在学习模式 → 参考文献中，填写图书、文章或网页的信息，即可得到 APA 7 和 IEEE 格式的参考文献，连同斜体一起复制。还可以把多条整理成排序好的列表并下载为 TXT。不会保存。", actions: [['page', 'cite']], related: ['tarjetas', 'notas', 'estudio'] },
     { id: 'pomodoro', q: ['番茄钟', '计时器', '专注'], a: '在学习模式 → 番茄钟中，以 25 分钟为一个时段学习并适当休息；每个时段结束时会提醒你，并可查看统计。', actions: [['page', 'study']], related: ['estudio'] },
     { id: 'qr-leer', q: ['读取二维码', '扫描二维码', '二维码识别'], a: '在二维码 → 读取中使用摄像头，或选择含有二维码的图片。如果是 DocuSmart 加密的二维码，会要求输入密码。', actions: [['tool', 'leer-codigo-qr']], related: ['qr-protegido', 'qr-historial'] },
     { id: 'qr-protegido', q: ['带密码的二维码', '加密二维码', '私密二维码'], a: '创建二维码时选择“加密”并设置密码：内容会被加密，只有知道密码的人才能用 DocuSmart（网站或应用）读取。', actions: [['tool', 'crear-codigo-qr']], related: ['qr-leer'] },

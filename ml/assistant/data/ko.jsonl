@@ -128,6 +128,19 @@
 {"text":"메모하기","intent":"notas","source":"base","split":"train"}
 {"text":"메모","intent":"notas","source":"base","split":"train"}
 {"text":"노트","intent":"notas","source":"base","split":"train"}
+{"text":"단어 카드","intent":"tarjetas","source":"base","split":"train"}
+{"text":"플래시카드","intent":"tarjetas","source":"base","split":"train"}
+{"text":"복습 카드","intent":"tarjetas","source":"base","split":"train"}
+{"text":"퀴즈 만들기","intent":"tarjetas","source":"base","split":"train"}
+{"text":"시험 공부","intent":"tarjetas","source":"base","split":"train"}
+{"text":"공부용 문제","intent":"tarjetas","source":"base","split":"train"}
+{"text":"apa 인용","intent":"citas","source":"base","split":"train"}
+{"text":"참고문헌 작성","intent":"citas","source":"base","split":"train"}
+{"text":"apa 스타일","intent":"citas","source":"base","split":"train"}
+{"text":"ieee 인용","intent":"citas","source":"base","split":"train"}
+{"text":"참고문헌 목록","intent":"citas","source":"base","split":"train"}
+{"text":"책 인용하는 법","intent":"citas","source":"base","split":"train"}
+{"text":"웹사이트 인용하는 법","intent":"citas","source":"base","split":"train"}
 {"text":"뽀모도로","intent":"pomodoro","source":"base","split":"train"}
 {"text":"타이머","intent":"pomodoro","source":"base","split":"train"}
 {"text":"집중하기","intent":"pomodoro","source":"base","split":"train"}

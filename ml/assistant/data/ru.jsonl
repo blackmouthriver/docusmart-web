@@ -128,6 +128,19 @@
 {"text":"ничего не произносит","intent":"voz-no-funciona","source":"base","split":"train"}
 {"text":"делать заметки","intent":"notas","source":"base","split":"train"}
 {"text":"заметки","intent":"notas","source":"base","split":"train"}
+{"text":"карточки для учёбы","intent":"tarjetas","source":"base","split":"train"}
+{"text":"флеш-карточки","intent":"tarjetas","source":"base","split":"train"}
+{"text":"карточки для повторения","intent":"tarjetas","source":"base","split":"train"}
+{"text":"сделать тест","intent":"tarjetas","source":"base","split":"train"}
+{"text":"подготовиться к экзамену","intent":"tarjetas","source":"base","split":"train"}
+{"text":"вопросы для повторения","intent":"tarjetas","source":"base","split":"train"}
+{"text":"цитирование apa","intent":"citas","source":"base","split":"train"}
+{"text":"оформить ссылку по apa","intent":"citas","source":"base","split":"train"}
+{"text":"список литературы","intent":"citas","source":"base","split":"train"}
+{"text":"библиография","intent":"citas","source":"base","split":"train"}
+{"text":"цитирование ieee","intent":"citas","source":"base","split":"train"}
+{"text":"как процитировать книгу","intent":"citas","source":"base","split":"train"}
+{"text":"как процитировать сайт","intent":"citas","source":"base","split":"train"}
 {"text":"помодоро","intent":"pomodoro","source":"base","split":"train"}
 {"text":"таймер","intent":"pomodoro","source":"base","split":"train"}
 {"text":"сосредоточиться","intent":"pomodoro","source":"base","split":"train"}

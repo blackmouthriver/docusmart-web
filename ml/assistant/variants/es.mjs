@@ -110,6 +110,8 @@ export default {
   lectura: ['que me lea un documento en voz alta', 'escuchar un pdf', 'convertir texto en audio'],
   'voz-no-funciona': ['no se oye nada al leer', 'la lectura no suena', 'no salen voces'],
   notas: ['donde escribo mis apuntes', 'hacer notas de clase', 'bloc de notas'],
+  tarjetas: ["quiero hacer tarjetas para estudiar", "como hago un mazo de repaso", "sacar preguntas de mis apuntes", "repasar con preguntas y respuestas", "armar un examen de prueba"],
+  citas: ["como pongo la bibliografia", "referencia de un libro en apa", "citar una pagina web en ieee", "hacer la lista de referencias", "formato apa para el trabajo"],
   pomodoro: ['temporizador para estudiar', 'tecnica pomodoro', 'reloj de 25 minutos'],
   agenda: ['anotar la fecha de un examen', 'recordatorio de tareas', 'calendario de entregas'],
   'qr-leer': ['como leo un qr aqui', 'donde esta el lector de qr', 'escanear qr en la pagina'],

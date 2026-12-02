@@ -154,6 +154,20 @@
 {"text":"take notes","intent":"notas","source":"base","split":"train"}
 {"text":"notes","intent":"notas","source":"base","split":"train"}
 {"text":"note taking","intent":"notas","source":"base","split":"train"}
+{"text":"flashcards","intent":"tarjetas","source":"base","split":"train"}
+{"text":"study cards","intent":"tarjetas","source":"base","split":"train"}
+{"text":"make a quiz","intent":"tarjetas","source":"base","split":"train"}
+{"text":"review for an exam","intent":"tarjetas","source":"base","split":"train"}
+{"text":"study questions","intent":"tarjetas","source":"base","split":"train"}
+{"text":"spaced repetition","intent":"tarjetas","source":"base","split":"train"}
+{"text":"cite in apa","intent":"citas","source":"base","split":"train"}
+{"text":"apa citation","intent":"citas","source":"base","split":"train"}
+{"text":"references","intent":"citas","source":"base","split":"train"}
+{"text":"apa style","intent":"citas","source":"base","split":"train"}
+{"text":"ieee citation","intent":"citas","source":"base","split":"train"}
+{"text":"bibliography","intent":"citas","source":"base","split":"train"}
+{"text":"how to cite a book","intent":"citas","source":"base","split":"train"}
+{"text":"how to cite a website","intent":"citas","source":"base","split":"train"}
 {"text":"pomodoro","intent":"pomodoro","source":"base","split":"train"}
 {"text":"timer","intent":"pomodoro","source":"base","split":"train"}
 {"text":"pomodoro technique","intent":"pomodoro","source":"base","split":"train"}
@@ -1221,6 +1235,16 @@
 {"text":"where do i write my notes","intent":"notas","source":"manual","split":"train"}
 {"text":"take class notes","intent":"notas","source":"manual","split":"train"}
 {"text":"notepad","intent":"notas","source":"manual","split":"train"}
+{"text":"i want to make study cards","intent":"tarjetas","source":"manual","split":"train"}
+{"text":"how do i make a review deck","intent":"tarjetas","source":"manual","split":"train"}
+{"text":"turn my notes into questions","intent":"tarjetas","source":"manual","split":"train"}
+{"text":"practice with questions and answers","intent":"tarjetas","source":"manual","split":"train"}
+{"text":"make a practice test","intent":"tarjetas","source":"manual","split":"eval"}
+{"text":"how do i write the bibliography","intent":"citas","source":"manual","split":"train"}
+{"text":"apa reference for a book","intent":"citas","source":"manual","split":"train"}
+{"text":"cite a website in ieee","intent":"citas","source":"manual","split":"train"}
+{"text":"make a reference list","intent":"citas","source":"manual","split":"eval"}
+{"text":"apa format for my paper","intent":"citas","source":"manual","split":"train"}
 {"text":"study timer","intent":"pomodoro","source":"manual","split":"train"}
 {"text":"25 minute timer","intent":"pomodoro","source":"manual","split":"train"}
 {"text":"write down an exam date","intent":"agenda","source":"manual","split":"train"}

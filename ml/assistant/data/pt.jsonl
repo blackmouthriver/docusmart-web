@@ -128,6 +128,20 @@
 {"text":"não aparece nenhuma voz","intent":"voz-no-funciona","source":"base","split":"train"}
 {"text":"fazer anotações","intent":"notas","source":"base","split":"train"}
 {"text":"notas","intent":"notas","source":"base","split":"train"}
+{"text":"cartões de estudo","intent":"tarjetas","source":"base","split":"train"}
+{"text":"flashcards","intent":"tarjetas","source":"base","split":"train"}
+{"text":"cartões de revisão","intent":"tarjetas","source":"base","split":"train"}
+{"text":"fazer um questionário","intent":"tarjetas","source":"base","split":"train"}
+{"text":"revisar para a prova","intent":"tarjetas","source":"base","split":"train"}
+{"text":"perguntas para estudar","intent":"tarjetas","source":"base","split":"train"}
+{"text":"citar em apa","intent":"citas","source":"base","split":"train"}
+{"text":"citação apa","intent":"citas","source":"base","split":"train"}
+{"text":"referências bibliográficas","intent":"citas","source":"base","split":"train"}
+{"text":"normas apa","intent":"citas","source":"base","split":"train"}
+{"text":"citação ieee","intent":"citas","source":"base","split":"train"}
+{"text":"bibliografia","intent":"citas","source":"base","split":"train"}
+{"text":"como citar um livro","intent":"citas","source":"base","split":"train"}
+{"text":"como citar um site","intent":"citas","source":"base","split":"train"}
 {"text":"pomodoro","intent":"pomodoro","source":"base","split":"train"}
 {"text":"temporizador","intent":"pomodoro","source":"base","split":"train"}
 {"text":"concentrar","intent":"pomodoro","source":"base","split":"train"}

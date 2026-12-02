@@ -129,6 +129,20 @@
 {"text":"prendre notes","intent":"notas","source":"base","split":"train"}
 {"text":"notes","intent":"notas","source":"base","split":"train"}
 {"text":"apunts","intent":"notas","source":"base","split":"train"}
+{"text":"targetes d’estudi","intent":"tarjetas","source":"base","split":"train"}
+{"text":"flashcards","intent":"tarjetas","source":"base","split":"train"}
+{"text":"targetes de repàs","intent":"tarjetas","source":"base","split":"train"}
+{"text":"fer un qüestionari","intent":"tarjetas","source":"base","split":"train"}
+{"text":"repassar per a un examen","intent":"tarjetas","source":"base","split":"train"}
+{"text":"preguntes per estudiar","intent":"tarjetas","source":"base","split":"train"}
+{"text":"citar en apa","intent":"citas","source":"base","split":"train"}
+{"text":"cites apa","intent":"citas","source":"base","split":"train"}
+{"text":"referències bibliogràfiques","intent":"citas","source":"base","split":"train"}
+{"text":"normes apa","intent":"citas","source":"base","split":"train"}
+{"text":"citar en ieee","intent":"citas","source":"base","split":"train"}
+{"text":"bibliografia","intent":"citas","source":"base","split":"train"}
+{"text":"com citar un llibre","intent":"citas","source":"base","split":"train"}
+{"text":"com citar una pàgina web","intent":"citas","source":"base","split":"train"}
 {"text":"pomodoro","intent":"pomodoro","source":"base","split":"train"}
 {"text":"temporitzador","intent":"pomodoro","source":"base","split":"train"}
 {"text":"concentrar-me","intent":"pomodoro","source":"base","split":"train"}
