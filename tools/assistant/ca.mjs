@@ -32,7 +32,7 @@ export default {
     chainStopped: 'El pla s’ha aturat en aquest pas.',
     // De dónde salió la respuesta (W-151.16).
     sourceKb: 'Resposta de la base de DocuSmart',
-    sourcePlan: 'He entès la teva petició: revisa-la abans de tocar «Fes-ho»',
+    sourcePlan: 'He entès la teva petició: revisa-la abans de tocar «Fes-ho»', aiPlanBadge: "✨ L’ha entesa la IA del teu navegador: revisa-la abans de tocar «Fes-ho»",
     sourceScreen: 'Pel que ha passat en aquesta pantalla',
     optQuality: 'Qualitat',
     optFormat: 'Format',

@@ -32,7 +32,7 @@ export default {
     chainStopped: 'Plana urrats honetan gelditu da.',
     // De dónde salió la respuesta (W-151.16).
     sourceKb: 'DocuSmart-en oinarriko erantzuna',
-    sourcePlan: 'Zure eskaera ulertu dut: berrikusi «Egin» sakatu aurretik',
+    sourcePlan: 'Zure eskaera ulertu dut: berrikusi «Egin» sakatu aurretik', aiPlanBadge: "✨ Zure nabigatzailearen AAk ulertu du: berrikusi «Egin» sakatu aurretik",
     sourceScreen: 'Pantaila honetan gertatutakoaren arabera',
     optQuality: 'Kalitatea',
     optFormat: 'Formatua',

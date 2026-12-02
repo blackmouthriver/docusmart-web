@@ -32,7 +32,7 @@ export default {
     chainStopped: 'O plano parou neste passo.',
     // De dónde salió la respuesta (W-151.16).
     sourceKb: 'Resposta da base do DocuSmart',
-    sourcePlan: 'Entendi seu pedido: confira antes de tocar em “Fazer”',
+    sourcePlan: 'Entendi seu pedido: confira antes de tocar em “Fazer”', aiPlanBadge: "✨ Entendido pela IA do seu navegador: confira antes de tocar em “Fazer”",
     sourceScreen: 'Pelo que aconteceu nesta tela',
     optQuality: 'Qualidade',
     optFormat: 'Formato',

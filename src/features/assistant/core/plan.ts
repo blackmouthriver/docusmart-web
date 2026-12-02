@@ -4,7 +4,7 @@
  * opciones los hace el panel (con `setToolOptions`, sin pasar por la URL).
  */
 import { TOOLS_RECEIVING_OPTIONS } from '../../../shared/files/toolOptions'
-import type { OpenToolAction, OptionKey } from './actions'
+import type { AssistantAction, OpenToolAction, OptionKey } from './actions'
 import type { Index, Kb, KbEntry } from './engine'
 import { parseRequest, type Lexicon } from './parser'
 
@@ -14,15 +14,19 @@ export type Plan = { action: OpenToolAction; entry: KbEntry; steps?: Array<{ act
 
 export function planFor(index: Index, kb: Kb & { parse?: Lexicon }, text: string): Plan | null {
   const r = parseRequest(index, kb.parse, text)
-  if (!r) return null
-  if (r.action.kind === 'chain') {
-    const steps = r.action.steps.map((action) => ({ action, entry: index.byId.get(`tool:${action.tool}`) }))
+  return r ? planFromAction(index, r.action) : null
+}
+
+/** La tarjeta para una acción ya validada (del analizador o de la IA del navegador, W-151.14), o null. */
+export function planFromAction(index: Index, action: AssistantAction): Plan | null {
+  if (action.kind === 'chain') {
+    const steps = action.steps.map((a) => ({ action: a, entry: index.byId.get(`tool:${a.tool}`) }))
     if (steps.some((s) => !s.entry)) return null
     const ok = steps as Array<{ action: OpenToolAction; entry: KbEntry }>
     return { action: ok[0].action, entry: ok[0].entry, steps: ok }
   }
-  if (r.action.kind !== 'openTool') return null
-  const a = r.action
+  if (action.kind !== 'openTool') return null
+  const a = action
   if (!TOOLS_RECEIVING_OPTIONS.has(a.tool) || !a.options || !Object.keys(a.options).length) return null
   const entry = index.byId.get(`tool:${a.tool}`)
   return entry ? { action: a, entry } : null

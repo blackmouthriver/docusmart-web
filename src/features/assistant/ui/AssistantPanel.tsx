@@ -19,7 +19,8 @@ import { FEEDBACK_EMAIL } from '../../../shared/files/share'
 import { setToolOptions } from '../../../shared/files/toolOptions'
 import { startChain } from '../../../shared/files/assistantChain'
 import { screenFiles, setChainedFiles } from '../../../shared/files/handoff'
-import { planFor, planLines, type Plan } from '../core/plan'
+import { planFor, planFromAction, planLines, type Plan } from '../core/plan'
+import { aiPlanTools } from '../core/aiPlan'
 import { followUpPlan, rememberReply, toolOfEntry } from '../core/memory'
 import { asksWhy, type Lexicon } from '../core/parser'
 import { screenSnapshot } from '../../../shared/files/screenContext'
@@ -37,7 +38,7 @@ const CLOSE_MS = 200
 /** text/ai: respuesta redactada por la IA del navegador (W-70f), mientras se escribe ('writing') y al terminar ('done'). */
 type Msg =
   | { id: number; role: 'user'; text: string }
-  | { id: number; role: 'bot'; reply: Reply | { kind: 'greeting' }; feedback?: 'up' | 'down'; text?: string; ai?: 'writing' | 'done'; question?: string; plan?: Plan; lead?: ScreenLead }
+  | { id: number; role: 'bot'; reply: Reply | { kind: 'greeting' }; feedback?: 'up' | 'down'; text?: string; ai?: 'writing' | 'done'; question?: string; plan?: Plan; planAi?: boolean; lead?: ScreenLead }
   | { id: number; role: 'next'; tools: CatalogTool[] }
 
 export type PanelProps = {
@@ -142,8 +143,9 @@ export function AssistantPanel({ lang, onClose: close, inApp = false, section = 
     track(final ? 'assistant_ai' : 'assistant_ai_fallback', { answer_id: r.entry.id })
   }
 
-  const push = (user: string, r: Reply) => {
-    setMsgs((m) => [...m, { id: nextId.current++, role: 'user', text: user }])
+  /** echo: false cuando el mensaje de la persona ya se mostró (mientras pensaba la IA del navegador). */
+  const push = (user: string, r: Reply, echo = true) => {
+    if (echo) setMsgs((m) => [...m, { id: nextId.current++, role: 'user', text: user }])
     const tool = r.kind === 'answer' && data ? toolOfEntry(data.index, r.entry) : undefined
     if (tool) setLastTool(tool)
     // W-151.18: solo ids (la respuesta, de qué capa salió, cuántas opciones se ofrecieron); nunca lo escrito.
@@ -166,18 +168,32 @@ export function AssistantPanel({ lang, onClose: close, inApp = false, section = 
     )
   }
   /** Pedido que se puede dejar listo (W-151.5): tarjeta con la herramienta, sus opciones y «Hacer / Cambiar». */
-  const pushPlan = (user: string, plan: Plan, fromMemory = false) => {
-    setMsgs((m) => [...m, { id: nextId.current++, role: 'user', text: user }])
+  const pushPlan = (user: string, plan: Plan, fromMemory = false, viaAi = false, echo = true) => {
+    if (echo) setMsgs((m) => [...m, { id: nextId.current++, role: 'user', text: user }])
     setLastTool((plan.steps?.at(-1) ?? plan).action.tool)
     track('assistant_plan', { tool: plan.action.tool, steps: plan.steps?.length ?? 1, memory: fromMemory ? 1 : 0 })
     setTyping(true)
     window.setTimeout(
       () => {
         setTyping(false)
-        setMsgs((m) => [...m, { id: nextId.current++, role: 'bot', reply: { kind: 'answer', entry: plan.entry, related: [] }, plan }])
+        setMsgs((m) => [...m, { id: nextId.current++, role: 'bot', reply: { kind: 'answer', entry: plan.entry, related: [] }, plan, ...(viaAi ? { planAi: true } : {}) }])
       },
       prefersReducedMotion() ? 0 : typingDelay(80),
     )
+  }
+  /**
+   * W-151.14: un pedido que nadie entendió se le pasa a la IA del navegador para que proponga una acción
+   * del catálogo (validada). Si propone una tarjeta, se muestra marcada; si no, la respuesta de siempre.
+   */
+  const askAi = async (user: string, fallback: Reply, localAi: LocalAi) => {
+    if (!data) return
+    setMsgs((m) => [...m, { id: nextId.current++, role: 'user', text: user }])
+    setTyping(true)
+    const action = await localAi.planAction(user, aiPlanTools(data.index))
+    setTyping(false)
+    const plan = action ? planFromAction(data.index, action) : null
+    if (plan) pushPlan(user, plan, false, true, false)
+    else push(user, fallback, false)
   }
   const ask = () => {
     const q = text.trim()
@@ -194,7 +210,8 @@ export function AssistantPanel({ lang, onClose: close, inApp = false, section = 
     if (err) {
       setMsgs((m) => [...m, { id: nextId.current++, role: 'user', text: q }, { id: nextId.current++, role: 'bot', ...err }])
       track('assistant_screen_error', { answer_id: err.reply.entry.id })
-    } else push(q, r)
+    } else if (r.kind === 'fallback' && ai) void askAi(q, r, ai)
+    else push(q, r)
   }
   /** «Hacer» deja las opciones puestas; «Cambiar» abre la herramienta sin ellas, para elegirlas a mano. */
   const runPlan = (plan: Plan, withOptions: boolean) => {
@@ -298,7 +315,7 @@ export function AssistantPanel({ lang, onClose: close, inApp = false, section = 
               </p>
             ) : (
               m.plan ? (
-                <PlanCard key={m.id} plan={m.plan} ui={data.kb.ui} lang={data.kb.lang} onRun={runPlan} withFile={!!m.plan.action.useCurrentFile && (context === m.plan.action.tool || (inApp && screenFiles().length > 0))} />
+                <PlanCard key={m.id} plan={m.plan} ai={!!m.planAi} ui={data.kb.ui} lang={data.kb.lang} onRun={runPlan} withFile={!!m.plan.action.useCurrentFile && (context === m.plan.action.tool || (inApp && screenFiles().length > 0))} />
               ) : (
                 <BotMessage key={m.id} msg={m} kb={data.kb} index={data.index} context={context} onChoose={choose} onClarify={chooseClarify} onAction={onAction} onFeedback={feedback} />
               )
@@ -396,7 +413,8 @@ function NextCard({ tools, title, onPick }: { tools: CatalogTool[]; title: strin
 
 /** Tarjeta de un pedido listo para hacer (W-151.5). */
 /** withFile: el archivo abierto llega a la herramienta (si no, no se promete). */
-function PlanCard({ plan, ui, lang, onRun, withFile }: { plan: Plan; ui: Record<string, string>; lang: string; onRun: (p: Plan, withOptions: boolean) => void; withFile: boolean }) {
+/** ai: la propuso la IA del navegador (W-151.14), y así se avisa. */
+function PlanCard({ plan, ui, lang, onRun, withFile, ai }: { plan: Plan; ui: Record<string, string>; lang: string; onRun: (p: Plan, withOptions: boolean) => void; withFile: boolean; ai: boolean }) {
   return (
     <div className="assistant-bot">
       <div className="assistant-bubble bot assistant-plan">
@@ -425,7 +443,7 @@ function PlanCard({ plan, ui, lang, onRun, withFile }: { plan: Plan; ui: Record<
         )}
         {withFile && <small>{ui.planCurrentFile}</small>}
       </div>
-      <small className="assistant-ai-badge">{ui.sourcePlan}</small>
+      <small className="assistant-ai-badge">{(ai && ui.aiPlanBadge) || ui.sourcePlan}</small>
       <div className="assistant-actions">
         <button type="button" className="as-action is-primary" onClick={() => onRun(plan, true)}>
           {ui.planDo}

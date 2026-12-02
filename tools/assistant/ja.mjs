@@ -32,7 +32,7 @@ export default {
     chainStopped: 'このステップでプランが止まりました。',
     // De dónde salió la respuesta (W-151.16).
     sourceKb: 'DocuSmart のナレッジベースからの回答',
-    sourcePlan: 'ご依頼を理解しました。「実行」を押す前に確認してください',
+    sourcePlan: 'ご依頼を理解しました。「実行」を押す前に確認してください', aiPlanBadge: "✨ ブラウザの AI が理解しました。「実行」を押す前に確認してください",
     sourceScreen: 'この画面で起きたことにもとづく回答',
     optQuality: '画質',
     optFormat: '形式',
