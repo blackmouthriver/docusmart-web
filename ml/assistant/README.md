@@ -54,6 +54,13 @@ Primera medición (2026-12-02), acierto con confianza:
 | Errores frecuentes es / en | 100 % / 87,5 % | 75 % / 50 % |
 | Variantes apartadas es / en | 51,8 % / 66,7 % | — |
 
+Con variantes en pt, zh y ja (2026-12-02), en las 547 preguntas de W-151.1: capa 3 **89,4 %**
+(antes 88,7 %), capa 1 89,6 %. ja 83,3 % → 90 % (capa 1: 86,7 %), zh 70 % → 80 % (83,3 %),
+control pt 90 % → 100 % (70 %). Variantes apartadas: pt 60 %, ja 54 % (solo 4 % equivocadas),
+zh 48 %. En el control zh baja a 70 % porque dos frases que coincidían con la evaluación se
+cambiaron (el modelo las había visto al entrenar); las tres que falla las elige bien, pero sin
+confianza.
+
 Las preguntas de evaluación (no las de control) se usaron para ajustar la capa 1, así que ahí la
 comparación la favorece. La capa 3 todavía se equivoca con confianza entre un 3 % y un 20 % según el
 conjunto: se usará solo cuando la capa 1 no esté segura (W-151.12), y le faltan variantes en los
