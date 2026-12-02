@@ -61,6 +61,11 @@ zh 48 %. En el control zh baja a 70 % porque dos frases que coincidían con la e
 cambiaron (el modelo las había visto al entrenar); las tres que falla las elige bien, pero sin
 confianza.
 
+Con ru y ko también (2026-12-02): capa 3 **89,6 %**, igual que la capa 1. ru 80 % → 83,3 %
+(capa 1: 86,7 %), ko 90 % (igual). Variantes apartadas: ru 59 %, ko 53 %, pero con un 24 % de
+respuestas equivocadas con confianza: hay que ajustar la confianza por idioma antes de usarla
+(W-151.12).
+
 Las preguntas de evaluación (no las de control) se usaron para ajustar la capa 1, así que ahí la
 comparación la favorece. La capa 3 todavía se equivoca con confianza entre un 3 % y un 20 % según el
 conjunto: se usará solo cuando la capa 1 no esté segura (W-151.12), y le faltan variantes en los

@@ -855,3 +855,332 @@
 {"text":"Несжатый растровый формат","intent":"tool:imagen-a-bmp","source":"base","split":"train"}
 {"text":"Как конвертировать изображение в BMP за 3 шага","intent":"tool:imagen-a-bmp","source":"base","split":"train"}
 {"text":"Конвертируйте JPG, PNG или WebP в BMP — несжатый растровый формат, который требуют некоторые программы и устройства. Несколько сразу, без загрузки.","intent":"tool:imagen-a-bmp","source":"base","split":"train"}
+{"text":"как соединить несколько pdf","intent":"tool:unir-pdf","source":"manual","split":"train"}
+{"text":"сделать из трех pdf один","intent":"tool:unir-pdf","source":"manual","split":"train"}
+{"text":"объединить pdf файлы в один","intent":"tool:unir-pdf","source":"manual","split":"train"}
+{"text":"склеить два pdf","intent":"tool:unir-pdf","source":"manual","split":"train"}
+{"text":"у меня 5 пдф а нужен один","intent":"tool:unir-pdf","source":"manual","split":"eval"}
+{"text":"разрезать pdf на две части","intent":"tool:dividir-pdf","source":"manual","split":"train"}
+{"text":"нужна только часть pdf","intent":"tool:dividir-pdf","source":"manual","split":"train"}
+{"text":"сохранить страницы 2-4 отдельным файлом","intent":"tool:dividir-pdf","source":"manual","split":"train"}
+{"text":"каждую страницу в отдельный pdf","intent":"tool:dividir-pdf","source":"manual","split":"train"}
+{"text":"перевернуть страницы pdf","intent":"tool:rotar-pdf","source":"manual","split":"eval"}
+{"text":"документ лежит боком","intent":"tool:rotar-pdf","source":"manual","split":"train"}
+{"text":"pdf вверх ногами как исправить","intent":"tool:rotar-pdf","source":"manual","split":"train"}
+{"text":"повернуть одну страницу пдф","intent":"tool:rotar-pdf","source":"manual","split":"train"}
+{"text":"сфотографировать бумагу как скан","intent":"tool:escanear-documento","source":"manual","split":"train"}
+{"text":"сканировать телефоном","intent":"tool:escanear-documento","source":"manual","split":"train"}
+{"text":"нет сканера что делать","intent":"tool:escanear-documento","source":"manual","split":"train"}
+{"text":"отсканировать чек","intent":"tool:escanear-documento","source":"manual","split":"train"}
+{"text":"заполнить анкету в pdf","intent":"tool:llenar-formulario-pdf","source":"manual","split":"train"}
+{"text":"вписать текст в поля pdf","intent":"tool:llenar-formulario-pdf","source":"manual","split":"eval"}
+{"text":"заполнить заявление без печати","intent":"tool:llenar-formulario-pdf","source":"manual","split":"train"}
+{"text":"добавить текст в pdf","intent":"tool:editar-pdf","source":"manual","split":"train"}
+{"text":"изменить pdf","intent":"tool:editar-pdf","source":"manual","split":"eval"}
+{"text":"написать дату поверх pdf","intent":"tool:editar-pdf","source":"manual","split":"eval"}
+{"text":"сделать пометки в пдф","intent":"tool:editar-pdf","source":"manual","split":"train"}
+{"text":"вытащить картинки из pdf","intent":"tool:extraer-imagenes-pdf","source":"manual","split":"train"}
+{"text":"сохранить фото из пдф","intent":"tool:extraer-imagenes-pdf","source":"manual","split":"train"}
+{"text":"достать изображения из документа","intent":"tool:extraer-imagenes-pdf","source":"manual","split":"train"}
+{"text":"сравнить две версии договора","intent":"tool:comparar-pdf","source":"manual","split":"train"}
+{"text":"найти отличия в пдф","intent":"tool:comparar-pdf","source":"manual","split":"train"}
+{"text":"закрасить номер паспорта в пдф","intent":"tool:censurar-pdf","source":"manual","split":"train"}
+{"text":"зачернить личную информацию","intent":"tool:censurar-pdf","source":"manual","split":"train"}
+{"text":"поставить свою подпись на договор","intent":"tool:firmar-pdf","source":"manual","split":"train"}
+{"text":"подписать без принтера","intent":"tool:firmar-pdf","source":"manual","split":"train"}
+{"text":"электронная подпись в пдф","intent":"tool:firmar-pdf","source":"manual","split":"train"}
+{"text":"убрать поля в pdf","intent":"tool:recortar-pdf","source":"manual","split":"train"}
+{"text":"обрезать края страниц","intent":"tool:recortar-pdf","source":"manual","split":"eval"}
+{"text":"срезать белую рамку пдф","intent":"tool:recortar-pdf","source":"manual","split":"train"}
+{"text":"pdf слишком тяжелый","intent":"tool:comprimir-pdf","source":"manual","split":"train"}
+{"text":"уменьшить вес пдф","intent":"tool:comprimir-pdf","source":"manual","split":"train"}
+{"text":"сделать pdf меньше 1 мб","intent":"tool:comprimir-pdf","source":"manual","split":"train"}
+{"text":"сжать pdf для отправки","intent":"tool:comprimir-pdf","source":"manual","split":"train"}
+{"text":"pdf не загружается из за размера","intent":"tool:comprimir-pdf","source":"manual","split":"train"}
+{"text":"запаролить пдф","intent":"tool:proteger-pdf","source":"manual","split":"eval"}
+{"text":"зашифровать документ","intent":"tool:proteger-pdf","source":"manual","split":"train"}
+{"text":"знаю пароль хочу убрать защиту","intent":"tool:desbloquear-pdf","source":"manual","split":"train"}
+{"text":"разблокировать пдф","intent":"tool:desbloquear-pdf","source":"manual","split":"train"}
+{"text":"восстановить поврежденный pdf","intent":"tool:reparar-pdf","source":"manual","split":"train"}
+{"text":"пдф битый не открывается","intent":"tool:reparar-pdf","source":"manual","split":"train"}
+{"text":"исправить сломанный pdf","intent":"tool:reparar-pdf","source":"manual","split":"train"}
+{"text":"посчитать sha256 файла","intent":"tool:calcular-hash","source":"manual","split":"train"}
+{"text":"проверить что файл не изменен","intent":"tool:calcular-hash","source":"manual","split":"train"}
+{"text":"хеш сумма документа","intent":"tool:calcular-hash","source":"manual","split":"train"}
+{"text":"конвертировать в pdf/a","intent":"tool:pdf-a-pdfa","source":"manual","split":"train"}
+{"text":"pdf для архивного хранения","intent":"tool:pdf-a-pdfa","source":"manual","split":"eval"}
+{"text":"требуют документ в формате pdfa","intent":"tool:pdf-a-pdfa","source":"manual","split":"eval"}
+{"text":"кратко пересказать pdf","intent":"tool:resumir-pdf","source":"manual","split":"train"}
+{"text":"сделать выжимку из документа","intent":"tool:resumir-pdf","source":"manual","split":"train"}
+{"text":"главное из длинного пдф","intent":"tool:resumir-pdf","source":"manual","split":"train"}
+{"text":"в сканированном pdf нельзя выделить текст","intent":"tool:ocr-pdf","source":"manual","split":"train"}
+{"text":"распознать текст в скане","intent":"tool:ocr-pdf","source":"manual","split":"train"}
+{"text":"сделать скан pdf с поиском","intent":"tool:ocr-pdf","source":"manual","split":"train"}
+{"text":"поменять порядок страниц","intent":"tool:ordenar-paginas-pdf","source":"manual","split":"eval"}
+{"text":"переставить страницы в пдф","intent":"tool:ordenar-paginas-pdf","source":"manual","split":"train"}
+{"text":"последнюю страницу сделать первой","intent":"tool:ordenar-paginas-pdf","source":"manual","split":"eval"}
+{"text":"пронумеровать страницы pdf","intent":"tool:numerar-paginas-pdf","source":"manual","split":"train"}
+{"text":"добавить номера страниц внизу","intent":"tool:numerar-paginas-pdf","source":"manual","split":"train"}
+{"text":"проставить нумерацию","intent":"tool:numerar-paginas-pdf","source":"manual","split":"train"}
+{"text":"добавить водяной знак в pdf","intent":"tool:marca-de-agua-pdf","source":"manual","split":"train"}
+{"text":"написать конфиденциально на всех страницах","intent":"tool:marca-de-agua-pdf","source":"manual","split":"train"}
+{"text":"поставить штамп на пдф","intent":"tool:marca-de-agua-pdf","source":"manual","split":"train"}
+{"text":"фото в pdf","intent":"tool:imagen-a-pdf","source":"manual","split":"train"}
+{"text":"сделать pdf из картинки","intent":"tool:imagen-a-pdf","source":"manual","split":"train"}
+{"text":"несколько фотографий в один пдф","intent":"tool:imagen-a-pdf","source":"manual","split":"train"}
+{"text":"jpg в pdf","intent":"tool:imagen-a-pdf","source":"manual","split":"train"}
+{"text":"pdf в картинку","intent":"tool:pdf-a-jpg","source":"manual","split":"train"}
+{"text":"сохранить страницу pdf как jpg","intent":"tool:pdf-a-jpg","source":"manual","split":"train"}
+{"text":"пдф в png","intent":"tool:pdf-a-jpg","source":"manual","split":"eval"}
+{"text":"сделать из pdf редактируемый ворд","intent":"tool:pdf-a-word","source":"manual","split":"train"}
+{"text":"pdf в docx","intent":"tool:pdf-a-word","source":"manual","split":"train"}
+{"text":"открыть пдф в word чтобы редактировать","intent":"tool:pdf-a-word","source":"manual","split":"train"}
+{"text":"таблицу из pdf в эксель","intent":"tool:pdf-a-excel","source":"manual","split":"eval"}
+{"text":"выписку из банка в excel","intent":"tool:pdf-a-excel","source":"manual","split":"train"}
+{"text":"пдф в таблицу","intent":"tool:pdf-a-excel","source":"manual","split":"train"}
+{"text":"ворд в pdf","intent":"tool:word-a-pdf","source":"manual","split":"train"}
+{"text":"сохранить docx как пдф","intent":"tool:word-a-pdf","source":"manual","split":"train"}
+{"text":"резюме из word в pdf","intent":"tool:word-a-pdf","source":"manual","split":"train"}
+{"text":"эксель в pdf","intent":"tool:excel-a-pdf","source":"manual","split":"train"}
+{"text":"сохранить таблицу как пдф","intent":"tool:excel-a-pdf","source":"manual","split":"train"}
+{"text":"pptx в пдф","intent":"tool:powerpoint-a-pdf","source":"manual","split":"train"}
+{"text":"сохранить слайды как pdf","intent":"tool:powerpoint-a-pdf","source":"manual","split":"train"}
+{"text":"пдф в pptx","intent":"tool:pdf-a-powerpoint","source":"manual","split":"eval"}
+{"text":"сделать презентацию из pdf","intent":"tool:pdf-a-powerpoint","source":"manual","split":"eval"}
+{"text":"открыть csv в экселе","intent":"tool:csv-a-excel","source":"manual","split":"train"}
+{"text":"csv в xlsx","intent":"tool:csv-a-excel","source":"manual","split":"eval"}
+{"text":"csv открывается в одну колонку","intent":"tool:csv-a-excel","source":"manual","split":"train"}
+{"text":"сохранить эксель как csv","intent":"tool:excel-a-csv","source":"manual","split":"eval"}
+{"text":"xlsx в csv","intent":"tool:excel-a-csv","source":"manual","split":"train"}
+{"text":"выгрузить таблицу в csv","intent":"tool:excel-a-csv","source":"manual","split":"eval"}
+{"text":"вытащить текст из pdf","intent":"tool:pdf-a-texto","source":"manual","split":"train"}
+{"text":"скопировать весь текст из пдф","intent":"tool:pdf-a-texto","source":"manual","split":"train"}
+{"text":"pdf в txt","intent":"tool:pdf-a-texto","source":"manual","split":"train"}
+{"text":"уменьшить вес фото","intent":"tool:comprimir-imagen","source":"manual","split":"train"}
+{"text":"картинка слишком тяжелая","intent":"tool:comprimir-imagen","source":"manual","split":"train"}
+{"text":"сжать фотографии для отправки","intent":"tool:comprimir-imagen","source":"manual","split":"train"}
+{"text":"изменить размер фото в пикселях","intent":"tool:redimensionar-imagen","source":"manual","split":"train"}
+{"text":"сделать картинку меньше","intent":"tool:redimensionar-imagen","source":"manual","split":"train"}
+{"text":"увеличить изображение","intent":"tool:redimensionar-imagen","source":"manual","split":"train"}
+{"text":"обрезать фото","intent":"tool:recortar-imagen","source":"manual","split":"train"}
+{"text":"вырезать часть картинки","intent":"tool:recortar-imagen","source":"manual","split":"train"}
+{"text":"оставить на фото только лицо","intent":"tool:recortar-imagen","source":"manual","split":"train"}
+{"text":"повернуть фото","intent":"tool:rotar-imagen","source":"manual","split":"train"}
+{"text":"фотка лежит боком","intent":"tool:rotar-imagen","source":"manual","split":"eval"}
+{"text":"отразить картинку","intent":"tool:rotar-imagen","source":"manual","split":"train"}
+{"text":"сделать прозрачный фон","intent":"tool:quitar-fondo","source":"manual","split":"train"}
+{"text":"белый фон для фото товара","intent":"tool:quitar-fondo","source":"manual","split":"train"}
+{"text":"фото 3х4 на документы","intent":"tool:foto-tamano-documento","source":"manual","split":"train"}
+{"text":"фото на паспорт или визу","intent":"tool:foto-tamano-documento","source":"manual","split":"train"}
+{"text":"подогнать фото под размер анкеты","intent":"tool:foto-tamano-documento","source":"manual","split":"train"}
+{"text":"наложить логотип на фото","intent":"tool:marca-de-agua-imagen","source":"manual","split":"train"}
+{"text":"водяной знак на картинки","intent":"tool:marca-de-agua-imagen","source":"manual","split":"train"}
+{"text":"сделать фото светлее","intent":"tool:ajustar-imagen","source":"manual","split":"train"}
+{"text":"перевести картинку в черно белый","intent":"tool:ajustar-imagen","source":"manual","split":"train"}
+{"text":"повысить контраст фото","intent":"tool:ajustar-imagen","source":"manual","split":"eval"}
+{"text":"распознать текст на фото","intent":"tool:imagen-a-texto","source":"manual","split":"train"}
+{"text":"скопировать текст со скриншота","intent":"tool:imagen-a-texto","source":"manual","split":"train"}
+{"text":"перевести картинку в текст","intent":"tool:imagen-a-texto","source":"manual","split":"eval"}
+{"text":"перевести jpeg в png","intent":"tool:jpg-a-png","source":"manual","split":"train"}
+{"text":"сохранить картинку в png","intent":"tool:jpg-a-png","source":"manual","split":"train"}
+{"text":"перевести png в jpeg","intent":"tool:png-a-jpg","source":"manual","split":"train"}
+{"text":"сайт не принимает png","intent":"tool:png-a-jpg","source":"manual","split":"eval"}
+{"text":"фото с айфона не открываются на компе","intent":"tool:heic-a-jpg","source":"manual","split":"train"}
+{"text":"heic в jpeg","intent":"tool:heic-a-jpg","source":"manual","split":"train"}
+{"text":"сделать гифку из фото","intent":"tool:imagen-a-gif","source":"manual","split":"train"}
+{"text":"картинки в gif","intent":"tool:imagen-a-gif","source":"manual","split":"train"}
+{"text":"анимированный gif из картинок","intent":"tool:imagen-a-gif","source":"manual","split":"train"}
+{"text":"картинку в avif","intent":"tool:imagen-a-avif","source":"manual","split":"eval"}
+{"text":"фото в avif для сайта","intent":"tool:imagen-a-avif","source":"manual","split":"train"}
+{"text":"иконка для сайта","intent":"tool:png-a-ico","source":"manual","split":"train"}
+{"text":"вектор в картинку","intent":"tool:svg-a-png","source":"manual","split":"train"}
+{"text":"экспортировать svg в png","intent":"tool:svg-a-png","source":"manual","split":"train"}
+{"text":"открыть файл tiff","intent":"tool:tiff-a-jpg","source":"manual","split":"train"}
+{"text":"перевести tiff в jpeg","intent":"tool:tiff-a-jpg","source":"manual","split":"train"}
+{"text":"картинку в webp","intent":"tool:imagen-a-webp","source":"manual","split":"train"}
+{"text":"jpg в webp","intent":"tool:imagen-a-webp","source":"manual","split":"train"}
+{"text":"фото webp для сайта","intent":"tool:imagen-a-webp","source":"manual","split":"train"}
+{"text":"картинку в bmp","intent":"tool:imagen-a-bmp","source":"manual","split":"eval"}
+{"text":"jpg в bmp","intent":"tool:imagen-a-bmp","source":"manual","split":"eval"}
+{"text":"сохранить как bitmap","intent":"tool:imagen-a-bmp","source":"manual","split":"train"}
+{"text":"прочитать qr код с фото","intent":"tool:leer-codigo-qr","source":"manual","split":"train"}
+{"text":"отсканировать qr камерой","intent":"tool:leer-codigo-qr","source":"manual","split":"train"}
+{"text":"что в этом qr коде","intent":"tool:leer-codigo-qr","source":"manual","split":"train"}
+{"text":"сделать qr код","intent":"tool:crear-codigo-qr","source":"manual","split":"train"}
+{"text":"qr код со ссылкой","intent":"tool:crear-codigo-qr","source":"manual","split":"train"}
+{"text":"qr для wifi","intent":"tool:crear-codigo-qr","source":"manual","split":"train"}
+{"text":"qr код для магазина","intent":"tool:crear-codigo-qr","source":"manual","split":"train"}
+{"text":"вытащить звук из видео","intent":"tool:video-a-mp3","source":"manual","split":"train"}
+{"text":"оставить только аудио из ролика","intent":"tool:video-a-mp3","source":"manual","split":"eval"}
+{"text":"поменять формат видео","intent":"tool:convertir-video","source":"manual","split":"train"}
+{"text":"видео не открывается на телефоне","intent":"tool:convertir-video","source":"manual","split":"train"}
+{"text":"убрать начало аудио","intent":"tool:recortar-audio-video","source":"manual","split":"train"}
+{"text":"видео слишком большое для телеграма","intent":"tool:comprimir-video","source":"manual","split":"train"}
+{"text":"уменьшить размер ролика","intent":"tool:comprimir-video","source":"manual","split":"train"}
+{"text":"видео снято боком","intent":"tool:girar-video","source":"manual","split":"train"}
+{"text":"перевернуть вертикальное видео","intent":"tool:girar-video","source":"manual","split":"train"}
+{"text":"гифка из отрывка видео","intent":"tool:video-a-gif","source":"manual","split":"eval"}
+{"text":"mp4 в gif","intent":"tool:video-a-gif","source":"manual","split":"train"}
+{"text":"склеить два видео","intent":"tool:unir-videos","source":"manual","split":"train"}
+{"text":"объединить ролики в один","intent":"tool:unir-videos","source":"manual","split":"eval"}
+{"text":"соединить видео друг за другом","intent":"tool:unir-videos","source":"manual","split":"train"}
+{"text":"голосовое сообщение в текст","intent":"tool:audio-a-texto","source":"manual","split":"train"}
+{"text":"перевести запись в текст","intent":"tool:audio-a-texto","source":"manual","split":"train"}
+{"text":"запаковать в zip","intent":"tool:comprimir-archivos","source":"manual","split":"train"}
+{"text":"сжать папку","intent":"tool:comprimir-archivos","source":"manual","split":"train"}
+{"text":"положить несколько файлов в архив","intent":"tool:comprimir-archivos","source":"manual","split":"train"}
+{"text":"открыть zip архив","intent":"tool:descomprimir-archivos","source":"manual","split":"train"}
+{"text":"распаковать rar","intent":"tool:descomprimir-archivos","source":"manual","split":"train"}
+{"text":"не могу открыть архив на телефоне","intent":"tool:descomprimir-archivos","source":"manual","split":"train"}
+{"text":"переименовать много файлов сразу","intent":"tool:renombrar-archivos","source":"manual","split":"eval"}
+{"text":"массово переименовать фото","intent":"tool:renombrar-archivos","source":"manual","split":"eval"}
+{"text":"пронумеровать файлы по порядку","intent":"tool:renombrar-archivos","source":"manual","split":"train"}
+{"text":"удалить скрытые данные из фото","intent":"tool:quitar-metadatos","source":"manual","split":"eval"}
+{"text":"убрать геолокацию с картинки","intent":"tool:quitar-metadatos","source":"manual","split":"train"}
+{"text":"посчитать слова в тексте","intent":"tool:contador-de-palabras","source":"manual","split":"train"}
+{"text":"сколько символов в моем тексте","intent":"tool:contador-de-palabras","source":"manual","split":"train"}
+{"text":"количество знаков в сочинении","intent":"tool:contador-de-palabras","source":"manual","split":"train"}
+{"text":"сравнить два текста","intent":"tool:comparar-textos","source":"manual","split":"train"}
+{"text":"найти отличия между абзацами","intent":"tool:comparar-textos","source":"manual","split":"eval"}
+{"text":"что поменялось в тексте","intent":"tool:comparar-textos","source":"manual","split":"eval"}
+{"text":"сгенерировать случайный пароль","intent":"tool:generador-de-contrasenas","source":"manual","split":"train"}
+{"text":"сложный пароль","intent":"tool:generador-de-contrasenas","source":"manual","split":"train"}
+{"text":"счет на оплату для подрядчика в колумбии","intent":"tool:cuenta-de-cobro","source":"manual","split":"eval"}
+{"text":"сделать cuenta de cobro","intent":"tool:cuenta-de-cobro","source":"manual","split":"train"}
+{"text":"документ чтобы выставить гонорар","intent":"tool:cuenta-de-cobro","source":"manual","split":"train"}
+{"text":"сделать cv в pdf","intent":"tool:hoja-de-vida","source":"manual","split":"train"}
+{"text":"бесплатный шаблон резюме","intent":"tool:hoja-de-vida","source":"manual","split":"train"}
+{"text":"добрый вечер","intent":"hola","source":"manual","split":"train"}
+{"text":"здрасте","intent":"hola","source":"manual","split":"train"}
+{"text":"хай","intent":"hola","source":"manual","split":"train"}
+{"text":"спасибо за помощь","intent":"gracias","source":"manual","split":"eval"}
+{"text":"ок спасибо","intent":"gracias","source":"manual","split":"train"}
+{"text":"благодарю","intent":"gracias","source":"manual","split":"train"}
+{"text":"помоги мне","intent":"ayuda","source":"manual","split":"eval"}
+{"text":"нужна помощь","intent":"ayuda","source":"manual","split":"eval"}
+{"text":"как этим пользоваться","intent":"ayuda","source":"manual","split":"train"}
+{"text":"что это за сайт","intent":"que-es","source":"manual","split":"eval"}
+{"text":"что тут можно сделать","intent":"que-es","source":"manual","split":"train"}
+{"text":"что лучше приложение или сайт","intent":"web-vs-app","source":"manual","split":"eval"}
+{"text":"сайт умеет то же что приложение","intent":"web-vs-app","source":"manual","split":"train"}
+{"text":"зачем ставить приложение если есть сайт","intent":"web-vs-app","source":"manual","split":"train"}
+{"text":"вы видите мои файлы","intent":"privacidad","source":"manual","split":"train"}
+{"text":"мои документы где то сохраняются","intent":"privacidad","source":"manual","split":"train"}
+{"text":"безопасно загружать паспорт","intent":"privacidad","source":"manual","split":"train"}
+{"text":"куда уходят мои файлы","intent":"privacidad","source":"manual","split":"train"}
+{"text":"есть следящие куки","intent":"analitica","source":"manual","split":"train"}
+{"text":"вы за мной следите","intent":"analitica","source":"manual","split":"train"}
+{"text":"как удалить то что сохранил сайт","intent":"datos-guardados","source":"manual","split":"eval"}
+{"text":"остаются следы в браузере","intent":"datos-guardados","source":"manual","split":"train"}
+{"text":"очистить данные сайта","intent":"datos-guardados","source":"manual","split":"train"}
+{"text":"надо регистрироваться","intent":"sin-cuenta","source":"manual","split":"train"}
+{"text":"нужен аккаунт","intent":"sin-cuenta","source":"manual","split":"train"}
+{"text":"нужна почта чтобы пользоваться","intent":"sin-cuenta","source":"manual","split":"train"}
+{"text":"это платно","intent":"precio","source":"manual","split":"train"}
+{"text":"берете деньги","intent":"precio","source":"manual","split":"train"}
+{"text":"правда бесплатно","intent":"precio","source":"manual","split":"train"}
+{"text":"что дает премиум","intent":"premium","source":"manual","split":"train"}
+{"text":"что будет если заплатить","intent":"premium","source":"manual","split":"train"}
+{"text":"зачем нужен premium","intent":"premium","source":"manual","split":"train"}
+{"text":"есть бесплатный пробный период","intent":"prueba","source":"manual","split":"train"}
+{"text":"можно попробовать премиум бесплатно","intent":"prueba","source":"manual","split":"train"}
+{"text":"сколько дней пробный","intent":"prueba","source":"manual","split":"eval"}
+{"text":"хочу отменить подписку","intent":"cancelar","source":"manual","split":"train"}
+{"text":"как перестать платить","intent":"cancelar","source":"manual","split":"train"}
+{"text":"отключить автопродление","intent":"cancelar","source":"manual","split":"train"}
+{"text":"сколько файлов в день можно","intent":"limites","source":"manual","split":"train"}
+{"text":"есть ограничение на использование","intent":"limites","source":"manual","split":"train"}
+{"text":"пишет что лимит исчерпан","intent":"limites","source":"manual","split":"train"}
+{"text":"до скольки мегабайт можно","intent":"tamano","source":"manual","split":"train"}
+{"text":"какой максимальный размер файла","intent":"tamano","source":"manual","split":"train"}
+{"text":"файл на 500 мб подойдет","intent":"tamano","source":"manual","split":"train"}
+{"text":"очень медленно","intent":"lento","source":"manual","split":"train"}
+{"text":"сайт тормозит","intent":"lento","source":"manual","split":"train"}
+{"text":"зависло и не грузится","intent":"lento","source":"manual","split":"train"}
+{"text":"можно без wifi","intent":"offline","source":"manual","split":"train"}
+{"text":"работает офлайн","intent":"offline","source":"manual","split":"train"}
+{"text":"работает на андроиде","intent":"celular","source":"manual","split":"eval"}
+{"text":"можно с телефона","intent":"celular","source":"manual","split":"train"}
+{"text":"на планшете работает","intent":"celular","source":"manual","split":"train"}
+{"text":"есть для айфона","intent":"iphone","source":"manual","split":"train"}
+{"text":"есть версия для ios","intent":"iphone","source":"manual","split":"train"}
+{"text":"есть в app store","intent":"iphone","source":"manual","split":"train"}
+{"text":"ссылка на приложение","intent":"app-android","source":"manual","split":"eval"}
+{"text":"установить docusmart на андроид","intent":"app-android","source":"manual","split":"train"}
+{"text":"спрятать файлы под паролем","intent":"carpeta-segura","source":"manual","split":"eval"}
+{"text":"хранить личные документы с pin","intent":"carpeta-segura","source":"manual","split":"train"}
+{"text":"сейф для документов","intent":"carpeta-segura","source":"manual","split":"train"}
+{"text":"в каком браузере работает","intent":"navegador","source":"manual","split":"eval"}
+{"text":"работает в firefox","intent":"navegador","source":"manual","split":"train"}
+{"text":"работает в safari","intent":"navegador","source":"manual","split":"train"}
+{"text":"переключить на английский","intent":"idiomas","source":"manual","split":"train"}
+{"text":"есть на испанском","intent":"idiomas","source":"manual","split":"train"}
+{"text":"поменять цвета","intent":"apariencia","source":"manual","split":"train"}
+{"text":"шрифт побольше","intent":"apariencia","source":"manual","split":"train"}
+{"text":"какие файлы поддерживаются","intent":"formatos","source":"manual","split":"train"}
+{"text":"какие есть конвертации","intent":"formatos","source":"manual","split":"train"}
+{"text":"список форматов","intent":"formatos","source":"manual","split":"train"}
+{"text":"хочу посмотреть pdf","intent":"abrir-documento","source":"manual","split":"train"}
+{"text":"открыть файл для чтения","intent":"abrir-documento","source":"manual","split":"train"}
+{"text":"просмотрщик документов","intent":"abrir-documento","source":"manual","split":"eval"}
+{"text":"инструменты для студентов","intent":"estudio","source":"manual","split":"train"}
+{"text":"что есть в режиме учебы","intent":"estudio","source":"manual","split":"train"}
+{"text":"что то для учебы","intent":"estudio","source":"manual","split":"train"}
+{"text":"прочитай мне документ вслух","intent":"lectura","source":"manual","split":"train"}
+{"text":"послушать pdf","intent":"lectura","source":"manual","split":"train"}
+{"text":"озвучить текст","intent":"lectura","source":"manual","split":"train"}
+{"text":"при чтении нет звука","intent":"voz-no-funciona","source":"manual","split":"train"}
+{"text":"не слышно озвучку","intent":"voz-no-funciona","source":"manual","split":"train"}
+{"text":"где писать заметки","intent":"notas","source":"manual","split":"train"}
+{"text":"конспект лекции","intent":"notas","source":"manual","split":"eval"}
+{"text":"блокнот","intent":"notas","source":"manual","split":"train"}
+{"text":"таймер для учебы","intent":"pomodoro","source":"manual","split":"eval"}
+{"text":"техника помидора","intent":"pomodoro","source":"manual","split":"train"}
+{"text":"таймер на 25 минут","intent":"pomodoro","source":"manual","split":"train"}
+{"text":"записать дату экзамена","intent":"agenda","source":"manual","split":"train"}
+{"text":"напоминание о задании","intent":"agenda","source":"manual","split":"eval"}
+{"text":"календарь сдачи работ","intent":"agenda","source":"manual","split":"eval"}
+{"text":"как тут прочитать qr","intent":"qr-leer","source":"manual","split":"train"}
+{"text":"где сканер qr","intent":"qr-leer","source":"manual","split":"train"}
+{"text":"считать qr на сайте","intent":"qr-leer","source":"manual","split":"train"}
+{"text":"чтобы мой qr читали не все","intent":"qr-protegido","source":"manual","split":"eval"}
+{"text":"защитить qr код","intent":"qr-protegido","source":"manual","split":"train"}
+{"text":"где мои созданные qr","intent":"qr-historial","source":"manual","split":"eval"}
+{"text":"посмотреть прошлые qr","intent":"qr-historial","source":"manual","split":"train"}
+{"text":"сохраненные qr коды","intent":"qr-historial","source":"manual","split":"train"}
+{"text":"пдф заблокирован и не открывается","intent":"pdf-protegido","source":"manual","split":"train"}
+{"text":"пишет что файл защищен паролем","intent":"pdf-protegido","source":"manual","split":"train"}
+{"text":"пишет что pdf поврежден","intent":"pdf-danado","source":"manual","split":"train"}
+{"text":"файл не читается","intent":"pdf-danado","source":"manual","split":"train"}
+{"text":"ошибка при открытии пдф","intent":"pdf-danado","source":"manual","split":"train"}
+{"text":"ничего не скачивается","intent":"descarga","source":"manual","split":"train"}
+{"text":"не могу найти сконвертированный pdf","intent":"descarga","source":"manual","split":"train"}
+{"text":"отправить результат в whatsapp","intent":"compartir","source":"manual","split":"train"}
+{"text":"переслать файл по почте","intent":"compartir","source":"manual","split":"train"}
+{"text":"поделиться пдф","intent":"compartir","source":"manual","split":"eval"}
+{"text":"есть программа для компьютера","intent":"desktop","source":"manual","split":"train"}
+{"text":"установить docusmart на windows","intent":"desktop","source":"manual","split":"train"}
+{"text":"десктопная версия","intent":"desktop","source":"manual","split":"train"}
+{"text":"значок на рабочий стол","intent":"desktop-icono","source":"manual","split":"train"}
+{"text":"создать ярлык","intent":"desktop-icono","source":"manual","split":"train"}
+{"text":"как обновить программу","intent":"desktop-actualizar","source":"manual","split":"train"}
+{"text":"десктоп версия обновляется сама","intent":"desktop-actualizar","source":"manual","split":"train"}
+{"text":"у меня последняя версия","intent":"desktop-actualizar","source":"manual","split":"train"}
+{"text":"где инструкции","intent":"guias","source":"manual","split":"train"}
+{"text":"пошагово как пользоваться","intent":"guias","source":"manual","split":"train"}
+{"text":"руководство","intent":"guias","source":"manual","split":"train"}
+{"text":"сохранить результат в google drive","intent":"guardar-nube","source":"manual","split":"train"}
+{"text":"отправить на гугл диск","intent":"guardar-nube","source":"manual","split":"train"}
+{"text":"что docusmart видит на моем диске","intent":"nube-permisos","source":"manual","split":"train"}
+{"text":"отозвать доступ docusmart","intent":"nube-permisos","source":"manual","split":"train"}
+{"text":"отключить dropbox","intent":"nube-permisos","source":"manual","split":"train"}
+{"text":"дать другое имя скачанному файлу","intent":"renombrar","source":"manual","split":"train"}
+{"text":"файл скачивается со странным именем","intent":"renombrar","source":"manual","split":"train"}
+{"text":"ссылка открывает приложение","intent":"abrir-en-app","source":"manual","split":"train"}
+{"text":"хочу открыть в браузере а не в приложении","intent":"abrir-en-app","source":"manual","split":"train"}
+{"text":"чтобы не открывалось приложение","intent":"abrir-en-app","source":"manual","split":"train"}
+{"text":"почему тут реклама","intent":"publicidad","source":"manual","split":"train"}
+{"text":"есть реклама","intent":"publicidad","source":"manual","split":"train"}
+{"text":"как с вами связаться","intent":"contacto","source":"manual","split":"train"}
+{"text":"почта поддержки","intent":"contacto","source":"manual","split":"train"}
+{"text":"хочу поговорить с человеком","intent":"contacto","source":"manual","split":"eval"}

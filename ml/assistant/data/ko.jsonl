@@ -866,3 +866,337 @@
 {"text":"무압축 비트맵","intent":"tool:imagen-a-bmp","source":"base","split":"train"}
 {"text":"이미지를 BMP로 변환하는 3단계","intent":"tool:imagen-a-bmp","source":"base","split":"train"}
 {"text":"JPG, PNG, WebP 이미지를 일부 프로그램과 기기에서 요구하는 무압축 비트맵 BMP로 변환하세요. 여러 장을 한 번에, 무료, 업로드 없음.","intent":"tool:imagen-a-bmp","source":"base","split":"train"}
+{"text":"pdf 여러 개 하나로 합치기","intent":"tool:unir-pdf","source":"manual","split":"train"}
+{"text":"pdf 세 개를 한 파일로","intent":"tool:unir-pdf","source":"manual","split":"train"}
+{"text":"pdf 파일 병합","intent":"tool:unir-pdf","source":"manual","split":"train"}
+{"text":"두 pdf 이어 붙이기","intent":"tool:unir-pdf","source":"manual","split":"train"}
+{"text":"pdf 5개를 하나로 만들고 싶어","intent":"tool:unir-pdf","source":"manual","split":"train"}
+{"text":"pdf 두 개로 나누기","intent":"tool:dividir-pdf","source":"manual","split":"train"}
+{"text":"pdf에서 일부만 필요해","intent":"tool:dividir-pdf","source":"manual","split":"train"}
+{"text":"2쪽부터 4쪽만 따로 저장","intent":"tool:dividir-pdf","source":"manual","split":"train"}
+{"text":"페이지마다 pdf로 쪼개기","intent":"tool:dividir-pdf","source":"manual","split":"train"}
+{"text":"pdf가 옆으로 누워 있어","intent":"tool:rotar-pdf","source":"manual","split":"train"}
+{"text":"pdf 방향 바꾸기","intent":"tool:rotar-pdf","source":"manual","split":"train"}
+{"text":"pdf가 거꾸로 됐어","intent":"tool:rotar-pdf","source":"manual","split":"eval"}
+{"text":"pdf 한 페이지만 회전","intent":"tool:rotar-pdf","source":"manual","split":"eval"}
+{"text":"종이 서류를 폰으로 찍어서 스캔처럼","intent":"tool:escanear-documento","source":"manual","split":"train"}
+{"text":"스캐너 없을 때 어떻게 해","intent":"tool:escanear-documento","source":"manual","split":"train"}
+{"text":"카메라로 문서 스캔","intent":"tool:escanear-documento","source":"manual","split":"eval"}
+{"text":"영수증 스캔하기","intent":"tool:escanear-documento","source":"manual","split":"train"}
+{"text":"pdf 신청서 작성하기","intent":"tool:llenar-formulario-pdf","source":"manual","split":"train"}
+{"text":"pdf 입력칸에 글자 넣기","intent":"tool:llenar-formulario-pdf","source":"manual","split":"train"}
+{"text":"인쇄 안 하고 양식 채우기","intent":"tool:llenar-formulario-pdf","source":"manual","split":"eval"}
+{"text":"pdf에 글자 추가","intent":"tool:editar-pdf","source":"manual","split":"train"}
+{"text":"pdf 내용 수정","intent":"tool:editar-pdf","source":"manual","split":"eval"}
+{"text":"pdf 위에 날짜 쓰기","intent":"tool:editar-pdf","source":"manual","split":"train"}
+{"text":"pdf에 메모 달기","intent":"tool:editar-pdf","source":"manual","split":"train"}
+{"text":"pdf 안에 있는 사진 빼내기","intent":"tool:extraer-imagenes-pdf","source":"manual","split":"train"}
+{"text":"pdf 이미지 저장","intent":"tool:extraer-imagenes-pdf","source":"manual","split":"train"}
+{"text":"pdf에서 그림 추출","intent":"tool:extraer-imagenes-pdf","source":"manual","split":"train"}
+{"text":"두 pdf 차이 보기","intent":"tool:comparar-pdf","source":"manual","split":"eval"}
+{"text":"계약서 두 버전 비교","intent":"tool:comparar-pdf","source":"manual","split":"train"}
+{"text":"pdf 어디가 바뀌었는지 확인","intent":"tool:comparar-pdf","source":"manual","split":"eval"}
+{"text":"pdf 개인정보 가리기","intent":"tool:censurar-pdf","source":"manual","split":"train"}
+{"text":"pdf 주민번호 검게 칠하기","intent":"tool:censurar-pdf","source":"manual","split":"train"}
+{"text":"pdf 계좌번호 안 보이게","intent":"tool:censurar-pdf","source":"manual","split":"train"}
+{"text":"계약서에 내 사인 넣기","intent":"tool:firmar-pdf","source":"manual","split":"train"}
+{"text":"프린터 없이 서명","intent":"tool:firmar-pdf","source":"manual","split":"train"}
+{"text":"pdf 전자서명","intent":"tool:firmar-pdf","source":"manual","split":"train"}
+{"text":"pdf 여백 없애기","intent":"tool:recortar-pdf","source":"manual","split":"train"}
+{"text":"페이지 가장자리 자르기","intent":"tool:recortar-pdf","source":"manual","split":"train"}
+{"text":"pdf 흰 테두리 잘라내기","intent":"tool:recortar-pdf","source":"manual","split":"train"}
+{"text":"pdf 용량이 너무 커","intent":"tool:comprimir-pdf","source":"manual","split":"train"}
+{"text":"pdf 파일 크기 줄이기","intent":"tool:comprimir-pdf","source":"manual","split":"train"}
+{"text":"pdf 1mb 이하로 만들기","intent":"tool:comprimir-pdf","source":"manual","split":"train"}
+{"text":"pdf가 커서 업로드가 안 돼","intent":"tool:comprimir-pdf","source":"manual","split":"train"}
+{"text":"pdf 잠그기","intent":"tool:proteger-pdf","source":"manual","split":"eval"}
+{"text":"pdf 암호화","intent":"tool:proteger-pdf","source":"manual","split":"train"}
+{"text":"pdf 비밀번호 풀기","intent":"tool:desbloquear-pdf","source":"manual","split":"train"}
+{"text":"비번 아는데 보호 해제하고 싶어","intent":"tool:desbloquear-pdf","source":"manual","split":"eval"}
+{"text":"pdf 손상돼서 안 열려","intent":"tool:reparar-pdf","source":"manual","split":"train"}
+{"text":"오류 나는 pdf 복구","intent":"tool:reparar-pdf","source":"manual","split":"train"}
+{"text":"파일 sha256 구하기","intent":"tool:calcular-hash","source":"manual","split":"train"}
+{"text":"파일이 변조됐는지 확인","intent":"tool:calcular-hash","source":"manual","split":"eval"}
+{"text":"파일 해시값","intent":"tool:calcular-hash","source":"manual","split":"train"}
+{"text":"pdf/a로 변환","intent":"tool:pdf-a-pdfa","source":"manual","split":"train"}
+{"text":"장기 보관용 pdf","intent":"tool:pdf-a-pdfa","source":"manual","split":"eval"}
+{"text":"pdfa 형식으로 내라고 함","intent":"tool:pdf-a-pdfa","source":"manual","split":"train"}
+{"text":"pdf 요약해줘","intent":"tool:resumir-pdf","source":"manual","split":"train"}
+{"text":"긴 문서 간단히 정리","intent":"tool:resumir-pdf","source":"manual","split":"train"}
+{"text":"pdf 핵심만 알고 싶어","intent":"tool:resumir-pdf","source":"manual","split":"train"}
+{"text":"스캔한 pdf 글자가 선택이 안 돼","intent":"tool:ocr-pdf","source":"manual","split":"train"}
+{"text":"스캔 pdf 검색되게 하기","intent":"tool:ocr-pdf","source":"manual","split":"train"}
+{"text":"pdf 글자 인식","intent":"tool:ocr-pdf","source":"manual","split":"train"}
+{"text":"마지막 페이지를 맨 앞으로","intent":"tool:ordenar-paginas-pdf","source":"manual","split":"train"}
+{"text":"페이지 재정렬","intent":"tool:ordenar-paginas-pdf","source":"manual","split":"eval"}
+{"text":"바닥글에 번호 넣기","intent":"tool:numerar-paginas-pdf","source":"manual","split":"eval"}
+{"text":"문서에 페이지 번호 매기기","intent":"tool:numerar-paginas-pdf","source":"manual","split":"train"}
+{"text":"pdf에 워터마크 넣기","intent":"tool:marca-de-agua-pdf","source":"manual","split":"train"}
+{"text":"모든 페이지에 대외비 표시","intent":"tool:marca-de-agua-pdf","source":"manual","split":"train"}
+{"text":"pdf에 도장 찍기","intent":"tool:marca-de-agua-pdf","source":"manual","split":"train"}
+{"text":"사진을 pdf로","intent":"tool:imagen-a-pdf","source":"manual","split":"train"}
+{"text":"이미지 pdf 변환","intent":"tool:imagen-a-pdf","source":"manual","split":"train"}
+{"text":"사진 여러 장을 pdf 하나로","intent":"tool:imagen-a-pdf","source":"manual","split":"train"}
+{"text":"jpg를 pdf로","intent":"tool:imagen-a-pdf","source":"manual","split":"train"}
+{"text":"pdf를 이미지로","intent":"tool:pdf-a-jpg","source":"manual","split":"eval"}
+{"text":"pdf 한 페이지를 jpg로 저장","intent":"tool:pdf-a-jpg","source":"manual","split":"train"}
+{"text":"pdf를 png로","intent":"tool:pdf-a-jpg","source":"manual","split":"eval"}
+{"text":"pdf를 워드로 바꾸기","intent":"tool:pdf-a-word","source":"manual","split":"train"}
+{"text":"pdf를 워드에서 수정하고 싶어","intent":"tool:pdf-a-word","source":"manual","split":"train"}
+{"text":"pdf 표를 엑셀로","intent":"tool:pdf-a-excel","source":"manual","split":"train"}
+{"text":"pdf를 스프레드시트로","intent":"tool:pdf-a-excel","source":"manual","split":"train"}
+{"text":"워드를 pdf로","intent":"tool:word-a-pdf","source":"manual","split":"train"}
+{"text":"docx를 pdf로 저장","intent":"tool:word-a-pdf","source":"manual","split":"eval"}
+{"text":"이력서 워드에서 pdf로","intent":"tool:word-a-pdf","source":"manual","split":"train"}
+{"text":"엑셀을 pdf로","intent":"tool:excel-a-pdf","source":"manual","split":"train"}
+{"text":"표를 pdf로 저장","intent":"tool:excel-a-pdf","source":"manual","split":"train"}
+{"text":"슬라이드를 pdf로","intent":"tool:powerpoint-a-pdf","source":"manual","split":"train"}
+{"text":"발표 자료를 pdf로 저장","intent":"tool:powerpoint-a-pdf","source":"manual","split":"train"}
+{"text":"pdf를 pptx로","intent":"tool:pdf-a-powerpoint","source":"manual","split":"train"}
+{"text":"pdf로 발표 자료 만들기","intent":"tool:pdf-a-powerpoint","source":"manual","split":"train"}
+{"text":"csv를 엑셀로 열기","intent":"tool:csv-a-excel","source":"manual","split":"eval"}
+{"text":"csv를 xlsx로","intent":"tool:csv-a-excel","source":"manual","split":"train"}
+{"text":"csv가 한 칸에 다 들어가","intent":"tool:csv-a-excel","source":"manual","split":"train"}
+{"text":"엑셀을 csv로 저장","intent":"tool:excel-a-csv","source":"manual","split":"train"}
+{"text":"xlsx를 csv로","intent":"tool:excel-a-csv","source":"manual","split":"eval"}
+{"text":"시트를 csv로 내보내기","intent":"tool:excel-a-csv","source":"manual","split":"train"}
+{"text":"pdf 글자 추출","intent":"tool:pdf-a-texto","source":"manual","split":"train"}
+{"text":"pdf 텍스트 전부 복사","intent":"tool:pdf-a-texto","source":"manual","split":"train"}
+{"text":"pdf를 txt로","intent":"tool:pdf-a-texto","source":"manual","split":"train"}
+{"text":"이미지가 너무 무거워","intent":"tool:comprimir-imagen","source":"manual","split":"train"}
+{"text":"보내려고 사진 압축","intent":"tool:comprimir-imagen","source":"manual","split":"train"}
+{"text":"사진 픽셀 크기 바꾸기","intent":"tool:redimensionar-imagen","source":"manual","split":"train"}
+{"text":"이미지 작게 만들기","intent":"tool:redimensionar-imagen","source":"manual","split":"train"}
+{"text":"이미지 크게 키우기","intent":"tool:redimensionar-imagen","source":"manual","split":"train"}
+{"text":"사진 자르기","intent":"tool:recortar-imagen","source":"manual","split":"train"}
+{"text":"이미지 일부만 남기기","intent":"tool:recortar-imagen","source":"manual","split":"train"}
+{"text":"얼굴만 나오게 크롭","intent":"tool:recortar-imagen","source":"manual","split":"train"}
+{"text":"사진 돌리기","intent":"tool:rotar-imagen","source":"manual","split":"train"}
+{"text":"사진이 옆으로 누웠어","intent":"tool:rotar-imagen","source":"manual","split":"train"}
+{"text":"이미지 좌우 반전","intent":"tool:rotar-imagen","source":"manual","split":"train"}
+{"text":"배경 투명하게","intent":"tool:quitar-fondo","source":"manual","split":"train"}
+{"text":"상품 사진 흰 배경으로","intent":"tool:quitar-fondo","source":"manual","split":"train"}
+{"text":"증명사진 크기로","intent":"tool:foto-tamano-documento","source":"manual","split":"train"}
+{"text":"이력서 사진 규격","intent":"tool:foto-tamano-documento","source":"manual","split":"train"}
+{"text":"사진 위에 내 이름 쓰기","intent":"tool:marca-de-agua-imagen","source":"manual","split":"train"}
+{"text":"사진 밝게 하기","intent":"tool:ajustar-imagen","source":"manual","split":"train"}
+{"text":"이미지 흑백으로","intent":"tool:ajustar-imagen","source":"manual","split":"train"}
+{"text":"사진 대비 높이기","intent":"tool:ajustar-imagen","source":"manual","split":"train"}
+{"text":"사진 속 글자 읽기","intent":"tool:imagen-a-texto","source":"manual","split":"train"}
+{"text":"캡처 화면 글자 복사","intent":"tool:imagen-a-texto","source":"manual","split":"train"}
+{"text":"이미지에서 텍스트 추출","intent":"tool:imagen-a-texto","source":"manual","split":"train"}
+{"text":"jpeg png 변환","intent":"tool:jpg-a-png","source":"manual","split":"eval"}
+{"text":"이미지를 png로 저장","intent":"tool:jpg-a-png","source":"manual","split":"train"}
+{"text":"png를 jpeg로","intent":"tool:png-a-jpg","source":"manual","split":"train"}
+{"text":"사이트가 png를 안 받아","intent":"tool:png-a-jpg","source":"manual","split":"train"}
+{"text":"아이폰 사진이 컴퓨터에서 안 열려","intent":"tool:heic-a-jpg","source":"manual","split":"train"}
+{"text":"heic를 jpeg로","intent":"tool:heic-a-jpg","source":"manual","split":"train"}
+{"text":"사진으로 gif 만들기","intent":"tool:imagen-a-gif","source":"manual","split":"train"}
+{"text":"이미지를 움짤로","intent":"tool:imagen-a-gif","source":"manual","split":"train"}
+{"text":"여러 이미지로 gif","intent":"tool:imagen-a-gif","source":"manual","split":"train"}
+{"text":"웹사이트용 avif","intent":"tool:imagen-a-avif","source":"manual","split":"train"}
+{"text":"사이트 아이콘 만들기","intent":"tool:png-a-ico","source":"manual","split":"train"}
+{"text":"벡터를 이미지로","intent":"tool:svg-a-png","source":"manual","split":"eval"}
+{"text":"svg png로 내보내기","intent":"tool:svg-a-png","source":"manual","split":"train"}
+{"text":"tiff 파일 열기","intent":"tool:tiff-a-jpg","source":"manual","split":"train"}
+{"text":"tiff jpeg 변환","intent":"tool:tiff-a-jpg","source":"manual","split":"train"}
+{"text":"jpg를 webp로","intent":"tool:imagen-a-webp","source":"manual","split":"train"}
+{"text":"웹사이트용 webp 사진","intent":"tool:imagen-a-webp","source":"manual","split":"train"}
+{"text":"jpg를 bmp로","intent":"tool:imagen-a-bmp","source":"manual","split":"train"}
+{"text":"비트맵으로 저장","intent":"tool:imagen-a-bmp","source":"manual","split":"train"}
+{"text":"사진 속 qr코드 읽기","intent":"tool:leer-codigo-qr","source":"manual","split":"train"}
+{"text":"카메라로 qr 스캔","intent":"tool:leer-codigo-qr","source":"manual","split":"train"}
+{"text":"이 qr 무슨 내용이야","intent":"tool:leer-codigo-qr","source":"manual","split":"train"}
+{"text":"qr코드 만들기","intent":"tool:crear-codigo-qr","source":"manual","split":"eval"}
+{"text":"링크로 qr 생성","intent":"tool:crear-codigo-qr","source":"manual","split":"train"}
+{"text":"와이파이 qr","intent":"tool:crear-codigo-qr","source":"manual","split":"train"}
+{"text":"동영상에서 소리만 빼기","intent":"tool:video-a-mp3","source":"manual","split":"train"}
+{"text":"영상을 mp3로","intent":"tool:video-a-mp3","source":"manual","split":"eval"}
+{"text":"영상 오디오만 추출","intent":"tool:video-a-mp3","source":"manual","split":"train"}
+{"text":"동영상 형식 바꾸기","intent":"tool:convertir-video","source":"manual","split":"train"}
+{"text":"mov를 mp4로","intent":"tool:convertir-video","source":"manual","split":"train"}
+{"text":"폰에서 영상이 재생 안 돼","intent":"tool:convertir-video","source":"manual","split":"train"}
+{"text":"영상 일부 자르기","intent":"tool:recortar-audio-video","source":"manual","split":"train"}
+{"text":"노래 일부만 자르기","intent":"tool:recortar-audio-video","source":"manual","split":"train"}
+{"text":"녹음 앞부분 잘라내기","intent":"tool:recortar-audio-video","source":"manual","split":"eval"}
+{"text":"영상이 커서 카톡으로 못 보내","intent":"tool:comprimir-video","source":"manual","split":"train"}
+{"text":"영상이 옆으로 누워 있어","intent":"tool:girar-video","source":"manual","split":"eval"}
+{"text":"세로 영상 돌리기","intent":"tool:girar-video","source":"manual","split":"train"}
+{"text":"영상을 gif로","intent":"tool:video-a-gif","source":"manual","split":"eval"}
+{"text":"영상 일부로 움짤 만들기","intent":"tool:video-a-gif","source":"manual","split":"train"}
+{"text":"mp4를 gif로","intent":"tool:video-a-gif","source":"manual","split":"train"}
+{"text":"영상 두 개 합치기","intent":"tool:unir-videos","source":"manual","split":"train"}
+{"text":"클립 이어 붙이기","intent":"tool:unir-videos","source":"manual","split":"train"}
+{"text":"동영상 하나로 합치기","intent":"tool:unir-videos","source":"manual","split":"train"}
+{"text":"녹음 받아쓰기","intent":"tool:audio-a-texto","source":"manual","split":"eval"}
+{"text":"음성 메시지를 글자로","intent":"tool:audio-a-texto","source":"manual","split":"train"}
+{"text":"인터뷰 녹음을 텍스트로","intent":"tool:audio-a-texto","source":"manual","split":"train"}
+{"text":"zip으로 묶기","intent":"tool:comprimir-archivos","source":"manual","split":"train"}
+{"text":"폴더 압축","intent":"tool:comprimir-archivos","source":"manual","split":"train"}
+{"text":"파일 여러 개 압축해서 보내기","intent":"tool:comprimir-archivos","source":"manual","split":"train"}
+{"text":"zip 파일 열기","intent":"tool:descomprimir-archivos","source":"manual","split":"train"}
+{"text":"rar 압축 풀기","intent":"tool:descomprimir-archivos","source":"manual","split":"train"}
+{"text":"폰에서 압축파일이 안 열려","intent":"tool:descomprimir-archivos","source":"manual","split":"train"}
+{"text":"파일 이름 한꺼번에 바꾸기","intent":"tool:renombrar-archivos","source":"manual","split":"eval"}
+{"text":"사진 일괄 이름 변경","intent":"tool:renombrar-archivos","source":"manual","split":"train"}
+{"text":"파일에 순서대로 번호 붙이기","intent":"tool:renombrar-archivos","source":"manual","split":"train"}
+{"text":"사진 위치 정보 지우기","intent":"tool:quitar-metadatos","source":"manual","split":"train"}
+{"text":"이미지 숨은 정보 삭제","intent":"tool:quitar-metadatos","source":"manual","split":"train"}
+{"text":"이 글 몇 자야","intent":"tool:contador-de-palabras","source":"manual","split":"train"}
+{"text":"보고서 글자 수 확인","intent":"tool:contador-de-palabras","source":"manual","split":"train"}
+{"text":"두 글 비교하기","intent":"tool:comparar-textos","source":"manual","split":"train"}
+{"text":"문장 차이 찾기","intent":"tool:comparar-textos","source":"manual","split":"train"}
+{"text":"강력한 비밀번호 만들기","intent":"tool:generador-de-contrasenas","source":"manual","split":"train"}
+{"text":"랜덤 비밀번호 생성","intent":"tool:generador-de-contrasenas","source":"manual","split":"eval"}
+{"text":"어려운 비번 만들어줘","intent":"tool:generador-de-contrasenas","source":"manual","split":"train"}
+{"text":"콜롬비아 청구서 만들기","intent":"tool:cuenta-de-cobro","source":"manual","split":"train"}
+{"text":"프리랜서 보수 청구서","intent":"tool:cuenta-de-cobro","source":"manual","split":"train"}
+{"text":"cuenta de cobro 작성","intent":"tool:cuenta-de-cobro","source":"manual","split":"train"}
+{"text":"cv pdf로 만들기","intent":"tool:hoja-de-vida","source":"manual","split":"train"}
+{"text":"무료 이력서 양식","intent":"tool:hoja-de-vida","source":"manual","split":"train"}
+{"text":"하이","intent":"hola","source":"manual","split":"train"}
+{"text":"저기요","intent":"hola","source":"manual","split":"train"}
+{"text":"정말 고마워요","intent":"gracias","source":"manual","split":"train"}
+{"text":"도와줘서 고마워","intent":"gracias","source":"manual","split":"train"}
+{"text":"감사해요","intent":"gracias","source":"manual","split":"train"}
+{"text":"땡큐","intent":"gracias","source":"manual","split":"train"}
+{"text":"뭐 할 수 있어","intent":"ayuda","source":"manual","split":"train"}
+{"text":"도와줘","intent":"ayuda","source":"manual","split":"train"}
+{"text":"도움이 필요해","intent":"ayuda","source":"manual","split":"train"}
+{"text":"이거 어떻게 써","intent":"ayuda","source":"manual","split":"eval"}
+{"text":"여기 무슨 사이트야","intent":"que-es","source":"manual","split":"train"}
+{"text":"docusmart가 뭐야","intent":"que-es","source":"manual","split":"train"}
+{"text":"이 사이트에서 뭘 할 수 있어","intent":"que-es","source":"manual","split":"train"}
+{"text":"앱이랑 웹 중에 뭐가 나아","intent":"web-vs-app","source":"manual","split":"train"}
+{"text":"웹이랑 앱 기능이 같아","intent":"web-vs-app","source":"manual","split":"train"}
+{"text":"웹이 있는데 앱을 왜 깔아","intent":"web-vs-app","source":"manual","split":"train"}
+{"text":"올린 파일 너희가 볼 수 있어","intent":"privacidad","source":"manual","split":"eval"}
+{"text":"내 문서가 어딘가 저장돼","intent":"privacidad","source":"manual","split":"eval"}
+{"text":"신분증 올려도 안전해","intent":"privacidad","source":"manual","split":"train"}
+{"text":"파일이 어디로 가","intent":"privacidad","source":"manual","split":"eval"}
+{"text":"어떤 정보를 수집해","intent":"analitica","source":"manual","split":"train"}
+{"text":"추적 쿠키 있어","intent":"analitica","source":"manual","split":"eval"}
+{"text":"나를 감시해","intent":"analitica","source":"manual","split":"train"}
+{"text":"사이트가 저장한 거 지우는 법","intent":"datos-guardados","source":"manual","split":"train"}
+{"text":"브라우저에 기록이 남아","intent":"datos-guardados","source":"manual","split":"train"}
+{"text":"사이트 데이터 삭제","intent":"datos-guardados","source":"manual","split":"train"}
+{"text":"가입해야 해","intent":"sin-cuenta","source":"manual","split":"eval"}
+{"text":"계정 필요해","intent":"sin-cuenta","source":"manual","split":"train"}
+{"text":"이메일 있어야 써","intent":"sin-cuenta","source":"manual","split":"train"}
+{"text":"얼마야","intent":"precio","source":"manual","split":"train"}
+{"text":"유료야","intent":"precio","source":"manual","split":"train"}
+{"text":"돈 내야 해","intent":"precio","source":"manual","split":"train"}
+{"text":"진짜 무료야","intent":"precio","source":"manual","split":"train"}
+{"text":"프리미엄은 뭐가 좋아","intent":"premium","source":"manual","split":"train"}
+{"text":"결제하면 뭐가 늘어","intent":"premium","source":"manual","split":"train"}
+{"text":"프리미엄이 뭐야","intent":"premium","source":"manual","split":"train"}
+{"text":"무료 체험 있어","intent":"prueba","source":"manual","split":"train"}
+{"text":"프리미엄 무료로 써볼 수 있어","intent":"prueba","source":"manual","split":"train"}
+{"text":"체험 며칠이야","intent":"prueba","source":"manual","split":"train"}
+{"text":"구독 해지하고 싶어","intent":"cancelar","source":"manual","split":"train"}
+{"text":"결제 멈추는 법","intent":"cancelar","source":"manual","split":"train"}
+{"text":"자동 갱신 끄기","intent":"cancelar","source":"manual","split":"train"}
+{"text":"하루에 몇 개 변환 가능해","intent":"limites","source":"manual","split":"train"}
+{"text":"사용 횟수 제한 있어","intent":"limites","source":"manual","split":"train"}
+{"text":"한도에 도달했대","intent":"limites","source":"manual","split":"train"}
+{"text":"몇 mb까지 돼","intent":"tamano","source":"manual","split":"train"}
+{"text":"파일 최대 크기가 뭐야","intent":"tamano","source":"manual","split":"train"}
+{"text":"500mb 파일도 돼","intent":"tamano","source":"manual","split":"train"}
+{"text":"너무 느려","intent":"lento","source":"manual","split":"train"}
+{"text":"계속 로딩 중이야","intent":"lento","source":"manual","split":"train"}
+{"text":"멈춰서 안 넘어가","intent":"lento","source":"manual","split":"train"}
+{"text":"인터넷 없이 돼","intent":"offline","source":"manual","split":"train"}
+{"text":"와이파이 없어도 써","intent":"offline","source":"manual","split":"eval"}
+{"text":"오프라인으로 돼","intent":"offline","source":"manual","split":"train"}
+{"text":"안드로이드에서 돼","intent":"celular","source":"manual","split":"train"}
+{"text":"폰으로 써도 돼","intent":"celular","source":"manual","split":"train"}
+{"text":"태블릿에서도 돼","intent":"celular","source":"manual","split":"train"}
+{"text":"아이폰 버전 있어","intent":"iphone","source":"manual","split":"train"}
+{"text":"ios 앱 있어","intent":"iphone","source":"manual","split":"train"}
+{"text":"앱스토어에 있어","intent":"iphone","source":"manual","split":"train"}
+{"text":"앱 어디서 받아","intent":"app-android","source":"manual","split":"train"}
+{"text":"앱 다운로드 링크","intent":"app-android","source":"manual","split":"train"}
+{"text":"안드로이드에 docusmart 설치","intent":"app-android","source":"manual","split":"train"}
+{"text":"비밀번호로 파일 숨기기","intent":"carpeta-segura","source":"manual","split":"train"}
+{"text":"중요 서류 pin으로 보관","intent":"carpeta-segura","source":"manual","split":"train"}
+{"text":"서류 금고","intent":"carpeta-segura","source":"manual","split":"train"}
+{"text":"어떤 브라우저에서 돼","intent":"navegador","source":"manual","split":"train"}
+{"text":"파이어폭스에서 돼","intent":"navegador","source":"manual","split":"eval"}
+{"text":"사파리에서 돼","intent":"navegador","source":"manual","split":"train"}
+{"text":"영어로 바꾸기","intent":"idiomas","source":"manual","split":"eval"}
+{"text":"언어 변경","intent":"idiomas","source":"manual","split":"eval"}
+{"text":"스페인어 있어","intent":"idiomas","source":"manual","split":"train"}
+{"text":"다크 모드로","intent":"apariencia","source":"manual","split":"train"}
+{"text":"색 바꾸기","intent":"apariencia","source":"manual","split":"eval"}
+{"text":"글씨 크게","intent":"apariencia","source":"manual","split":"train"}
+{"text":"어떤 파일 지원해","intent":"formatos","source":"manual","split":"train"}
+{"text":"무슨 변환 돼","intent":"formatos","source":"manual","split":"train"}
+{"text":"지원 형식 목록","intent":"formatos","source":"manual","split":"train"}
+{"text":"pdf 보고 싶어","intent":"abrir-documento","source":"manual","split":"train"}
+{"text":"파일 열어서 읽기","intent":"abrir-documento","source":"manual","split":"train"}
+{"text":"문서 뷰어","intent":"abrir-documento","source":"manual","split":"train"}
+{"text":"학생용 기능","intent":"estudio","source":"manual","split":"train"}
+{"text":"공부 모드에 뭐 있어","intent":"estudio","source":"manual","split":"train"}
+{"text":"공부에 도움 되는 거","intent":"estudio","source":"manual","split":"eval"}
+{"text":"문서 소리 내서 읽어줘","intent":"lectura","source":"manual","split":"train"}
+{"text":"pdf 듣기","intent":"lectura","source":"manual","split":"train"}
+{"text":"텍스트를 음성으로","intent":"lectura","source":"manual","split":"train"}
+{"text":"읽어주기 소리가 안 나","intent":"voz-no-funciona","source":"manual","split":"train"}
+{"text":"음성이 안 들려","intent":"voz-no-funciona","source":"manual","split":"train"}
+{"text":"목소리가 없어","intent":"voz-no-funciona","source":"manual","split":"train"}
+{"text":"메모 어디에 써","intent":"notas","source":"manual","split":"train"}
+{"text":"수업 필기하기","intent":"notas","source":"manual","split":"train"}
+{"text":"메모장","intent":"notas","source":"manual","split":"train"}
+{"text":"공부 타이머","intent":"pomodoro","source":"manual","split":"train"}
+{"text":"25분 타이머","intent":"pomodoro","source":"manual","split":"train"}
+{"text":"시험 날짜 적기","intent":"agenda","source":"manual","split":"train"}
+{"text":"과제 알림","intent":"agenda","source":"manual","split":"train"}
+{"text":"마감일 달력","intent":"agenda","source":"manual","split":"train"}
+{"text":"여기서 qr 어떻게 읽어","intent":"qr-leer","source":"manual","split":"train"}
+{"text":"qr 리더 어디 있어","intent":"qr-leer","source":"manual","split":"train"}
+{"text":"사이트에서 qr 스캔","intent":"qr-leer","source":"manual","split":"train"}
+{"text":"비밀번호 걸린 qr","intent":"qr-protegido","source":"manual","split":"eval"}
+{"text":"일부 사람만 읽는 qr","intent":"qr-protegido","source":"manual","split":"train"}
+{"text":"qr코드 보호","intent":"qr-protegido","source":"manual","split":"eval"}
+{"text":"내가 만든 qr 어디 있어","intent":"qr-historial","source":"manual","split":"train"}
+{"text":"예전 qr 보기","intent":"qr-historial","source":"manual","split":"train"}
+{"text":"저장된 qr코드","intent":"qr-historial","source":"manual","split":"train"}
+{"text":"pdf가 비밀번호를 물어봐","intent":"pdf-protegido","source":"manual","split":"eval"}
+{"text":"pdf가 잠겨서 안 열려","intent":"pdf-protegido","source":"manual","split":"eval"}
+{"text":"파일에 암호가 있대","intent":"pdf-protegido","source":"manual","split":"train"}
+{"text":"pdf가 손상됐대","intent":"pdf-danado","source":"manual","split":"train"}
+{"text":"파일을 읽을 수 없대","intent":"pdf-danado","source":"manual","split":"eval"}
+{"text":"pdf 열 때 오류","intent":"pdf-danado","source":"manual","split":"eval"}
+{"text":"파일 어디 저장됐어","intent":"descarga","source":"manual","split":"train"}
+{"text":"다운로드가 안 돼","intent":"descarga","source":"manual","split":"train"}
+{"text":"변환한 pdf를 못 찾겠어","intent":"descarga","source":"manual","split":"train"}
+{"text":"결과를 카톡으로 보내기","intent":"compartir","source":"manual","split":"eval"}
+{"text":"파일 메일로 보내기","intent":"compartir","source":"manual","split":"train"}
+{"text":"pdf 공유하기","intent":"compartir","source":"manual","split":"train"}
+{"text":"컴퓨터용 프로그램 있어","intent":"desktop","source":"manual","split":"train"}
+{"text":"윈도우에 docusmart 설치","intent":"desktop","source":"manual","split":"eval"}
+{"text":"바탕화면에 아이콘","intent":"desktop-icono","source":"manual","split":"eval"}
+{"text":"바로가기 만들기","intent":"desktop-icono","source":"manual","split":"train"}
+{"text":"작업표시줄에 고정","intent":"desktop-icono","source":"manual","split":"eval"}
+{"text":"프로그램 업데이트 방법","intent":"desktop-actualizar","source":"manual","split":"eval"}
+{"text":"데스크톱 버전 자동 업데이트돼","intent":"desktop-actualizar","source":"manual","split":"train"}
+{"text":"최신 버전이야","intent":"desktop-actualizar","source":"manual","split":"eval"}
+{"text":"사용법 어디 있어","intent":"guias","source":"manual","split":"eval"}
+{"text":"단계별 사용 방법","intent":"guias","source":"manual","split":"train"}
+{"text":"결과를 구글 드라이브에 저장","intent":"guardar-nube","source":"manual","split":"train"}
+{"text":"드라이브로 보내기","intent":"guardar-nube","source":"manual","split":"train"}
+{"text":"드롭박스에 저장","intent":"guardar-nube","source":"manual","split":"train"}
+{"text":"docusmart가 내 드라이브에서 뭘 봐","intent":"nube-permisos","source":"manual","split":"train"}
+{"text":"docusmart 권한 해제","intent":"nube-permisos","source":"manual","split":"eval"}
+{"text":"드롭박스 연결 끊기","intent":"nube-permisos","source":"manual","split":"train"}
+{"text":"다운받은 파일 이름 바꾸기","intent":"renombrar","source":"manual","split":"train"}
+{"text":"결과 파일 이름 변경","intent":"renombrar","source":"manual","split":"train"}
+{"text":"파일 이름이 이상하게 나와","intent":"renombrar","source":"manual","split":"train"}
+{"text":"링크 누르면 앱이 열려","intent":"abrir-en-app","source":"manual","split":"train"}
+{"text":"앱 말고 브라우저로 열고 싶어","intent":"abrir-en-app","source":"manual","split":"train"}
+{"text":"앱이 안 열리게 하기","intent":"abrir-en-app","source":"manual","split":"train"}
+{"text":"왜 광고가 있어","intent":"publicidad","source":"manual","split":"eval"}
+{"text":"광고 나와","intent":"publicidad","source":"manual","split":"eval"}
+{"text":"어떻게 연락해","intent":"contacto","source":"manual","split":"train"}
+{"text":"고객지원 이메일","intent":"contacto","source":"manual","split":"train"}
+{"text":"사람이랑 얘기하고 싶어","intent":"contacto","source":"manual","split":"eval"}

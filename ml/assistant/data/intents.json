@@ -164,8 +164,8 @@
     },
     "ru": {
       "base": 857,
-      "train": 0,
-      "eval": 0
+      "train": 275,
+      "eval": 54
     },
     "ja": {
       "base": 871,
@@ -174,8 +174,8 @@
     },
     "ko": {
       "base": 868,
-      "train": 0,
-      "eval": 0
+      "train": 277,
+      "eval": 57
     },
     "zh": {
       "base": 862,
