@@ -134,8 +134,8 @@
     },
     "pt": {
       "base": 865,
-      "train": 0,
-      "eval": 0
+      "train": 297,
+      "eval": 55
     },
     "fr": {
       "base": 866,
