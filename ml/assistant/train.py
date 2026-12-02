@@ -170,6 +170,7 @@ def main() -> int:
     ap.add_argument("--ask", type=float, default=0.3, help="sin respuesta: probabilidad de las dos primeras intenciones para preguntar «¿Te refieres a…?»")
     ap.add_argument("--misses", action="store_true", help="muestra las preguntas falladas por las capas juntas")
     ap.add_argument("--export", action="store_true", help=f"publica los modelos en {MODEL_DIR.relative_to(ROOT).as_posix()}/")
+    ap.add_argument("--check", action="store_true", help="falla si el modelo publicado no sale de los datos actuales (CI, W-151.11)")
     args = ap.parse_args()
 
     intents = set(json.loads((DATA / "intents.json").read_text(encoding="utf8"))["intents"])
@@ -185,9 +186,12 @@ def main() -> int:
     for lang in langs:
         train = [r for r in load(lang) if r["split"] == "train"]
         clf = model(args.c, lang).fit([r["text"] for r in train], [r["intent"] for r in train])
+        # Se mide el modelo tal como se publica (podado): para publicarlo y para compararlo con el publicado.
+        if args.export or args.check:
+            payload = compact(clf, lang, args)
         if args.export:
             MODEL_DIR.mkdir(parents=True, exist_ok=True)
-            (MODEL_DIR / f"{lang}.json").write_text(json.dumps(compact(clf, lang, args), ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf8", newline="\n")
+            (MODEL_DIR / f"{lang}.json").write_text(json.dumps(payload, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf8", newline="\n")
         for name in sorted(n for n in sets if lang_of(n) == lang):
             cases = [tuple(c) for c in sets[name]]
             tops = [top(p) for p in clf.predict_proba([q for q, _, _ in cases])]
@@ -213,6 +217,29 @@ def main() -> int:
     print()
     for g, ms in totals.items():
         print(f"{'Total ' + g:<22}{ms['1']['n']:>5}" + "".join(f"{pct(ms[k], 'top1'):>8}/{pct(ms[k], 'wrong'):>4}" for k in ("1", "3", "13")))
+    if args.check:
+        return check_published(expected, langs)
+    return 0
+
+
+def check_published(expected: dict, langs: list[str]) -> int:
+    """W-151.11: el modelo publicado es el que sale de los datos actuales. Se compara lo que acierta y
+    se equivoca la capa 3 en cada conjunto, con margen de una pregunta: el redondeo en Linux y en
+    Windows puede mover un caso límite. Si no coincide, alguien cambió los datos sin reentrenar."""
+    published = json.loads((MODEL_DIR / "index.json").read_text(encoding="utf8"))["expected"]
+    # Solo los idiomas entrenados en esta corrida (--langs).
+    published = {k: v for k, v in published.items() if re.sub(r"^(control-(errores-)?|variantes-)", "", k) in langs}
+    problems = [f"{name}: falta en uno de los dos" for name in sorted(set(published) ^ set(expected))]
+    for name in sorted(set(published) & set(expected)):
+        a, b = published[name], expected[name]
+        if a["n"] != b["n"] or abs(a["top1"] - b["top1"]) > 1 or abs(a["wrong"] - b["wrong"]) > 1:
+            problems.append(f"{name}: publicado {a['top1']}/{a['wrong']} de {a['n']}, reentrenado {b['top1']}/{b['wrong']} de {b['n']}")
+    if problems:
+        print("\nEl modelo publicado no corresponde a los datos actuales:")
+        print("\n".join(f"  {p}" for p in problems))
+        print("Reentrena y publica: ml/assistant/.venv/Scripts/python ml/assistant/train.py --export")
+        return 1
+    print("\nEl modelo publicado corresponde a los datos actuales.")
     return 0
 
 

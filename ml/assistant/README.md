@@ -141,9 +141,18 @@ y «JPG a PNG». La prueba exige que la buena esté entre las opciones al menos 
 callar en pedidos que sí entendía); usando el modelo solo para rescatar o corregir cuando está muy
 seguro, 293: sin ganancia. Se dejó como estaba.
 
+## En el CI (W-151.11)
+
+`.github/workflows/asistente-modelo.yml` corre en los PR que cambian `ml/`, el modelo publicado o la
+evaluación: instala las versiones fijas, comprueba que los datos estén al día y corre
+`train.py --check`, que reentrena (como se publica, podado) y falla si el modelo publicado no sale de
+los datos actuales, con margen de una pregunta por conjunto (el redondeo puede variar entre Linux y
+Windows). La tabla de acierto queda en el resumen del job. Si falla, se reentrena con `--export` y
+se sube el modelo nuevo; la prueba de Vitest del CI principal sigue exigiendo que las dos capas
+juntas no empeoren al buscador.
+
 ## Lo que sigue
 
-- W-151.11: un job de Python en el CI que reentrene y compare (hoy se reentrena a mano).
 - Revisar las variantes de es y en, y sumar las preguntas reales de «Enviar esta pregunta»
   (W-151.13).
 - Problemas conocidos de la capa 3: confunde el sentido de la conversión («png a jpeg» frente a
