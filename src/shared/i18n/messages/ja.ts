@@ -1650,6 +1650,7 @@ const ja: Messages = {
   'conv.desc.heicJpg': "iPhone の写真を JPG または PNG に",
   'conv.pickHeic': "タップして HEIC 写真を選択",
   'conv.heicQuality': "JPG の画質：{n}%",
+  'conv.webpQuality': "WebP の画質：{n}%",
   'conv.heicNote': "写真はブラウザ内で変換されます。初回のみ、HEIC デコーダー（1.4 MB）を docusmart.online からダウンロードします。",
   'conv.dpi': "解像度",
   'conv.dpi72': "72 dpi（画面）",

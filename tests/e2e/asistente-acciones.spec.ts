@@ -1,7 +1,7 @@
 // Tarjeta «Hacer / Cambiar» del asistente (W-151.5): el pedido abre la herramienta con las opciones puestas,
 // sin pasar nada por la URL.
 import type { Page } from '@playwright/test'
-import { expect, makePdf, test, upload } from './helpers'
+import { PNG, expect, makePdf, test, upload } from './helpers'
 
 /** La herramienta se carga después de navegar: hasta que no aparece su título, el archivo iría a la pantalla anterior. */
 async function toolReady(page: Page, title: string) {
@@ -166,4 +166,31 @@ test('varios pasos (W-151.8): «une estos pdf y luego giralos 90 grados» se hac
   await go.scrollIntoViewIfNeeded()
   await go.click()
   await expect(page.getByText('Plan del asistente: paso 2 de 2 listo. Plan terminado.')).toBeVisible({ timeout: 60_000 })
+})
+
+test('«convierte esta imagen a webp al 70 %» con la foto abierta: llega a WebP sin volver a elegirla (W-151.5)', async ({ page }) => {
+  await page.goto('/app/#/imagen/comprimir')
+  await toolReady(page, 'Comprimir imagen')
+  await upload(page, [{ name: 'foto.png', mimeType: 'image/png', buffer: PNG }])
+  await expect(page.getByText('foto.png').first()).toBeVisible()
+  await ask(page, 'convierte esta imagen a webp al 70 %')
+  const card = page.locator('.assistant-plan')
+  await expect(card).toContainText('Calidad: 70 %')
+  await expect(card).toContainText('Con el archivo que tienes abierto.')
+  await page.getByRole('button', { name: 'Hacer' }).click()
+  await expect(page).toHaveURL(/#\/convertir\/img-webp$/)
+  await expect(page.getByText('Calidad del WebP: 70 %')).toBeVisible()
+  await expect(page.getByText('foto.png').first()).toBeVisible()
+})
+
+test('«comprime estos archivos en 7z»: Comprimir archivos con 7Z elegido (W-151.5)', async ({ page }) => {
+  await page.goto('/app/')
+  await ask(page, 'comprime estos archivos en 7z')
+  await expect(page.locator('.assistant-plan')).toContainText('Formato: 7Z')
+  // Sin archivos abiertos en esta pantalla, no se promete usarlos.
+  await expect(page.locator('.assistant-plan')).not.toContainText('Con el archivo que tienes abierto.')
+  await page.getByRole('button', { name: 'Hacer' }).click()
+  await expect(page).toHaveURL(/#\/archivos\/crear$/)
+  await upload(page, [{ name: 'nota.txt', mimeType: 'text/plain', buffer: Buffer.from('hola') }])
+  await expect(page.getByRole('group', { name: 'Formato' }).getByRole('button', { name: '7Z' })).toHaveAttribute('aria-pressed', 'true')
 })

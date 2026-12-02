@@ -18,6 +18,7 @@ import { questionMail } from '../core/sendQuestion'
 import { FEEDBACK_EMAIL } from '../../../shared/files/share'
 import { setToolOptions } from '../../../shared/files/toolOptions'
 import { startChain } from '../../../shared/files/assistantChain'
+import { screenFiles, setChainedFiles } from '../../../shared/files/handoff'
 import { planFor, planLines, type Plan } from '../core/plan'
 import { asksWhy, type Lexicon } from '../core/parser'
 import { screenSnapshot } from '../../../shared/files/screenContext'
@@ -190,6 +191,9 @@ export function AssistantPanel({ lang, onClose: close, inApp = false, section = 
     track(withOptions ? 'assistant_plan_do' : 'assistant_plan_change', { tool: plan.action.tool, steps: plan.steps?.length ?? 1 })
     if (withOptions && plan.action.options) setToolOptions(plan.action.tool, plan.action.options)
     const open = plan.entry.actions?.[0]
+    // «Con este archivo» (W-151.5): el archivo elegido en esta pantalla viaja a la otra herramienta, como en
+    // «¿Y ahora?». Solo dentro de la app: al cargar otra página la memoria se pierde.
+    if (withOptions && plan.action.useCurrentFile && inApp && context !== plan.action.tool && screenFiles().length) setChainedFiles(screenFiles())
     // Varios pasos (W-151.8): el plan se guarda y cada paso se abre en la app, donde «Continuar» lleva al siguiente.
     if (withOptions && plan.steps && open?.kind === 'tool') {
       startChain(plan.steps.map((s) => ({ tool: s.action.tool, route: s.entry.actions?.[0]?.kind === 'tool' ? s.entry.actions[0].app : '', ...(s.action.options ? { options: s.action.options } : {}) })))
@@ -276,7 +280,7 @@ export function AssistantPanel({ lang, onClose: close, inApp = false, section = 
               </p>
             ) : (
               m.plan ? (
-                <PlanCard key={m.id} plan={m.plan} ui={data.kb.ui} lang={data.kb.lang} onRun={runPlan} />
+                <PlanCard key={m.id} plan={m.plan} ui={data.kb.ui} lang={data.kb.lang} onRun={runPlan} withFile={!!m.plan.action.useCurrentFile && (context === m.plan.action.tool || (inApp && screenFiles().length > 0))} />
               ) : (
                 <BotMessage key={m.id} msg={m} kb={data.kb} index={data.index} context={context} onChoose={choose} onAction={onAction} onFeedback={feedback} />
               )
@@ -373,7 +377,8 @@ function NextCard({ tools, title, onPick }: { tools: CatalogTool[]; title: strin
 }
 
 /** Tarjeta de un pedido listo para hacer (W-151.5). */
-function PlanCard({ plan, ui, lang, onRun }: { plan: Plan; ui: Record<string, string>; lang: string; onRun: (p: Plan, withOptions: boolean) => void }) {
+/** withFile: el archivo abierto llega a la herramienta (si no, no se promete). */
+function PlanCard({ plan, ui, lang, onRun, withFile }: { plan: Plan; ui: Record<string, string>; lang: string; onRun: (p: Plan, withOptions: boolean) => void; withFile: boolean }) {
   return (
     <div className="assistant-bot">
       <div className="assistant-bubble bot assistant-plan">
@@ -400,7 +405,7 @@ function PlanCard({ plan, ui, lang, onRun }: { plan: Plan; ui: Record<string, st
             </ul>
           </>
         )}
-        {plan.action.useCurrentFile && <small>{ui.planCurrentFile}</small>}
+        {withFile && <small>{ui.planCurrentFile}</small>}
       </div>
       <small className="assistant-ai-badge">{ui.sourcePlan}</small>
       <div className="assistant-actions">

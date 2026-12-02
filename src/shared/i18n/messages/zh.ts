@@ -1650,6 +1650,7 @@ const zh: Messages = {
   'conv.desc.heicJpg': "iPhone 照片转为 JPG 或 PNG",
   'conv.pickHeic': "点按选择 HEIC 照片",
   'conv.heicQuality': "JPG 质量：{n}%",
+  'conv.webpQuality': "WebP 质量：{n}%",
   'conv.heicNote': "照片在你的浏览器中转换。首次使用时会从 docusmart.online 下载 HEIC 解码器（1.4 MB）。",
   'conv.dpi': "分辨率",
   'conv.dpi72': "72 dpi（屏幕）",

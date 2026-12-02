@@ -1650,6 +1650,7 @@ const ru: Messages = {
   'conv.desc.heicJpg': "Фото с iPhone в JPG или PNG",
   'conv.pickHeic': "Нажмите, чтобы выбрать фото HEIC",
   'conv.heicQuality': "Качество JPG: {n} %",
+  'conv.webpQuality': "Качество WebP: {n} %",
   'conv.heicNote': "Фото конвертируются в вашем браузере. При первом использовании декодер HEIC (1,4 МБ) скачивается с docusmart.online.",
   'conv.dpi': "Разрешение",
   'conv.dpi72': "72 dpi (экран)",

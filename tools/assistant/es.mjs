@@ -182,7 +182,7 @@ export default {
     'svg-a-png': ['convertir un svg en imagen png', 'pasar un logo svg a png'],
     'tiff-a-jpg': ['abrir un archivo tiff', 'convertir tif a jpg'],
     'png-a-jpg': ['convertir png a jpg', 'pasar una captura png a jpg'],
-    'imagen-a-webp': ['convertir fotos a webp', 'imágenes más livianas para una página web'],
+    'imagen-a-webp': ['convertir fotos a webp', 'imágenes más livianas para una página web', 'pasar foto a webp', 'imagen a webp', 'jpg a webp', 'png a webp'],
   },
   entries: [
     { id: 'hola', q: ['hola', 'buenas', 'buenos días', 'buenas tardes', 'hey', 'qué tal'], a: '¡Hola! ¿En qué te ayudo? Puedo explicarte cómo unir, convertir, firmar o comprimir un PDF, crear un QR, usar el Modo Estudio o contarte cómo cuidamos tus archivos.', related: ['ayuda', 'que-es', 'privacidad'] },

@@ -77,6 +77,20 @@ describe('tarjeta «Hacer / Cambiar»', () => {
     expect(lines('numerar las paginas del pdf en el centro')).toBeNull()
   })
 
+  it('video, ZIP y WebP (W-151.5)', () => {
+    const { kb, index } = load('es')
+    const lines = (q: string) => {
+      const p = planFor(index, kb, q)
+      return p ? [p.action.tool, ...planLines(p.action, kb.ui, 'es')] : null
+    }
+    expect(lines('comprime el video a 20 megas')).toEqual(['comprimir-video', 'Tamaño máximo: 20 MB'])
+    expect(lines('convierte este video a webm')).toEqual(['convertir-video', 'Formato: WEBM'])
+    expect(lines('comprime estos archivos en 7z')).toEqual(['comprimir-archivos', 'Formato: 7Z'])
+    expect(lines('pasa la foto a webp con calidad 80')).toEqual(['imagen-a-webp', 'Calidad: 80 %'])
+    const en = load('en')
+    expect(planFor(en.index, en.kb, 'zip these files as 7z')?.action).toMatchObject({ tool: 'comprimir-archivos', options: { format: '7z' } })
+  })
+
   it('pedido de varios pasos (W-151.8): cada paso con su herramienta y sus opciones', () => {
     const { kb, index } = load('es')
     const plan = planFor(index, kb, 'une estos pdf y luego comprimelos a 1 mega')

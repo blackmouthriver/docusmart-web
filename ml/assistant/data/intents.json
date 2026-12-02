@@ -123,14 +123,14 @@
   ],
   "rows": {
     "es": {
-      "base": 888,
+      "base": 891,
       "train": 344,
       "eval": 56
     },
     "en": {
-      "base": 883,
+      "base": 886,
       "train": 328,
-      "eval": 60
+      "eval": 59
     },
     "pt": {
       "base": 865,

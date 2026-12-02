@@ -175,7 +175,7 @@ export default {
     'svg-a-png': ['turn an svg into a png image', 'convert an svg logo to png'],
     'tiff-a-jpg': ['open a tiff file', 'convert tif to jpg'],
     'png-a-jpg': ['convert png to jpg', 'turn a png screenshot into a jpg'],
-    'imagen-a-webp': ['convert photos to webp', 'lighter images for a website'],
+    'imagen-a-webp': ['convert photos to webp', 'lighter images for a website', 'photo to webp', 'image to webp', 'jpg to webp', 'png to webp'],
   },
   entries: [
     { id: 'hola', q: ['hi', 'hello', 'hey', 'good morning', 'good afternoon'], a: 'Hi! How can I help? I can explain how to merge, convert, sign or compress a PDF, create a QR code, use Study mode or tell you how we look after your files.', related: ['ayuda', 'que-es', 'privacidad'] },

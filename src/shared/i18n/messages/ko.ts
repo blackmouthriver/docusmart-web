@@ -1650,6 +1650,7 @@ const ko: Messages = {
   'conv.desc.heicJpg': "iPhone 사진을 JPG 또는 PNG로",
   'conv.pickHeic': "탭하여 HEIC 사진 선택",
   'conv.heicQuality': "JPG 화질: {n}%",
+  'conv.webpQuality': "WebP 화질: {n}%",
   'conv.heicNote': "사진은 브라우저에서 변환됩니다. 처음 한 번만 HEIC 디코더(1.4 MB)를 docusmart.online에서 내려받습니다.",
   'conv.dpi': "해상도",
   'conv.dpi72': "72 dpi(화면)",
