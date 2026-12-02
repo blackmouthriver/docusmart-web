@@ -89,3 +89,22 @@ describe('traspaso encadenado (W-110)', () => {
     clearHandOff('pdf/editar')
   })
 })
+
+describe('archivos de la pantalla para «este archivo» del asistente (W-151.5)', () => {
+  it('valen solo en la pantalla donde se eligieron', async () => {
+    const { forgetScreenFiles, rememberScreenFiles, screenFiles } = await import('../../../../src/shared/files/handoff')
+    const { vi } = await import('vitest')
+    const loc = { pathname: '/app/', hash: '#/imagen/comprimir' }
+    vi.stubGlobal('location', loc)
+    const file = new File(['x'], 'foto.png', { type: 'image/png' })
+    expect(screenFiles()).toEqual([])
+    rememberScreenFiles([file])
+    expect(screenFiles()).toEqual([file])
+    loc.hash = '#/convertir/img-webp'
+    expect(screenFiles()).toEqual([])
+    loc.hash = '#/imagen/comprimir'
+    forgetScreenFiles()
+    expect(screenFiles()).toEqual([])
+    vi.unstubAllGlobals()
+  })
+})

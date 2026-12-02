@@ -1654,6 +1654,7 @@ export const es = {
   'conv.desc.heicJpg': "Fotos de iPhone a JPG o PNG",
   'conv.pickHeic': "Toca para seleccionar fotos HEIC",
   'conv.heicQuality': "Calidad del JPG: {n} %",
+  'conv.webpQuality': "Calidad del WebP: {n} %",
   'conv.heicNote': "Las fotos se convierten en tu navegador. La primera vez se descarga el decodificador de HEIC (1,4 MB) desde docusmart.online.",
   'conv.dpi': "Resolución",
   'conv.dpi72': "72 ppp (pantalla)",

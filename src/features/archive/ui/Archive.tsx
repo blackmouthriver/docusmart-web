@@ -29,6 +29,7 @@ import {
 import { track } from '../../../shared/platform/analytics'
 import { RenameTool } from './RenameTool'
 import { tr } from '../../../shared/i18n/translate'
+import { useAssistantOptions } from '../../../shared/files/toolOptions'
 
 // Por encima de esto el navegador puede quedarse sin memoria (todo se procesa en RAM).
 const BIG = 700 * 1024 * 1024
@@ -82,6 +83,10 @@ export function CreateArchiveTool() {
   const { toast } = useApp()
   const [items, setItems] = useState<Picked[]>([])
   const [format, setFormat] = useState<ArchiveFormat>('zip')
+  // Opciones del asistente (W-151.5): «comprime estos archivos en 7z». La contraseña nunca llega por aquí.
+  useAssistantOptions('comprimir-archivos', (o) => {
+    if (o.format === 'zip' || o.format === '7z') setFormat(o.format)
+  })
   const [level, setLevel] = useState<ArchiveLevel>('normal')
   const [usePw, setUsePw] = useState(false)
   const [pw, setPw] = useState('')

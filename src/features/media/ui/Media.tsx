@@ -8,6 +8,7 @@ import { download, formatBytes, isOwnBlobUrl } from '../../../shared/files/files
 import { bundleFiles } from '../../../shared/files/share'
 import { track } from '../../../shared/platform/analytics'
 import { tr } from '../../../shared/i18n/translate'
+import { useAssistantOptions } from '../../../shared/files/toolOptions'
 import type { MessageKey } from '../../../shared/i18n/messages/es'
 import {
   AUDIO_FORMATS,
@@ -175,6 +176,16 @@ export function MediaTool({ id }: { id: MediaToolId }) {
   const [flip, setFlip] = useState(false)
   const [gifWidth, setGifWidth] = useState<number>(480)
   const [gifFps, setGifFps] = useState<number>(10)
+  // Opciones del asistente (W-151.5): «comprime el video a 20 MB», «convierte el video a webm».
+  useAssistantOptions(id === 'comprimir' ? 'comprimir-video' : id === 'convertir' ? 'convertir-video' : '', (o) => {
+    if (id === 'comprimir' && typeof o.targetSize === 'number') {
+      const mb = o.targetSize / (1024 * 1024)
+      const preset = SIZE_TARGETS.find((t) => Math.abs(t.mb - mb) < 0.05)
+      setTarget(preset ? preset.id : 'other')
+      if (!preset) setOtherMb(String(Math.round(mb * 10) / 10))
+    }
+    if (id === 'convertir' && (o.format === 'mp4' || o.format === 'webm')) setVideoFormat(o.format)
+  })
   const targetMb = target === 'other' ? Math.max(0.1, Number(otherMb.replace(',', '.')) || 0) : (SIZE_TARGETS.find((t) => t.id === target)?.mb ?? 0)
 
   const [supported, setSupported] = useState(true)

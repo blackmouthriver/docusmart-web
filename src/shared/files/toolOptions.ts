@@ -37,6 +37,10 @@ export const TOOLS_RECEIVING_OPTIONS: ReadonlySet<string> = new Set([
   'heic-a-jpg',
   'imagen-a-texto',
   'audio-a-texto',
+  'comprimir-video',
+  'convertir-video',
+  'comprimir-archivos',
+  'imagen-a-webp',
 ])
 
 type Stored = { tool: string; options: Options; at: number }

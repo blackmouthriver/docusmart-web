@@ -1650,6 +1650,7 @@ const eu: Messages = {
   'conv.desc.heicJpg': "iPhoneko argazkiak JPG edo PNG formatura",
   'conv.pickHeic': "Ukitu HEIC argazkiak hautatzeko",
   'conv.heicQuality': "JPGren kalitatea: % {n}",
+  'conv.webpQuality': "WebP-aren kalitatea: % {n}",
   'conv.heicNote': "Argazkiak zure nabigatzailean bihurtzen dira. Lehen aldian HEIC deskodetzailea (1,4 MB) docusmart.online-etik deskargatzen da.",
   'conv.dpi': "Bereizmena",
   'conv.dpi72': "72 ppp (pantaila)",

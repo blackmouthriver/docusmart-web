@@ -1650,6 +1650,7 @@ const de: Messages = {
   'conv.desc.heicJpg': "iPhone-Fotos in JPG oder PNG",
   'conv.pickHeic': "Tippe, um HEIC-Fotos auszuwählen",
   'conv.heicQuality': "JPG-Qualität: {n} %",
+  'conv.webpQuality': "WebP-Qualität: {n} %",
   'conv.heicNote': "Die Fotos werden in deinem Browser umgewandelt. Beim ersten Mal wird der HEIC-Decoder (1,4 MB) von docusmart.online geladen.",
   'conv.dpi': "Auflösung",
   'conv.dpi72': "72 dpi (Bildschirm)",
