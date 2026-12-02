@@ -103,8 +103,7 @@ export function keyword(sentence: string): string | null {
   const number = ws.find((w) => /^\d{2,}([.,]\d+)?$/.test(w))
   if (number) return number
   const candidates = ws.filter((w) => w.length >= 7 && /^\p{L}+$/u.test(w) && !STOP.has(w.toLowerCase()))
-  if (!candidates.length) return null
-  return candidates.reduce((a, b) => (b.length > a.length ? b : a))
+  return candidates.reduce<string | null>((best, w) => (!best || w.length > best.length ? w : best), null)
 }
 
 export type Generated = { front: string; back: string; kind: 'definition' | 'cloze' }
