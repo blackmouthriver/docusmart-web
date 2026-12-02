@@ -146,8 +146,9 @@ export function AssistantPanel({ lang, onClose: close, inApp = false, section = 
     setMsgs((m) => [...m, { id: nextId.current++, role: 'user', text: user }])
     const tool = r.kind === 'answer' && data ? toolOfEntry(data.index, r.entry) : undefined
     if (tool) setLastTool(tool)
-    if (r.kind === 'answer') track('assistant_answer', { answer_id: r.entry.id })
-    else track('assistant_fallback', { screen })
+    // W-151.18: solo ids (la respuesta, de qué capa salió, cuántas opciones se ofrecieron); nunca lo escrito.
+    if (r.kind === 'answer') track('assistant_answer', { answer_id: r.entry.id, layer: r.source ?? 'suggestion' })
+    else track('assistant_fallback', { screen, clarify: r.clarify ? r.suggestions.length : 0 })
     if (ai && r.kind === 'answer' && r.entry.id !== 'gracias') {
       void writeWithAi(ai, user, r)
       return
@@ -165,10 +166,10 @@ export function AssistantPanel({ lang, onClose: close, inApp = false, section = 
     )
   }
   /** Pedido que se puede dejar listo (W-151.5): tarjeta con la herramienta, sus opciones y «Hacer / Cambiar». */
-  const pushPlan = (user: string, plan: Plan) => {
+  const pushPlan = (user: string, plan: Plan, fromMemory = false) => {
     setMsgs((m) => [...m, { id: nextId.current++, role: 'user', text: user }])
     setLastTool((plan.steps?.at(-1) ?? plan).action.tool)
-    track('assistant_plan', { tool: plan.action.tool })
+    track('assistant_plan', { tool: plan.action.tool, steps: plan.steps?.length ?? 1, memory: fromMemory ? 1 : 0 })
     setTyping(true)
     window.setTimeout(
       () => {
@@ -184,9 +185,10 @@ export function AssistantPanel({ lang, onClose: close, inApp = false, section = 
     setText('')
     // Memoria corta: la última herramienta de la conversación o, si todavía no hay, la de la pantalla.
     const last = lastTool ?? context
-    const plan = planFor(data.index, data.kb, q) ?? followUpPlan(data.index, q, last, (text) => planFor(data.index, data.kb, text))
-    if (plan) return pushPlan(q, plan)
-    const r = rememberReply(data.index, q, reply(data.index, q, context, model), last, (data.kb as { parse?: Lexicon }).parse, (entry) => answerFor(data.index, entry))
+    const direct = planFor(data.index, data.kb, q)
+    const plan = direct ?? followUpPlan(data.index, q, last, (text) => planFor(data.index, data.kb, text))
+    if (plan) return pushPlan(q, plan, !direct)
+    const r = rememberReply(data.index, q, reply(data.index, q, context, model), last, (data.kb as { parse?: Lexicon }).parse, (entry): Reply => ({ ...answerFor(data.index, entry), source: 'memory' }))
     // «¿Por qué no me deja?» (o algo que el buscador no sabe) con un error reciente en esta pantalla: se explica ese error.
     const err = r.kind === 'fallback' || asksWhy((data.kb as { parse?: Lexicon }).parse, q) ? errorReply(data.index) : null
     if (err) {
@@ -215,6 +217,11 @@ export function AssistantPanel({ lang, onClose: close, inApp = false, section = 
     location.href = open.href
   }
   const choose = (e: KbEntry) => data && !typing && !writing && push(capitalize(e.q[0]), answerFor(data.index, e))
+  /** Opción elegida en «¿Te refieres a…?» (W-151.18): cuál (1 o 2) y a qué respuesta llevó. */
+  const chooseClarify = (e: KbEntry, position: number) => {
+    track('assistant_clarify_pick', { answer_id: e.id, position })
+    choose(e)
+  }
   const feedback = (id: number, answerId: string, value: 'up' | 'down') => {
     setMsgs((m) => m.map((x) => (x.id === id && x.role === 'bot' ? { ...x, feedback: value } : x)))
     track('assistant_feedback', { answer_id: answerId, value })
@@ -293,7 +300,7 @@ export function AssistantPanel({ lang, onClose: close, inApp = false, section = 
               m.plan ? (
                 <PlanCard key={m.id} plan={m.plan} ui={data.kb.ui} lang={data.kb.lang} onRun={runPlan} withFile={!!m.plan.action.useCurrentFile && (context === m.plan.action.tool || (inApp && screenFiles().length > 0))} />
               ) : (
-                <BotMessage key={m.id} msg={m} kb={data.kb} index={data.index} context={context} onChoose={choose} onAction={onAction} onFeedback={feedback} />
+                <BotMessage key={m.id} msg={m} kb={data.kb} index={data.index} context={context} onChoose={choose} onClarify={chooseClarify} onAction={onAction} onFeedback={feedback} />
               )
             ),
           )}
@@ -461,6 +468,7 @@ function BotMessage({
   index,
   context,
   onChoose,
+  onClarify,
   onAction,
   onFeedback,
 }: {
@@ -469,6 +477,7 @@ function BotMessage({
   index: Index
   context?: string
   onChoose: (e: KbEntry) => void
+  onClarify: (e: KbEntry, position: number) => void
   onAction: (a: KbAction, ev?: { preventDefault: () => void }) => void
   onFeedback: (id: number, answerId: string, value: 'up' | 'down') => void
 }) {
@@ -492,7 +501,7 @@ function BotMessage({
         {/* «¿Te refieres a…?» (W-151.12): primero las opciones; si no es ninguna, enviar la pregunta. Justo
             después de publicar, el service worker puede dar una vez la base anterior, sin estos textos. */}
         <p className="assistant-bubble bot">{r.clarify && ui.clarify && ui.clarifyOptions ? `${ui.clarify} ${ui.clarifyOptions}` : ui.fallback}</p>
-        {r.clarify && <Chips title={ui.clarifyOptions || ui.suggestions} entries={r.suggestions} onChoose={onChoose} />}
+        {r.clarify && <Chips title={ui.clarifyOptions || ui.suggestions} entries={r.suggestions} onChoose={(e) => onClarify(e, r.suggestions.indexOf(e) + 1)} />}
         {actions.length > 0 && <Actions actions={actions} onAction={onAction} />}
         {send && <small className="assistant-send-note">{ui.sendNote}</small>}
         {!r.clarify && <Chips title={ui.suggestions} entries={r.suggestions} onChoose={onChoose} />}

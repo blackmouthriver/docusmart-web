@@ -26,8 +26,12 @@ export function contextForRoute(index: Index, section: string, sub?: string): st
   return (tools.find((e) => app(e) === `${section}/crear`) ?? tools.find((e) => app(e)?.startsWith(`${section}/`)))?.tool
 }
 
+/** search: el buscador (capa 1) · model: el clasificador (capa 3) · memory: un seguimiento (memoria corta). */
+export type AnswerSource = 'search' | 'model' | 'memory'
+
 export type Reply =
-  | { kind: 'answer'; entry: KbEntry; related: KbEntry[] }
+  /** source (W-151.18): de dónde salió, para la analítica con consentimiento (solo este id, nunca el texto). */
+  | { kind: 'answer'; entry: KbEntry; related: KbEntry[]; source?: AnswerSource }
   /** clarify: las sugerencias son las opciones de «¿Te refieres a…?» (W-151.12), no las generales. */
   | { kind: 'fallback'; suggestions: KbEntry[]; contact?: KbEntry; clarify?: boolean }
 
@@ -51,14 +55,14 @@ export function reply(index: Index, query: string, context?: string, model?: Mod
     }
     // La base y el modelo se actualizan por separado: si la intención ya no está en la base, decide el buscador.
     const entry = index.byId.get(d.id)
-    if (entry) return answerFor(index, entry, others(entry.id))
+    if (entry) return { ...answerFor(index, entry, others(entry.id)), source: d.layer === 3 ? 'model' : 'search' }
   }
   if (!out.confident) return fallback
-  return answerFor(index, out.results[0].entry, others(out.results[0].entry.id))
+  return { ...answerFor(index, out.results[0].entry, others(out.results[0].entry.id)), source: 'search' }
 }
 
 /** Respuesta a una entrada elegida (sugerencia o relacionada), con hasta 3 relacionadas. */
-export function answerFor(index: Index, entry: KbEntry, alsoMatched: KbEntry[] = []): Reply {
+export function answerFor(index: Index, entry: KbEntry, alsoMatched: KbEntry[] = []): Extract<Reply, { kind: 'answer' }> {
   const fromEntry = (entry.related ?? []).map((id) => index.byId.get(id)).filter((e): e is KbEntry => !!e)
   const seen = new Set([entry.id])
   const related = [...fromEntry, ...alsoMatched].filter((e) => !seen.has(e.id) && seen.add(e.id)).slice(0, 3)
