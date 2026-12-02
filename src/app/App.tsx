@@ -41,6 +41,7 @@ type NavSub = { sub: string; label: MessageKey; icon: IconName }
 const STUDY_SUBS: NavSub[] = [
   { sub: 'lectura', label: 'study.readAloud', icon: 'volume' },
   { sub: 'notas', label: 'study.notes', icon: 'note' },
+  { sub: 'tarjetas', label: 'study.cards', icon: 'grid' },
   { sub: 'agenda', label: 'study.agenda', icon: 'calendar' },
   { sub: 'pomodoro', label: 'study.pomodoro', icon: 'timer' },
   { sub: 'estadisticas', label: 'study.stats', icon: 'chart' },

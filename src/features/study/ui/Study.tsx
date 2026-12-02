@@ -16,6 +16,7 @@ import { firstDayOfWeek, hoursMinutes, weekCounts, weekDays } from '../core/stat
 import { getStats, recordPomodoro, recordReading, subscribeStats } from '../infra/statsStore'
 import { MAX_NOTE_IMAGES, exportName, notesToBlocks, notesToMarkdown, notesToText, orphanImages, parseNotes, upsertNote, type NoteLabels, type StudyNote } from '../core/notes'
 import { Agenda } from './Agenda'
+import { Cards } from './Cards'
 import { deleteNoteImages, loadNoteImage, saveNoteImage, storedNoteImageIds } from '../infra/noteImages'
 import { PageNav, usePdfPreview } from '../../pdf/ui/PdfPreview'
 import { track } from '../../../shared/platform/analytics'
@@ -28,12 +29,13 @@ import { docxToText, isDocx } from '../../convert/infra/officeRender'
 import { guessFeminine, personaAvatar, personasForVoices, voicesForLanguage, type VoicePersona } from '../core/voicePersonas'
 
 // ── Menú del Modo Estudio (W-59): una tarjeta por función, como en la app ──
-type StudyTab = 'lectura' | 'notas' | 'agenda' | 'pomodoro' | 'estadisticas'
+type StudyTab = 'lectura' | 'notas' | 'tarjetas' | 'agenda' | 'pomodoro' | 'estadisticas'
 type Report = (status: string) => void
 
 const STUDY_TABS: Array<{ id: StudyTab; icon: IconName; cls: string; title: MessageKey; desc: MessageKey }> = [
   { id: 'lectura', icon: 'volume', cls: 'ico-green', title: 'study.readAloud', desc: 'study.menuReadDesc' },
   { id: 'notas', icon: 'note', cls: 'ico-blue', title: 'study.notes', desc: 'study.menuNotesDesc' },
+  { id: 'tarjetas', icon: 'grid', cls: 'ico-green', title: 'study.cards', desc: 'study.menuCardsDesc' },
   { id: 'agenda', icon: 'calendar', cls: 'ico-cyan', title: 'study.agenda', desc: 'study.menuAgendaDesc' },
   { id: 'pomodoro', icon: 'timer', cls: 'ico-amber', title: 'study.pomodoro', desc: 'study.menuPomodoroDesc' },
   { id: 'estadisticas', icon: 'chart', cls: 'ico-violet', title: 'study.stats', desc: 'study.menuStatsDesc' },
@@ -50,12 +52,13 @@ export function Study({ sub }: { sub?: string }) {
   }, [tab])
   const reporters = useMemo(() => {
     const make = (id: StudyTab): Report => (s) => setStatus((cur) => (cur[id] === s ? cur : { ...cur, [id]: s }))
-    return { lectura: make('lectura'), notas: make('notas'), agenda: make('agenda'), pomodoro: make('pomodoro'), estadisticas: make('estadisticas') }
+    return { lectura: make('lectura'), notas: make('notas'), tarjetas: make('tarjetas'), agenda: make('agenda'), pomodoro: make('pomodoro'), estadisticas: make('estadisticas') }
   }, [])
 
   const section = (id: StudyTab) => {
     if (id === 'lectura') return <ReadAloud onStatus={reporters.lectura} visible={tab === 'lectura'} />
     if (id === 'notas') return <Notes />
+    if (id === 'tarjetas') return <Cards onStatus={reporters.tarjetas} />
     if (id === 'agenda') return <Agenda />
     if (id === 'estadisticas') return <Stats />
     return <Pomodoro onStatus={reporters.pomodoro} />
