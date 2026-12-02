@@ -20,6 +20,7 @@ import { setToolOptions } from '../../../shared/files/toolOptions'
 import { startChain } from '../../../shared/files/assistantChain'
 import { screenFiles, setChainedFiles } from '../../../shared/files/handoff'
 import { planFor, planLines, type Plan } from '../core/plan'
+import { followUpPlan, rememberReply, toolOfEntry } from '../core/memory'
 import { asksWhy, type Lexicon } from '../core/parser'
 import { screenSnapshot } from '../../../shared/files/screenContext'
 import { suggestNextSteps, type ResultKind } from '../../tools/core/nextSteps'
@@ -63,6 +64,8 @@ export function AssistantPanel({ lang, onClose: close, inApp = false, section = 
   const [failed, setFailed] = useState(false)
   /** Clasificador entrenado (W-151.12): llega después de la base; mientras tanto responde el buscador. */
   const [model, setModel] = useState<Model | null>(null)
+  /** Memoria corta: la última herramienta de la conversación («ahora comprímelo», «¿y a Excel?»). */
+  const [lastTool, setLastTool] = useState<string | undefined>(undefined)
   const [msgs, setMsgs] = useState<Msg[]>([{ id: 0, role: 'bot', reply: { kind: 'greeting' } }])
   const [typing, setTyping] = useState(false)
   /** IA integrada del navegador, si ya está disponible (W-70f); si no, respuestas fijas. */
@@ -141,6 +144,8 @@ export function AssistantPanel({ lang, onClose: close, inApp = false, section = 
 
   const push = (user: string, r: Reply) => {
     setMsgs((m) => [...m, { id: nextId.current++, role: 'user', text: user }])
+    const tool = r.kind === 'answer' && data ? toolOfEntry(data.index, r.entry) : undefined
+    if (tool) setLastTool(tool)
     if (r.kind === 'answer') track('assistant_answer', { answer_id: r.entry.id })
     else track('assistant_fallback', { screen })
     if (ai && r.kind === 'answer' && r.entry.id !== 'gracias') {
@@ -162,6 +167,7 @@ export function AssistantPanel({ lang, onClose: close, inApp = false, section = 
   /** Pedido que se puede dejar listo (W-151.5): tarjeta con la herramienta, sus opciones y «Hacer / Cambiar». */
   const pushPlan = (user: string, plan: Plan) => {
     setMsgs((m) => [...m, { id: nextId.current++, role: 'user', text: user }])
+    setLastTool((plan.steps?.at(-1) ?? plan).action.tool)
     track('assistant_plan', { tool: plan.action.tool })
     setTyping(true)
     window.setTimeout(
@@ -176,9 +182,11 @@ export function AssistantPanel({ lang, onClose: close, inApp = false, section = 
     const q = text.trim()
     if (!q || !data || typing || writing) return
     setText('')
-    const plan = planFor(data.index, data.kb, q)
+    // Memoria corta: la última herramienta de la conversación o, si todavía no hay, la de la pantalla.
+    const last = lastTool ?? context
+    const plan = planFor(data.index, data.kb, q) ?? followUpPlan(data.index, q, last, (text) => planFor(data.index, data.kb, text))
     if (plan) return pushPlan(q, plan)
-    const r = reply(data.index, q, context, model)
+    const r = rememberReply(data.index, q, reply(data.index, q, context, model), last, (data.kb as { parse?: Lexicon }).parse, (entry) => answerFor(data.index, entry))
     // «¿Por qué no me deja?» (o algo que el buscador no sabe) con un error reciente en esta pantalla: se explica ese error.
     const err = r.kind === 'fallback' || asksWhy((data.kb as { parse?: Lexicon }).parse, q) ? errorReply(data.index) : null
     if (err) {
@@ -211,7 +219,10 @@ export function AssistantPanel({ lang, onClose: close, inApp = false, section = 
     setMsgs((m) => m.map((x) => (x.id === id && x.role === 'bot' ? { ...x, feedback: value } : x)))
     track('assistant_feedback', { answer_id: answerId, value })
   }
-  const clear = () => setMsgs([{ id: nextId.current++, role: 'bot', reply: { kind: 'greeting' } }])
+  const clear = () => {
+    setLastTool(undefined)
+    setMsgs([{ id: nextId.current++, role: 'bot', reply: { kind: 'greeting' } }])
+  }
 
   // Esc cierra y Tab no sale del panel.
   const onKeyDown = (e: ReactKeyboardEvent) => {

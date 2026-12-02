@@ -194,3 +194,18 @@ test('«comprime estos archivos en 7z»: Comprimir archivos con 7Z elegido (W-15
   await upload(page, [{ name: 'nota.txt', mimeType: 'text/plain', buffer: Buffer.from('hola') }])
   await expect(page.getByRole('group', { name: 'Formato' }).getByRole('button', { name: '7Z' })).toHaveAttribute('aria-pressed', 'true')
 })
+
+test('memoria corta: «une estos pdf» y luego «ahora comprímelo» responde con Comprimir PDF', async ({ page }) => {
+  await page.goto('/app/')
+  await ask(page, 'une estos pdf')
+  await expect(page.getByRole('link', { name: 'Abrir Unir PDF' }).or(page.getByRole('button', { name: 'Abrir Unir PDF' })).first()).toBeVisible()
+  const input = page.getByPlaceholder('Escribe tu pregunta…')
+  await input.fill('ahora comprímelo')
+  await input.press('Enter')
+  await expect(page.getByRole('link', { name: 'Abrir Comprimir PDF' }).or(page.getByRole('button', { name: 'Abrir Comprimir PDF' })).last()).toBeVisible()
+  // «Borrar conversación» olvida lo anterior: el mismo seguimiento ya no se entiende.
+  await page.getByRole('button', { name: 'Borrar conversación' }).click()
+  await input.fill('ahora comprímelo')
+  await input.press('Enter')
+  await expect(page.getByText('No tengo una respuesta para eso', { exact: false }).or(page.getByText('No estoy seguro de haberte entendido', { exact: false })).last()).toBeVisible()
+})
