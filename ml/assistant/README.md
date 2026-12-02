@@ -77,8 +77,32 @@ comparación la favorece. La capa 3 todavía se equivoca con confianza entre un 
 conjunto: se usará solo cuando la capa 1 no esté segura (W-151.12), y le faltan variantes en los
 otros 10 idiomas.
 
+## Las dos capas juntas (2026-12-02)
+
+`export-eval.mjs` también pasa lo que responde la capa 1 a cada pregunta, y `train.py` mide la
+capa 1, la capa 3 y las dos juntas con esta regla (`combine()`, ajustable con `--hi`, `--lo` y
+`--dis`):
+
+1. Si la capa 3 está muy segura (su primera intención es 10 veces más probable que la segunda),
+   responde ella.
+2. Si no, responde la capa 1 si está segura, **salvo** que la capa 3 apunte a otra intención con
+   ventaja de 2: se contradicen y es mejor no responder (el panel muestra sugerencias y «Enviar esta
+   pregunta») que equivocarse.
+3. Si no, responde la capa 3 con ventaja de 5.
+
+| | Capa 1 (la de hoy) | Capa 3 sola | Las dos juntas |
+|---|---|---|---|
+| W-151.1 (547 preguntas): acierto / equivocada | 89,8 % / 6,6 % | 89,6 % / 3,3 % | **93,2 % / 2,7 %** |
+| Variantes apartadas (633): acierto / equivocada | 67,3 % / 22,9 % | 57,3 % / 17,7 % | 64,6 % / **17,4 %** |
+
+Juntas mejoran a la capa 1 en todo menos en el acierto con frases nuevas (−2,7 puntos), porque
+prefieren no responder antes que equivocarse. Otras reglas medidas: sin la de desacuerdo,
+94,1 % / 4,6 % y 68,6 % / 23,9 %; no responder ante cualquier desacuerdo, 91,8 % / 1,3 % y
+57,7 % / 10,1 %. La regla se eligió con estas mismas preguntas, así que la mejora real puede ser
+algo menor.
+
 ## Lo que sigue
 
 - Exportar el modelo a JSON en `public/assistant/model/` (unos 6.000 a 9.000 rasgos por idioma).
 - W-151.11: medir en el CI y publicar solo si no empeora.
-- W-151.12: usarlo en el navegador cuando la capa 1 o 2 no esté segura.
+- W-151.12: usarlo en el navegador con la regla de las dos capas juntas.
