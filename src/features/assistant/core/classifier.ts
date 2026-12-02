@@ -21,8 +21,12 @@ export type ModelJson = {
   words: Terms
 }
 
-/** Cuándo responde cada capa (ver combine). Ventajas: cuántas veces más probable es la primera intención que la segunda. */
-export type Rule = { hi: number; lo: number; dis: number }
+/**
+ * Cuándo responde cada capa (ver combine). Ventajas: cuántas veces más probable es la primera intención
+ * que la segunda. ask: probabilidad que deben sumar las dos primeras para preguntar «¿Te refieres a…?»
+ * en vez de no responder (ver clarify).
+ */
+export type Rule = { hi: number; lo: number; dis: number; ask?: number }
 
 type Vectorizer = { analyzer: Terms['analyzer']; ngram: [number, number]; index: Map<string, number>; idf: Float64Array; weights: number[][] }
 
@@ -104,8 +108,10 @@ function addFeatures(v: Vectorizer, text: string, logits: Float64Array, scale: n
   }
 }
 
-/** La intención más probable y su ventaja sobre la segunda (cuántas veces más probable). */
-export function classify(model: Model, query: string): { intent: string; ratio: number } {
+export type Classified = { intent: string; ratio: number; second: string; p1: number; p2: number }
+
+/** Las dos intenciones más probables, sus probabilidades y la ventaja de la primera (cuántas veces más probable). */
+export function classify(model: Model, query: string): Classified {
   const text = normalizeText(query)
   const logits = Float64Array.from(model.bias)
   addFeatures(model.chars, text, logits, model.scale)
@@ -117,8 +123,11 @@ export function classify(model: Model, query: string): { intent: string; ratio: 
     if (logits[k] > logits[a]) [a, b] = [k, a]
     else if (logits[k] > logits[b]) b = k
   }
-  // Con softmax, p(a) / p(b) = e^(za − zb).
-  return { intent: model.classes[a], ratio: Math.exp(logits[a] - logits[b]) }
+  // Softmax: p(k) = e^(zk − za) / Σ e^(zj − za); así p(a) / p(b) = e^(za − zb).
+  let sum = 0
+  for (const z of logits) sum += Math.exp(z - logits[a])
+  const p2 = Math.exp(logits[b] - logits[a]) / sum
+  return { intent: model.classes[a], ratio: Math.exp(logits[a] - logits[b]), second: model.classes[b], p1: 1 / sum, p2 }
 }
 
 /** Intención del clasificador que corresponde a una entrada de la base (como to_intent de train.py). */
@@ -146,4 +155,27 @@ export function combine(layer1: { id?: string; confident: boolean }, layer3: { i
     return { layer: 1, id: layer1.id }
   }
   return layer3.ratio >= rule.lo ? { layer: 3, id: layer3.intent } : null
+}
+
+/** Probabilidad que deben sumar las dos primeras intenciones para preguntar (ml/assistant/README.md). */
+export const ASK = 0.3
+
+/**
+ * Cuando ninguna capa responde: hasta dos opciones para preguntar «¿Te refieres a…?» (la del buscador y
+ * la del modelo), si el modelo reparte al menos `ask` de probabilidad entre sus dos primeras. Con las
+ * preguntas de la evaluación pregunta en la mitad de los «no sé», la buena está entre las opciones 3 de
+ * cada 4 veces y nunca pregunta ante algo fuera de tema. Devuelve ids de la base (o vacío).
+ */
+export function clarify(layer1Id: string | undefined, layer3: Classified, rule: Rule, classes: ReadonlySet<string>): string[] {
+  if (layer3.p1 + layer3.p2 < (rule.ask ?? ASK)) return []
+  const out: string[] = []
+  const seen = new Set<string>()
+  for (const id of [layer1Id, layer3.intent]) {
+    if (!id) continue
+    const intent = intentOf(id, classes) ?? id
+    if (seen.has(intent)) continue
+    seen.add(intent)
+    out.push(id)
+  }
+  return out
 }

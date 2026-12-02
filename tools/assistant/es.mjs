@@ -32,6 +32,9 @@ export default {
     clear: 'Borrar conversación',
     suggestions: 'Preguntas sugeridas',
     related: 'También te puede servir',
+    // «¿Te refieres a…?» cuando el asistente duda entre dos respuestas (W-151.12).
+    clarify: "No estoy seguro de haberte entendido.",
+    clarifyOptions: "¿Te refieres a una de estas?",
     fallback: 'No tengo una respuesta para eso. Prueba con otra forma de preguntar o con una de estas sugerencias; si prefieres, escríbenos y te ayudamos.',
     helpful: '¿Te sirvió?',
     yes: 'Sí',

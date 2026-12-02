@@ -126,6 +126,21 @@ Pruebas (`tests/unit/features/assistant/classifier.test.ts`):
   el buscador solo y se equivocan como mucho lo mismo. Si un cambio en la base lo rompe, hay que
   reentrenar.
 
+## «¿Te refieres a…?» (2026-12-02)
+
+Cuando las dos capas juntas no responden, el asistente pregunta entre la opción del buscador y la
+del modelo (`clarify` en `classifier.ts`) si el modelo reparte al menos el 30 % de la probabilidad
+entre sus dos primeras intenciones (`--ask`, en la regla publicada). Medido con las preguntas de
+W-151.1 y las variantes apartadas: de 164 «no sé», pregunta en 79; la buena está entre las opciones
+en 60 de esas 79 (76 %) y nunca pregunta ante algo fuera de tema. Con un umbral de 0,2 preguntaría
+en 107, pero también ante 6 preguntas fuera de tema. Ejemplo: «pasar png a jpeg» ofrece «PNG a JPG»
+y «JPG a PNG». La prueba exige que la buena esté entre las opciones al menos 7 de cada 10 veces.
+
+**Dentro del analizador de pedidos (probado y descartado).** El analizador (capa 2) ya entiende
+293 de 300 pedidos de prueba. Con la regla de las dos capas entendía 279 (el desacuerdo lo hacía
+callar en pedidos que sí entendía); usando el modelo solo para rescatar o corregir cuando está muy
+seguro, 293: sin ganancia. Se dejó como estaba.
+
 ## Lo que sigue
 
 - W-151.11: un job de Python en el CI que reentrene y compare (hoy se reentrena a mano).

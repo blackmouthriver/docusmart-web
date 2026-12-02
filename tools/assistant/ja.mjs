@@ -3,6 +3,7 @@ export default {
   labels: { openTool: '{tool}を開く', privacy: 'プライバシーポリシーを見る', tools: 'すべてのツールを見る', app: 'DocuSmart Web を開く', home: 'ホームへ', study: '学習モードを開く', qr: 'QR コードを開く', viewer: '文書を開く', convert: '変換ツールを開く', play: 'Google Play で入手', mail: 'サポートにメール', guides: 'ガイドを見る', facebook: 'Facebook', instagram: 'Instagram' },
   ui: {
     title: 'DocuSmart アシスタント', greeting: 'こんにちは！DocuSmart のアシスタントです。ツールの使い方や、アプリとサイトについて知りたいことを何でも聞いてください。', placeholder: '質問を入力…', send: '送信', open: 'アシスタントを開く', close: 'アシスタントを閉じる', clear: '会話を消去', suggestions: 'おすすめの質問', related: 'こちらも参考に',
+    clarify: "うまく理解できたかわかりません。", clarifyOptions: "こちらのどれかですか？",
     fallback: 'その質問にはお答えできません。言い方を変えるか、下の候補から選んでください。サポートに連絡していただければお手伝いします。', helpful: '役に立ちましたか？', yes: 'はい', no: 'いいえ', thanks: 'ご意見ありがとうございます！', privacyNote: 'すべてブラウザ内で動作します。入力した内容はどこにも送信されません。',
     aiBadge: "✨ ブラウザ内蔵の AI が当社のナレッジベースをもとに作成",
     sendQuestion: "この質問を送る",

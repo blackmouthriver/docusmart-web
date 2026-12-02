@@ -473,10 +473,13 @@ function BotMessage({
     const actions = send ? [send, ...contact] : contact
     return (
       <div className="assistant-bot">
-        <p className="assistant-bubble bot">{ui.fallback}</p>
+        {/* «¿Te refieres a…?» (W-151.12): primero las opciones; si no es ninguna, enviar la pregunta. Justo
+            después de publicar, el service worker puede dar una vez la base anterior, sin estos textos. */}
+        <p className="assistant-bubble bot">{r.clarify && ui.clarify && ui.clarifyOptions ? `${ui.clarify} ${ui.clarifyOptions}` : ui.fallback}</p>
+        {r.clarify && <Chips title={ui.clarifyOptions || ui.suggestions} entries={r.suggestions} onChoose={onChoose} />}
         {actions.length > 0 && <Actions actions={actions} onAction={onAction} />}
         {send && <small className="assistant-send-note">{ui.sendNote}</small>}
-        <Chips title={ui.suggestions} entries={r.suggestions} onChoose={onChoose} />
+        {!r.clarify && <Chips title={ui.suggestions} entries={r.suggestions} onChoose={onChoose} />}
       </div>
     )
   }

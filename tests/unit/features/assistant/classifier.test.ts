@@ -4,7 +4,8 @@
 import { readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { describe, expect, it } from 'vitest'
-import { classify, combine, intentOf, loadModel, ngrams, normalizeText, type Decision, type ModelJson } from '../../../../src/features/assistant/core/classifier'
+import { clarify, classify, combine, intentOf, loadModel, ngrams, normalizeText, type Decision, type ModelJson } from '../../../../src/features/assistant/core/classifier'
+import { reply } from '../../../../src/features/assistant/core/reply'
 import { buildIndex, search, type Kb } from '../../../../src/features/assistant/core/engine'
 import { CONTROL_EN, CONTROL_ERRORES, CONTROL_ES, CONTROL_OTHER, EVAL_EN, EVAL_ES, type EvalCase } from './eval/cases'
 import { EVAL_OTHER } from './eval/cases-otros'
@@ -43,6 +44,13 @@ describe('regla de las dos capas', () => {
     ['la capa 1 no sabe: responde la 3', { confident: false }, { intent: 'precio', ratio: 6 }, { layer: 3, id: 'precio' }],
     ['ninguna está segura', { id: 'precio', confident: false }, { intent: 'precio', ratio: 4 }, null],
   ])('%s', (_, l1, l3, expected) => expect(combine(l1, l3, rule, classes)).toEqual(expected))
+
+  it('pregunta entre la opción del buscador y la del modelo solo si el modelo no está perdido', () => {
+    const l3 = { intent: 'tool:unir-pdf', ratio: 1.5, second: 'precio', p1: 0.2, p2: 0.15 }
+    expect(clarify('tool:comprimir-pdf:faq1', l3, { ...rule, ask: 0.3 }, classes)).toEqual(['tool:comprimir-pdf:faq1', 'tool:unir-pdf'])
+    expect(clarify('tool:unir-pdf', l3, { ...rule, ask: 0.3 }, classes)).toEqual(['tool:unir-pdf'])
+    expect(clarify(undefined, { ...l3, p1: 0.1, p2: 0.1 }, { ...rule, ask: 0.3 }, classes)).toEqual([])
+  })
 
   it('une las preguntas frecuentes y los alias a su herramienta', () => {
     expect(intentOf('tool:comprimir-pdf:faq3', classes)).toBe('tool:comprimir-pdf')
@@ -120,4 +128,38 @@ describe('las dos capas juntas no empeoran al buscador solo (W-151.11)', () => {
     expect(both.top1 - one.top1).toBeGreaterThan(0.03 * one.n)
     expect(both.wrong).toBeLessThan(one.wrong * 0.5)
   })
+})
+
+describe('«¿Te refieres a…?» (W-151.12)', () => {
+  // En los «no sé» de las dos capas juntas: cuántas veces pregunta, si la buena está entre las opciones
+  // y que nunca pregunte ante algo fuera de tema.
+  let asked = 0
+  let hit = 0
+  let offTopic = 0
+  let badReply = 0
+  for (const lang of LANGS) {
+    const model = models[lang]
+    const index = buildIndex(JSON.parse(read('public', 'assistant', `${lang}.json`)) as Kb)
+    for (const [name, cases] of Object.entries(sets)) {
+      if (langOf(name) !== lang) continue
+      for (const [q, accepted] of cases) {
+        const out = search(index, q, { limit: 1 })
+        const l3 = classify(model, q)
+        if (combine({ id: out.results[0]?.entry.id, confident: out.confident }, l3, model.rule, model.known)) continue
+        const options = clarify(out.results[0]?.entry.id, l3, model.rule, model.known)
+        if (!options.length) continue
+        asked++
+        if (!accepted.length) offTopic++
+        const ok = new Set(accepted.map((a) => intentOf(a, model.known)))
+        if (options.some((id) => accepted.includes(id) || ok.has(intentOf(id, model.known)))) hit++
+        // El panel recibe esas mismas opciones (una o dos).
+        const r = reply(index, q, undefined, model)
+        if (r.kind !== 'fallback' || !r.clarify || r.suggestions.length < 1 || r.suggestions.length > 2) badReply++
+      }
+    }
+  }
+  it('pregunta en una buena parte de los «no sé»', () => expect(asked).toBeGreaterThan(50))
+  it('la buena está entre las opciones al menos 7 de cada 10 veces', () => expect(hit / asked).toBeGreaterThanOrEqual(0.7))
+  it('nunca pregunta ante algo fuera de tema', () => expect(offTopic).toBe(0))
+  it('reply devuelve esas opciones al panel', () => expect(badReply).toBe(0))
 })

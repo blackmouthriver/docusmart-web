@@ -79,7 +79,7 @@ def compact(clf, lang: str, args) -> dict:
     lr.coef_ = q * scale
     lr.intercept_ = np.round(lr.intercept_, 4)
     out = {"v": 1, "lang": lang, "classes": [str(c) for c in lr.classes_], "scale": scale, "bias": lr.intercept_.tolist(),
-           "rule": {"hi": args.hi, "lo": args.lo, "dis": args.dis}}
+           "rule": {"hi": args.hi, "lo": args.lo, "dis": args.dis, "ask": args.ask}}
     offset = 0
     for name, vec in clf[0].transformer_list:
         vec.idf_ = np.round(vec.idf_, 4)
@@ -167,6 +167,7 @@ def main() -> int:
     ap.add_argument("--hi", type=float, default=10.0, help="capas juntas: ventaja con la que la capa 3 responde primero")
     ap.add_argument("--lo", type=float, default=5.0, help="capas juntas: ventaja con la que la capa 3 responde si la 1 no sabe")
     ap.add_argument("--dis", type=float, default=2.0, help="capas juntas: ventaja de la capa 3 para no responder si contradice a la 1")
+    ap.add_argument("--ask", type=float, default=0.3, help="sin respuesta: probabilidad de las dos primeras intenciones para preguntar «¿Te refieres a…?»")
     ap.add_argument("--misses", action="store_true", help="muestra las preguntas falladas por las capas juntas")
     ap.add_argument("--export", action="store_true", help=f"publica los modelos en {MODEL_DIR.relative_to(ROOT).as_posix()}/")
     args = ap.parse_args()
