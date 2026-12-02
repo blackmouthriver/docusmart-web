@@ -15,6 +15,7 @@
     "audit": "npm audit --omit=dev --audit-level=high",
     "pages": "node scripts/generate-tool-pages.mjs",
     "pages:check": "node scripts/generate-tool-pages.mjs --check",
+    "ml:data": "node ml/assistant/build-data.mjs",
     "test:e2e": "playwright test"
   },
   "dependencies": {

@@ -1,0 +1,871 @@
+{"text":"こんにちは","intent":"hola","source":"base","split":"train"}
+{"text":"こんばんは","intent":"hola","source":"base","split":"train"}
+{"text":"おはよう","intent":"hola","source":"base","split":"train"}
+{"text":"はじめまして","intent":"hola","source":"base","split":"train"}
+{"text":"ありがとう","intent":"gracias","source":"base","split":"train"}
+{"text":"ありがとうございます","intent":"gracias","source":"base","split":"train"}
+{"text":"助かりました","intent":"gracias","source":"base","split":"train"}
+{"text":"完璧","intent":"gracias","source":"base","split":"train"}
+{"text":"何ができますか","intent":"ayuda","source":"base","split":"train"}
+{"text":"ヘルプ","intent":"ayuda","source":"base","split":"train"}
+{"text":"どう手伝ってくれますか","intent":"ayuda","source":"base","split":"train"}
+{"text":"DocuSmart とは","intent":"que-es","source":"base","split":"train"}
+{"text":"DocuSmart は何ができる","intent":"que-es","source":"base","split":"train"}
+{"text":"DocuSmart の使い道","intent":"que-es","source":"base","split":"train"}
+{"text":"サイトとアプリの違い","intent":"web-vs-app","source":"base","split":"train"}
+{"text":"サイトかアプリか","intent":"web-vs-app","source":"base","split":"train"}
+{"text":"アプリを入れる理由","intent":"web-vs-app","source":"base","split":"train"}
+{"text":"ファイルはサーバーにアップロードされますか","intent":"privacidad","source":"base","split":"train"}
+{"text":"安全ですか","intent":"privacidad","source":"base","split":"train"}
+{"text":"プライバシー","intent":"privacidad","source":"base","split":"train"}
+{"text":"文書を見られますか","intent":"privacidad","source":"base","split":"train"}
+{"text":"データは安全ですか","intent":"privacidad","source":"base","split":"train"}
+{"text":"身分証明書でも安全ですか","intent":"privacidad","source":"base","split":"train"}
+{"text":"クッキーを使っていますか","intent":"analitica","source":"base","split":"train"}
+{"text":"アクセス解析","intent":"analitica","source":"base","split":"train"}
+{"text":"追跡されますか","intent":"analitica","source":"base","split":"train"}
+{"text":"どんなデータを集めていますか","intent":"analitica","source":"base","split":"train"}
+{"text":"ブラウザに何が保存されますか","intent":"datos-guardados","source":"base","split":"train"}
+{"text":"履歴","intent":"datos-guardados","source":"base","split":"train"}
+{"text":"データを消す方法","intent":"datos-guardados","source":"base","split":"train"}
+{"text":"アカウントは必要ですか","intent":"sin-cuenta","source":"base","split":"train"}
+{"text":"登録が必要ですか","intent":"sin-cuenta","source":"base","split":"train"}
+{"text":"ログイン","intent":"sin-cuenta","source":"base","split":"train"}
+{"text":"会員登録しないと使えない","intent":"sin-cuenta","source":"base","split":"train"}
+{"text":"ログインしないとだめ","intent":"sin-cuenta","source":"base","split":"train"}
+{"text":"アカウントなしで使える","intent":"sin-cuenta","source":"base","split":"train"}
+{"text":"IDとパスワードが必要","intent":"sin-cuenta","source":"base","split":"train"}
+{"text":"無料ですか","intent":"precio","source":"base","split":"train"}
+{"text":"いくらですか","intent":"precio","source":"base","split":"train"}
+{"text":"料金","intent":"precio","source":"base","split":"train"}
+{"text":"支払いは必要ですか","intent":"precio","source":"base","split":"train"}
+{"text":"Premium の内容","intent":"premium","source":"base","split":"train"}
+{"text":"プレミアム","intent":"premium","source":"base","split":"train"}
+{"text":"サブスクリプション","intent":"premium","source":"base","split":"train"}
+{"text":"無料体験","intent":"prueba","source":"base","split":"train"}
+{"text":"プレミアムのお試し","intent":"prueba","source":"base","split":"train"}
+{"text":"無料期間","intent":"prueba","source":"base","split":"train"}
+{"text":"解約方法","intent":"cancelar","source":"base","split":"train"}
+{"text":"プレミアムを解約","intent":"cancelar","source":"base","split":"train"}
+{"text":"返金","intent":"cancelar","source":"base","split":"train"}
+{"text":"利用制限","intent":"limites","source":"base","split":"train"}
+{"text":"何回使えますか","intent":"limites","source":"base","split":"train"}
+{"text":"1 日の上限","intent":"limites","source":"base","split":"train"}
+{"text":"最大ファイルサイズ","intent":"tamano","source":"base","split":"train"}
+{"text":"ファイルが大きすぎる","intent":"tamano","source":"base","split":"train"}
+{"text":"サイズ制限","intent":"tamano","source":"base","split":"train"}
+{"text":"容量オーバー","intent":"tamano","source":"base","split":"train"}
+{"text":"ファイルが重すぎる","intent":"tamano","source":"base","split":"train"}
+{"text":"大きいファイルが開けない","intent":"tamano","source":"base","split":"train"}
+{"text":"アップロードできるサイズの上限","intent":"tamano","source":"base","split":"train"}
+{"text":"遅い","intent":"lento","source":"base","split":"train"}
+{"text":"時間がかかる","intent":"lento","source":"base","split":"train"}
+{"text":"固まる","intent":"lento","source":"base","split":"train"}
+{"text":"反応しない","intent":"lento","source":"base","split":"train"}
+{"text":"ずっと読み込み中","intent":"lento","source":"base","split":"train"}
+{"text":"動かない","intent":"lento","source":"base","split":"train"}
+{"text":"ページが重い","intent":"lento","source":"base","split":"train"}
+{"text":"ブラウザがフリーズする","intent":"lento","source":"base","split":"train"}
+{"text":"処理が終わらない","intent":"lento","source":"base","split":"train"}
+{"text":"インターネットなしで使えますか","intent":"offline","source":"base","split":"train"}
+{"text":"ネットは必要ですか","intent":"offline","source":"base","split":"train"}
+{"text":"オフライン","intent":"offline","source":"base","split":"train"}
+{"text":"ネットなしで使える","intent":"offline","source":"base","split":"train"}
+{"text":"圏外でも動く","intent":"offline","source":"base","split":"train"}
+{"text":"Wi-Fiがなくても使える","intent":"offline","source":"base","split":"train"}
+{"text":"オフラインで使いたい","intent":"offline","source":"base","split":"train"}
+{"text":"スマホで使えますか","intent":"celular","source":"base","split":"train"}
+{"text":"携帯で使えますか","intent":"celular","source":"base","split":"train"}
+{"text":"タブレット","intent":"celular","source":"base","split":"train"}
+{"text":"iPhone アプリはありますか","intent":"iphone","source":"base","split":"train"}
+{"text":"ios","intent":"iphone","source":"base","split":"train"}
+{"text":"ipad","intent":"iphone","source":"base","split":"train"}
+{"text":"App Store","intent":"iphone","source":"base","split":"train"}
+{"text":"iPhoneで使える","intent":"iphone","source":"base","split":"train"}
+{"text":"iPadで使える","intent":"iphone","source":"base","split":"train"}
+{"text":"iOS版はある","intent":"iphone","source":"base","split":"train"}
+{"text":"アイフォンでも使える","intent":"iphone","source":"base","split":"train"}
+{"text":"アプリをダウンロード","intent":"app-android","source":"base","split":"train"}
+{"text":"アプリの入手方法","intent":"app-android","source":"base","split":"train"}
+{"text":"Google Play","intent":"app-android","source":"base","split":"train"}
+{"text":"Android アプリ","intent":"app-android","source":"base","split":"train"}
+{"text":"Playストアにある","intent":"app-android","source":"base","split":"train"}
+{"text":"スマホアプリはある","intent":"app-android","source":"base","split":"train"}
+{"text":"アンドロイド版はある","intent":"app-android","source":"base","split":"train"}
+{"text":"アプリをインストールしたい","intent":"app-android","source":"base","split":"train"}
+{"text":"安全なフォルダー","intent":"carpeta-segura","source":"base","split":"train"}
+{"text":"PIN でファイルを守る","intent":"carpeta-segura","source":"base","split":"train"}
+{"text":"文書を隠す","intent":"carpeta-segura","source":"base","split":"train"}
+{"text":"どのブラウザを使えばいい","intent":"navegador","source":"base","split":"train"}
+{"text":"対応ブラウザ","intent":"navegador","source":"base","split":"train"}
+{"text":"ブラウザで動かない","intent":"navegador","source":"base","split":"train"}
+{"text":"言語を変える","intent":"idiomas","source":"base","split":"train"}
+{"text":"対応言語","intent":"idiomas","source":"base","split":"train"}
+{"text":"言語","intent":"idiomas","source":"base","split":"train"}
+{"text":"ダークモード","intent":"apariencia","source":"base","split":"train"}
+{"text":"テーマを変える","intent":"apariencia","source":"base","split":"train"}
+{"text":"アクセントカラー","intent":"apariencia","source":"base","split":"train"}
+{"text":"文字サイズ","intent":"apariencia","source":"base","split":"train"}
+{"text":"アニメーション背景","intent":"apariencia","source":"base","split":"train"}
+{"text":"どの形式に変換できますか","intent":"formatos","source":"base","split":"train"}
+{"text":"対応形式","intent":"formatos","source":"base","split":"train"}
+{"text":"何を変換できますか","intent":"formatos","source":"base","split":"train"}
+{"text":"文書を開く","intent":"abrir-documento","source":"base","split":"train"}
+{"text":"PDF を見る","intent":"abrir-documento","source":"base","split":"train"}
+{"text":"ビューアー","intent":"abrir-documento","source":"base","split":"train"}
+{"text":"ファイルを開く","intent":"abrir-documento","source":"base","split":"train"}
+{"text":"学習モード","intent":"estudio","source":"base","split":"train"}
+{"text":"勉強","intent":"estudio","source":"base","split":"train"}
+{"text":"読み上げ","intent":"lectura","source":"base","split":"train"}
+{"text":"文書を聞く","intent":"lectura","source":"base","split":"train"}
+{"text":"PDF を読み上げて","intent":"lectura","source":"base","split":"train"}
+{"text":"声が聞こえない","intent":"voz-no-funciona","source":"base","split":"train"}
+{"text":"読み上げない","intent":"voz-no-funciona","source":"base","split":"train"}
+{"text":"音が出ない","intent":"voz-no-funciona","source":"base","split":"train"}
+{"text":"読み上げの音が出ない","intent":"voz-no-funciona","source":"base","split":"train"}
+{"text":"音声が再生されない","intent":"voz-no-funciona","source":"base","split":"train"}
+{"text":"声が選べない","intent":"voz-no-funciona","source":"base","split":"train"}
+{"text":"読み上げが無音","intent":"voz-no-funciona","source":"base","split":"train"}
+{"text":"メモを取る","intent":"notas","source":"base","split":"train"}
+{"text":"メモ","intent":"notas","source":"base","split":"train"}
+{"text":"ノート","intent":"notas","source":"base","split":"train"}
+{"text":"ポモドーロ","intent":"pomodoro","source":"base","split":"train"}
+{"text":"タイマー","intent":"pomodoro","source":"base","split":"train"}
+{"text":"集中したい","intent":"pomodoro","source":"base","split":"train"}
+{"text":"QR を読む","intent":"qr-leer","source":"base","split":"train"}
+{"text":"QR コードをスキャン","intent":"qr-leer","source":"base","split":"train"}
+{"text":"QR リーダー","intent":"qr-leer","source":"base","split":"train"}
+{"text":"パスワード付き QR","intent":"qr-protegido","source":"base","split":"train"}
+{"text":"保護された QR","intent":"qr-protegido","source":"base","split":"train"}
+{"text":"非公開の QR","intent":"qr-protegido","source":"base","split":"train"}
+{"text":"QR の履歴","intent":"qr-historial","source":"base","split":"train"}
+{"text":"作った QR","intent":"qr-historial","source":"base","split":"train"}
+{"text":"PDF にパスワードがある","intent":"pdf-protegido","source":"base","split":"train"}
+{"text":"ロックされた PDF","intent":"pdf-protegido","source":"base","split":"train"}
+{"text":"PDF が開けない","intent":"pdf-protegido","source":"base","split":"train"}
+{"text":"PDFを開くとパスワードを聞かれる","intent":"pdf-protegido","source":"base","split":"train"}
+{"text":"パスワード付きPDF","intent":"pdf-protegido","source":"base","split":"train"}
+{"text":"PDFに鍵がかかっている","intent":"pdf-protegido","source":"base","split":"train"}
+{"text":"壊れた PDF","intent":"pdf-danado","source":"base","split":"train"}
+{"text":"PDF が開かない","intent":"pdf-danado","source":"base","split":"train"}
+{"text":"破損した PDF","intent":"pdf-danado","source":"base","split":"train"}
+{"text":"PDFが壊れている","intent":"pdf-danado","source":"base","split":"train"}
+{"text":"PDFを開くとエラーになる","intent":"pdf-danado","source":"base","split":"train"}
+{"text":"ファイルが破損している","intent":"pdf-danado","source":"base","split":"train"}
+{"text":"ファイルが読み込めない","intent":"pdf-danado","source":"base","split":"train"}
+{"text":"ダウンロードできない","intent":"descarga","source":"base","split":"train"}
+{"text":"ファイルはどこ","intent":"descarga","source":"base","split":"train"}
+{"text":"結果の保存方法","intent":"descarga","source":"base","split":"train"}
+{"text":"ダウンロードされない","intent":"descarga","source":"base","split":"train"}
+{"text":"保存したファイルが見つからない","intent":"descarga","source":"base","split":"train"}
+{"text":"ダウンロードボタンが反応しない","intent":"descarga","source":"base","split":"train"}
+{"text":"どこに保存された","intent":"descarga","source":"base","split":"train"}
+{"text":"ファイルを共有","intent":"compartir","source":"base","split":"train"}
+{"text":"WhatsApp で送る","intent":"compartir","source":"base","split":"train"}
+{"text":"メールで送る","intent":"compartir","source":"base","split":"train"}
+{"text":"DocuSmart Desktop とは","intent":"desktop","source":"base","split":"train"}
+{"text":"パソコンにインストール","intent":"desktop","source":"base","split":"train"}
+{"text":"PC 版をダウンロード","intent":"desktop","source":"base","split":"train"}
+{"text":"Windows 用のアプリ","intent":"desktop","source":"base","split":"train"}
+{"text":"デスクトップアプリ","intent":"desktop","source":"base","split":"train"}
+{"text":"デスクトップ版","intent":"desktop","source":"base","split":"train"}
+{"text":"DocuSmart Desktop のインストール方法","intent":"desktop","source":"base","split":"train"}
+{"text":"mac 用のアプリ","intent":"desktop","source":"base","split":"train"}
+{"text":"linux 用のアプリ","intent":"desktop","source":"base","split":"train"}
+{"text":"mac にインストール","intent":"desktop","source":"base","split":"train"}
+{"text":"デスクトップにアイコンを作る","intent":"desktop-icono","source":"base","split":"train"}
+{"text":"デスクトップのショートカット","intent":"desktop-icono","source":"base","split":"train"}
+{"text":"タスクバーにピン留め","intent":"desktop-icono","source":"base","split":"train"}
+{"text":"デスクトップにアイコンを作る項目がない","intent":"desktop-icono","source":"base","split":"train"}
+{"text":"dock に追加","intent":"desktop-icono","source":"base","split":"train"}
+{"text":"dock のアイコン","intent":"desktop-icono","source":"base","split":"train"}
+{"text":"linux のパネルに固定","intent":"desktop-icono","source":"base","split":"train"}
+{"text":"DocuSmart Desktop の更新方法","intent":"desktop-actualizar","source":"base","split":"train"}
+{"text":"デスクトップ版を更新","intent":"desktop-actualizar","source":"base","split":"train"}
+{"text":"2 つインストールされた","intent":"desktop-actualizar","source":"base","split":"train"}
+{"text":"ウィンドウがいくつも開く","intent":"desktop-actualizar","source":"base","split":"train"}
+{"text":"DocuSmart Desktop をアンインストール","intent":"desktop-actualizar","source":"base","split":"train"}
+{"text":"新しいバージョンがある","intent":"desktop-actualizar","source":"base","split":"train"}
+{"text":"ガイドはありますか","intent":"guias","source":"base","split":"train"}
+{"text":"使い方","intent":"guias","source":"base","split":"train"}
+{"text":"チュートリアル","intent":"guias","source":"base","split":"train"}
+{"text":"ステップごとの説明","intent":"guias","source":"base","split":"train"}
+{"text":"マニュアル","intent":"guias","source":"base","split":"train"}
+{"text":"DocuSmart の使い方","intent":"guias","source":"base","split":"train"}
+{"text":"説明書","intent":"guias","source":"base","split":"train"}
+{"text":"ガイドはどこ","intent":"guias","source":"base","split":"train"}
+{"text":"google drive に保存","intent":"guardar-nube","source":"base","split":"train"}
+{"text":"dropbox に保存","intent":"guardar-nube","source":"base","split":"train"}
+{"text":"クラウドに保存","intent":"guardar-nube","source":"base","split":"train"}
+{"text":"ドライブに保存","intent":"guardar-nube","source":"base","split":"train"}
+{"text":"dropbox に送る","intent":"guardar-nube","source":"base","split":"train"}
+{"text":"drive のどこに保存される","intent":"guardar-nube","source":"base","split":"train"}
+{"text":"DocuSmart フォルダー","intent":"guardar-nube","source":"base","split":"train"}
+{"text":"google アカウントに保存","intent":"guardar-nube","source":"base","split":"train"}
+{"text":"DocuSmart の google drive へのアクセスを解除","intent":"nube-permisos","source":"base","split":"train"}
+{"text":"dropbox の権限を取り消す","intent":"nube-permisos","source":"base","split":"train"}
+{"text":"DocuSmart はドライブ全体を見られますか","intent":"nube-permisos","source":"base","split":"train"}
+{"text":"どんな権限が必要ですか","intent":"nube-permisos","source":"base","split":"train"}
+{"text":"google drive の連携を解除","intent":"nube-permisos","source":"base","split":"train"}
+{"text":"アプリをリンクする前の dropbox の警告","intent":"nube-permisos","source":"base","split":"train"}
+{"text":"ファイルの名前を変えたい","intent":"renombrar","source":"base","split":"train"}
+{"text":"ファイル名を変更","intent":"renombrar","source":"base","split":"train"}
+{"text":"pdf の名前を変える","intent":"renombrar","source":"base","split":"train"}
+{"text":"リネーム","intent":"renombrar","source":"base","split":"train"}
+{"text":"ファイルに名前を付ける","intent":"renombrar","source":"base","split":"train"}
+{"text":"別の名前でダウンロードされる","intent":"renombrar","source":"base","split":"train"}
+{"text":"結果の名前を変えるには","intent":"renombrar","source":"base","split":"train"}
+{"text":"ファイル名を選ぶ","intent":"renombrar","source":"base","split":"train"}
+{"text":"リンクでアプリが開く","intent":"abrir-en-app","source":"base","split":"train"}
+{"text":"リンクをアプリで開く","intent":"abrir-en-app","source":"base","split":"train"}
+{"text":"アプリを開きたくない","intent":"abrir-en-app","source":"base","split":"train"}
+{"text":"アプリではなくブラウザで開く","intent":"abrir-en-app","source":"base","split":"train"}
+{"text":"リンクからアプリに移動する","intent":"abrir-en-app","source":"base","split":"train"}
+{"text":"なぜ広告があるの","intent":"publicidad","source":"base","split":"train"}
+{"text":"広告","intent":"publicidad","source":"base","split":"train"}
+{"text":"広告を消す","intent":"publicidad","source":"base","split":"train"}
+{"text":"広告はファイルを見られますか","intent":"publicidad","source":"base","split":"train"}
+{"text":"プライバシーとCookie","intent":"publicidad","source":"base","split":"train"}
+{"text":"adsense","intent":"publicidad","source":"base","split":"train"}
+{"text":"ハッシュ 計算","intent":"tool:calcular-hash","source":"base","split":"train"}
+{"text":"sha256","intent":"tool:calcular-hash","source":"base","split":"train"}
+{"text":"md5","intent":"tool:calcular-hash","source":"base","split":"train"}
+{"text":"checksum","intent":"tool:calcular-hash","source":"base","split":"train"}
+{"text":"チェックサム","intent":"tool:calcular-hash","source":"base","split":"train"}
+{"text":"ファイルの整合性を確認","intent":"tool:calcular-hash","source":"base","split":"train"}
+{"text":"ファイルが改ざんされたか調べる","intent":"tool:calcular-hash","source":"base","split":"train"}
+{"text":"2つのファイルを比較","intent":"tool:calcular-hash","source":"base","split":"train"}
+{"text":"文書のデジタル指紋","intent":"tool:calcular-hash","source":"base","split":"train"}
+{"text":"整合性証明書","intent":"tool:calcular-hash","source":"base","split":"train"}
+{"text":"ハッシュを計算・検証（SHA-256、MD5）","intent":"tool:calcular-hash","source":"base","split":"train"}
+{"text":"ファイルのデジタル指紋","intent":"tool:calcular-hash","source":"base","split":"train"}
+{"text":"ファイルのハッシュを計算・検証する3ステップ","intent":"tool:calcular-hash","source":"base","split":"train"}
+{"text":"どんなファイルでも SHA-256、SHA-512、SHA-1、MD5 のハッシュを計算し、一致するか検証したり、2つのファイルを比較したりできます。無料・アップロード不要で、すべてブラウザ内で処理されます。","intent":"tool:calcular-hash","source":"base","split":"train"}
+{"text":"ファイルが改ざんされていないか確かめたい","intent":"tool:calcular-hash","source":"base","split":"train"}
+{"text":"ファイルのSHA256やMD5を調べたい","intent":"tool:calcular-hash","source":"base","split":"train"}
+{"text":"写真の背景を消す","intent":"tool:quitar-fondo","source":"base","split":"train"}
+{"text":"背景 削除","intent":"tool:quitar-fondo","source":"base","split":"train"}
+{"text":"背景 透明","intent":"tool:quitar-fondo","source":"base","split":"train"}
+{"text":"人物を切り抜き","intent":"tool:quitar-fondo","source":"base","split":"train"}
+{"text":"背景なし png","intent":"tool:quitar-fondo","source":"base","split":"train"}
+{"text":"写真の背景を白にする","intent":"tool:quitar-fondo","source":"base","split":"train"}
+{"text":"画像 背景 透過","intent":"tool:quitar-fondo","source":"base","split":"train"}
+{"text":"remove background","intent":"tool:quitar-fondo","source":"base","split":"train"}
+{"text":"画像の背景を削除","intent":"tool:quitar-fondo","source":"base","split":"train"}
+{"text":"AIで切り抜き、写真のアップロード不要","intent":"tool:quitar-fondo","source":"base","split":"train"}
+{"text":"画像の背景を削除する3ステップ","intent":"tool:quitar-fondo","source":"base","split":"train"}
+{"text":"人物・商品・動物の写真の背景を、ブラウザー内で動くAIで削除。透明PNGまたは色付き背景に。無料でアップロード不要。","intent":"tool:quitar-fondo","source":"base","split":"train"}
+{"text":"写真の背景を消したい","intent":"tool:quitar-fondo","source":"base","split":"train"}
+{"text":"ロゴや商品の背景を透明にしたい","intent":"tool:quitar-fondo","source":"base","split":"train"}
+{"text":"背景を透過したPNGにしたい","intent":"tool:quitar-fondo","source":"base","split":"train"}
+{"text":"証明写真","intent":"tool:foto-tamano-documento","source":"base","split":"train"}
+{"text":"パスポート写真","intent":"tool:foto-tamano-documento","source":"base","split":"train"}
+{"text":"ビザ用の写真","intent":"tool:foto-tamano-documento","source":"base","split":"train"}
+{"text":"証明写真 白背景","intent":"tool:foto-tamano-documento","source":"base","split":"train"}
+{"text":"パスポート 35x45","intent":"tool:foto-tamano-documento","source":"base","split":"train"}
+{"text":"履歴書 写真 サイズ","intent":"tool:foto-tamano-documento","source":"base","split":"train"}
+{"text":"身分証 写真","intent":"tool:foto-tamano-documento","source":"base","split":"train"}
+{"text":"passport photo","intent":"tool:foto-tamano-documento","source":"base","split":"train"}
+{"text":"証明写真・パスポート写真","intent":"tool:foto-tamano-documento","source":"base","split":"train"}
+{"text":"パスポート・ビザ・IDカード用","intent":"tool:foto-tamano-documento","source":"base","split":"train"}
+{"text":"パスポート写真を作る3ステップ","intent":"tool:foto-tamano-documento","source":"base","split":"train"}
+{"text":"パスポート・ビザ・IDカード用の写真を作成：35 × 45 mm、2 × 2 in、30 × 40 mm など自由なサイズで、白い背景と10 × 15 cmの印刷シートに対応。無料でアップロード不要。","intent":"tool:foto-tamano-documento","source":"base","split":"train"}
+{"text":"マイナンバーカードの写真","intent":"tool:foto-tamano-documento","source":"base","split":"train"}
+{"text":"白背景の申請用写真","intent":"tool:foto-tamano-documento","source":"base","split":"train"}
+{"text":"履歴書用の写真 3x4","intent":"tool:foto-tamano-documento","source":"base","split":"train"}
+{"text":"heic jpg 変換","intent":"tool:heic-a-jpg","source":"base","split":"train"}
+{"text":"heic 変換","intent":"tool:heic-a-jpg","source":"base","split":"train"}
+{"text":"heic ファイルを開く","intent":"tool:heic-a-jpg","source":"base","split":"train"}
+{"text":"iphone 写真 windows","intent":"tool:heic-a-jpg","source":"base","split":"train"}
+{"text":"iphone 写真 jpg に変換","intent":"tool:heic-a-jpg","source":"base","split":"train"}
+{"text":"heif ファイル","intent":"tool:heic-a-jpg","source":"base","split":"train"}
+{"text":"iphoneの写真が開けない","intent":"tool:heic-a-jpg","source":"base","split":"train"}
+{"text":"heic to jpg","intent":"tool:heic-a-jpg","source":"base","split":"train"}
+{"text":"HEICをJPGに","intent":"tool:heic-a-jpg","source":"base","split":"train"}
+{"text":"iPhoneの写真をJPGに","intent":"tool:heic-a-jpg","source":"base","split":"train"}
+{"text":"HEICをJPGに変換する3つの手順","intent":"tool:heic-a-jpg","source":"base","split":"train"}
+{"text":"iPhoneのHEIC写真をブラウザ上でJPGやPNGに変換。複数まとめて、画質を調整でき、無料・写真のアップロード不要。","intent":"tool:heic-a-jpg","source":"base","split":"train"}
+{"text":"iPhoneの写真がパソコンで開けない","intent":"tool:heic-a-jpg","source":"base","split":"train"}
+{"text":"サイトがHEICの写真を受け付けない","intent":"tool:heic-a-jpg","source":"base","split":"train"}
+{"text":"写真に透かし","intent":"tool:marca-de-agua-imagen","source":"base","split":"train"}
+{"text":"写真にロゴを入れる","intent":"tool:marca-de-agua-imagen","source":"base","split":"train"}
+{"text":"画像 透かし","intent":"tool:marca-de-agua-imagen","source":"base","split":"train"}
+{"text":"写真を保護したい","intent":"tool:marca-de-agua-imagen","source":"base","split":"train"}
+{"text":"写真に名前を入れる","intent":"tool:marca-de-agua-imagen","source":"base","split":"train"}
+{"text":"複数の写真に透かし","intent":"tool:marca-de-agua-imagen","source":"base","split":"train"}
+{"text":"watermark","intent":"tool:marca-de-agua-imagen","source":"base","split":"train"}
+{"text":"画像に透かしを入れる","intent":"tool:marca-de-agua-imagen","source":"base","split":"train"}
+{"text":"写真にテキストやロゴ","intent":"tool:marca-de-agua-imagen","source":"base","split":"train"}
+{"text":"写真に透かしを入れる3つのステップ","intent":"tool:marca-de-agua-imagen","source":"base","split":"train"}
+{"text":"ブラウザで写真に名前やロゴを入れられます。位置、サイズ、不透明度、タイル状も選べて、まとめて処理。無料でアップロード不要。","intent":"tool:marca-de-agua-imagen","source":"base","split":"train"}
+{"text":"写真に自分の名前やロゴを入れたい","intent":"tool:marca-de-agua-imagen","source":"base","split":"train"}
+{"text":"写真の無断転載を防ぎたい","intent":"tool:marca-de-agua-imagen","source":"base","split":"train"}
+{"text":"写真の明るさを調整","intent":"tool:ajustar-imagen","source":"base","split":"train"}
+{"text":"暗い写真を明るく","intent":"tool:ajustar-imagen","source":"base","split":"train"}
+{"text":"コントラストを上げる","intent":"tool:ajustar-imagen","source":"base","split":"train"}
+{"text":"写真を白黒に","intent":"tool:ajustar-imagen","source":"base","split":"train"}
+{"text":"傾いた写真をまっすぐ","intent":"tool:ajustar-imagen","source":"base","split":"train"}
+{"text":"画像の彩度","intent":"tool:ajustar-imagen","source":"base","split":"train"}
+{"text":"写真をきれいに","intent":"tool:ajustar-imagen","source":"base","split":"train"}
+{"text":"画像を調整","intent":"tool:ajustar-imagen","source":"base","split":"train"}
+{"text":"明るさ・コントラスト・色・傾き補正","intent":"tool:ajustar-imagen","source":"base","split":"train"}
+{"text":"写真の明るさと色を調整する3つのステップ","intent":"tool:ajustar-imagen","source":"base","split":"train"}
+{"text":"ブラウザで写真を補正：明るさ、コントラスト、彩度、白黒、傾き補正をプレビューしながら、まとめて処理。無料でアップロード不要。","intent":"tool:ajustar-imagen","source":"base","split":"train"}
+{"text":"暗い写真を明るくしたい","intent":"tool:ajustar-imagen","source":"base","split":"train"}
+{"text":"明るさやコントラストを上げたい","intent":"tool:ajustar-imagen","source":"base","split":"train"}
+{"text":"写真をモノクロにしたい","intent":"tool:ajustar-imagen","source":"base","split":"train"}
+{"text":"gifに変換","intent":"tool:imagen-a-gif","source":"base","split":"train"}
+{"text":"pngをgifに","intent":"tool:imagen-a-gif","source":"base","split":"train"}
+{"text":"jpgをgifに","intent":"tool:imagen-a-gif","source":"base","split":"train"}
+{"text":"画像をgifに","intent":"tool:imagen-a-gif","source":"base","split":"train"}
+{"text":"写真をgifに","intent":"tool:imagen-a-gif","source":"base","split":"train"}
+{"text":"画像をGIFに変換","intent":"tool:imagen-a-gif","source":"base","split":"train"}
+{"text":"画像をGIFに変換する3つのステップ","intent":"tool:imagen-a-gif","source":"base","split":"train"}
+{"text":"JPG、PNG、WebPの画像を透明度を保ったままブラウザでGIFに変換。まとめて処理でき、無料で写真のアップロードも不要です。","intent":"tool:imagen-a-gif","source":"base","split":"train"}
+{"text":"写真をつなげてGIFアニメを作りたい","intent":"tool:imagen-a-gif","source":"base","split":"train"}
+{"text":"何枚かの画像で動くGIF","intent":"tool:imagen-a-gif","source":"base","split":"train"}
+{"text":"avifに変換","intent":"tool:imagen-a-avif","source":"base","split":"train"}
+{"text":"jpgをavifに","intent":"tool:imagen-a-avif","source":"base","split":"train"}
+{"text":"pngをavifに","intent":"tool:imagen-a-avif","source":"base","split":"train"}
+{"text":"画像をavifに","intent":"tool:imagen-a-avif","source":"base","split":"train"}
+{"text":"avif形式","intent":"tool:imagen-a-avif","source":"base","split":"train"}
+{"text":"画像をAVIFに変換","intent":"tool:imagen-a-avif","source":"base","split":"train"}
+{"text":"画像をAVIFに変換する3つのステップ","intent":"tool:imagen-a-avif","source":"base","split":"train"}
+{"text":"Web向けで最も軽量なAVIF形式に画像をブラウザで変換。透明度にも対応し、まとめて処理、無料でアップロード不要です。","intent":"tool:imagen-a-avif","source":"base","split":"train"}
+{"text":"画像をAVIFにしたい","intent":"tool:imagen-a-avif","source":"base","split":"train"}
+{"text":"次世代形式のAVIFで書き出したい","intent":"tool:imagen-a-avif","source":"base","split":"train"}
+{"text":"ファビコンを作る","intent":"tool:png-a-ico","source":"base","split":"train"}
+{"text":"pngをicoに","intent":"tool:png-a-ico","source":"base","split":"train"}
+{"text":"icoに変換","intent":"tool:png-a-ico","source":"base","split":"train"}
+{"text":"サイトのアイコン","intent":"tool:png-a-ico","source":"base","split":"train"}
+{"text":"favicon.ico","intent":"tool:png-a-ico","source":"base","split":"train"}
+{"text":"PNGをICOに（ファビコン）","intent":"tool:png-a-ico","source":"base","split":"train"}
+{"text":".icoファビコンを作成","intent":"tool:png-a-ico","source":"base","split":"train"}
+{"text":".icoファビコンを作る3つのステップ","intent":"tool:png-a-ico","source":"base","split":"train"}
+{"text":"PNG、JPG、SVGからサイトのファビコンを作成。16〜256 pxのサイズを含む.icoをブラウザで作れます。無料でロゴのアップロードも不要。","intent":"tool:png-a-ico","source":"base","split":"train"}
+{"text":"ファビコンを作りたい","intent":"tool:png-a-ico","source":"base","split":"train"}
+{"text":"サイト用の.icoアイコン","intent":"tool:png-a-ico","source":"base","split":"train"}
+{"text":"svgをpngに","intent":"tool:svg-a-png","source":"base","split":"train"}
+{"text":"svgを変換","intent":"tool:svg-a-png","source":"base","split":"train"}
+{"text":"svgファイルを開く","intent":"tool:svg-a-png","source":"base","split":"train"}
+{"text":"svgを画像に","intent":"tool:svg-a-png","source":"base","split":"train"}
+{"text":"svgロゴをpngに","intent":"tool:svg-a-png","source":"base","split":"train"}
+{"text":"SVGをPNGに変換","intent":"tool:svg-a-png","source":"base","split":"train"}
+{"text":"SVGをPNGに変換する3つのステップ","intent":"tool:svg-a-png","source":"base","split":"train"}
+{"text":"SVGのイラストやロゴを、背景が透明な高解像度PNGにブラウザで変換。まとめて処理でき、無料でファイルのアップロードも不要です。","intent":"tool:svg-a-png","source":"base","split":"train"}
+{"text":"SVGのロゴをPNGにしたい","intent":"tool:svg-a-png","source":"base","split":"train"}
+{"text":"SVGを普通の画像にしたい","intent":"tool:svg-a-png","source":"base","split":"train"}
+{"text":"tiffをjpgに","intent":"tool:tiff-a-jpg","source":"base","split":"train"}
+{"text":"tifをjpgに","intent":"tool:tiff-a-jpg","source":"base","split":"train"}
+{"text":"tiffを変換","intent":"tool:tiff-a-jpg","source":"base","split":"train"}
+{"text":"tifファイルを開く","intent":"tool:tiff-a-jpg","source":"base","split":"train"}
+{"text":"tiffのスキャン","intent":"tool:tiff-a-jpg","source":"base","split":"train"}
+{"text":"TIFFをJPGに変換","intent":"tool:tiff-a-jpg","source":"base","split":"train"}
+{"text":"TIFFをJPGに変換する3つのステップ","intent":"tool:tiff-a-jpg","source":"base","split":"train"}
+{"text":"TIFFのスキャンや写真をブラウザでJPGに変換し、どこでも開いたり送ったりできるように。まとめて処理でき、無料でアップロード不要です。","intent":"tool:tiff-a-jpg","source":"base","split":"train"}
+{"text":"TIFFファイルが開けない","intent":"tool:tiff-a-jpg","source":"base","split":"train"}
+{"text":"TIFをJPGにしたい","intent":"tool:tiff-a-jpg","source":"base","split":"train"}
+{"text":"予定表","intent":"agenda","source":"base","split":"train"}
+{"text":"カレンダー","intent":"agenda","source":"base","split":"train"}
+{"text":"試験のリマインダー","intent":"agenda","source":"base","split":"train"}
+{"text":"提出日をメモ","intent":"agenda","source":"base","split":"train"}
+{"text":"予定","intent":"agenda","source":"base","split":"train"}
+{"text":"outlookに書き出す","intent":"agenda","source":"base","split":"train"}
+{"text":"icsファイル","intent":"agenda","source":"base","split":"train"}
+{"text":"授業を通知","intent":"agenda","source":"base","split":"train"}
+{"text":"請求書","intent":"tool:cuenta-de-cobro","source":"base","split":"train"}
+{"text":"見積書を作る","intent":"tool:cuenta-de-cobro","source":"base","split":"train"}
+{"text":"領収書","intent":"tool:cuenta-de-cobro","source":"base","split":"train"}
+{"text":"代金を請求","intent":"tool:cuenta-de-cobro","source":"base","split":"train"}
+{"text":"請求書テンプレート","intent":"tool:cuenta-de-cobro","source":"base","split":"train"}
+{"text":"見積書pdf","intent":"tool:cuenta-de-cobro","source":"base","split":"train"}
+{"text":"フリーランスの請求書","intent":"tool:cuenta-de-cobro","source":"base","split":"train"}
+{"text":"請求書・見積書・領収書の作成","intent":"tool:cuenta-de-cobro","source":"base","split":"train"}
+{"text":"請求書と見積書をPDFで","intent":"tool:cuenta-de-cobro","source":"base","split":"train"}
+{"text":"請求書を作る3つのステップ","intent":"tool:cuenta-de-cobro","source":"base","split":"train"}
+{"text":"請求書、見積書、領収書を数分で作成。番号、税と源泉徴収、合計、署名まで入れてPDFに。無料でデータのアップロードも不要です。","intent":"tool:cuenta-de-cobro","source":"base","split":"train"}
+{"text":"フリーランスで仕事の代金を請求したい","intent":"tool:cuenta-de-cobro","source":"base","split":"train"}
+{"text":"領収証を作りたい","intent":"tool:cuenta-de-cobro","source":"base","split":"train"}
+{"text":"お客さんに出す見積もり","intent":"tool:cuenta-de-cobro","source":"base","split":"train"}
+{"text":"履歴書","intent":"tool:hoja-de-vida","source":"base","split":"train"}
+{"text":"職務経歴書","intent":"tool:hoja-de-vida","source":"base","split":"train"}
+{"text":"履歴書を作る","intent":"tool:hoja-de-vida","source":"base","split":"train"}
+{"text":"cv","intent":"tool:hoja-de-vida","source":"base","split":"train"}
+{"text":"写真付き履歴書","intent":"tool:hoja-de-vida","source":"base","split":"train"}
+{"text":"履歴書テンプレート","intent":"tool:hoja-de-vida","source":"base","split":"train"}
+{"text":"履歴書 word","intent":"tool:hoja-de-vida","source":"base","split":"train"}
+{"text":"resume","intent":"tool:hoja-de-vida","source":"base","split":"train"}
+{"text":"履歴書をPDFまたはWordで作成","intent":"tool:hoja-de-vida","source":"base","split":"train"}
+{"text":"履歴書をPDFかWordで","intent":"tool:hoja-de-vida","source":"base","split":"train"}
+{"text":"履歴書を作る3つのステップ","intent":"tool:hoja-de-vida","source":"base","split":"train"}
+{"text":"数分で履歴書を作成。クラシック（ATS）か写真付きを選び、職歴、学歴、スキル、語学を入力してPDFかWordに。無料で登録不要です。","intent":"tool:hoja-de-vida","source":"base","split":"train"}
+{"text":"就活や転職の応募書類","intent":"tool:hoja-de-vida","source":"base","split":"train"}
+{"text":"職務経歴書をPDFで","intent":"tool:hoja-de-vida","source":"base","split":"train"}
+{"text":"音声 テキスト 変換","intent":"tool:audio-a-texto","source":"base","split":"train"}
+{"text":"文字起こし","intent":"tool:audio-a-texto","source":"base","split":"train"}
+{"text":"ボイスメモ 文字起こし","intent":"tool:audio-a-texto","source":"base","split":"train"}
+{"text":"会議 文字起こし","intent":"tool:audio-a-texto","source":"base","split":"train"}
+{"text":"動画 テキスト化","intent":"tool:audio-a-texto","source":"base","split":"train"}
+{"text":"字幕 作成","intent":"tool:audio-a-texto","source":"base","split":"train"}
+{"text":"srt 字幕","intent":"tool:audio-a-texto","source":"base","split":"train"}
+{"text":"音声入力","intent":"tool:audio-a-texto","source":"base","split":"train"}
+{"text":"audio to text","intent":"tool:audio-a-texto","source":"base","split":"train"}
+{"text":"音声をテキストに（文字起こし）","intent":"tool:audio-a-texto","source":"base","split":"train"}
+{"text":"ボイスメモや動画をテキストに","intent":"tool:audio-a-texto","source":"base","split":"train"}
+{"text":"音声をテキストにする3つのステップ","intent":"tool:audio-a-texto","source":"base","split":"train"}
+{"text":"ボイスメモ、会議、講義、動画を無料でテキストに文字起こしし、SRT字幕も作成。音声認識はブラウザ内で動くので、音声をアップロードする必要はありません。","intent":"tool:audio-a-texto","source":"base","split":"train"}
+{"text":"ボイスメモを文字にしたい","intent":"tool:audio-a-texto","source":"base","split":"train"}
+{"text":"録音を書き起こしたい","intent":"tool:audio-a-texto","source":"base","split":"train"}
+{"text":"powerpoint pdf 変換","intent":"tool:powerpoint-a-pdf","source":"base","split":"train"}
+{"text":"pptx を pdf に変換","intent":"tool:powerpoint-a-pdf","source":"base","split":"train"}
+{"text":"プレゼン pdf 化","intent":"tool:powerpoint-a-pdf","source":"base","split":"train"}
+{"text":"スライド pdf 変換","intent":"tool:powerpoint-a-pdf","source":"base","split":"train"}
+{"text":"ppt pdf 変換","intent":"tool:powerpoint-a-pdf","source":"base","split":"train"}
+{"text":"powerpoint to pdf","intent":"tool:powerpoint-a-pdf","source":"base","split":"train"}
+{"text":"PowerPoint を PDF に","intent":"tool:powerpoint-a-pdf","source":"base","split":"train"}
+{"text":".pptx プレゼンテーションを PDF に","intent":"tool:powerpoint-a-pdf","source":"base","split":"train"}
+{"text":"PowerPoint を PDF に変換する3ステップ","intent":"tool:powerpoint-a-pdf","source":"base","split":"train"}
+{"text":"PowerPoint（.pptx）を PDF に変換。1スライド1ページで、テキスト・画像・図形・表をそのまま保持します。無料で、ファイルはアップロードされません。","intent":"tool:powerpoint-a-pdf","source":"base","split":"train"}
+{"text":"プレゼン資料をPDFにしたい","intent":"tool:powerpoint-a-pdf","source":"base","split":"train"}
+{"text":"パワポのスライドをPDFで配りたい","intent":"tool:powerpoint-a-pdf","source":"base","split":"train"}
+{"text":"pdf powerpoint 変換","intent":"tool:pdf-a-powerpoint","source":"base","split":"train"}
+{"text":"pdf を pptx に変換","intent":"tool:pdf-a-powerpoint","source":"base","split":"train"}
+{"text":"pdf スライド化","intent":"tool:pdf-a-powerpoint","source":"base","split":"train"}
+{"text":"pdf ppt 変換","intent":"tool:pdf-a-powerpoint","source":"base","split":"train"}
+{"text":"pdf でプレゼン","intent":"tool:pdf-a-powerpoint","source":"base","split":"train"}
+{"text":"pdf to powerpoint","intent":"tool:pdf-a-powerpoint","source":"base","split":"train"}
+{"text":"PDF を PowerPoint に","intent":"tool:pdf-a-powerpoint","source":"base","split":"train"}
+{"text":"1ページを1枚のスライドに","intent":"tool:pdf-a-powerpoint","source":"base","split":"train"}
+{"text":"PDF を PowerPoint に変換する3ステップ","intent":"tool:pdf-a-powerpoint","source":"base","split":"train"}
+{"text":"PDF の各ページを PowerPoint のスライド（.pptx）に変換。そのまま発表したり、メモを追加したりできます。無料・登録不要で、アップロードもありません。","intent":"tool:pdf-a-powerpoint","source":"base","split":"train"}
+{"text":"PDFをスライドにしたい","intent":"tool:pdf-a-powerpoint","source":"base","split":"train"}
+{"text":"PDFからパワポを作りたい","intent":"tool:pdf-a-powerpoint","source":"base","split":"train"}
+{"text":"csv excel 変換","intent":"tool:csv-a-excel","source":"base","split":"train"}
+{"text":"csv を xlsx に変換","intent":"tool:csv-a-excel","source":"base","split":"train"}
+{"text":"csv を excel で開く","intent":"tool:csv-a-excel","source":"base","split":"train"}
+{"text":"csv 文字化け","intent":"tool:csv-a-excel","source":"base","split":"train"}
+{"text":"csv 表計算","intent":"tool:csv-a-excel","source":"base","split":"train"}
+{"text":"csv to excel","intent":"tool:csv-a-excel","source":"base","split":"train"}
+{"text":"CSV を Excel に","intent":"tool:csv-a-excel","source":"base","split":"train"}
+{"text":"CSV データを .xlsx シートに","intent":"tool:csv-a-excel","source":"base","split":"train"}
+{"text":"CSV を Excel に変換する3ステップ","intent":"tool:csv-a-excel","source":"base","split":"train"}
+{"text":"CSV ファイルを Excel シート（.xlsx）に変換。列は正しく分かれ、数値は数値のまま、文字化けもしません。無料で、ファイルはアップロードされません。","intent":"tool:csv-a-excel","source":"base","split":"train"}
+{"text":"CSVをエクセルで開くと文字化けする","intent":"tool:csv-a-excel","source":"base","split":"train"}
+{"text":"CSVファイルを表計算用にしたい","intent":"tool:csv-a-excel","source":"base","split":"train"}
+{"text":"excel csv 変換","intent":"tool:excel-a-csv","source":"base","split":"train"}
+{"text":"xlsx を csv に変換","intent":"tool:excel-a-csv","source":"base","split":"train"}
+{"text":"excel csv 書き出し","intent":"tool:excel-a-csv","source":"base","split":"train"}
+{"text":"セミコロン区切り csv","intent":"tool:excel-a-csv","source":"base","split":"train"}
+{"text":"excel を csv で保存","intent":"tool:excel-a-csv","source":"base","split":"train"}
+{"text":"excel to csv","intent":"tool:excel-a-csv","source":"base","split":"train"}
+{"text":"Excel を CSV に","intent":"tool:excel-a-csv","source":"base","split":"train"}
+{"text":".xlsx シートを CSV に","intent":"tool:excel-a-csv","source":"base","split":"train"}
+{"text":"Excel を CSV に変換する3ステップ","intent":"tool:excel-a-csv","source":"base","split":"train"}
+{"text":"Excel ブック（.xlsx）のシートを、カンマ・セミコロン・タブ区切りの CSV に書き出し。UTF-8 なので文字化けしません。無料で、アップロードも不要です。","intent":"tool:excel-a-csv","source":"base","split":"train"}
+{"text":"エクセルのシートをCSVで書き出したい","intent":"tool:excel-a-csv","source":"base","split":"train"}
+{"text":"xlsxをCSVで保存したい","intent":"tool:excel-a-csv","source":"base","split":"train"}
+{"text":"文字数カウント","intent":"tool:contador-de-palabras","source":"base","split":"train"}
+{"text":"単語数を数える","intent":"tool:contador-de-palabras","source":"base","split":"train"}
+{"text":"文字数を数える","intent":"tool:contador-de-palabras","source":"base","split":"train"}
+{"text":"文字数カウンター","intent":"tool:contador-de-palabras","source":"base","split":"train"}
+{"text":"何文字","intent":"tool:contador-de-palabras","source":"base","split":"train"}
+{"text":"読む時間","intent":"tool:contador-de-palabras","source":"base","split":"train"}
+{"text":"スペースなし 文字数","intent":"tool:contador-de-palabras","source":"base","split":"train"}
+{"text":"word counter","intent":"tool:contador-de-palabras","source":"base","split":"train"}
+{"text":"文字数・単語数カウンター","intent":"tool:contador-de-palabras","source":"base","split":"train"}
+{"text":"単語数、文字数、読む時間","intent":"tool:contador-de-palabras","source":"base","split":"train"}
+{"text":"テキストの単語数を数える3つのステップ","intent":"tool:contador-de-palabras","source":"base","split":"train"}
+{"text":"単語数、スペースあり・なしの文字数、文や段落の数を数え、テキストを読む時間もすぐにわかります。レポートやSNS投稿に便利。無料で、テキストはどこにも送信されません。","intent":"tool:contador-de-palabras","source":"base","split":"train"}
+{"text":"文章の文字数を知りたい","intent":"tool:contador-de-palabras","source":"base","split":"train"}
+{"text":"レポートが何文字か数えたい","intent":"tool:contador-de-palabras","source":"base","split":"train"}
+{"text":"テキスト比較","intent":"tool:comparar-textos","source":"base","split":"train"}
+{"text":"2つのテキストの違い","intent":"tool:comparar-textos","source":"base","split":"train"}
+{"text":"2つのバージョンを比較","intent":"tool:comparar-textos","source":"base","split":"train"}
+{"text":"テキストの変更点を探す","intent":"tool:comparar-textos","source":"base","split":"train"}
+{"text":"テキスト diff","intent":"tool:comparar-textos","source":"base","split":"train"}
+{"text":"差分チェック","intent":"tool:comparar-textos","source":"base","split":"train"}
+{"text":"compare texts","intent":"tool:comparar-textos","source":"base","split":"train"}
+{"text":"追加と削除をハイライト","intent":"tool:comparar-textos","source":"base","split":"train"}
+{"text":"2つのテキストを比較する3つのステップ","intent":"tool:comparar-textos","source":"base","split":"train"}
+{"text":"2つのバージョンのテキストを貼り付けるだけで、追加・削除された箇所を単語ごとまたは行ごとにすぐ確認できます。無料で、テキストはどこにも送信されません。","intent":"tool:comparar-textos","source":"base","split":"train"}
+{"text":"2つの文章の違いを見たい","intent":"tool:comparar-textos","source":"base","split":"train"}
+{"text":"修正前と修正後の文を見比べたい","intent":"tool:comparar-textos","source":"base","split":"train"}
+{"text":"パスワード生成","intent":"tool:generador-de-contrasenas","source":"base","split":"train"}
+{"text":"パスワード作成","intent":"tool:generador-de-contrasenas","source":"base","split":"train"}
+{"text":"強力なパスワード","intent":"tool:generador-de-contrasenas","source":"base","split":"train"}
+{"text":"ランダムパスワード","intent":"tool:generador-de-contrasenas","source":"base","split":"train"}
+{"text":"安全なパスワード","intent":"tool:generador-de-contrasenas","source":"base","split":"train"}
+{"text":"パスワードジェネレーター","intent":"tool:generador-de-contrasenas","source":"base","split":"train"}
+{"text":"password generator","intent":"tool:generador-de-contrasenas","source":"base","split":"train"}
+{"text":"強力なパスワード生成ツール","intent":"tool:generador-de-contrasenas","source":"base","split":"train"}
+{"text":"強力なランダムパスワード","intent":"tool:generador-de-contrasenas","source":"base","split":"train"}
+{"text":"強力なパスワードを作る3つのステップ","intent":"tool:generador-de-contrasenas","source":"base","split":"train"}
+{"text":"英字・数字・記号を組み合わせた強力なランダムパスワードを、好きな長さで作成できます。ブラウザ内で生成され、保存も送信もされないので安心です。","intent":"tool:generador-de-contrasenas","source":"base","split":"train"}
+{"text":"安全なパスワードを作りたい","intent":"tool:generador-de-contrasenas","source":"base","split":"train"}
+{"text":"推測されにくいパスワードを考えて","intent":"tool:generador-de-contrasenas","source":"base","split":"train"}
+{"text":"画像をテキストに","intent":"tool:imagen-a-texto","source":"base","split":"train"}
+{"text":"写真から文字を抽出","intent":"tool:imagen-a-texto","source":"base","split":"train"}
+{"text":"画像の文字をコピー","intent":"tool:imagen-a-texto","source":"base","split":"train"}
+{"text":"画像 ocr","intent":"tool:imagen-a-texto","source":"base","split":"train"}
+{"text":"写真をテキストに","intent":"tool:imagen-a-texto","source":"base","split":"train"}
+{"text":"スクショ 文字起こし","intent":"tool:imagen-a-texto","source":"base","split":"train"}
+{"text":"画像をwordに","intent":"tool:imagen-a-texto","source":"base","split":"train"}
+{"text":"写真 文字 読み取り","intent":"tool:imagen-a-texto","source":"base","split":"train"}
+{"text":"image to text","intent":"tool:imagen-a-texto","source":"base","split":"train"}
+{"text":"画像をテキストに（OCR）","intent":"tool:imagen-a-texto","source":"base","split":"train"}
+{"text":"どんな写真の文字もコピー","intent":"tool:imagen-a-texto","source":"base","split":"train"}
+{"text":"画像をテキストに変換する3つのステップ","intent":"tool:imagen-a-texto","source":"base","split":"train"}
+{"text":"写真やスクリーンショット、スキャンした書類から文字を抽出し、コピー・編集したり Word や .txt で保存したり。無料・登録不要、画像のアップロードもなし。","intent":"tool:imagen-a-texto","source":"base","split":"train"}
+{"text":"写真に写った文字をコピーしたい","intent":"tool:imagen-a-texto","source":"base","split":"train"}
+{"text":"スクショの文章をテキストで取りたい","intent":"tool:imagen-a-texto","source":"base","split":"train"}
+{"text":"メタデータ 削除","intent":"tool:quitar-metadatos","source":"base","split":"train"}
+{"text":"メタデータ 消す","intent":"tool:quitar-metadatos","source":"base","split":"train"}
+{"text":"exif 削除","intent":"tool:quitar-metadatos","source":"base","split":"train"}
+{"text":"写真 位置情報 削除","intent":"tool:quitar-metadatos","source":"base","split":"train"}
+{"text":"写真 gps 消す","intent":"tool:quitar-metadatos","source":"base","split":"train"}
+{"text":"pdf 作成者 削除","intent":"tool:quitar-metadatos","source":"base","split":"train"}
+{"text":"word メタデータ","intent":"tool:quitar-metadatos","source":"base","split":"train"}
+{"text":"ファイル 隠れたデータ","intent":"tool:quitar-metadatos","source":"base","split":"train"}
+{"text":"remove metadata","intent":"tool:quitar-metadatos","source":"base","split":"train"}
+{"text":"メタデータを削除（EXIF・GPS・作成者）","intent":"tool:quitar-metadatos","source":"base","split":"train"}
+{"text":"共有前に隠れたデータを消去","intent":"tool:quitar-metadatos","source":"base","split":"train"}
+{"text":"3 ステップでメタデータを削除する方法","intent":"tool:quitar-metadatos","source":"base","split":"train"}
+{"text":"写真の GPS 位置情報やカメラ、PDF・Word・Excel の作成者や日付など、ファイルの隠れたデータを確認して削除。無料でアップロード不要です。","intent":"tool:quitar-metadatos","source":"base","split":"train"}
+{"text":"投稿する前に写真の位置情報を消したい","intent":"tool:quitar-metadatos","source":"base","split":"train"}
+{"text":"書類の作成者名を消したい","intent":"tool:quitar-metadatos","source":"base","split":"train"}
+{"text":"写真に隠れている撮影日などの情報","intent":"tool:quitar-metadatos","source":"base","split":"train"}
+{"text":"動画 mp3 変換","intent":"tool:video-a-mp3","source":"base","split":"train"}
+{"text":"動画 音声 抽出","intent":"tool:video-a-mp3","source":"base","split":"train"}
+{"text":"動画から音声を取り出す","intent":"tool:video-a-mp3","source":"base","split":"train"}
+{"text":"mp4 mp3 変換","intent":"tool:video-a-mp3","source":"base","split":"train"}
+{"text":"音声 mp3 変換","intent":"tool:video-a-mp3","source":"base","split":"train"}
+{"text":"m4a mp3 変換","intent":"tool:video-a-mp3","source":"base","split":"train"}
+{"text":"wav mp3 変換","intent":"tool:video-a-mp3","source":"base","split":"train"}
+{"text":"video to mp3","intent":"tool:video-a-mp3","source":"base","split":"train"}
+{"text":"動画をMP3に：音声を抽出","intent":"tool:video-a-mp3","source":"base","split":"train"}
+{"text":"動画の音声をMP3に","intent":"tool:video-a-mp3","source":"base","split":"train"}
+{"text":"動画をMP3にする3ステップ","intent":"tool:video-a-mp3","source":"base","split":"train"}
+{"text":"動画の音声をMP3、M4A、WAV、OGGで抽出したり、音声ファイルを別の形式に変換したり。無料・登録不要で、ファイルのアップロードもありません。","intent":"tool:video-a-mp3","source":"base","split":"train"}
+{"text":"動画から音楽だけ抜き出したい","intent":"tool:video-a-mp3","source":"base","split":"train"}
+{"text":"動画の音声だけ保存したい","intent":"tool:video-a-mp3","source":"base","split":"train"}
+{"text":"動画 変換","intent":"tool:convertir-video","source":"base","split":"train"}
+{"text":"mov mp4 変換","intent":"tool:convertir-video","source":"base","split":"train"}
+{"text":"webm mp4 変換","intent":"tool:convertir-video","source":"base","split":"train"}
+{"text":"mkv mp4 変換","intent":"tool:convertir-video","source":"base","split":"train"}
+{"text":"動画 mp4 変換","intent":"tool:convertir-video","source":"base","split":"train"}
+{"text":"動画 音声 消す","intent":"tool:convertir-video","source":"base","split":"train"}
+{"text":"convert video","intent":"tool:convertir-video","source":"base","split":"train"}
+{"text":"動画をMP4・WebMに変換","intent":"tool:convertir-video","source":"base","split":"train"}
+{"text":"動画をMP4・WebMに","intent":"tool:convertir-video","source":"base","split":"train"}
+{"text":"動画を変換する3ステップ","intent":"tool:convertir-video","source":"base","split":"train"}
+{"text":"MOV、WebM、MKVの動画をブラウザでMP4（またはWebM）に変換。音声のあり・なしも選べます。無料で透かしなし、アップロードも不要です。","intent":"tool:convertir-video","source":"base","split":"train"}
+{"text":"動画をMP4にしたい","intent":"tool:convertir-video","source":"base","split":"train"}
+{"text":"他のスマホで動画が再生できない、形式を変えたい","intent":"tool:convertir-video","source":"base","split":"train"}
+{"text":"動画 カット","intent":"tool:recortar-audio-video","source":"base","split":"train"}
+{"text":"動画 トリミング","intent":"tool:recortar-audio-video","source":"base","split":"train"}
+{"text":"音声 カット","intent":"tool:recortar-audio-video","source":"base","split":"train"}
+{"text":"曲 カット","intent":"tool:recortar-audio-video","source":"base","split":"train"}
+{"text":"ボイスメモ カット","intent":"tool:recortar-audio-video","source":"base","split":"train"}
+{"text":"mp3 カット","intent":"tool:recortar-audio-video","source":"base","split":"train"}
+{"text":"trim video","intent":"tool:recortar-audio-video","source":"base","split":"train"}
+{"text":"音声・動画をカット","intent":"tool:recortar-audio-video","source":"base","split":"train"}
+{"text":"最初と最後をカット","intent":"tool:recortar-audio-video","source":"base","split":"train"}
+{"text":"動画や音声をカットする3ステップ","intent":"tool:recortar-audio-video","source":"base","split":"train"}
+{"text":"動画や音声（MP4、MOV、WebM、MP3、M4A、WAV）の最初と最後を0.1秒単位でカット。ブラウザだけで動作し、無料・登録不要で使えます。","intent":"tool:recortar-audio-video","source":"base","split":"train"}
+{"text":"動画の一部分だけ切り取りたい","intent":"tool:recortar-audio-video","source":"base","split":"train"}
+{"text":"曲や録音の長さを短くしたい","intent":"tool:recortar-audio-video","source":"base","split":"train"}
+{"text":"動画の最初と最後をカットしたい","intent":"tool:recortar-audio-video","source":"base","split":"train"}
+{"text":"動画 圧縮","intent":"tool:comprimir-video","source":"base","split":"train"}
+{"text":"動画 容量 減らす","intent":"tool:comprimir-video","source":"base","split":"train"}
+{"text":"動画 軽くする","intent":"tool:comprimir-video","source":"base","split":"train"}
+{"text":"whatsapp 動画 送る","intent":"tool:comprimir-video","source":"base","split":"train"}
+{"text":"動画 サイズ 小さく","intent":"tool:comprimir-video","source":"base","split":"train"}
+{"text":"mp4 圧縮","intent":"tool:comprimir-video","source":"base","split":"train"}
+{"text":"compress video","intent":"tool:comprimir-video","source":"base","split":"train"}
+{"text":"動画を圧縮","intent":"tool:comprimir-video","source":"base","split":"train"}
+{"text":"動画を軽く、MP4で","intent":"tool:comprimir-video","source":"base","split":"train"}
+{"text":"動画を圧縮する3ステップ","intent":"tool:comprimir-video","source":"base","split":"train"}
+{"text":"ブラウザで動画のサイズを小さく。圧縮レベルと解像度（1080p、720p、480p）を選んでMP4でダウンロード。無料で、アップロードも不要です。","intent":"tool:comprimir-video","source":"base","split":"train"}
+{"text":"動画が重くてLINEで送れない","intent":"tool:comprimir-video","source":"base","split":"train"}
+{"text":"動画の容量を小さくしたい","intent":"tool:comprimir-video","source":"base","split":"train"}
+{"text":"お問い合わせ","intent":"contacto","source":"base","split":"train"}
+{"text":"サポート","intent":"contacto","source":"base","split":"train"}
+{"text":"人と話したい","intent":"contacto","source":"base","split":"train"}
+{"text":"問題があります","intent":"contacto","source":"base","split":"train"}
+{"text":"バグを報告","intent":"contacto","source":"base","split":"train"}
+{"text":"PDFを結合","intent":"tool:unir-pdf","source":"base","split":"train"}
+{"text":"複数のPDFを1つに","intent":"tool:unir-pdf","source":"base","split":"train"}
+{"text":"PDFを結合する3ステップ","intent":"tool:unir-pdf","source":"base","split":"train"}
+{"text":"複数のPDFをブラウザで1つにまとめます。無料・登録不要で、ファイルはアップロードされません。すべて端末内で処理されます。","intent":"tool:unir-pdf","source":"base","split":"train"}
+{"text":"複数の書類を1ファイルにまとめたい","intent":"tool:unir-pdf","source":"base","split":"train"}
+{"text":"免許証と領収書を1つのPDFにしたい","intent":"tool:unir-pdf","source":"base","split":"train"}
+{"text":"全部ひとつのPDFで送りたい","intent":"tool:unir-pdf","source":"base","split":"train"}
+{"text":"書類を1ファイルで提出してと言われた","intent":"tool:unir-pdf","source":"base","split":"train"}
+{"text":"PDFを分割","intent":"tool:dividir-pdf","source":"base","split":"train"}
+{"text":"ページの抽出・分割","intent":"tool:dividir-pdf","source":"base","split":"train"}
+{"text":"PDFを分割する3ステップ","intent":"tool:dividir-pdf","source":"base","split":"train"}
+{"text":"PDFを複数のファイルに分けたり、必要なページだけを取り出したりできます。無料・登録不要、書類のアップロードも不要です。","intent":"tool:dividir-pdf","source":"base","split":"train"}
+{"text":"PDFから1ページだけ取り出したい","intent":"tool:dividir-pdf","source":"base","split":"train"}
+{"text":"必要なページだけ残したい","intent":"tool:dividir-pdf","source":"base","split":"train"}
+{"text":"PDFをページごとに分けたい","intent":"tool:dividir-pdf","source":"base","split":"train"}
+{"text":"PDFのページを削除したい","intent":"tool:dividir-pdf","source":"base","split":"train"}
+{"text":"PDFを回転","intent":"tool:rotar-pdf","source":"base","split":"train"}
+{"text":"向きのずれたページを直す","intent":"tool:rotar-pdf","source":"base","split":"train"}
+{"text":"PDFを回転する3ステップ","intent":"tool:rotar-pdf","source":"base","split":"train"}
+{"text":"横向きや逆さまになったPDFのページを回転します。1ページだけでも全ページでも、無料でアップロード不要です。","intent":"tool:rotar-pdf","source":"base","split":"train"}
+{"text":"PDFが逆さまになっている","intent":"tool:rotar-pdf","source":"base","split":"train"}
+{"text":"スキャンしたPDFが横向き","intent":"tool:rotar-pdf","source":"base","split":"train"}
+{"text":"PDFのページが上下逆","intent":"tool:rotar-pdf","source":"base","split":"train"}
+{"text":"書類をスキャン","intent":"tool:escanear-documento","source":"base","split":"train"}
+{"text":"写真 → きれいなPDF","intent":"tool:escanear-documento","source":"base","split":"train"}
+{"text":"書類をスキャンする3ステップ","intent":"tool:escanear-documento","source":"base","split":"train"}
+{"text":"書類の写真を、スキャンしたようなPDFに変換。用紙を検出し、ゆがみを補正し、紙を白くします。複数ページ対応、OCRも選べます。インストール不要。","intent":"tool:escanear-documento","source":"base","split":"train"}
+{"text":"スマホでスキャンしたい","intent":"tool:escanear-documento","source":"base","split":"train"}
+{"text":"書類を撮ってスキャンしたみたいにしたい","intent":"tool:escanear-documento","source":"base","split":"train"}
+{"text":"スキャナーなしで紙を電子化したい","intent":"tool:escanear-documento","source":"base","split":"train"}
+{"text":"PDFフォームに入力","intent":"tool:llenar-formulario-pdf","source":"base","split":"train"}
+{"text":"入力可能なPDFに記入","intent":"tool:llenar-formulario-pdf","source":"base","split":"train"}
+{"text":"PDFフォームに入力する3ステップ","intent":"tool:llenar-formulario-pdf","source":"base","split":"train"}
+{"text":"PDFフォームの項目にブラウザで入力。テキスト、チェックボックス、選択肢、リストに、ページを見ながら記入できます。送信前に平坦化も。無料でアップロード不要。","intent":"tool:llenar-formulario-pdf","source":"base","split":"train"}
+{"text":"印刷しないで申込書を記入したい","intent":"tool:llenar-formulario-pdf","source":"base","split":"train"}
+{"text":"PDFの記入欄に文字を入れたい","intent":"tool:llenar-formulario-pdf","source":"base","split":"train"}
+{"text":"役所の様式をスマホで埋めたい","intent":"tool:llenar-formulario-pdf","source":"base","split":"train"}
+{"text":"PDFを編集","intent":"tool:editar-pdf","source":"base","split":"train"}
+{"text":"テキスト・画像・図形","intent":"tool:editar-pdf","source":"base","split":"train"}
+{"text":"PDFを編集する3ステップ","intent":"tool:editar-pdf","source":"base","split":"train"}
+{"text":"PDFに書き込み、画像や四角形・円を追加し、文字をハイライトしたり、見せたくない部分を隠したりできます。無料・登録不要・アップロード不要。","intent":"tool:editar-pdf","source":"base","split":"train"}
+{"text":"PDFの間違いを直したい","intent":"tool:editar-pdf","source":"base","split":"train"}
+{"text":"PDFに文字を書き込みたい","intent":"tool:editar-pdf","source":"base","split":"train"}
+{"text":"PDFの文字を書き換えたい","intent":"tool:editar-pdf","source":"base","split":"train"}
+{"text":"PDFから画像を抽出","intent":"tool:extraer-imagenes-pdf","source":"base","split":"train"}
+{"text":"元の画質のまま写真を取り出す","intent":"tool:extraer-imagenes-pdf","source":"base","split":"train"}
+{"text":"PDFから画像を抽出する3ステップ","intent":"tool:extraer-imagenes-pdf","source":"base","split":"train"}
+{"text":"PDF内の写真や図を元の解像度で取り出します。JPEGはそのまま、ほかはPNGで出力。1枚ずつ、またはZIPでダウンロード。アップロード不要。","intent":"tool:extraer-imagenes-pdf","source":"base","split":"train"}
+{"text":"PDFに入っている写真を保存したい","intent":"tool:extraer-imagenes-pdf","source":"base","split":"train"}
+{"text":"PDFの中の図だけ取り出したい","intent":"tool:extraer-imagenes-pdf","source":"base","split":"train"}
+{"text":"PDFを比較","intent":"tool:comparar-pdf","source":"base","split":"train"}
+{"text":"2つの版の変更点","intent":"tool:comparar-pdf","source":"base","split":"train"}
+{"text":"2つのPDFを比較する3ステップ","intent":"tool:comparar-pdf","source":"base","split":"train"}
+{"text":"PDFの2つの版を比べ、追加・削除された箇所を単語ごとに、変更のあったページとともに表示します。無料でアップロード不要。","intent":"tool:comparar-pdf","source":"base","split":"train"}
+{"text":"2つのPDFのどこが変わったか知りたい","intent":"tool:comparar-pdf","source":"base","split":"train"}
+{"text":"契約書の新旧の違いを確認したい","intent":"tool:comparar-pdf","source":"base","split":"train"}
+{"text":"PDFを墨消し","intent":"tool:censurar-pdf","source":"base","split":"train"}
+{"text":"機密情報を削除","intent":"tool:censurar-pdf","source":"base","split":"train"}
+{"text":"PDFを墨消しする3ステップ","intent":"tool:censurar-pdf","source":"base","split":"train"}
+{"text":"PDF内の氏名、ID番号、電話番号、メールアドレスを隠し、上に四角を置くだけでなく本当に削除します。一括で検索・指定も可能。無料でアップロード不要。","intent":"tool:censurar-pdf","source":"base","split":"train"}
+{"text":"PDFのマイナンバーを隠したい","intent":"tool:censurar-pdf","source":"base","split":"train"}
+{"text":"PDFの個人情報を黒塗りしたい","intent":"tool:censurar-pdf","source":"base","split":"train"}
+{"text":"PDFに署名","intent":"tool:firmar-pdf","source":"base","split":"train"}
+{"text":"署名を描くかアップロード","intent":"tool:firmar-pdf","source":"base","split":"train"}
+{"text":"PDFに署名する3ステップ","intent":"tool:firmar-pdf","source":"base","split":"train"}
+{"text":"ブラウザでPDFに署名。指やマウスで描く、入力する、写真をアップロードするのいずれかで署名を作り、好きな場所に置けます。無料でアップロード不要。","intent":"tool:firmar-pdf","source":"base","split":"train"}
+{"text":"印刷せずに契約書にサインしたい","intent":"tool:firmar-pdf","source":"base","split":"train"}
+{"text":"指でサインを書きたい","intent":"tool:firmar-pdf","source":"base","split":"train"}
+{"text":"PDFをトリミング","intent":"tool:recortar-pdf","source":"base","split":"train"}
+{"text":"余白の削除・範囲の切り出し","intent":"tool:recortar-pdf","source":"base","split":"train"}
+{"text":"PDFをトリミングする3ステップ","intent":"tool:recortar-pdf","source":"base","split":"train"}
+{"text":"PDFのページをトリミング。白い余白をワンタップで削除するか、残したい範囲を手動で選べます。無料でアップロード不要。","intent":"tool:recortar-pdf","source":"base","split":"train"}
+{"text":"PDFの白い余白をなくしたい","intent":"tool:recortar-pdf","source":"base","split":"train"}
+{"text":"PDFページの端を切り落としたい","intent":"tool:recortar-pdf","source":"base","split":"train"}
+{"text":"PDFを圧縮","intent":"tool:comprimir-pdf","source":"base","split":"train"}
+{"text":"PDFのサイズを小さく","intent":"tool:comprimir-pdf","source":"base","split":"train"}
+{"text":"PDFを圧縮する3ステップ","intent":"tool:comprimir-pdf","source":"base","split":"train"}
+{"text":"ブラウザでPDFのサイズを小さくします。画質を保ったまま、またはスキャン向けに最大限。無料・登録不要・アップロード不要。","intent":"tool:comprimir-pdf","source":"base","split":"train"}
+{"text":"PDFが重くて送れない","intent":"tool:comprimir-pdf","source":"base","split":"train"}
+{"text":"e-Taxでファイルサイズが大きすぎると言われた","intent":"tool:comprimir-pdf","source":"base","split":"train"}
+{"text":"容量オーバーでPDFがアップロードできない","intent":"tool:comprimir-pdf","source":"base","split":"train"}
+{"text":"PDFを2MB以下にしたい","intent":"tool:comprimir-pdf","source":"base","split":"train"}
+{"text":"PDFを軽くしたい","intent":"tool:comprimir-pdf","source":"base","split":"train"}
+{"text":"メールにPDFが添付できない","intent":"tool:comprimir-pdf","source":"base","split":"train"}
+{"text":"PDFを圧縮して","intent":"tool:comprimir-pdf","source":"base","split":"train"}
+{"text":"PDFを圧縮したい","intent":"tool:comprimir-pdf","source":"base","split":"train"}
+{"text":"圧縮してPDFを軽くしたい","intent":"tool:comprimir-pdf","source":"base","split":"train"}
+{"text":"PDFにパスワードを設定","intent":"tool:proteger-pdf","source":"base","split":"train"}
+{"text":"PDFにパスワードをかける","intent":"tool:proteger-pdf","source":"base","split":"train"}
+{"text":"PDFにパスワードを設定する3ステップ","intent":"tool:proteger-pdf","source":"base","split":"train"}
+{"text":"AES-256暗号化でPDFにパスワードを設定し、印刷・コピー・変更を許可するかを決められます。無料・登録不要・アップロード不要。","intent":"tool:proteger-pdf","source":"base","split":"train"}
+{"text":"PDFをパスワードなしで開けないようにしたい","intent":"tool:proteger-pdf","source":"base","split":"train"}
+{"text":"PDFのロック解除","intent":"tool:desbloquear-pdf","source":"base","split":"train"}
+{"text":"PDFのパスワードを解除","intent":"tool:desbloquear-pdf","source":"base","split":"train"}
+{"text":"PDFのロックを解除する3ステップ","intent":"tool:desbloquear-pdf","source":"base","split":"train"}
+{"text":"パスワードがわかっているPDFから、パスワードや印刷・コピーの制限を解除します。無料・登録不要・アップロード不要。","intent":"tool:desbloquear-pdf","source":"base","split":"train"}
+{"text":"PDFを開くたびにパスワードを聞かれる","intent":"tool:desbloquear-pdf","source":"base","split":"train"}
+{"text":"送られてきたPDFのパスワードを外したい","intent":"tool:desbloquear-pdf","source":"base","split":"train"}
+{"text":"PDFを修復","intent":"tool:reparar-pdf","source":"base","split":"train"}
+{"text":"開かないPDFを復旧","intent":"tool:reparar-pdf","source":"base","split":"train"}
+{"text":"PDFを修復する3ステップ","intent":"tool:reparar-pdf","source":"base","split":"train"}
+{"text":"開かない、エラーが出る破損PDFを、ブラウザで内部構造を作り直して修復します。無料・登録不要・アップロード不要。","intent":"tool:reparar-pdf","source":"base","split":"train"}
+{"text":"PDFが開かない","intent":"tool:reparar-pdf","source":"base","split":"train"}
+{"text":"PDFが真っ白で表示される","intent":"tool:reparar-pdf","source":"base","split":"train"}
+{"text":"PDFが真っ黒になるかエラーが出る","intent":"tool:reparar-pdf","source":"base","split":"train"}
+{"text":"壊れたPDFを直したい","intent":"tool:reparar-pdf","source":"base","split":"train"}
+{"text":"PDFをPDF/Aに","intent":"tool:pdf-a-pdfa","source":"base","split":"train"}
+{"text":"長期保存用の形式","intent":"tool:pdf-a-pdfa","source":"base","split":"train"}
+{"text":"PDFをPDF/Aに変換する3ステップ","intent":"tool:pdf-a-pdfa","source":"base","split":"train"}
+{"text":"官公庁、裁判所、大学が求める長期保存形式PDF/A-2bにPDFを変換します。フォントと色も埋め込み。無料・登録不要・アップロード不要。","intent":"tool:pdf-a-pdfa","source":"base","split":"train"}
+{"text":"裁判所にPDF/Aで出してと言われた","intent":"tool:pdf-a-pdfa","source":"base","split":"train"}
+{"text":"電子申請や保存用のPDF","intent":"tool:pdf-a-pdfa","source":"base","split":"train"}
+{"text":"画像を圧縮","intent":"tool:comprimir-imagen","source":"base","split":"train"}
+{"text":"写真を軽く","intent":"tool:comprimir-imagen","source":"base","split":"train"}
+{"text":"画像を圧縮する3ステップ","intent":"tool:comprimir-imagen","source":"base","split":"train"}
+{"text":"写真や画像を見た目を損なわずに軽くします。JPG、PNG、WebPを複数まとめて。無料・登録不要で、どのサーバーにもアップロードしません。","intent":"tool:comprimir-imagen","source":"base","split":"train"}
+{"text":"写真の容量を減らしたい","intent":"tool:comprimir-imagen","source":"base","split":"train"}
+{"text":"申込フォームに写真が重すぎて上げられない","intent":"tool:comprimir-imagen","source":"base","split":"train"}
+{"text":"写真を200KB以下にしたい","intent":"tool:comprimir-imagen","source":"base","split":"train"}
+{"text":"サイトが写真のサイズオーバーで受け付けない","intent":"tool:comprimir-imagen","source":"base","split":"train"}
+{"text":"画像のサイズ変更","intent":"tool:redimensionar-imagen","source":"base","split":"train"}
+{"text":"写真のサイズを変える","intent":"tool:redimensionar-imagen","source":"base","split":"train"}
+{"text":"画像のサイズを変更する3ステップ","intent":"tool:redimensionar-imagen","source":"base","split":"train"}
+{"text":"1枚または複数の画像を、縦横比を保ったまま正確なピクセル数やパーセントでサイズ変更します。無料でアップロード不要。","intent":"tool:redimensionar-imagen","source":"base","split":"train"}
+{"text":"写真の縦横のサイズを変えたい","intent":"tool:redimensionar-imagen","source":"base","split":"train"}
+{"text":"画像を決まった横幅のピクセルにしたい","intent":"tool:redimensionar-imagen","source":"base","split":"train"}
+{"text":"画像をトリミング","intent":"tool:recortar-imagen","source":"base","split":"train"}
+{"text":"自由、または1:1、4:3、16:9…","intent":"tool:recortar-imagen","source":"base","split":"train"}
+{"text":"画像をトリミングする3ステップ","intent":"tool:recortar-imagen","source":"base","split":"train"}
+{"text":"枠をドラッグして、または固定の比率（プロフィール用の正方形、カバー用の16:9）で写真をトリミング。無料ですばやく、アップロード不要。","intent":"tool:recortar-imagen","source":"base","split":"train"}
+{"text":"写真をトリミングしたい","intent":"tool:recortar-imagen","source":"base","split":"train"}
+{"text":"写真を正方形にしたい","intent":"tool:recortar-imagen","source":"base","split":"train"}
+{"text":"写真の要る部分だけ残したい","intent":"tool:recortar-imagen","source":"base","split":"train"}
+{"text":"画像の回転と反転","intent":"tool:rotar-imagen","source":"base","split":"train"}
+{"text":"90°回転・反転","intent":"tool:rotar-imagen","source":"base","split":"train"}
+{"text":"画像を回転する3ステップ","intent":"tool:rotar-imagen","source":"base","split":"train"}
+{"text":"写真を左右に90°回転したり、鏡のように反転したりできます。1枚でも複数でも。無料でアップロード不要。","intent":"tool:rotar-imagen","source":"base","split":"train"}
+{"text":"写真が横向きになった","intent":"tool:rotar-imagen","source":"base","split":"train"}
+{"text":"写真の向きを直したい","intent":"tool:rotar-imagen","source":"base","split":"train"}
+{"text":"画像を回したい","intent":"tool:rotar-imagen","source":"base","split":"train"}
+{"text":"QRコードリーダー","intent":"tool:leer-codigo-qr","source":"base","split":"train"}
+{"text":"カメラや写真でQRをスキャン","intent":"tool:leer-codigo-qr","source":"base","split":"train"}
+{"text":"QRコードを3ステップで読み取る方法","intent":"tool:leer-codigo-qr","source":"base","split":"train"}
+{"text":"カメラや写真・スクリーンショットからQRコードを読み取り。リンクを開く、テキストのコピー、連絡先の保存、Wi-Fiのパスワード確認ができます。無料・アプリ不要。","intent":"tool:leer-codigo-qr","source":"base","split":"train"}
+{"text":"アプリなしでQRを読み取りたい","intent":"tool:leer-codigo-qr","source":"base","split":"train"}
+{"text":"スクショのQRコードを読みたい","intent":"tool:leer-codigo-qr","source":"base","split":"train"}
+{"text":"PDF を要約","intent":"tool:resumir-pdf","source":"base","split":"train"}
+{"text":"PDF やテキストの要点","intent":"tool:resumir-pdf","source":"base","split":"train"}
+{"text":"PDF を要約する 3 つのステップ","intent":"tool:resumir-pdf","source":"base","split":"train"}
+{"text":"PDF・Word・テキストを数秒で要約し、要点とキーワードを抽出します。12 言語に対応。無料・登録不要・ファイルのアップロード不要。","intent":"tool:resumir-pdf","source":"base","split":"train"}
+{"text":"長い資料を要約してほしい","intent":"tool:resumir-pdf","source":"base","split":"train"}
+{"text":"PDFの要点だけ知りたい","intent":"tool:resumir-pdf","source":"base","split":"train"}
+{"text":"ファイルを圧縮（ZIP・7Z）","intent":"tool:comprimir-archivos","source":"base","split":"train"}
+{"text":"ZIP・7Zを作成","intent":"tool:comprimir-archivos","source":"base","split":"train"}
+{"text":"ファイルをZIP・7Zに圧縮する3ステップ","intent":"tool:comprimir-archivos","source":"base","split":"train"}
+{"text":"ファイルやフォルダーからZIPや7Zをブラウザで作成。AES-256のパスワードも設定できます。無料・登録不要・アップロード不要。","intent":"tool:comprimir-archivos","source":"base","split":"train"}
+{"text":"いくつかのファイルをZIPにしたい","intent":"tool:comprimir-archivos","source":"base","split":"train"}
+{"text":"フォルダを丸ごと圧縮して送りたい","intent":"tool:comprimir-archivos","source":"base","split":"train"}
+{"text":"RAR・ZIP・7Zを展開","intent":"tool:descomprimir-archivos","source":"base","split":"train"}
+{"text":"RAR・ZIP・7Zを開く","intent":"tool:descomprimir-archivos","source":"base","split":"train"}
+{"text":"RAR・ZIP・7Zを展開する3ステップ","intent":"tool:descomprimir-archivos","source":"base","split":"train"}
+{"text":"RAR、ZIP、7Z、TAR、GZをブラウザで展開します。パスワード付きにも対応。無料、インストール不要、アップロード不要。","intent":"tool:descomprimir-archivos","source":"base","split":"train"}
+{"text":"スマホでZIPを開きたい","intent":"tool:descomprimir-archivos","source":"base","split":"train"}
+{"text":"RARや7zの中身を取り出したい","intent":"tool:descomprimir-archivos","source":"base","split":"train"}
+{"text":"OCR：文字認識","intent":"tool:ocr-pdf","source":"base","split":"train"}
+{"text":"スキャンや写真から文字を","intent":"tool:ocr-pdf","source":"base","split":"train"}
+{"text":"OCRで文字を認識する3ステップ","intent":"tool:ocr-pdf","source":"base","split":"train"}
+{"text":"スキャンしたPDFや写真の文字を認識し、編集できるテキストや検索可能なPDFに変換します。日本語を含む12言語に対応。無料でアップロード不要。","intent":"tool:ocr-pdf","source":"base","split":"train"}
+{"text":"スキャンしたPDFの文字がコピーできない","intent":"tool:ocr-pdf","source":"base","split":"train"}
+{"text":"スキャンPDFで検索できるようにしたい","intent":"tool:ocr-pdf","source":"base","split":"train"}
+{"text":"画像をPDFに","intent":"tool:imagen-a-pdf","source":"base","split":"train"}
+{"text":"写真を1つのPDFに","intent":"tool:imagen-a-pdf","source":"base","split":"train"}
+{"text":"画像をPDFに変換する3ステップ","intent":"tool:imagen-a-pdf","source":"base","split":"train"}
+{"text":"JPG、PNG、WebPの写真や画像をPDFに変換し、複数枚を1つの書類にまとめます。無料・登録不要、写真のアップロードも不要。","intent":"tool:imagen-a-pdf","source":"base","split":"train"}
+{"text":"免許証の写真をPDFにしたい","intent":"tool:imagen-a-pdf","source":"base","split":"train"}
+{"text":"何枚かの写真で1つのPDFを作りたい","intent":"tool:imagen-a-pdf","source":"base","split":"train"}
+{"text":"スマホの写真をPDFにしたい","intent":"tool:imagen-a-pdf","source":"base","split":"train"}
+{"text":"PDFをJPGに","intent":"tool:pdf-a-jpg","source":"base","split":"train"}
+{"text":"各ページを画像に","intent":"tool:pdf-a-jpg","source":"base","split":"train"}
+{"text":"PDFをJPGに変換する3ステップ","intent":"tool:pdf-a-jpg","source":"base","split":"train"}
+{"text":"PDFの各ページを高画質のJPGまたはPNG画像に変換します。無料・登録不要・書類のアップロード不要。","intent":"tool:pdf-a-jpg","source":"base","split":"train"}
+{"text":"PDFのページを画像にしたい","intent":"tool:pdf-a-jpg","source":"base","split":"train"}
+{"text":"PDFを写真として保存したい","intent":"tool:pdf-a-jpg","source":"base","split":"train"}
+{"text":"PDFをWordに","intent":"tool:pdf-a-word","source":"base","split":"train"}
+{"text":"編集できる文書（.docx）","intent":"tool:pdf-a-word","source":"base","split":"train"}
+{"text":"PDFをWordに変換する3ステップ","intent":"tool:pdf-a-word","source":"base","split":"train"}
+{"text":"PDFを編集できるWord文書（.docx）に変換。見出し、太字、リスト、表、画像を保ちます。無料・登録不要・アップロード不要。","intent":"tool:pdf-a-word","source":"base","split":"train"}
+{"text":"PDFをWordで直したい","intent":"tool:pdf-a-word","source":"base","split":"train"}
+{"text":"PDFをdocxにしたい","intent":"tool:pdf-a-word","source":"base","split":"train"}
+{"text":"PDFをExcelに","intent":"tool:pdf-a-excel","source":"base","split":"train"}
+{"text":"表をスプレッドシートに","intent":"tool:pdf-a-excel","source":"base","split":"train"}
+{"text":"PDFをExcelに変換する3ステップ","intent":"tool:pdf-a-excel","source":"base","split":"train"}
+{"text":"PDFの表をExcelシート（.xlsx）に変換。列はそのまま、数値はすぐに合計できます。明細書、請求書、レポートに最適。無料でアップロード不要。","intent":"tool:pdf-a-excel","source":"base","split":"train"}
+{"text":"PDFの表をエクセルに移したい","intent":"tool:pdf-a-excel","source":"base","split":"train"}
+{"text":"銀行の明細PDFを表計算にしたい","intent":"tool:pdf-a-excel","source":"base","split":"train"}
+{"text":"WordをPDFに","intent":"tool:word-a-pdf","source":"base","split":"train"}
+{"text":".docx文書をPDFに","intent":"tool:word-a-pdf","source":"base","split":"train"}
+{"text":"WordをPDFに変換する3ステップ","intent":"tool:word-a-pdf","source":"base","split":"train"}
+{"text":"Word文書（.docx）をブラウザでPDFに変換。見出し、太字、リスト、表、画像に対応。無料・登録不要・アップロード不要。","intent":"tool:word-a-pdf","source":"base","split":"train"}
+{"text":"Wordの文書をPDFで保存したい","intent":"tool:word-a-pdf","source":"base","split":"train"}
+{"text":"docxをPDFにしたい","intent":"tool:word-a-pdf","source":"base","split":"train"}
+{"text":"ExcelをPDFに","intent":"tool:excel-a-pdf","source":"base","split":"train"}
+{"text":".xlsxシートをPDFに","intent":"tool:excel-a-pdf","source":"base","split":"train"}
+{"text":"ExcelをPDFに変換する3ステップ","intent":"tool:excel-a-pdf","source":"base","split":"train"}
+{"text":"Excelブック（.xlsx）をPDFに変換。各シートを表にし、見出しを各ページに繰り返し、列が多い場合は横向きにします。無料でアップロード不要。","intent":"tool:excel-a-pdf","source":"base","split":"train"}
+{"text":"エクセルの表をPDFで保存したい","intent":"tool:excel-a-pdf","source":"base","split":"train"}
+{"text":"xlsxをPDFにしたい","intent":"tool:excel-a-pdf","source":"base","split":"train"}
+{"text":"PDFをテキストに","intent":"tool:pdf-a-texto","source":"base","split":"train"}
+{"text":"PDFから文字を取り出す","intent":"tool:pdf-a-texto","source":"base","split":"train"}
+{"text":"PDFから文字を抽出する3ステップ","intent":"tool:pdf-a-texto","source":"base","split":"train"}
+{"text":"PDFの文字を抽出し、TXTでダウンロードするか、ワンクリックでコピーできます。無料・登録不要・アップロード不要。","intent":"tool:pdf-a-texto","source":"base","split":"train"}
+{"text":"PDFの文章を全部テキストにしたい","intent":"tool:pdf-a-texto","source":"base","split":"train"}
+{"text":"PDFの中身をtxtファイルで保存したい","intent":"tool:pdf-a-texto","source":"base","split":"train"}
+{"text":"QRコードの作成と読み取り","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
+{"text":"QRの作成とスキャン","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
+{"text":"QRコードを作成する3ステップ","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
+{"text":"リンクやテキストのQRコードを作り、パスワードで保護し、カメラや画像から読み取れます。無料・登録不要。","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
+{"text":"お店用のQRを作りたい","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
+{"text":"URLやメニューのQRコード","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
+{"text":"Wi-Fi接続用のQRを作りたい","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
+{"text":"PDFのページを並べ替え","intent":"tool:ordenar-paginas-pdf","source":"base","split":"train"}
+{"text":"ページの順番を変える","intent":"tool:ordenar-paginas-pdf","source":"base","split":"train"}
+{"text":"PDFのページを並べ替える3つの手順","intent":"tool:ordenar-paginas-pdf","source":"base","split":"train"}
+{"text":"各ページを見ながら、PDFのページ順を変えたり不要なページを削除したりできます。無料・登録不要・アップロード不要。","intent":"tool:ordenar-paginas-pdf","source":"base","split":"train"}
+{"text":"PDFのページの順番を入れ替えたい","intent":"tool:ordenar-paginas-pdf","source":"base","split":"train"}
+{"text":"PDFのページを並べ替えたい","intent":"tool:ordenar-paginas-pdf","source":"base","split":"train"}
+{"text":"PDFにページ番号を付ける","intent":"tool:numerar-paginas-pdf","source":"base","split":"train"}
+{"text":"ページ番号を追加","intent":"tool:numerar-paginas-pdf","source":"base","split":"train"}
+{"text":"PDFにページ番号を付ける3つの手順","intent":"tool:numerar-paginas-pdf","source":"base","split":"train"}
+{"text":"PDFにページ番号を追加できます。位置は下中央または右下、形式は「1, 2, 3」または「1 / 10」。無料・登録不要・アップロード不要。","intent":"tool:numerar-paginas-pdf","source":"base","split":"train"}
+{"text":"PDFにページ番号を入れたい","intent":"tool:numerar-paginas-pdf","source":"base","split":"train"}
+{"text":"書類のページに通し番号をふりたい","intent":"tool:numerar-paginas-pdf","source":"base","split":"train"}
+{"text":"PDFに透かしを入れる","intent":"tool:marca-de-agua-pdf","source":"base","split":"train"}
+{"text":"全ページにテキストを入れる","intent":"tool:marca-de-agua-pdf","source":"base","split":"train"}
+{"text":"PDFに透かしを入れる3つの手順","intent":"tool:marca-de-agua-pdf","source":"base","split":"train"}
+{"text":"「CONFIDENTIAL」「COPY」などのテキストを、PDFの全ページに透かしとして入れられます。無料・登録不要・アップロード不要。","intent":"tool:marca-de-agua-pdf","source":"base","split":"train"}
+{"text":"PDFに「社外秘」や「コピー」と入れたい","intent":"tool:marca-de-agua-pdf","source":"base","split":"train"}
+{"text":"PDFの書類に透かしを入れたい","intent":"tool:marca-de-agua-pdf","source":"base","split":"train"}
+{"text":"JPGをPNGに","intent":"tool:jpg-a-png","source":"base","split":"train"}
+{"text":"画像をPNGに変換","intent":"tool:jpg-a-png","source":"base","split":"train"}
+{"text":"JPGをPNGに変換する3つの手順","intent":"tool:jpg-a-png","source":"base","split":"train"}
+{"text":"JPG画像（WebP・GIF・BMPも）を画質を落とさずPNGに変換。複数まとめて、無料・登録不要・写真のアップロード不要。","intent":"tool:jpg-a-png","source":"base","split":"train"}
+{"text":"JPGの写真をPNGにしたい","intent":"tool:jpg-a-png","source":"base","split":"train"}
+{"text":"jpegをpngで保存したい","intent":"tool:jpg-a-png","source":"base","split":"train"}
+{"text":"PNGをJPGに","intent":"tool:png-a-jpg","source":"base","split":"train"}
+{"text":"画像をJPGに変換","intent":"tool:png-a-jpg","source":"base","split":"train"}
+{"text":"PNGをJPGに変換する3つの手順","intent":"tool:png-a-jpg","source":"base","split":"train"}
+{"text":"PNG画像（WebP・GIF・BMPも）をJPGに変換して、軽く、どこでも開けるように。複数まとめて、無料・アップロード不要。","intent":"tool:png-a-jpg","source":"base","split":"train"}
+{"text":"PNGをJPGにしたい","intent":"tool:png-a-jpg","source":"base","split":"train"}
+{"text":"スクショのPNGをJPGで保存","intent":"tool:png-a-jpg","source":"base","split":"train"}
+{"text":"画像をWebPに","intent":"tool:imagen-a-webp","source":"base","split":"train"}
+{"text":"画像をWebPに変換","intent":"tool:imagen-a-webp","source":"base","split":"train"}
+{"text":"画像をWebPに変換する3つの手順","intent":"tool:imagen-a-webp","source":"base","split":"train"}
+{"text":"JPG・PNGなどの画像を、軽くてサイトの表示を速くする新しい形式WebPに変換。無料・アップロード不要。","intent":"tool:imagen-a-webp","source":"base","split":"train"}
+{"text":"写真をWebPにしたい","intent":"tool:imagen-a-webp","source":"base","split":"train"}
+{"text":"ブログ用にWebPで保存したい","intent":"tool:imagen-a-webp","source":"base","split":"train"}
+{"text":"動画を回転","intent":"tool:girar-video","source":"base","split":"train"}
+{"text":"動画の向きを直す・反転","intent":"tool:girar-video","source":"base","split":"train"}
+{"text":"動画を回転する3つのステップ","intent":"tool:girar-video","source":"base","split":"train"}
+{"text":"横向きや逆さまに撮った動画を90°回転、または左右反転。再エンコードしないので画質は落ちません。無料で、アップロード不要。","intent":"tool:girar-video","source":"base","split":"train"}
+{"text":"動画をGIFに","intent":"tool:video-a-gif","source":"base","split":"train"}
+{"text":"動画の一部をGIFに","intent":"tool:video-a-gif","source":"base","split":"train"}
+{"text":"動画をGIFにする3つのステップ","intent":"tool:video-a-gif","source":"base","split":"train"}
+{"text":"動画の一部をGIFアニメに。開始・終了位置、幅、なめらかさを選べます。無料で透かしなし、動画のアップロードも不要です。","intent":"tool:video-a-gif","source":"base","split":"train"}
+{"text":"動画を結合","intent":"tool:unir-videos","source":"base","split":"train"}
+{"text":"複数の動画を1本に","intent":"tool:unir-videos","source":"base","split":"train"}
+{"text":"動画を結合する3つのステップ","intent":"tool:unir-videos","source":"base","split":"train"}
+{"text":"2本以上の動画を1本にまとめ、矢印で順番を並べ替え。一度に20本まで。無料で透かしなし、動画をサーバーにアップロードしません。","intent":"tool:unir-videos","source":"base","split":"train"}
+{"text":"ファイル名の一括変更","intent":"tool:renombrar-archivos","source":"base","split":"train"}
+{"text":"多数のファイル名を一括変更","intent":"tool:renombrar-archivos","source":"base","split":"train"}
+{"text":"複数ファイルの名前を変える3つのステップ","intent":"tool:renombrar-archivos","source":"base","split":"train"}
+{"text":"たくさんのファイル名を一度に変更：検索と置換、先頭・末尾への文字追加、連番、大文字・小文字。無料で、ファイルのアップロードは不要です。","intent":"tool:renombrar-archivos","source":"base","split":"train"}
+{"text":"画像をBMPに","intent":"tool:imagen-a-bmp","source":"base","split":"train"}
+{"text":"無圧縮のビットマップ","intent":"tool:imagen-a-bmp","source":"base","split":"train"}
+{"text":"画像をBMPに変換する3つのステップ","intent":"tool:imagen-a-bmp","source":"base","split":"train"}
+{"text":"JPG・PNG・WebPの画像を、一部のソフトや機器が必要とする無圧縮ビットマップのBMPに変換。複数まとめて、無料でアップロード不要。","intent":"tool:imagen-a-bmp","source":"base","split":"train"}

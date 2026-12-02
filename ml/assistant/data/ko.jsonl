@@ -1,0 +1,868 @@
+{"text":"안녕하세요","intent":"hola","source":"base","split":"train"}
+{"text":"안녕","intent":"hola","source":"base","split":"train"}
+{"text":"반가워요","intent":"hola","source":"base","split":"train"}
+{"text":"좋은 아침","intent":"hola","source":"base","split":"train"}
+{"text":"감사합니다","intent":"gracias","source":"base","split":"train"}
+{"text":"고마워요","intent":"gracias","source":"base","split":"train"}
+{"text":"완벽해요","intent":"gracias","source":"base","split":"train"}
+{"text":"좋아요","intent":"gracias","source":"base","split":"train"}
+{"text":"무엇을 할 수 있나요","intent":"ayuda","source":"base","split":"train"}
+{"text":"도움말","intent":"ayuda","source":"base","split":"train"}
+{"text":"어떻게 도와줄 수 있나요","intent":"ayuda","source":"base","split":"train"}
+{"text":"DocuSmart가 뭐예요","intent":"que-es","source":"base","split":"train"}
+{"text":"DocuSmart는 무엇을 하나요","intent":"que-es","source":"base","split":"train"}
+{"text":"DocuSmart의 용도","intent":"que-es","source":"base","split":"train"}
+{"text":"웹사이트와 앱의 차이","intent":"web-vs-app","source":"base","split":"train"}
+{"text":"웹 또는 앱","intent":"web-vs-app","source":"base","split":"train"}
+{"text":"앱을 설치하는 이유","intent":"web-vs-app","source":"base","split":"train"}
+{"text":"내 파일이 서버에 업로드되나요","intent":"privacidad","source":"base","split":"train"}
+{"text":"안전한가요","intent":"privacidad","source":"base","split":"train"}
+{"text":"개인정보","intent":"privacidad","source":"base","split":"train"}
+{"text":"내 문서를 보나요","intent":"privacidad","source":"base","split":"train"}
+{"text":"내 데이터는 안전한가요","intent":"privacidad","source":"base","split":"train"}
+{"text":"신분증 문서도 안전한가요","intent":"privacidad","source":"base","split":"train"}
+{"text":"쿠키를 사용하나요","intent":"analitica","source":"base","split":"train"}
+{"text":"분석","intent":"analitica","source":"base","split":"train"}
+{"text":"저를 추적하나요","intent":"analitica","source":"base","split":"train"}
+{"text":"어떤 데이터를 수집하나요","intent":"analitica","source":"base","split":"train"}
+{"text":"브라우저에 무엇이 저장되나요","intent":"datos-guardados","source":"base","split":"train"}
+{"text":"기록","intent":"datos-guardados","source":"base","split":"train"}
+{"text":"내 데이터 삭제 방법","intent":"datos-guardados","source":"base","split":"train"}
+{"text":"계정이 필요한가요","intent":"sin-cuenta","source":"base","split":"train"}
+{"text":"가입해야 하나요","intent":"sin-cuenta","source":"base","split":"train"}
+{"text":"로그인","intent":"sin-cuenta","source":"base","split":"train"}
+{"text":"회원가입 해야 돼요","intent":"sin-cuenta","source":"base","split":"train"}
+{"text":"아이디랑 비밀번호가 필요해요","intent":"sin-cuenta","source":"base","split":"train"}
+{"text":"로그인 없이 쓸 수 있나요","intent":"sin-cuenta","source":"base","split":"train"}
+{"text":"계정 만들어야 하나요","intent":"sin-cuenta","source":"base","split":"train"}
+{"text":"무료인가요","intent":"precio","source":"base","split":"train"}
+{"text":"얼마예요","intent":"precio","source":"base","split":"train"}
+{"text":"가격","intent":"precio","source":"base","split":"train"}
+{"text":"돈을 내야 하나요","intent":"precio","source":"base","split":"train"}
+{"text":"프리미엄에 무엇이 포함되나요","intent":"premium","source":"base","split":"train"}
+{"text":"프리미엄","intent":"premium","source":"base","split":"train"}
+{"text":"구독","intent":"premium","source":"base","split":"train"}
+{"text":"무료 체험","intent":"prueba","source":"base","split":"train"}
+{"text":"프리미엄 체험","intent":"prueba","source":"base","split":"train"}
+{"text":"무료 기간","intent":"prueba","source":"base","split":"train"}
+{"text":"구독 취소 방법","intent":"cancelar","source":"base","split":"train"}
+{"text":"프리미엄 취소","intent":"cancelar","source":"base","split":"train"}
+{"text":"환불","intent":"cancelar","source":"base","split":"train"}
+{"text":"사용 한도","intent":"limites","source":"base","split":"train"}
+{"text":"몇 번 쓸 수 있나요","intent":"limites","source":"base","split":"train"}
+{"text":"일일 한도","intent":"limites","source":"base","split":"train"}
+{"text":"최대 파일 크기","intent":"tamano","source":"base","split":"train"}
+{"text":"파일이 너무 커요","intent":"tamano","source":"base","split":"train"}
+{"text":"크기 제한","intent":"tamano","source":"base","split":"train"}
+{"text":"파일 용량이 커요","intent":"tamano","source":"base","split":"train"}
+{"text":"용량 제한 있나요","intent":"tamano","source":"base","split":"train"}
+{"text":"큰 파일이 안 올라가요","intent":"tamano","source":"base","split":"train"}
+{"text":"최대 용량이 얼마예요","intent":"tamano","source":"base","split":"train"}
+{"text":"느려요","intent":"lento","source":"base","split":"train"}
+{"text":"오래 걸려요","intent":"lento","source":"base","split":"train"}
+{"text":"멈췄어요","intent":"lento","source":"base","split":"train"}
+{"text":"응답이 없어요","intent":"lento","source":"base","split":"train"}
+{"text":"계속 로딩 중이에요","intent":"lento","source":"base","split":"train"}
+{"text":"페이지가 버벅여요","intent":"lento","source":"base","split":"train"}
+{"text":"브라우저가 멈춰요","intent":"lento","source":"base","split":"train"}
+{"text":"처리가 안 끝나요","intent":"lento","source":"base","split":"train"}
+{"text":"인터넷 없이 되나요","intent":"offline","source":"base","split":"train"}
+{"text":"인터넷이 필요한가요","intent":"offline","source":"base","split":"train"}
+{"text":"오프라인","intent":"offline","source":"base","split":"train"}
+{"text":"인터넷 없어도 돼요","intent":"offline","source":"base","split":"train"}
+{"text":"와이파이 없이 되나요","intent":"offline","source":"base","split":"train"}
+{"text":"데이터 없이 쓸 수 있나요","intent":"offline","source":"base","split":"train"}
+{"text":"오프라인에서 써도 되나요","intent":"offline","source":"base","split":"train"}
+{"text":"휴대폰에서 되나요","intent":"celular","source":"base","split":"train"}
+{"text":"스마트폰에서 쓸 수 있나요","intent":"celular","source":"base","split":"train"}
+{"text":"태블릿","intent":"celular","source":"base","split":"train"}
+{"text":"아이폰 앱이 있나요","intent":"iphone","source":"base","split":"train"}
+{"text":"ios","intent":"iphone","source":"base","split":"train"}
+{"text":"아이패드","intent":"iphone","source":"base","split":"train"}
+{"text":"앱스토어","intent":"iphone","source":"base","split":"train"}
+{"text":"아이폰에서 되나요","intent":"iphone","source":"base","split":"train"}
+{"text":"아이패드에서 써도 되나요","intent":"iphone","source":"base","split":"train"}
+{"text":"iOS 앱 있나요","intent":"iphone","source":"base","split":"train"}
+{"text":"애플 폰에서 쓸 수 있나요","intent":"iphone","source":"base","split":"train"}
+{"text":"앱 다운로드","intent":"app-android","source":"base","split":"train"}
+{"text":"앱은 어디서 받나요","intent":"app-android","source":"base","split":"train"}
+{"text":"구글 플레이","intent":"app-android","source":"base","split":"train"}
+{"text":"안드로이드 앱","intent":"app-android","source":"base","split":"train"}
+{"text":"플레이스토어에 있나요","intent":"app-android","source":"base","split":"train"}
+{"text":"휴대폰 앱 있어요","intent":"app-android","source":"base","split":"train"}
+{"text":"앱 설치하고 싶어요","intent":"app-android","source":"base","split":"train"}
+{"text":"안드로이드용 앱 있나요","intent":"app-android","source":"base","split":"train"}
+{"text":"보안 폴더","intent":"carpeta-segura","source":"base","split":"train"}
+{"text":"PIN으로 파일 보관","intent":"carpeta-segura","source":"base","split":"train"}
+{"text":"문서 숨기기","intent":"carpeta-segura","source":"base","split":"train"}
+{"text":"어떤 브라우저를 써야 하나요","intent":"navegador","source":"base","split":"train"}
+{"text":"지원 브라우저","intent":"navegador","source":"base","split":"train"}
+{"text":"내 브라우저에서 안 돼요","intent":"navegador","source":"base","split":"train"}
+{"text":"언어 바꾸기","intent":"idiomas","source":"base","split":"train"}
+{"text":"지원 언어","intent":"idiomas","source":"base","split":"train"}
+{"text":"언어","intent":"idiomas","source":"base","split":"train"}
+{"text":"다크 모드","intent":"apariencia","source":"base","split":"train"}
+{"text":"테마 바꾸기","intent":"apariencia","source":"base","split":"train"}
+{"text":"강조 색상","intent":"apariencia","source":"base","split":"train"}
+{"text":"글자 크기","intent":"apariencia","source":"base","split":"train"}
+{"text":"애니메이션 배경","intent":"apariencia","source":"base","split":"train"}
+{"text":"어떤 형식으로 변환할 수 있나요","intent":"formatos","source":"base","split":"train"}
+{"text":"지원 형식","intent":"formatos","source":"base","split":"train"}
+{"text":"무엇을 변환할 수 있나요","intent":"formatos","source":"base","split":"train"}
+{"text":"문서 열기","intent":"abrir-documento","source":"base","split":"train"}
+{"text":"PDF 보기","intent":"abrir-documento","source":"base","split":"train"}
+{"text":"뷰어","intent":"abrir-documento","source":"base","split":"train"}
+{"text":"파일 열기","intent":"abrir-documento","source":"base","split":"train"}
+{"text":"학습 모드","intent":"estudio","source":"base","split":"train"}
+{"text":"공부","intent":"estudio","source":"base","split":"train"}
+{"text":"소리 내어 읽기","intent":"lectura","source":"base","split":"train"}
+{"text":"문서 듣기","intent":"lectura","source":"base","split":"train"}
+{"text":"PDF를 읽어 줘","intent":"lectura","source":"base","split":"train"}
+{"text":"목소리가 안 들려요","intent":"voz-no-funciona","source":"base","split":"train"}
+{"text":"소리 내어 읽지 않아요","intent":"voz-no-funciona","source":"base","split":"train"}
+{"text":"소리가 안 나요","intent":"voz-no-funciona","source":"base","split":"train"}
+{"text":"읽어주기가 안 돼요","intent":"voz-no-funciona","source":"base","split":"train"}
+{"text":"음성이 안 나와요","intent":"voz-no-funciona","source":"base","split":"train"}
+{"text":"목소리가 없어요","intent":"voz-no-funciona","source":"base","split":"train"}
+{"text":"읽기 버튼 눌러도 조용해요","intent":"voz-no-funciona","source":"base","split":"train"}
+{"text":"메모하기","intent":"notas","source":"base","split":"train"}
+{"text":"메모","intent":"notas","source":"base","split":"train"}
+{"text":"노트","intent":"notas","source":"base","split":"train"}
+{"text":"뽀모도로","intent":"pomodoro","source":"base","split":"train"}
+{"text":"타이머","intent":"pomodoro","source":"base","split":"train"}
+{"text":"집중하기","intent":"pomodoro","source":"base","split":"train"}
+{"text":"QR 읽기","intent":"qr-leer","source":"base","split":"train"}
+{"text":"QR 코드 스캔","intent":"qr-leer","source":"base","split":"train"}
+{"text":"QR 리더","intent":"qr-leer","source":"base","split":"train"}
+{"text":"비밀번호 QR","intent":"qr-protegido","source":"base","split":"train"}
+{"text":"보호된 QR","intent":"qr-protegido","source":"base","split":"train"}
+{"text":"비공개 QR","intent":"qr-protegido","source":"base","split":"train"}
+{"text":"QR 기록","intent":"qr-historial","source":"base","split":"train"}
+{"text":"내가 만든 QR","intent":"qr-historial","source":"base","split":"train"}
+{"text":"PDF에 비밀번호가 있어요","intent":"pdf-protegido","source":"base","split":"train"}
+{"text":"잠긴 PDF","intent":"pdf-protegido","source":"base","split":"train"}
+{"text":"PDF가 안 열려요","intent":"pdf-protegido","source":"base","split":"train"}
+{"text":"PDF 열 때 비밀번호를 물어봐요","intent":"pdf-protegido","source":"base","split":"train"}
+{"text":"암호 걸린 PDF","intent":"pdf-protegido","source":"base","split":"train"}
+{"text":"PDF 암호 때문에 못 열어요","intent":"pdf-protegido","source":"base","split":"train"}
+{"text":"손상된 PDF","intent":"pdf-danado","source":"base","split":"train"}
+{"text":"PDF가 열리지 않아요","intent":"pdf-danado","source":"base","split":"train"}
+{"text":"깨진 PDF","intent":"pdf-danado","source":"base","split":"train"}
+{"text":"PDF가 깨졌어요","intent":"pdf-danado","source":"base","split":"train"}
+{"text":"PDF 열면 오류가 나요","intent":"pdf-danado","source":"base","split":"train"}
+{"text":"파일이 손상됐대요","intent":"pdf-danado","source":"base","split":"train"}
+{"text":"파일이 안 열려요","intent":"pdf-danado","source":"base","split":"train"}
+{"text":"다운로드가 안 돼요","intent":"descarga","source":"base","split":"train"}
+{"text":"파일은 어디 있나요","intent":"descarga","source":"base","split":"train"}
+{"text":"결과 저장 방법","intent":"descarga","source":"base","split":"train"}
+{"text":"다운로드가 안 받아져요","intent":"descarga","source":"base","split":"train"}
+{"text":"저장된 파일을 못 찾겠어요","intent":"descarga","source":"base","split":"train"}
+{"text":"다운로드 버튼이 안 눌려요","intent":"descarga","source":"base","split":"train"}
+{"text":"다운로드 폴더에 없어요","intent":"descarga","source":"base","split":"train"}
+{"text":"파일 공유","intent":"compartir","source":"base","split":"train"}
+{"text":"왓츠앱으로 보내기","intent":"compartir","source":"base","split":"train"}
+{"text":"이메일로 보내기","intent":"compartir","source":"base","split":"train"}
+{"text":"DocuSmart Desktop이 뭔가요","intent":"desktop","source":"base","split":"train"}
+{"text":"컴퓨터에 설치","intent":"desktop","source":"base","split":"train"}
+{"text":"PC용 다운로드","intent":"desktop","source":"base","split":"train"}
+{"text":"윈도우용 프로그램","intent":"desktop","source":"base","split":"train"}
+{"text":"데스크톱 앱","intent":"desktop","source":"base","split":"train"}
+{"text":"데스크톱 버전","intent":"desktop","source":"base","split":"train"}
+{"text":"DocuSmart Desktop 설치 방법","intent":"desktop","source":"base","split":"train"}
+{"text":"mac용 프로그램","intent":"desktop","source":"base","split":"train"}
+{"text":"linux용 앱","intent":"desktop","source":"base","split":"train"}
+{"text":"mac에 설치","intent":"desktop","source":"base","split":"train"}
+{"text":"바탕화면에 아이콘 만들기","intent":"desktop-icono","source":"base","split":"train"}
+{"text":"바탕화면 바로가기","intent":"desktop-icono","source":"base","split":"train"}
+{"text":"작업 표시줄에 고정","intent":"desktop-icono","source":"base","split":"train"}
+{"text":"바탕화면 아이콘 옵션이 없어요","intent":"desktop-icono","source":"base","split":"train"}
+{"text":"dock에 추가","intent":"desktop-icono","source":"base","split":"train"}
+{"text":"dock 아이콘","intent":"desktop-icono","source":"base","split":"train"}
+{"text":"linux 패널에 고정","intent":"desktop-icono","source":"base","split":"train"}
+{"text":"DocuSmart Desktop 업데이트 방법","intent":"desktop-actualizar","source":"base","split":"train"}
+{"text":"데스크톱 버전 업데이트","intent":"desktop-actualizar","source":"base","split":"train"}
+{"text":"두 번 설치됐어요","intent":"desktop-actualizar","source":"base","split":"train"}
+{"text":"창이 여러 개 열려요","intent":"desktop-actualizar","source":"base","split":"train"}
+{"text":"DocuSmart Desktop 삭제","intent":"desktop-actualizar","source":"base","split":"train"}
+{"text":"새 버전이 있어요","intent":"desktop-actualizar","source":"base","split":"train"}
+{"text":"가이드가 있나요","intent":"guias","source":"base","split":"train"}
+{"text":"튜토리얼","intent":"guias","source":"base","split":"train"}
+{"text":"단계별 가이드","intent":"guias","source":"base","split":"train"}
+{"text":"사용 설명서","intent":"guias","source":"base","split":"train"}
+{"text":"사용법","intent":"guias","source":"base","split":"train"}
+{"text":"DocuSmart 사용법","intent":"guias","source":"base","split":"train"}
+{"text":"DocuSmart 배우기","intent":"guias","source":"base","split":"train"}
+{"text":"가이드는 어디 있나요","intent":"guias","source":"base","split":"train"}
+{"text":"구글 드라이브에 저장","intent":"guardar-nube","source":"base","split":"train"}
+{"text":"dropbox에 저장","intent":"guardar-nube","source":"base","split":"train"}
+{"text":"클라우드에 업로드","intent":"guardar-nube","source":"base","split":"train"}
+{"text":"드라이브에 저장","intent":"guardar-nube","source":"base","split":"train"}
+{"text":"드롭박스로 보내기","intent":"guardar-nube","source":"base","split":"train"}
+{"text":"드라이브 어디에 저장되나요","intent":"guardar-nube","source":"base","split":"train"}
+{"text":"DocuSmart 폴더","intent":"guardar-nube","source":"base","split":"train"}
+{"text":"구글 계정에 저장","intent":"guardar-nube","source":"base","split":"train"}
+{"text":"DocuSmart의 구글 드라이브 접근 해제","intent":"nube-permisos","source":"base","split":"train"}
+{"text":"dropbox 권한 취소","intent":"nube-permisos","source":"base","split":"train"}
+{"text":"DocuSmart가 내 드라이브 전체를 보나요","intent":"nube-permisos","source":"base","split":"train"}
+{"text":"어떤 권한이 필요한가요","intent":"nube-permisos","source":"base","split":"train"}
+{"text":"구글 드라이브 연결 해제","intent":"nube-permisos","source":"base","split":"train"}
+{"text":"앱 연결 전 dropbox 경고","intent":"nube-permisos","source":"base","split":"train"}
+{"text":"파일 이름을 바꾸고 싶어요","intent":"renombrar","source":"base","split":"train"}
+{"text":"파일 이름 바꾸기","intent":"renombrar","source":"base","split":"train"}
+{"text":"pdf 이름 변경","intent":"renombrar","source":"base","split":"train"}
+{"text":"파일명 변경","intent":"renombrar","source":"base","split":"train"}
+{"text":"파일 이름 정하기","intent":"renombrar","source":"base","split":"train"}
+{"text":"다른 이름으로 다운로드돼요","intent":"renombrar","source":"base","split":"train"}
+{"text":"결과 파일 이름 바꾸는 법","intent":"renombrar","source":"base","split":"train"}
+{"text":"링크를 누르면 앱이 열려요","intent":"abrir-en-app","source":"base","split":"train"}
+{"text":"링크를 앱에서 열기","intent":"abrir-en-app","source":"base","split":"train"}
+{"text":"앱이 열리지 않게 하고 싶어요","intent":"abrir-en-app","source":"base","split":"train"}
+{"text":"앱 대신 브라우저에서 열기","intent":"abrir-en-app","source":"base","split":"train"}
+{"text":"링크가 앱으로 이동해요","intent":"abrir-en-app","source":"base","split":"train"}
+{"text":"왜 광고가 있나요","intent":"publicidad","source":"base","split":"train"}
+{"text":"광고","intent":"publicidad","source":"base","split":"train"}
+{"text":"광고 없애기","intent":"publicidad","source":"base","split":"train"}
+{"text":"광고가 내 파일을 보나요","intent":"publicidad","source":"base","split":"train"}
+{"text":"개인정보 및 쿠키","intent":"publicidad","source":"base","split":"train"}
+{"text":"adsense","intent":"publicidad","source":"base","split":"train"}
+{"text":"해시 계산","intent":"tool:calcular-hash","source":"base","split":"train"}
+{"text":"sha256","intent":"tool:calcular-hash","source":"base","split":"train"}
+{"text":"md5","intent":"tool:calcular-hash","source":"base","split":"train"}
+{"text":"checksum","intent":"tool:calcular-hash","source":"base","split":"train"}
+{"text":"체크섬","intent":"tool:calcular-hash","source":"base","split":"train"}
+{"text":"파일 무결성 확인","intent":"tool:calcular-hash","source":"base","split":"train"}
+{"text":"파일이 수정됐는지 확인","intent":"tool:calcular-hash","source":"base","split":"train"}
+{"text":"두 파일 비교","intent":"tool:calcular-hash","source":"base","split":"train"}
+{"text":"문서 디지털 지문","intent":"tool:calcular-hash","source":"base","split":"train"}
+{"text":"무결성 인증서","intent":"tool:calcular-hash","source":"base","split":"train"}
+{"text":"해시 계산 및 검증(SHA-256, MD5)","intent":"tool:calcular-hash","source":"base","split":"train"}
+{"text":"파일의 디지털 지문","intent":"tool:calcular-hash","source":"base","split":"train"}
+{"text":"파일 해시를 계산하거나 검증하는 3단계","intent":"tool:calcular-hash","source":"base","split":"train"}
+{"text":"어떤 파일이든 SHA-256, SHA-512, SHA-1, MD5 해시를 계산하고, 일치하는지 검증하거나 두 파일을 비교하세요. 무료이며 업로드 없이 모든 처리가 브라우저에서 이루어집니다.","intent":"tool:calcular-hash","source":"base","split":"train"}
+{"text":"파일이 변조되지 않았는지 확인","intent":"tool:calcular-hash","source":"base","split":"train"}
+{"text":"파일 SHA256이나 MD5 값 구하기","intent":"tool:calcular-hash","source":"base","split":"train"}
+{"text":"사진 배경 지우기","intent":"tool:quitar-fondo","source":"base","split":"train"}
+{"text":"배경 제거","intent":"tool:quitar-fondo","source":"base","split":"train"}
+{"text":"투명 배경","intent":"tool:quitar-fondo","source":"base","split":"train"}
+{"text":"사진에서 사람 잘라내기","intent":"tool:quitar-fondo","source":"base","split":"train"}
+{"text":"배경 없는 png","intent":"tool:quitar-fondo","source":"base","split":"train"}
+{"text":"사진 배경 흰색으로","intent":"tool:quitar-fondo","source":"base","split":"train"}
+{"text":"이미지 배경 삭제","intent":"tool:quitar-fondo","source":"base","split":"train"}
+{"text":"remove background","intent":"tool:quitar-fondo","source":"base","split":"train"}
+{"text":"이미지 배경 제거","intent":"tool:quitar-fondo","source":"base","split":"train"}
+{"text":"AI로 잘라내기, 사진 업로드 없이","intent":"tool:quitar-fondo","source":"base","split":"train"}
+{"text":"이미지 배경을 제거하는 3단계","intent":"tool:quitar-fondo","source":"base","split":"train"}
+{"text":"브라우저에서 작동하는 AI로 사람, 제품, 동물 사진의 배경을 지우세요. 투명 PNG 또는 색상 배경, 무료이며 아무것도 업로드하지 않습니다.","intent":"tool:quitar-fondo","source":"base","split":"train"}
+{"text":"로고나 상품 사진 배경을 투명하게","intent":"tool:quitar-fondo","source":"base","split":"train"}
+{"text":"누끼 따기","intent":"tool:quitar-fondo","source":"base","split":"train"}
+{"text":"증명사진","intent":"tool:foto-tamano-documento","source":"base","split":"train"}
+{"text":"여권 사진","intent":"tool:foto-tamano-documento","source":"base","split":"train"}
+{"text":"비자 사진","intent":"tool:foto-tamano-documento","source":"base","split":"train"}
+{"text":"흰 배경 사진","intent":"tool:foto-tamano-documento","source":"base","split":"train"}
+{"text":"3x4 사진","intent":"tool:foto-tamano-documento","source":"base","split":"train"}
+{"text":"신분증 사진","intent":"tool:foto-tamano-documento","source":"base","split":"train"}
+{"text":"여권 사진 규격","intent":"tool:foto-tamano-documento","source":"base","split":"train"}
+{"text":"passport photo","intent":"tool:foto-tamano-documento","source":"base","split":"train"}
+{"text":"증명사진·여권사진","intent":"tool:foto-tamano-documento","source":"base","split":"train"}
+{"text":"여권, 비자, 신분증용","intent":"tool:foto-tamano-documento","source":"base","split":"train"}
+{"text":"여권사진을 만드는 3단계","intent":"tool:foto-tamano-documento","source":"base","split":"train"}
+{"text":"여권, 비자, 신분증용 사진을 만드세요. 35 × 45 mm, 2 × 2 in, 30 × 40 mm 등 원하는 크기, 흰색 배경, 10 × 15 cm 인쇄용 시트까지. 무료이며 업로드 없이.","intent":"tool:foto-tamano-documento","source":"base","split":"train"}
+{"text":"주민등록증 사진","intent":"tool:foto-tamano-documento","source":"base","split":"train"}
+{"text":"흰 배경 사진 필요해요","intent":"tool:foto-tamano-documento","source":"base","split":"train"}
+{"text":"반명함 사진 3x4","intent":"tool:foto-tamano-documento","source":"base","split":"train"}
+{"text":"heic jpg 변환","intent":"tool:heic-a-jpg","source":"base","split":"train"}
+{"text":"heic 변환","intent":"tool:heic-a-jpg","source":"base","split":"train"}
+{"text":"heic 파일 열기","intent":"tool:heic-a-jpg","source":"base","split":"train"}
+{"text":"아이폰 사진 윈도우","intent":"tool:heic-a-jpg","source":"base","split":"train"}
+{"text":"아이폰 사진 jpg로 변환","intent":"tool:heic-a-jpg","source":"base","split":"train"}
+{"text":"heif 파일","intent":"tool:heic-a-jpg","source":"base","split":"train"}
+{"text":"아이폰 사진이 안 열려요","intent":"tool:heic-a-jpg","source":"base","split":"train"}
+{"text":"heic to jpg","intent":"tool:heic-a-jpg","source":"base","split":"train"}
+{"text":"HEIC를 JPG로","intent":"tool:heic-a-jpg","source":"base","split":"train"}
+{"text":"아이폰 사진을 JPG로","intent":"tool:heic-a-jpg","source":"base","split":"train"}
+{"text":"HEIC를 JPG로 변환하는 3단계","intent":"tool:heic-a-jpg","source":"base","split":"train"}
+{"text":"아이폰 HEIC 사진을 브라우저에서 JPG나 PNG로 바꾸세요. 여러 장을 한 번에, 화질 조절 가능, 무료, 사진 업로드 없음.","intent":"tool:heic-a-jpg","source":"base","split":"train"}
+{"text":"아이폰 사진이 컴퓨터에서 안 열려요","intent":"tool:heic-a-jpg","source":"base","split":"train"}
+{"text":"사이트가 heic 사진을 안 받아줘요","intent":"tool:heic-a-jpg","source":"base","split":"train"}
+{"text":"사진 워터마크","intent":"tool:marca-de-agua-imagen","source":"base","split":"train"}
+{"text":"사진에 로고 넣기","intent":"tool:marca-de-agua-imagen","source":"base","split":"train"}
+{"text":"이미지 워터마크","intent":"tool:marca-de-agua-imagen","source":"base","split":"train"}
+{"text":"사진 보호하기","intent":"tool:marca-de-agua-imagen","source":"base","split":"train"}
+{"text":"사진에 이름 넣기","intent":"tool:marca-de-agua-imagen","source":"base","split":"train"}
+{"text":"여러 사진에 워터마크","intent":"tool:marca-de-agua-imagen","source":"base","split":"train"}
+{"text":"watermark","intent":"tool:marca-de-agua-imagen","source":"base","split":"train"}
+{"text":"이미지에 워터마크 넣기","intent":"tool:marca-de-agua-imagen","source":"base","split":"train"}
+{"text":"사진에 텍스트나 로고","intent":"tool:marca-de-agua-imagen","source":"base","split":"train"}
+{"text":"사진에 워터마크를 넣는 3단계","intent":"tool:marca-de-agua-imagen","source":"base","split":"train"}
+{"text":"브라우저에서 사진에 이름이나 로고를 넣으세요. 위치, 크기, 불투명도, 바둑판식까지 여러 장에 한 번에. 무료이며 업로드가 필요 없습니다.","intent":"tool:marca-de-agua-imagen","source":"base","split":"train"}
+{"text":"사진에 내 이름이나 로고 넣기","intent":"tool:marca-de-agua-imagen","source":"base","split":"train"}
+{"text":"사진 무단 도용 막기","intent":"tool:marca-de-agua-imagen","source":"base","split":"train"}
+{"text":"사진 밝기 조정","intent":"tool:ajustar-imagen","source":"base","split":"train"}
+{"text":"어두운 사진 밝게","intent":"tool:ajustar-imagen","source":"base","split":"train"}
+{"text":"대비 높이기","intent":"tool:ajustar-imagen","source":"base","split":"train"}
+{"text":"사진 흑백으로","intent":"tool:ajustar-imagen","source":"base","split":"train"}
+{"text":"비뚤어진 사진 바로잡기","intent":"tool:ajustar-imagen","source":"base","split":"train"}
+{"text":"이미지 채도","intent":"tool:ajustar-imagen","source":"base","split":"train"}
+{"text":"사진 보정","intent":"tool:ajustar-imagen","source":"base","split":"train"}
+{"text":"이미지 조정","intent":"tool:ajustar-imagen","source":"base","split":"train"}
+{"text":"밝기, 대비, 색상, 수평 맞추기","intent":"tool:ajustar-imagen","source":"base","split":"train"}
+{"text":"사진의 밝기와 색상을 조정하는 3단계","intent":"tool:ajustar-imagen","source":"base","split":"train"}
+{"text":"브라우저에서 사진을 보정하세요. 밝기, 대비, 채도, 흑백, 수평 맞추기를 미리보기와 함께 여러 장에 한 번에. 무료이며 업로드가 필요 없습니다.","intent":"tool:ajustar-imagen","source":"base","split":"train"}
+{"text":"어두운 사진 밝게 하기","intent":"tool:ajustar-imagen","source":"base","split":"train"}
+{"text":"밝기나 대비 올리기","intent":"tool:ajustar-imagen","source":"base","split":"train"}
+{"text":"사진을 회색조로","intent":"tool:ajustar-imagen","source":"base","split":"train"}
+{"text":"gif로 변환","intent":"tool:imagen-a-gif","source":"base","split":"train"}
+{"text":"png를 gif로","intent":"tool:imagen-a-gif","source":"base","split":"train"}
+{"text":"jpg를 gif로","intent":"tool:imagen-a-gif","source":"base","split":"train"}
+{"text":"이미지를 gif로","intent":"tool:imagen-a-gif","source":"base","split":"train"}
+{"text":"사진을 gif로","intent":"tool:imagen-a-gif","source":"base","split":"train"}
+{"text":"이미지를 GIF로 변환","intent":"tool:imagen-a-gif","source":"base","split":"train"}
+{"text":"이미지를 GIF로 변환하는 3단계","intent":"tool:imagen-a-gif","source":"base","split":"train"}
+{"text":"JPG, PNG, WebP 이미지를 투명도를 유지한 채 브라우저에서 GIF로 변환하세요. 여러 장을 한 번에, 무료로 사진 업로드 없이.","intent":"tool:imagen-a-gif","source":"base","split":"train"}
+{"text":"사진 여러 장으로 움짤 만들기","intent":"tool:imagen-a-gif","source":"base","split":"train"}
+{"text":"이미지 이어서 움직이는 GIF","intent":"tool:imagen-a-gif","source":"base","split":"train"}
+{"text":"avif로 변환","intent":"tool:imagen-a-avif","source":"base","split":"train"}
+{"text":"jpg를 avif로","intent":"tool:imagen-a-avif","source":"base","split":"train"}
+{"text":"png를 avif로","intent":"tool:imagen-a-avif","source":"base","split":"train"}
+{"text":"이미지를 avif로","intent":"tool:imagen-a-avif","source":"base","split":"train"}
+{"text":"avif 형식","intent":"tool:imagen-a-avif","source":"base","split":"train"}
+{"text":"이미지를 AVIF로 변환","intent":"tool:imagen-a-avif","source":"base","split":"train"}
+{"text":"이미지를 AVIF로 변환하는 3단계","intent":"tool:imagen-a-avif","source":"base","split":"train"}
+{"text":"웹에서 가장 가벼운 형식인 AVIF로 이미지를 브라우저에서 변환하세요. 투명도 지원, 여러 장을 한 번에, 무료로 업로드 없이.","intent":"tool:imagen-a-avif","source":"base","split":"train"}
+{"text":"사진을 AVIF 형식으로 변환","intent":"tool:imagen-a-avif","source":"base","split":"train"}
+{"text":"차세대 포맷 AVIF로 저장","intent":"tool:imagen-a-avif","source":"base","split":"train"}
+{"text":"파비콘 만들기","intent":"tool:png-a-ico","source":"base","split":"train"}
+{"text":"png를 ico로","intent":"tool:png-a-ico","source":"base","split":"train"}
+{"text":"ico로 변환","intent":"tool:png-a-ico","source":"base","split":"train"}
+{"text":"웹사이트 아이콘","intent":"tool:png-a-ico","source":"base","split":"train"}
+{"text":"favicon.ico","intent":"tool:png-a-ico","source":"base","split":"train"}
+{"text":"PNG를 ICO로(파비콘)","intent":"tool:png-a-ico","source":"base","split":"train"}
+{"text":".ico 파비콘 만들기","intent":"tool:png-a-ico","source":"base","split":"train"}
+{"text":".ico 파비콘을 만드는 3단계","intent":"tool:png-a-ico","source":"base","split":"train"}
+{"text":"PNG, JPG, SVG로 웹사이트 파비콘을 만드세요. 16~256 px 크기가 담긴 .ico를 브라우저에서 무료로, 로고 업로드 없이 만듭니다.","intent":"tool:png-a-ico","source":"base","split":"train"}
+{"text":"웹사이트용 .ico 아이콘","intent":"tool:png-a-ico","source":"base","split":"train"}
+{"text":"svg를 png로","intent":"tool:svg-a-png","source":"base","split":"train"}
+{"text":"svg 변환","intent":"tool:svg-a-png","source":"base","split":"train"}
+{"text":"svg 파일 열기","intent":"tool:svg-a-png","source":"base","split":"train"}
+{"text":"svg를 이미지로","intent":"tool:svg-a-png","source":"base","split":"train"}
+{"text":"svg 로고를 png로","intent":"tool:svg-a-png","source":"base","split":"train"}
+{"text":"SVG를 PNG로 변환","intent":"tool:svg-a-png","source":"base","split":"train"}
+{"text":"SVG를 PNG로 변환하는 3단계","intent":"tool:svg-a-png","source":"base","split":"train"}
+{"text":"SVG 그림과 로고를 배경이 투명한 고해상도 PNG로 브라우저에서 변환하세요. 여러 파일을 한 번에, 무료로 업로드 없이.","intent":"tool:svg-a-png","source":"base","split":"train"}
+{"text":"SVG를 일반 이미지로","intent":"tool:svg-a-png","source":"base","split":"train"}
+{"text":"tiff를 jpg로","intent":"tool:tiff-a-jpg","source":"base","split":"train"}
+{"text":"tif를 jpg로","intent":"tool:tiff-a-jpg","source":"base","split":"train"}
+{"text":"tiff 변환","intent":"tool:tiff-a-jpg","source":"base","split":"train"}
+{"text":"tif 파일 열기","intent":"tool:tiff-a-jpg","source":"base","split":"train"}
+{"text":"tiff 스캔","intent":"tool:tiff-a-jpg","source":"base","split":"train"}
+{"text":"TIFF를 JPG로 변환","intent":"tool:tiff-a-jpg","source":"base","split":"train"}
+{"text":"TIFF를 JPG로 변환하는 3단계","intent":"tool:tiff-a-jpg","source":"base","split":"train"}
+{"text":"TIFF 스캔과 사진을 브라우저에서 JPG로 바꿔 어디서나 열고 보내세요. 여러 파일을 한 번에, 무료로 업로드 없이.","intent":"tool:tiff-a-jpg","source":"base","split":"train"}
+{"text":"TIFF 파일이 안 열림","intent":"tool:tiff-a-jpg","source":"base","split":"train"}
+{"text":"일정","intent":"agenda","source":"base","split":"train"}
+{"text":"캘린더","intent":"agenda","source":"base","split":"train"}
+{"text":"시험 알림","intent":"agenda","source":"base","split":"train"}
+{"text":"과제 마감 기록","intent":"agenda","source":"base","split":"train"}
+{"text":"이벤트","intent":"agenda","source":"base","split":"train"}
+{"text":"outlook으로 내보내기","intent":"agenda","source":"base","split":"train"}
+{"text":"ics 파일","intent":"agenda","source":"base","split":"train"}
+{"text":"수업 알림","intent":"agenda","source":"base","split":"train"}
+{"text":"청구서","intent":"tool:cuenta-de-cobro","source":"base","split":"train"}
+{"text":"견적서 만들기","intent":"tool:cuenta-de-cobro","source":"base","split":"train"}
+{"text":"영수증","intent":"tool:cuenta-de-cobro","source":"base","split":"train"}
+{"text":"대금 청구","intent":"tool:cuenta-de-cobro","source":"base","split":"train"}
+{"text":"청구서 양식","intent":"tool:cuenta-de-cobro","source":"base","split":"train"}
+{"text":"견적서 pdf","intent":"tool:cuenta-de-cobro","source":"base","split":"train"}
+{"text":"프리랜서 청구서","intent":"tool:cuenta-de-cobro","source":"base","split":"train"}
+{"text":"청구서·견적서·영수증 만들기","intent":"tool:cuenta-de-cobro","source":"base","split":"train"}
+{"text":"청구서와 견적서를 PDF로","intent":"tool:cuenta-de-cobro","source":"base","split":"train"}
+{"text":"청구서를 만드는 3단계","intent":"tool:cuenta-de-cobro","source":"base","split":"train"}
+{"text":"청구서, 견적서, 영수증을 몇 분 만에 작성하세요. 번호, 세금과 원천징수, 합계, 서명까지 PDF로. 무료이며 데이터를 올리지 않습니다.","intent":"tool:cuenta-de-cobro","source":"base","split":"train"}
+{"text":"프리랜서로 작업비 청구하기","intent":"tool:cuenta-de-cobro","source":"base","split":"train"}
+{"text":"영수증 만들기","intent":"tool:cuenta-de-cobro","source":"base","split":"train"}
+{"text":"고객한테 보낼 견적","intent":"tool:cuenta-de-cobro","source":"base","split":"train"}
+{"text":"이력서","intent":"tool:hoja-de-vida","source":"base","split":"train"}
+{"text":"이력서 만들기","intent":"tool:hoja-de-vida","source":"base","split":"train"}
+{"text":"cv","intent":"tool:hoja-de-vida","source":"base","split":"train"}
+{"text":"사진 이력서","intent":"tool:hoja-de-vida","source":"base","split":"train"}
+{"text":"이력서 양식","intent":"tool:hoja-de-vida","source":"base","split":"train"}
+{"text":"이력서 word","intent":"tool:hoja-de-vida","source":"base","split":"train"}
+{"text":"curriculum vitae","intent":"tool:hoja-de-vida","source":"base","split":"train"}
+{"text":"resume","intent":"tool:hoja-de-vida","source":"base","split":"train"}
+{"text":"이력서를 PDF 또는 Word로","intent":"tool:hoja-de-vida","source":"base","split":"train"}
+{"text":"이력서를 PDF나 Word로","intent":"tool:hoja-de-vida","source":"base","split":"train"}
+{"text":"3단계로 이력서 만들기","intent":"tool:hoja-de-vida","source":"base","split":"train"}
+{"text":"몇 분 만에 이력서 작성: 클래식(ATS) 또는 사진 포함 템플릿, 경력, 학력, 기술, 어학을 PDF나 Word로. 무료, 가입 불필요.","intent":"tool:hoja-de-vida","source":"base","split":"train"}
+{"text":"취업 지원용 이력서","intent":"tool:hoja-de-vida","source":"base","split":"train"}
+{"text":"cv pdf로","intent":"tool:hoja-de-vida","source":"base","split":"train"}
+{"text":"오디오 텍스트 변환","intent":"tool:audio-a-texto","source":"base","split":"train"}
+{"text":"음성 받아쓰기","intent":"tool:audio-a-texto","source":"base","split":"train"}
+{"text":"음성 메모 텍스트 변환","intent":"tool:audio-a-texto","source":"base","split":"train"}
+{"text":"회의 녹취","intent":"tool:audio-a-texto","source":"base","split":"train"}
+{"text":"동영상 텍스트 변환","intent":"tool:audio-a-texto","source":"base","split":"train"}
+{"text":"자막 만들기","intent":"tool:audio-a-texto","source":"base","split":"train"}
+{"text":"srt 자막","intent":"tool:audio-a-texto","source":"base","split":"train"}
+{"text":"음성 받아쓰기 입력","intent":"tool:audio-a-texto","source":"base","split":"train"}
+{"text":"audio to text","intent":"tool:audio-a-texto","source":"base","split":"train"}
+{"text":"오디오를 텍스트로 (받아쓰기)","intent":"tool:audio-a-texto","source":"base","split":"train"}
+{"text":"음성 메모와 동영상을 텍스트로","intent":"tool:audio-a-texto","source":"base","split":"train"}
+{"text":"3단계로 오디오를 텍스트로 바꾸는 방법","intent":"tool:audio-a-texto","source":"base","split":"train"}
+{"text":"음성 메모, 회의, 강의, 동영상을 텍스트로 받아쓰고 SRT 자막도 만드세요. 음성 인식이 브라우저에서 실행되어 오디오를 업로드하지 않습니다.","intent":"tool:audio-a-texto","source":"base","split":"train"}
+{"text":"음성 메시지를 글로","intent":"tool:audio-a-texto","source":"base","split":"train"}
+{"text":"녹음 파일 받아쓰기","intent":"tool:audio-a-texto","source":"base","split":"train"}
+{"text":"powerpoint pdf 변환","intent":"tool:powerpoint-a-pdf","source":"base","split":"train"}
+{"text":"pptx pdf 변환","intent":"tool:powerpoint-a-pdf","source":"base","split":"train"}
+{"text":"프레젠테이션 pdf로","intent":"tool:powerpoint-a-pdf","source":"base","split":"train"}
+{"text":"슬라이드 pdf 변환","intent":"tool:powerpoint-a-pdf","source":"base","split":"train"}
+{"text":"ppt pdf 변환","intent":"tool:powerpoint-a-pdf","source":"base","split":"train"}
+{"text":"powerpoint to pdf","intent":"tool:powerpoint-a-pdf","source":"base","split":"train"}
+{"text":"PowerPoint를 PDF로","intent":"tool:powerpoint-a-pdf","source":"base","split":"train"}
+{"text":".pptx 프레젠테이션을 PDF로","intent":"tool:powerpoint-a-pdf","source":"base","split":"train"}
+{"text":"3단계로 PowerPoint를 PDF로 변환하는 방법","intent":"tool:powerpoint-a-pdf","source":"base","split":"train"}
+{"text":"PowerPoint 프레젠테이션(.pptx)을 슬라이드당 한 페이지의 PDF로 변환합니다. 텍스트, 이미지, 도형, 표 유지. 무료이며 파일을 업로드하지 않습니다.","intent":"tool:powerpoint-a-pdf","source":"base","split":"train"}
+{"text":"발표 자료를 PDF로","intent":"tool:powerpoint-a-pdf","source":"base","split":"train"}
+{"text":"PPT 슬라이드를 PDF로 저장","intent":"tool:powerpoint-a-pdf","source":"base","split":"train"}
+{"text":"pdf powerpoint 변환","intent":"tool:pdf-a-powerpoint","source":"base","split":"train"}
+{"text":"pdf pptx 변환","intent":"tool:pdf-a-powerpoint","source":"base","split":"train"}
+{"text":"pdf 슬라이드로","intent":"tool:pdf-a-powerpoint","source":"base","split":"train"}
+{"text":"pdf ppt 변환","intent":"tool:pdf-a-powerpoint","source":"base","split":"train"}
+{"text":"pdf 발표하기","intent":"tool:pdf-a-powerpoint","source":"base","split":"train"}
+{"text":"pdf to powerpoint","intent":"tool:pdf-a-powerpoint","source":"base","split":"train"}
+{"text":"PDF를 PowerPoint로","intent":"tool:pdf-a-powerpoint","source":"base","split":"train"}
+{"text":"한 페이지당 슬라이드 한 장","intent":"tool:pdf-a-powerpoint","source":"base","split":"train"}
+{"text":"3단계로 PDF를 PowerPoint로 변환하는 방법","intent":"tool:pdf-a-powerpoint","source":"base","split":"train"}
+{"text":"PDF의 각 페이지를 PowerPoint 슬라이드(.pptx)로 바꿔 바로 발표하거나 메모를 추가하세요. 무료이며 가입이 필요 없고 파일을 업로드하지 않습니다.","intent":"tool:pdf-a-powerpoint","source":"base","split":"train"}
+{"text":"PDF를 슬라이드로","intent":"tool:pdf-a-powerpoint","source":"base","split":"train"}
+{"text":"PDF로 PPT 만들기","intent":"tool:pdf-a-powerpoint","source":"base","split":"train"}
+{"text":"csv excel 변환","intent":"tool:csv-a-excel","source":"base","split":"train"}
+{"text":"csv xlsx 변환","intent":"tool:csv-a-excel","source":"base","split":"train"}
+{"text":"csv 엑셀에서 열기","intent":"tool:csv-a-excel","source":"base","split":"train"}
+{"text":"csv 한글 깨짐","intent":"tool:csv-a-excel","source":"base","split":"train"}
+{"text":"csv 스프레드시트로","intent":"tool:csv-a-excel","source":"base","split":"train"}
+{"text":"csv to excel","intent":"tool:csv-a-excel","source":"base","split":"train"}
+{"text":"CSV를 Excel로","intent":"tool:csv-a-excel","source":"base","split":"train"}
+{"text":"CSV 데이터를 .xlsx 시트로","intent":"tool:csv-a-excel","source":"base","split":"train"}
+{"text":"3단계로 CSV를 Excel로 변환하는 방법","intent":"tool:csv-a-excel","source":"base","split":"train"}
+{"text":"CSV 파일을 Excel 시트(.xlsx)로 변환합니다. 열은 나뉘고 숫자는 숫자로 유지되며 한글이 깨지지 않습니다. 무료이며 파일을 업로드하지 않습니다.","intent":"tool:csv-a-excel","source":"base","split":"train"}
+{"text":"CSV를 엑셀로 열면 글자가 깨짐","intent":"tool:csv-a-excel","source":"base","split":"train"}
+{"text":"CSV 파일을 엑셀 시트로","intent":"tool:csv-a-excel","source":"base","split":"train"}
+{"text":"excel csv 변환","intent":"tool:excel-a-csv","source":"base","split":"train"}
+{"text":"xlsx csv 변환","intent":"tool:excel-a-csv","source":"base","split":"train"}
+{"text":"엑셀 csv 내보내기","intent":"tool:excel-a-csv","source":"base","split":"train"}
+{"text":"세미콜론 구분 csv","intent":"tool:excel-a-csv","source":"base","split":"train"}
+{"text":"엑셀 csv로 저장","intent":"tool:excel-a-csv","source":"base","split":"train"}
+{"text":"excel to csv","intent":"tool:excel-a-csv","source":"base","split":"train"}
+{"text":"Excel을 CSV로","intent":"tool:excel-a-csv","source":"base","split":"train"}
+{"text":".xlsx 시트를 CSV로","intent":"tool:excel-a-csv","source":"base","split":"train"}
+{"text":"3단계로 Excel을 CSV로 변환하는 방법","intent":"tool:excel-a-csv","source":"base","split":"train"}
+{"text":"Excel 통합 문서(.xlsx)의 시트를 쉼표, 세미콜론, 탭으로 구분한 CSV로 내보냅니다. UTF-8이라 한글이 깨지지 않습니다. 무료이며 업로드가 없습니다.","intent":"tool:excel-a-csv","source":"base","split":"train"}
+{"text":"엑셀 시트를 CSV로 내보내기","intent":"tool:excel-a-csv","source":"base","split":"train"}
+{"text":"xlsx를 CSV로 저장","intent":"tool:excel-a-csv","source":"base","split":"train"}
+{"text":"단어 수 세기","intent":"tool:contador-de-palabras","source":"base","split":"train"}
+{"text":"글자 수 세기","intent":"tool:contador-de-palabras","source":"base","split":"train"}
+{"text":"글자수 세기","intent":"tool:contador-de-palabras","source":"base","split":"train"}
+{"text":"단어 수 계산기","intent":"tool:contador-de-palabras","source":"base","split":"train"}
+{"text":"글자 수 계산기","intent":"tool:contador-de-palabras","source":"base","split":"train"}
+{"text":"읽기 시간","intent":"tool:contador-de-palabras","source":"base","split":"train"}
+{"text":"공백 제외 글자 수","intent":"tool:contador-de-palabras","source":"base","split":"train"}
+{"text":"word counter","intent":"tool:contador-de-palabras","source":"base","split":"train"}
+{"text":"단어 수·글자 수 세기","intent":"tool:contador-de-palabras","source":"base","split":"train"}
+{"text":"단어, 글자 수와 읽기 시간","intent":"tool:contador-de-palabras","source":"base","split":"train"}
+{"text":"텍스트의 단어 수를 세는 3단계","intent":"tool:contador-de-palabras","source":"base","split":"train"}
+{"text":"단어 수, 공백 포함·제외 글자 수, 문장과 문단 수를 세고 텍스트의 읽기 시간도 바로 확인하세요. 무료이며 텍스트는 어디로도 전송되지 않습니다.","intent":"tool:contador-de-palabras","source":"base","split":"train"}
+{"text":"자기소개서 몇 자인지 확인","intent":"tool:contador-de-palabras","source":"base","split":"train"}
+{"text":"텍스트 비교","intent":"tool:comparar-textos","source":"base","split":"train"}
+{"text":"두 텍스트 차이","intent":"tool:comparar-textos","source":"base","split":"train"}
+{"text":"두 버전 비교","intent":"tool:comparar-textos","source":"base","split":"train"}
+{"text":"텍스트 변경 사항 찾기","intent":"tool:comparar-textos","source":"base","split":"train"}
+{"text":"텍스트 diff","intent":"tool:comparar-textos","source":"base","split":"train"}
+{"text":"문서 비교","intent":"tool:comparar-textos","source":"base","split":"train"}
+{"text":"compare texts","intent":"tool:comparar-textos","source":"base","split":"train"}
+{"text":"추가와 삭제를 한눈에 표시","intent":"tool:comparar-textos","source":"base","split":"train"}
+{"text":"두 텍스트를 비교하는 3단계","intent":"tool:comparar-textos","source":"base","split":"train"}
+{"text":"텍스트의 두 버전을 붙여넣으면 추가되고 삭제된 부분을 단어별 또는 줄별로 바로 확인할 수 있습니다. 무료이며 텍스트는 전송되지 않습니다.","intent":"tool:comparar-textos","source":"base","split":"train"}
+{"text":"두 글 차이 보기","intent":"tool:comparar-textos","source":"base","split":"train"}
+{"text":"수정 전후 문장 비교","intent":"tool:comparar-textos","source":"base","split":"train"}
+{"text":"비밀번호 생성","intent":"tool:generador-de-contrasenas","source":"base","split":"train"}
+{"text":"비밀번호 생성기","intent":"tool:generador-de-contrasenas","source":"base","split":"train"}
+{"text":"강력한 비밀번호","intent":"tool:generador-de-contrasenas","source":"base","split":"train"}
+{"text":"비밀번호 만들기","intent":"tool:generador-de-contrasenas","source":"base","split":"train"}
+{"text":"무작위 비밀번호","intent":"tool:generador-de-contrasenas","source":"base","split":"train"}
+{"text":"안전한 비밀번호","intent":"tool:generador-de-contrasenas","source":"base","split":"train"}
+{"text":"password generator","intent":"tool:generador-de-contrasenas","source":"base","split":"train"}
+{"text":"강력한 비밀번호 생성기","intent":"tool:generador-de-contrasenas","source":"base","split":"train"}
+{"text":"강력한 무작위 비밀번호","intent":"tool:generador-de-contrasenas","source":"base","split":"train"}
+{"text":"강력한 비밀번호를 만드는 3단계","intent":"tool:generador-de-contrasenas","source":"base","split":"train"}
+{"text":"영문자, 숫자, 기호로 원하는 길이의 강력한 무작위 비밀번호를 만드세요. 브라우저에서 생성되며 어디에도 저장되거나 전송되지 않습니다.","intent":"tool:generador-de-contrasenas","source":"base","split":"train"}
+{"text":"안전한 비밀번호 만들기","intent":"tool:generador-de-contrasenas","source":"base","split":"train"}
+{"text":"추측하기 어려운 비번 생성","intent":"tool:generador-de-contrasenas","source":"base","split":"train"}
+{"text":"이미지를 텍스트로","intent":"tool:imagen-a-texto","source":"base","split":"train"}
+{"text":"사진에서 텍스트 추출","intent":"tool:imagen-a-texto","source":"base","split":"train"}
+{"text":"이미지 텍스트 복사","intent":"tool:imagen-a-texto","source":"base","split":"train"}
+{"text":"이미지 ocr","intent":"tool:imagen-a-texto","source":"base","split":"train"}
+{"text":"사진을 텍스트로","intent":"tool:imagen-a-texto","source":"base","split":"train"}
+{"text":"스크린샷 텍스트 변환","intent":"tool:imagen-a-texto","source":"base","split":"train"}
+{"text":"이미지를 워드로","intent":"tool:imagen-a-texto","source":"base","split":"train"}
+{"text":"사진 글자 인식","intent":"tool:imagen-a-texto","source":"base","split":"train"}
+{"text":"image to text","intent":"tool:imagen-a-texto","source":"base","split":"train"}
+{"text":"이미지를 텍스트로(OCR)","intent":"tool:imagen-a-texto","source":"base","split":"train"}
+{"text":"모든 사진의 텍스트 복사","intent":"tool:imagen-a-texto","source":"base","split":"train"}
+{"text":"이미지를 텍스트로 바꾸는 3단계","intent":"tool:imagen-a-texto","source":"base","split":"train"}
+{"text":"사진, 스크린샷, 스캔한 문서에서 텍스트를 추출해 복사, 편집하거나 Word 또는 .txt로 저장하세요. 무료, 가입 불필요, 이미지 업로드 없음.","intent":"tool:imagen-a-texto","source":"base","split":"train"}
+{"text":"사진 속 글자 복사하기","intent":"tool:imagen-a-texto","source":"base","split":"train"}
+{"text":"캡처 화면 글씨 따오기","intent":"tool:imagen-a-texto","source":"base","split":"train"}
+{"text":"메타데이터 제거","intent":"tool:quitar-metadatos","source":"base","split":"train"}
+{"text":"메타데이터 삭제","intent":"tool:quitar-metadatos","source":"base","split":"train"}
+{"text":"exif 제거","intent":"tool:quitar-metadatos","source":"base","split":"train"}
+{"text":"사진 위치 정보 삭제","intent":"tool:quitar-metadatos","source":"base","split":"train"}
+{"text":"사진 gps 지우기","intent":"tool:quitar-metadatos","source":"base","split":"train"}
+{"text":"pdf 작성자 제거","intent":"tool:quitar-metadatos","source":"base","split":"train"}
+{"text":"워드 메타데이터","intent":"tool:quitar-metadatos","source":"base","split":"train"}
+{"text":"파일 숨겨진 데이터","intent":"tool:quitar-metadatos","source":"base","split":"train"}
+{"text":"remove metadata","intent":"tool:quitar-metadatos","source":"base","split":"train"}
+{"text":"메타데이터 제거 (EXIF, GPS, 작성자)","intent":"tool:quitar-metadatos","source":"base","split":"train"}
+{"text":"공유하기 전에 숨겨진 데이터 지우기","intent":"tool:quitar-metadatos","source":"base","split":"train"}
+{"text":"3단계로 메타데이터를 제거하는 방법","intent":"tool:quitar-metadatos","source":"base","split":"train"}
+{"text":"사진의 GPS 위치와 카메라, PDF·Word·Excel의 작성자와 날짜 등 파일의 숨겨진 데이터를 확인하고 지우세요. 무료이며 업로드가 필요 없습니다.","intent":"tool:quitar-metadatos","source":"base","split":"train"}
+{"text":"사진 위치 정보 삭제하고 올리기","intent":"tool:quitar-metadatos","source":"base","split":"train"}
+{"text":"문서 작성자 정보 삭제","intent":"tool:quitar-metadatos","source":"base","split":"train"}
+{"text":"사진에 숨은 촬영 정보","intent":"tool:quitar-metadatos","source":"base","split":"train"}
+{"text":"동영상 mp3 변환","intent":"tool:video-a-mp3","source":"base","split":"train"}
+{"text":"동영상 오디오 추출","intent":"tool:video-a-mp3","source":"base","split":"train"}
+{"text":"영상에서 소리 추출","intent":"tool:video-a-mp3","source":"base","split":"train"}
+{"text":"mp4 mp3 변환","intent":"tool:video-a-mp3","source":"base","split":"train"}
+{"text":"오디오 mp3 변환","intent":"tool:video-a-mp3","source":"base","split":"train"}
+{"text":"m4a mp3 변환","intent":"tool:video-a-mp3","source":"base","split":"train"}
+{"text":"wav mp3 변환","intent":"tool:video-a-mp3","source":"base","split":"train"}
+{"text":"video to mp3","intent":"tool:video-a-mp3","source":"base","split":"train"}
+{"text":"동영상을 MP3로: 오디오 추출","intent":"tool:video-a-mp3","source":"base","split":"train"}
+{"text":"동영상의 오디오를 MP3로","intent":"tool:video-a-mp3","source":"base","split":"train"}
+{"text":"동영상을 MP3로 바꾸는 3단계","intent":"tool:video-a-mp3","source":"base","split":"train"}
+{"text":"동영상의 오디오를 MP3, M4A, WAV, OGG로 추출하거나 오디오 파일을 다른 형식으로 변환하세요. 무료, 가입 없이, 업로드 없이 사용할 수 있습니다.","intent":"tool:video-a-mp3","source":"base","split":"train"}
+{"text":"영상에서 음악만 추출","intent":"tool:video-a-mp3","source":"base","split":"train"}
+{"text":"동영상 소리만 저장하기","intent":"tool:video-a-mp3","source":"base","split":"train"}
+{"text":"동영상 변환","intent":"tool:convertir-video","source":"base","split":"train"}
+{"text":"mov mp4 변환","intent":"tool:convertir-video","source":"base","split":"train"}
+{"text":"webm mp4 변환","intent":"tool:convertir-video","source":"base","split":"train"}
+{"text":"mkv mp4 변환","intent":"tool:convertir-video","source":"base","split":"train"}
+{"text":"동영상 mp4 변환","intent":"tool:convertir-video","source":"base","split":"train"}
+{"text":"동영상 소리 제거","intent":"tool:convertir-video","source":"base","split":"train"}
+{"text":"convert video","intent":"tool:convertir-video","source":"base","split":"train"}
+{"text":"동영상을 MP4 또는 WebM으로 변환","intent":"tool:convertir-video","source":"base","split":"train"}
+{"text":"동영상을 MP4 또는 WebM으로","intent":"tool:convertir-video","source":"base","split":"train"}
+{"text":"동영상을 변환하는 3단계","intent":"tool:convertir-video","source":"base","split":"train"}
+{"text":"MOV, WebM, MKV 동영상을 브라우저에서 MP4(또는 WebM)로 변환하세요. 소리 포함 여부도 선택 가능. 무료, 워터마크 없음, 업로드 없음.","intent":"tool:convertir-video","source":"base","split":"train"}
+{"text":"영상을 MP4로 바꾸기","intent":"tool:convertir-video","source":"base","split":"train"}
+{"text":"다른 폰에서 영상이 재생 안 돼서 형식 변경","intent":"tool:convertir-video","source":"base","split":"train"}
+{"text":"동영상 자르기","intent":"tool:recortar-audio-video","source":"base","split":"train"}
+{"text":"영상 컷 편집","intent":"tool:recortar-audio-video","source":"base","split":"train"}
+{"text":"오디오 자르기","intent":"tool:recortar-audio-video","source":"base","split":"train"}
+{"text":"노래 자르기","intent":"tool:recortar-audio-video","source":"base","split":"train"}
+{"text":"음성 메모 자르기","intent":"tool:recortar-audio-video","source":"base","split":"train"}
+{"text":"mp3 자르기","intent":"tool:recortar-audio-video","source":"base","split":"train"}
+{"text":"trim video","intent":"tool:recortar-audio-video","source":"base","split":"train"}
+{"text":"오디오·동영상 자르기","intent":"tool:recortar-audio-video","source":"base","split":"train"}
+{"text":"앞부분과 끝부분 자르기","intent":"tool:recortar-audio-video","source":"base","split":"train"}
+{"text":"동영상이나 오디오를 자르는 3단계","intent":"tool:recortar-audio-video","source":"base","split":"train"}
+{"text":"동영상이나 오디오(MP4, MOV, WebM, MP3, M4A, WAV)의 앞뒤를 0.1초 단위로 브라우저에서 잘라내세요. 무료이며 가입이 필요 없습니다.","intent":"tool:recortar-audio-video","source":"base","split":"train"}
+{"text":"영상 일부분만 자르기","intent":"tool:recortar-audio-video","source":"base","split":"train"}
+{"text":"노래나 녹음 길이 줄이기","intent":"tool:recortar-audio-video","source":"base","split":"train"}
+{"text":"동영상 앞뒤 자르기","intent":"tool:recortar-audio-video","source":"base","split":"train"}
+{"text":"동영상 압축","intent":"tool:comprimir-video","source":"base","split":"train"}
+{"text":"동영상 용량 줄이기","intent":"tool:comprimir-video","source":"base","split":"train"}
+{"text":"영상 용량 줄이기","intent":"tool:comprimir-video","source":"base","split":"train"}
+{"text":"whatsapp 동영상 보내기","intent":"tool:comprimir-video","source":"base","split":"train"}
+{"text":"동영상 크기 줄이기","intent":"tool:comprimir-video","source":"base","split":"train"}
+{"text":"mp4 압축","intent":"tool:comprimir-video","source":"base","split":"train"}
+{"text":"compress video","intent":"tool:comprimir-video","source":"base","split":"train"}
+{"text":"더 가벼운 동영상, MP4로","intent":"tool:comprimir-video","source":"base","split":"train"}
+{"text":"동영상을 압축하는 3단계","intent":"tool:comprimir-video","source":"base","split":"train"}
+{"text":"브라우저에서 동영상 용량을 줄이세요. 압축 정도와 크기(1080p, 720p, 480p)를 고르고 MP4로 다운로드. 무료이며 업로드가 없습니다.","intent":"tool:comprimir-video","source":"base","split":"train"}
+{"text":"동영상이 커서 카톡으로 안 보내져요","intent":"tool:comprimir-video","source":"base","split":"train"}
+{"text":"연락처","intent":"contacto","source":"base","split":"train"}
+{"text":"고객지원","intent":"contacto","source":"base","split":"train"}
+{"text":"사람과 이야기하기","intent":"contacto","source":"base","split":"train"}
+{"text":"문제가 있어요","intent":"contacto","source":"base","split":"train"}
+{"text":"오류 신고","intent":"contacto","source":"base","split":"train"}
+{"text":"PDF 합치기","intent":"tool:unir-pdf","source":"base","split":"train"}
+{"text":"여러 PDF를 하나로","intent":"tool:unir-pdf","source":"base","split":"train"}
+{"text":"PDF를 합치는 3단계","intent":"tool:unir-pdf","source":"base","split":"train"}
+{"text":"여러 PDF를 브라우저에서 하나로 합치세요. 무료, 가입 없이, 파일 업로드 없이 모든 처리가 내 기기에서 이루어집니다.","intent":"tool:unir-pdf","source":"base","split":"train"}
+{"text":"여러 서류를 파일 하나로 묶기","intent":"tool:unir-pdf","source":"base","split":"train"}
+{"text":"신분증이랑 영수증을 pdf 하나로","intent":"tool:unir-pdf","source":"base","split":"train"}
+{"text":"전부 pdf 한 개로 보내고 싶어","intent":"tool:unir-pdf","source":"base","split":"train"}
+{"text":"서류를 한 파일로 제출하래요","intent":"tool:unir-pdf","source":"base","split":"train"}
+{"text":"pdf들을 합쳐 줘","intent":"tool:unir-pdf","source":"base","split":"train"}
+{"text":"pdf 파일 합치기","intent":"tool:unir-pdf","source":"base","split":"train"}
+{"text":"PDF 분할","intent":"tool:dividir-pdf","source":"base","split":"train"}
+{"text":"페이지 추출 또는 분리","intent":"tool:dividir-pdf","source":"base","split":"train"}
+{"text":"PDF를 분할하는 3단계","intent":"tool:dividir-pdf","source":"base","split":"train"}
+{"text":"PDF를 여러 파일로 나누거나 필요한 페이지만 추출하세요. 무료, 가입 없이, 문서 업로드 없이.","intent":"tool:dividir-pdf","source":"base","split":"train"}
+{"text":"pdf에서 한 장만 빼기","intent":"tool:dividir-pdf","source":"base","split":"train"}
+{"text":"필요한 페이지만 남기기","intent":"tool:dividir-pdf","source":"base","split":"train"}
+{"text":"pdf 장별로 나누기","intent":"tool:dividir-pdf","source":"base","split":"train"}
+{"text":"pdf 페이지 삭제","intent":"tool:dividir-pdf","source":"base","split":"train"}
+{"text":"PDF 회전","intent":"tool:rotar-pdf","source":"base","split":"train"}
+{"text":"돌아간 페이지 바로잡기","intent":"tool:rotar-pdf","source":"base","split":"train"}
+{"text":"PDF를 회전하는 3단계","intent":"tool:rotar-pdf","source":"base","split":"train"}
+{"text":"옆으로 눕거나 거꾸로 된 PDF 페이지를 돌리세요. 한 페이지만 또는 전체를, 무료로 파일 업로드 없이.","intent":"tool:rotar-pdf","source":"base","split":"train"}
+{"text":"pdf가 거꾸로 됐어요","intent":"tool:rotar-pdf","source":"base","split":"train"}
+{"text":"스캔한 pdf가 옆으로 누웠어요","intent":"tool:rotar-pdf","source":"base","split":"train"}
+{"text":"pdf 페이지가 뒤집혀 있어요","intent":"tool:rotar-pdf","source":"base","split":"train"}
+{"text":"pdf를 회전해 줘","intent":"tool:rotar-pdf","source":"base","split":"train"}
+{"text":"pdf 회전하기","intent":"tool:rotar-pdf","source":"base","split":"train"}
+{"text":"문서 스캔","intent":"tool:escanear-documento","source":"base","split":"train"}
+{"text":"사진 → 깨끗한 PDF","intent":"tool:escanear-documento","source":"base","split":"train"}
+{"text":"문서를 스캔하는 3단계","intent":"tool:escanear-documento","source":"base","split":"train"}
+{"text":"문서 사진을 스캔한 듯한 PDF로 바꿔 줍니다. 종이를 찾아 원근을 바로잡고 종이를 하얗게 만듭니다. 여러 페이지와 선택형 OCR 지원. 설치 불필요.","intent":"tool:escanear-documento","source":"base","split":"train"}
+{"text":"폰으로 스캔하기","intent":"tool:escanear-documento","source":"base","split":"train"}
+{"text":"서류 사진 찍어서 스캔한 것처럼","intent":"tool:escanear-documento","source":"base","split":"train"}
+{"text":"스캐너 없이 종이 서류 디지털화","intent":"tool:escanear-documento","source":"base","split":"train"}
+{"text":"PDF 양식 작성","intent":"tool:llenar-formulario-pdf","source":"base","split":"train"}
+{"text":"작성 가능한 PDF 채우기","intent":"tool:llenar-formulario-pdf","source":"base","split":"train"}
+{"text":"PDF 양식을 작성하는 3단계","intent":"tool:llenar-formulario-pdf","source":"base","split":"train"}
+{"text":"브라우저에서 PDF 양식의 필드를 채우세요. 텍스트, 체크박스, 선택지, 목록을 페이지를 보면서 작성합니다. 보내기 전에 평면화도 가능. 무료, 파일 업로드 없이.","intent":"tool:llenar-formulario-pdf","source":"base","split":"train"}
+{"text":"출력하지 않고 신청서 작성하기","intent":"tool:llenar-formulario-pdf","source":"base","split":"train"}
+{"text":"PDF 빈칸에 글자 입력하기","intent":"tool:llenar-formulario-pdf","source":"base","split":"train"}
+{"text":"관공서 서식을 폰으로 채우기","intent":"tool:llenar-formulario-pdf","source":"base","split":"train"}
+{"text":"PDF 편집","intent":"tool:editar-pdf","source":"base","split":"train"}
+{"text":"텍스트, 이미지, 도형","intent":"tool:editar-pdf","source":"base","split":"train"}
+{"text":"PDF를 편집하는 3단계","intent":"tool:editar-pdf","source":"base","split":"train"}
+{"text":"PDF 위에 글을 쓰고, 이미지와 사각형·원을 추가하고, 텍스트를 강조하거나 보이면 안 되는 부분을 가리세요. 무료, 가입 없이, 파일 업로드 없이.","intent":"tool:editar-pdf","source":"base","split":"train"}
+{"text":"pdf 내용 잘못된 거 고치기","intent":"tool:editar-pdf","source":"base","split":"train"}
+{"text":"pdf 위에 글씨 쓰기","intent":"tool:editar-pdf","source":"base","split":"train"}
+{"text":"pdf 글자 바꾸기","intent":"tool:editar-pdf","source":"base","split":"train"}
+{"text":"pdf 내용 수정하기","intent":"tool:editar-pdf","source":"base","split":"train"}
+{"text":"PDF에서 이미지 추출","intent":"tool:extraer-imagenes-pdf","source":"base","split":"train"}
+{"text":"원본 화질의 사진","intent":"tool:extraer-imagenes-pdf","source":"base","split":"train"}
+{"text":"PDF에서 이미지를 추출하는 3단계","intent":"tool:extraer-imagenes-pdf","source":"base","split":"train"}
+{"text":"PDF 안의 사진과 그래픽을 원본 해상도로 꺼내세요. JPEG는 그대로, 나머지는 PNG로 나옵니다. 하나씩 또는 ZIP으로 다운로드, 파일 업로드 없이.","intent":"tool:extraer-imagenes-pdf","source":"base","split":"train"}
+{"text":"PDF에 들어 있는 사진 저장하기","intent":"tool:extraer-imagenes-pdf","source":"base","split":"train"}
+{"text":"PDF 속 그림만 빼내기","intent":"tool:extraer-imagenes-pdf","source":"base","split":"train"}
+{"text":"PDF 비교","intent":"tool:comparar-pdf","source":"base","split":"train"}
+{"text":"두 버전 사이의 변경 사항","intent":"tool:comparar-pdf","source":"base","split":"train"}
+{"text":"두 PDF를 비교하는 3단계","intent":"tool:comparar-pdf","source":"base","split":"train"}
+{"text":"PDF의 두 버전을 비교해 추가·삭제된 부분을 단어 단위로, 변경된 페이지와 함께 확인하세요. 무료, 파일 업로드 없이.","intent":"tool:comparar-pdf","source":"base","split":"train"}
+{"text":"두 PDF에서 바뀐 부분 찾기","intent":"tool:comparar-pdf","source":"base","split":"train"}
+{"text":"계약서 이전 버전과 차이 확인","intent":"tool:comparar-pdf","source":"base","split":"train"}
+{"text":"PDF 가림 처리","intent":"tool:censurar-pdf","source":"base","split":"train"}
+{"text":"민감한 정보 삭제","intent":"tool:censurar-pdf","source":"base","split":"train"}
+{"text":"PDF를 가림 처리하는 3단계","intent":"tool:censurar-pdf","source":"base","split":"train"}
+{"text":"PDF 속 이름, 주민번호, 전화번호, 이메일을 가리고 실제로 삭제하세요. 위에 사각형만 얹는 게 아닙니다. 한 번에 찾아 표시할 수 있습니다. 무료, 파일 업로드 없이.","intent":"tool:censurar-pdf","source":"base","split":"train"}
+{"text":"pdf에서 주민번호 가리기","intent":"tool:censurar-pdf","source":"base","split":"train"}
+{"text":"pdf 개인정보 마스킹","intent":"tool:censurar-pdf","source":"base","split":"train"}
+{"text":"PDF 서명","intent":"tool:firmar-pdf","source":"base","split":"train"}
+{"text":"서명을 그리거나 올리기","intent":"tool:firmar-pdf","source":"base","split":"train"}
+{"text":"PDF에 서명하는 3단계","intent":"tool:firmar-pdf","source":"base","split":"train"}
+{"text":"브라우저에서 PDF에 서명하세요. 손가락이나 마우스로 그리거나, 입력하거나, 사진을 올려 원하는 곳에 놓으면 됩니다. 무료, 파일 업로드 없이.","intent":"tool:firmar-pdf","source":"base","split":"train"}
+{"text":"출력 안 하고 계약서에 서명하기","intent":"tool:firmar-pdf","source":"base","split":"train"}
+{"text":"손가락으로 사인하기","intent":"tool:firmar-pdf","source":"base","split":"train"}
+{"text":"서명해 줘","intent":"tool:firmar-pdf","source":"base","split":"train"}
+{"text":"pdf에 서명하기","intent":"tool:firmar-pdf","source":"base","split":"train"}
+{"text":"PDF 자르기","intent":"tool:recortar-pdf","source":"base","split":"train"}
+{"text":"여백 제거 또는 영역 남기기","intent":"tool:recortar-pdf","source":"base","split":"train"}
+{"text":"PDF를 자르는 3단계","intent":"tool:recortar-pdf","source":"base","split":"train"}
+{"text":"PDF 페이지를 잘라내세요. 흰 여백을 한 번에 없애거나 남길 영역을 직접 고를 수 있습니다. 무료, 파일 업로드 없이.","intent":"tool:recortar-pdf","source":"base","split":"train"}
+{"text":"PDF 흰 여백 없애기","intent":"tool:recortar-pdf","source":"base","split":"train"}
+{"text":"PDF 페이지 가장자리 잘라내기","intent":"tool:recortar-pdf","source":"base","split":"train"}
+{"text":"PDF 압축","intent":"tool:comprimir-pdf","source":"base","split":"train"}
+{"text":"PDF 용량 줄이기","intent":"tool:comprimir-pdf","source":"base","split":"train"}
+{"text":"PDF를 압축하는 3단계","intent":"tool:comprimir-pdf","source":"base","split":"train"}
+{"text":"브라우저에서 PDF 용량을 줄이세요. 화질 손실 없이, 또는 스캔본은 최대한 작게. 무료, 가입 없이, 파일 업로드 없이.","intent":"tool:comprimir-pdf","source":"base","split":"train"}
+{"text":"pdf 용량이 커서 못 보내요","intent":"tool:comprimir-pdf","source":"base","split":"train"}
+{"text":"홈택스에서 파일이 너무 크대요","intent":"tool:comprimir-pdf","source":"base","split":"train"}
+{"text":"용량 초과로 pdf 업로드가 안 돼요","intent":"tool:comprimir-pdf","source":"base","split":"train"}
+{"text":"pdf 2mb 이하로 만들기","intent":"tool:comprimir-pdf","source":"base","split":"train"}
+{"text":"pdf 용량 줄이는 법","intent":"tool:comprimir-pdf","source":"base","split":"train"}
+{"text":"메일에 pdf 첨부가 안 돼요","intent":"tool:comprimir-pdf","source":"base","split":"train"}
+{"text":"pdf를 압축해 줘","intent":"tool:comprimir-pdf","source":"base","split":"train"}
+{"text":"pdf 압축하기","intent":"tool:comprimir-pdf","source":"base","split":"train"}
+{"text":"PDF 비밀번호 설정","intent":"tool:proteger-pdf","source":"base","split":"train"}
+{"text":"PDF에 비밀번호 걸기","intent":"tool:proteger-pdf","source":"base","split":"train"}
+{"text":"PDF에 비밀번호를 거는 3단계","intent":"tool:proteger-pdf","source":"base","split":"train"}
+{"text":"AES-256 암호화로 PDF에 비밀번호를 걸고 인쇄·복사·수정 허용 여부를 정하세요. 무료, 가입 없이, 파일 업로드 없이.","intent":"tool:proteger-pdf","source":"base","split":"train"}
+{"text":"내 pdf를 비번 없이는 못 열게","intent":"tool:proteger-pdf","source":"base","split":"train"}
+{"text":"PDF 잠금 해제","intent":"tool:desbloquear-pdf","source":"base","split":"train"}
+{"text":"PDF 비밀번호 제거","intent":"tool:desbloquear-pdf","source":"base","split":"train"}
+{"text":"PDF 잠금을 해제하는 3단계","intent":"tool:desbloquear-pdf","source":"base","split":"train"}
+{"text":"비밀번호를 아는 PDF에서 비밀번호나 인쇄·복사 제한을 없애세요. 무료, 가입 없이, 파일 업로드 없이.","intent":"tool:desbloquear-pdf","source":"base","split":"train"}
+{"text":"pdf 열 때마다 비밀번호를 물어봐요","intent":"tool:desbloquear-pdf","source":"base","split":"train"}
+{"text":"받은 pdf 비번 풀기","intent":"tool:desbloquear-pdf","source":"base","split":"train"}
+{"text":"PDF 복구","intent":"tool:reparar-pdf","source":"base","split":"train"}
+{"text":"열리지 않는 PDF 복구","intent":"tool:reparar-pdf","source":"base","split":"train"}
+{"text":"PDF를 복구하는 3단계","intent":"tool:reparar-pdf","source":"base","split":"train"}
+{"text":"열리지 않거나 오류가 나는 손상된 PDF를 브라우저에서 내부 구조를 다시 만들어 복구하세요. 무료, 가입 없이, 파일 업로드 없이.","intent":"tool:reparar-pdf","source":"base","split":"train"}
+{"text":"pdf가 하얗게 나와요","intent":"tool:reparar-pdf","source":"base","split":"train"}
+{"text":"pdf가 까맣게 나오거나 오류가 떠요","intent":"tool:reparar-pdf","source":"base","split":"train"}
+{"text":"깨진 pdf 고치기","intent":"tool:reparar-pdf","source":"base","split":"train"}
+{"text":"PDF를 PDF/A로","intent":"tool:pdf-a-pdfa","source":"base","split":"train"}
+{"text":"장기 보존 형식","intent":"tool:pdf-a-pdfa","source":"base","split":"train"}
+{"text":"PDF를 PDF/A로 변환하는 3단계","intent":"tool:pdf-a-pdfa","source":"base","split":"train"}
+{"text":"공공기관, 법원, 대학에서 요구하는 장기 보존 형식 PDF/A-2b로 PDF를 변환하세요. 글꼴과 색 포함. 무료, 가입 없이, 파일 업로드 없이.","intent":"tool:pdf-a-pdfa","source":"base","split":"train"}
+{"text":"법원에서 pdf/a로 내래요","intent":"tool:pdf-a-pdfa","source":"base","split":"train"}
+{"text":"전자 제출이나 보관용 pdf","intent":"tool:pdf-a-pdfa","source":"base","split":"train"}
+{"text":"이미지 압축","intent":"tool:comprimir-imagen","source":"base","split":"train"}
+{"text":"더 가벼운 사진","intent":"tool:comprimir-imagen","source":"base","split":"train"}
+{"text":"이미지를 압축하는 3단계","intent":"tool:comprimir-imagen","source":"base","split":"train"}
+{"text":"티 나지 않게 사진과 이미지 용량을 줄이세요. JPG, PNG, WebP를 여러 장 한 번에. 무료, 가입 없이, 어떤 서버에도 올리지 않습니다.","intent":"tool:comprimir-imagen","source":"base","split":"train"}
+{"text":"사진 용량 줄이기","intent":"tool:comprimir-imagen","source":"base","split":"train"}
+{"text":"지원서에 올리기엔 사진이 너무 커요","intent":"tool:comprimir-imagen","source":"base","split":"train"}
+{"text":"사진 200kb 이하로","intent":"tool:comprimir-imagen","source":"base","split":"train"}
+{"text":"정부24에서 사진 용량 초과래요","intent":"tool:comprimir-imagen","source":"base","split":"train"}
+{"text":"사진 용량을 줄여 줘","intent":"tool:comprimir-imagen","source":"base","split":"train"}
+{"text":"사진을 줄이고 싶어","intent":"tool:comprimir-imagen","source":"base","split":"train"}
+{"text":"이미지 크기 조정","intent":"tool:redimensionar-imagen","source":"base","split":"train"}
+{"text":"사진 크기 바꾸기","intent":"tool:redimensionar-imagen","source":"base","split":"train"}
+{"text":"이미지 크기를 조정하는 3단계","intent":"tool:redimensionar-imagen","source":"base","split":"train"}
+{"text":"한 장 이상의 이미지 크기를 비율을 유지하며 정확한 픽셀이나 퍼센트로 바꾸세요. 무료, 사진 업로드 없이.","intent":"tool:redimensionar-imagen","source":"base","split":"train"}
+{"text":"사진 가로세로 크기 바꾸기","intent":"tool:redimensionar-imagen","source":"base","split":"train"}
+{"text":"이미지를 정해진 픽셀 너비로","intent":"tool:redimensionar-imagen","source":"base","split":"train"}
+{"text":"이미지 자르기","intent":"tool:recortar-imagen","source":"base","split":"train"}
+{"text":"자유 또는 1:1, 4:3, 16:9…","intent":"tool:recortar-imagen","source":"base","split":"train"}
+{"text":"이미지를 자르는 3단계","intent":"tool:recortar-imagen","source":"base","split":"train"}
+{"text":"틀을 끌거나 고정 비율(프로필용 정사각형, 표지용 16:9)로 사진을 자르세요. 무료로 빠르게, 이미지 업로드 없이.","intent":"tool:recortar-imagen","source":"base","split":"train"}
+{"text":"사진 트리밍하기","intent":"tool:recortar-imagen","source":"base","split":"train"}
+{"text":"사진을 정사각형으로 만들기","intent":"tool:recortar-imagen","source":"base","split":"train"}
+{"text":"사진에서 필요한 부분만 남기기","intent":"tool:recortar-imagen","source":"base","split":"train"}
+{"text":"이미지 회전 및 뒤집기","intent":"tool:rotar-imagen","source":"base","split":"train"}
+{"text":"90° 회전 또는 뒤집기","intent":"tool:rotar-imagen","source":"base","split":"train"}
+{"text":"이미지를 회전하는 3단계","intent":"tool:rotar-imagen","source":"base","split":"train"}
+{"text":"사진을 왼쪽이나 오른쪽으로 90° 돌리거나 거울처럼 뒤집으세요. 한 장 또는 여러 장 한 번에. 무료, 이미지 업로드 없이.","intent":"tool:rotar-imagen","source":"base","split":"train"}
+{"text":"사진이 옆으로 누웠어요","intent":"tool:rotar-imagen","source":"base","split":"train"}
+{"text":"사진 똑바로 세우기","intent":"tool:rotar-imagen","source":"base","split":"train"}
+{"text":"이미지 돌리기","intent":"tool:rotar-imagen","source":"base","split":"train"}
+{"text":"QR 코드 리더","intent":"tool:leer-codigo-qr","source":"base","split":"train"}
+{"text":"카메라나 사진으로 QR 스캔","intent":"tool:leer-codigo-qr","source":"base","split":"train"}
+{"text":"3단계로 QR 코드를 읽는 방법","intent":"tool:leer-codigo-qr","source":"base","split":"train"}
+{"text":"카메라나 사진, 스크린샷으로 QR 코드를 스캔하세요. 링크 열기, 텍스트 복사, 연락처 저장, Wi-Fi 비밀번호 확인까지. 무료, 앱 설치 불필요.","intent":"tool:leer-codigo-qr","source":"base","split":"train"}
+{"text":"앱 없이 QR 인식","intent":"tool:leer-codigo-qr","source":"base","split":"train"}
+{"text":"캡처한 QR코드 읽기","intent":"tool:leer-codigo-qr","source":"base","split":"train"}
+{"text":"PDF 요약","intent":"tool:resumir-pdf","source":"base","split":"train"}
+{"text":"PDF나 텍스트의 핵심 내용","intent":"tool:resumir-pdf","source":"base","split":"train"}
+{"text":"PDF를 요약하는 3단계","intent":"tool:resumir-pdf","source":"base","split":"train"}
+{"text":"PDF, Word 문서, 텍스트를 몇 초 만에 요약해 핵심 내용과 키워드를 얻으세요. 12개 언어 지원, 무료, 가입 없이, 파일 업로드 없이.","intent":"tool:resumir-pdf","source":"base","split":"train"}
+{"text":"긴 문서 요약","intent":"tool:resumir-pdf","source":"base","split":"train"}
+{"text":"PDF 핵심 내용만 보기","intent":"tool:resumir-pdf","source":"base","split":"train"}
+{"text":"파일 압축(ZIP 및 7Z)","intent":"tool:comprimir-archivos","source":"base","split":"train"}
+{"text":"ZIP 또는 7Z 만들기","intent":"tool:comprimir-archivos","source":"base","split":"train"}
+{"text":"파일을 ZIP 또는 7Z로 압축하는 3단계","intent":"tool:comprimir-archivos","source":"base","split":"train"}
+{"text":"브라우저에서 파일이나 폴더로 ZIP 또는 7Z를 만드세요. AES-256 비밀번호도 선택할 수 있습니다. 무료, 가입 없이, 업로드 없이.","intent":"tool:comprimir-archivos","source":"base","split":"train"}
+{"text":"여러 파일 ZIP으로 묶기","intent":"tool:comprimir-archivos","source":"base","split":"train"}
+{"text":"폴더 통째로 압축해서 보내기","intent":"tool:comprimir-archivos","source":"base","split":"train"}
+{"text":"RAR, ZIP, 7Z 압축 해제","intent":"tool:descomprimir-archivos","source":"base","split":"train"}
+{"text":"RAR, ZIP, 7Z 열기","intent":"tool:descomprimir-archivos","source":"base","split":"train"}
+{"text":"RAR, ZIP, 7Z를 압축 해제하는 3단계","intent":"tool:descomprimir-archivos","source":"base","split":"train"}
+{"text":"RAR, ZIP, 7Z, TAR, GZ 파일을 브라우저에서 압축 해제하세요. 비밀번호가 있어도 됩니다. 무료, 설치 없이, 파일 업로드 없이.","intent":"tool:descomprimir-archivos","source":"base","split":"train"}
+{"text":"폰에서 ZIP 열기","intent":"tool:descomprimir-archivos","source":"base","split":"train"}
+{"text":"RAR이나 7z 압축 풀기","intent":"tool:descomprimir-archivos","source":"base","split":"train"}
+{"text":"OCR: 텍스트 인식","intent":"tool:ocr-pdf","source":"base","split":"train"}
+{"text":"스캔본과 사진에서 텍스트","intent":"tool:ocr-pdf","source":"base","split":"train"}
+{"text":"OCR로 텍스트를 인식하는 3단계","intent":"tool:ocr-pdf","source":"base","split":"train"}
+{"text":"스캔한 PDF나 사진의 텍스트를 인식해 편집 가능한 텍스트나 검색 가능한 PDF로 바꾸세요. 한국어를 포함한 12개 언어 지원, 무료, 파일 업로드 없이.","intent":"tool:ocr-pdf","source":"base","split":"train"}
+{"text":"스캔한 PDF 글자가 복사가 안 됨","intent":"tool:ocr-pdf","source":"base","split":"train"}
+{"text":"스캔본 PDF 검색 가능하게","intent":"tool:ocr-pdf","source":"base","split":"train"}
+{"text":"이미지를 PDF로","intent":"tool:imagen-a-pdf","source":"base","split":"train"}
+{"text":"사진을 PDF 하나로","intent":"tool:imagen-a-pdf","source":"base","split":"train"}
+{"text":"이미지를 PDF로 변환하는 3단계","intent":"tool:imagen-a-pdf","source":"base","split":"train"}
+{"text":"JPG, PNG, WebP 사진과 이미지를 PDF로 바꾸고 여러 장을 하나의 문서로 합치세요. 무료, 가입 없이, 사진 업로드 없이.","intent":"tool:imagen-a-pdf","source":"base","split":"train"}
+{"text":"주민등록증 사진을 pdf로","intent":"tool:imagen-a-pdf","source":"base","split":"train"}
+{"text":"사진 여러 장으로 pdf 만들기","intent":"tool:imagen-a-pdf","source":"base","split":"train"}
+{"text":"휴대폰 사진을 pdf 문서로","intent":"tool:imagen-a-pdf","source":"base","split":"train"}
+{"text":"PDF를 JPG로","intent":"tool:pdf-a-jpg","source":"base","split":"train"}
+{"text":"각 페이지를 이미지로","intent":"tool:pdf-a-jpg","source":"base","split":"train"}
+{"text":"PDF를 JPG로 변환하는 3단계","intent":"tool:pdf-a-jpg","source":"base","split":"train"}
+{"text":"PDF의 각 페이지를 고화질 JPG 또는 PNG 이미지로 바꾸세요. 무료, 가입 없이, 문서 업로드 없이.","intent":"tool:pdf-a-jpg","source":"base","split":"train"}
+{"text":"pdf 페이지를 사진으로","intent":"tool:pdf-a-jpg","source":"base","split":"train"}
+{"text":"pdf를 이미지로 저장","intent":"tool:pdf-a-jpg","source":"base","split":"train"}
+{"text":"PDF를 Word로","intent":"tool:pdf-a-word","source":"base","split":"train"}
+{"text":"편집 가능한 문서(.docx)","intent":"tool:pdf-a-word","source":"base","split":"train"}
+{"text":"PDF를 Word로 변환하는 3단계","intent":"tool:pdf-a-word","source":"base","split":"train"}
+{"text":"PDF를 편집 가능한 Word 문서(.docx)로 바꾸세요. 제목, 굵게, 목록, 표, 이미지를 유지합니다. 무료, 가입 없이, 파일 업로드 없이.","intent":"tool:pdf-a-word","source":"base","split":"train"}
+{"text":"PDF를 워드에서 고치기","intent":"tool:pdf-a-word","source":"base","split":"train"}
+{"text":"PDF를 docx로","intent":"tool:pdf-a-word","source":"base","split":"train"}
+{"text":"PDF를 Excel로","intent":"tool:pdf-a-excel","source":"base","split":"train"}
+{"text":"표를 스프레드시트로","intent":"tool:pdf-a-excel","source":"base","split":"train"}
+{"text":"PDF를 Excel로 변환하는 3단계","intent":"tool:pdf-a-excel","source":"base","split":"train"}
+{"text":"PDF의 표를 Excel 시트(.xlsx)로 바꾸세요. 열은 제자리에, 숫자는 바로 합계를 낼 수 있습니다. 명세서, 청구서, 보고서에 딱 맞습니다. 무료, 파일 업로드 없이.","intent":"tool:pdf-a-excel","source":"base","split":"train"}
+{"text":"PDF 표를 엑셀로 옮기기","intent":"tool:pdf-a-excel","source":"base","split":"train"}
+{"text":"은행 거래내역 PDF를 엑셀로","intent":"tool:pdf-a-excel","source":"base","split":"train"}
+{"text":"Word를 PDF로","intent":"tool:word-a-pdf","source":"base","split":"train"}
+{"text":".docx 문서를 PDF로","intent":"tool:word-a-pdf","source":"base","split":"train"}
+{"text":"Word를 PDF로 변환하는 3단계","intent":"tool:word-a-pdf","source":"base","split":"train"}
+{"text":"Word 문서(.docx)를 브라우저에서 PDF로 바꾸세요. 제목, 굵게, 목록, 표, 이미지 지원. 무료, 가입 없이, 파일 업로드 없이.","intent":"tool:word-a-pdf","source":"base","split":"train"}
+{"text":"워드 문서를 PDF로 저장","intent":"tool:word-a-pdf","source":"base","split":"train"}
+{"text":"docx를 PDF로","intent":"tool:word-a-pdf","source":"base","split":"train"}
+{"text":"Excel을 PDF로","intent":"tool:excel-a-pdf","source":"base","split":"train"}
+{"text":".xlsx 시트를 PDF로","intent":"tool:excel-a-pdf","source":"base","split":"train"}
+{"text":"Excel을 PDF로 변환하는 3단계","intent":"tool:excel-a-pdf","source":"base","split":"train"}
+{"text":"Excel 통합 문서(.xlsx)를 PDF로 바꾸세요. 각 시트를 표로, 머리글은 페이지마다 반복, 열이 많으면 가로 방향. 무료, 파일 업로드 없이.","intent":"tool:excel-a-pdf","source":"base","split":"train"}
+{"text":"엑셀 시트를 PDF로 저장","intent":"tool:excel-a-pdf","source":"base","split":"train"}
+{"text":"xlsx를 PDF로","intent":"tool:excel-a-pdf","source":"base","split":"train"}
+{"text":"PDF를 텍스트로","intent":"tool:pdf-a-texto","source":"base","split":"train"}
+{"text":"PDF에서 텍스트 추출","intent":"tool:pdf-a-texto","source":"base","split":"train"}
+{"text":"PDF에서 텍스트를 추출하는 3단계","intent":"tool:pdf-a-texto","source":"base","split":"train"}
+{"text":"PDF의 텍스트를 추출해 TXT로 다운로드하거나 한 번의 클릭으로 복사하세요. 무료, 가입 없이, 파일 업로드 없이.","intent":"tool:pdf-a-texto","source":"base","split":"train"}
+{"text":"PDF 글 전체를 텍스트로","intent":"tool:pdf-a-texto","source":"base","split":"train"}
+{"text":"PDF 내용을 txt 파일로 저장","intent":"tool:pdf-a-texto","source":"base","split":"train"}
+{"text":"QR 코드 생성 및 읽기","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
+{"text":"QR 생성 및 스캔","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
+{"text":"QR 코드를 만드는 3단계","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
+{"text":"링크나 텍스트용 QR 코드를 만들고, 비밀번호로 보호하고, 카메라나 이미지로 읽으세요. 무료, 가입 없이.","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
+{"text":"가게용 QR 만들기","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
+{"text":"링크나 메뉴판 QR코드","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
+{"text":"와이파이 접속용 QR","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
+{"text":"PDF 페이지 순서 바꾸기","intent":"tool:ordenar-paginas-pdf","source":"base","split":"train"}
+{"text":"페이지 순서 바꾸기","intent":"tool:ordenar-paginas-pdf","source":"base","split":"train"}
+{"text":"PDF 페이지 순서를 바꾸는 3단계","intent":"tool:ordenar-paginas-pdf","source":"base","split":"train"}
+{"text":"각 페이지를 보면서 PDF 페이지 순서를 바꾸고 필요 없는 페이지를 삭제하세요. 무료, 가입 불필요, 문서 업로드 없음.","intent":"tool:ordenar-paginas-pdf","source":"base","split":"train"}
+{"text":"PDF 장 순서가 뒤죽박죽","intent":"tool:ordenar-paginas-pdf","source":"base","split":"train"}
+{"text":"PDF 쪽 순서 재배열","intent":"tool:ordenar-paginas-pdf","source":"base","split":"train"}
+{"text":"PDF 페이지 번호 매기기","intent":"tool:numerar-paginas-pdf","source":"base","split":"train"}
+{"text":"페이지 번호 넣기","intent":"tool:numerar-paginas-pdf","source":"base","split":"train"}
+{"text":"PDF에 페이지 번호를 넣는 3단계","intent":"tool:numerar-paginas-pdf","source":"base","split":"train"}
+{"text":"PDF에 페이지 번호를 하단 가운데 또는 오른쪽에 \"1, 2, 3\" 또는 \"1 / 10\" 형식으로 넣으세요. 무료, 가입 불필요, 파일 업로드 없음.","intent":"tool:numerar-paginas-pdf","source":"base","split":"train"}
+{"text":"PDF에 쪽번호 넣기","intent":"tool:numerar-paginas-pdf","source":"base","split":"train"}
+{"text":"문서 페이지에 번호 매기기","intent":"tool:numerar-paginas-pdf","source":"base","split":"train"}
+{"text":"PDF 워터마크","intent":"tool:marca-de-agua-pdf","source":"base","split":"train"}
+{"text":"모든 페이지에 텍스트 넣기","intent":"tool:marca-de-agua-pdf","source":"base","split":"train"}
+{"text":"PDF에 워터마크를 넣는 3단계","intent":"tool:marca-de-agua-pdf","source":"base","split":"train"}
+{"text":"\"CONFIDENTIAL\", \"COPY\" 같은 텍스트를 PDF의 모든 페이지에 워터마크로 넣으세요. 무료, 가입 불필요, 문서 업로드 없음.","intent":"tool:marca-de-agua-pdf","source":"base","split":"train"}
+{"text":"PDF에 대외비나 사본 표시 넣기","intent":"tool:marca-de-agua-pdf","source":"base","split":"train"}
+{"text":"PDF 문서에 워터마크","intent":"tool:marca-de-agua-pdf","source":"base","split":"train"}
+{"text":"JPG를 PNG로","intent":"tool:jpg-a-png","source":"base","split":"train"}
+{"text":"이미지를 PNG로 변환","intent":"tool:jpg-a-png","source":"base","split":"train"}
+{"text":"JPG를 PNG로 변환하는 3단계","intent":"tool:jpg-a-png","source":"base","split":"train"}
+{"text":"JPG 이미지(WebP, GIF, BMP도)를 화질 손실 없이 PNG로 변환하세요. 여러 장을 한 번에, 무료, 가입 불필요, 사진 업로드 없음.","intent":"tool:jpg-a-png","source":"base","split":"train"}
+{"text":"JPG 사진을 PNG로","intent":"tool:jpg-a-png","source":"base","split":"train"}
+{"text":"jpeg를 png로 저장","intent":"tool:jpg-a-png","source":"base","split":"train"}
+{"text":"PNG를 JPG로","intent":"tool:png-a-jpg","source":"base","split":"train"}
+{"text":"이미지를 JPG로 변환","intent":"tool:png-a-jpg","source":"base","split":"train"}
+{"text":"PNG를 JPG로 변환하는 3단계","intent":"tool:png-a-jpg","source":"base","split":"train"}
+{"text":"PNG 이미지(WebP, GIF, BMP도)를 JPG로 바꿔 용량을 줄이고 어디서나 열리게 하세요. 여러 장을 한 번에, 무료, 업로드 없음.","intent":"tool:png-a-jpg","source":"base","split":"train"}
+{"text":"PNG 사진을 JPG 형식으로","intent":"tool:png-a-jpg","source":"base","split":"train"}
+{"text":"캡처한 PNG를 JPG로 저장","intent":"tool:png-a-jpg","source":"base","split":"train"}
+{"text":"이미지를 WebP로","intent":"tool:imagen-a-webp","source":"base","split":"train"}
+{"text":"이미지를 WebP로 변환","intent":"tool:imagen-a-webp","source":"base","split":"train"}
+{"text":"이미지를 WebP로 변환하는 3단계","intent":"tool:imagen-a-webp","source":"base","split":"train"}
+{"text":"JPG, PNG 등 이미지를 더 가볍고 웹사이트를 빠르게 해 주는 최신 형식 WebP로 변환하세요. 무료, 업로드 없음.","intent":"tool:imagen-a-webp","source":"base","split":"train"}
+{"text":"사진을 WebP로","intent":"tool:imagen-a-webp","source":"base","split":"train"}
+{"text":"블로그용 WebP로 저장","intent":"tool:imagen-a-webp","source":"base","split":"train"}
+{"text":"동영상 회전","intent":"tool:girar-video","source":"base","split":"train"}
+{"text":"동영상 방향 바로잡기·반전","intent":"tool:girar-video","source":"base","split":"train"}
+{"text":"동영상을 회전하는 3단계","intent":"tool:girar-video","source":"base","split":"train"}
+{"text":"옆으로 또는 거꾸로 찍힌 동영상을 90° 회전하거나 좌우 반전하세요. 다시 인코딩하지 않아 화질이 그대로입니다. 무료, 업로드 없음.","intent":"tool:girar-video","source":"base","split":"train"}
+{"text":"동영상을 GIF로","intent":"tool:video-a-gif","source":"base","split":"train"}
+{"text":"동영상 구간을 GIF로","intent":"tool:video-a-gif","source":"base","split":"train"}
+{"text":"동영상을 GIF로 만드는 3단계","intent":"tool:video-a-gif","source":"base","split":"train"}
+{"text":"동영상의 한 구간을 움직이는 GIF로 만드세요. 시작, 끝, 너비, 부드러움을 고를 수 있습니다. 무료, 워터마크 없음, 업로드 없음.","intent":"tool:video-a-gif","source":"base","split":"train"}
+{"text":"동영상 합치기","intent":"tool:unir-videos","source":"base","split":"train"}
+{"text":"여러 동영상을 하나로","intent":"tool:unir-videos","source":"base","split":"train"}
+{"text":"동영상을 합치는 3단계","intent":"tool:unir-videos","source":"base","split":"train"}
+{"text":"동영상 2개 이상을 하나로 합치고 화살표로 순서를 정하세요. 한 번에 20개까지. 무료, 워터마크 없음, 서버에 업로드하지 않습니다.","intent":"tool:unir-videos","source":"base","split":"train"}
+{"text":"많은 파일 이름을 한 번에","intent":"tool:renombrar-archivos","source":"base","split":"train"}
+{"text":"여러 파일의 이름을 바꾸는 3단계","intent":"tool:renombrar-archivos","source":"base","split":"train"}
+{"text":"많은 파일의 이름을 한 번에 바꾸세요. 찾아 바꾸기, 앞뒤에 글자 추가, 번호 매기기, 대소문자 변경. 무료이며 파일을 업로드하지 않습니다.","intent":"tool:renombrar-archivos","source":"base","split":"train"}
+{"text":"이미지를 BMP로","intent":"tool:imagen-a-bmp","source":"base","split":"train"}
+{"text":"무압축 비트맵","intent":"tool:imagen-a-bmp","source":"base","split":"train"}
+{"text":"이미지를 BMP로 변환하는 3단계","intent":"tool:imagen-a-bmp","source":"base","split":"train"}
+{"text":"JPG, PNG, WebP 이미지를 일부 프로그램과 기기에서 요구하는 무압축 비트맵 BMP로 변환하세요. 여러 장을 한 번에, 무료, 업로드 없음.","intent":"tool:imagen-a-bmp","source":"base","split":"train"}
