@@ -186,7 +186,7 @@ def main() -> int:
         clf = model(args.c, lang).fit([r["text"] for r in train], [r["intent"] for r in train])
         if args.export:
             MODEL_DIR.mkdir(parents=True, exist_ok=True)
-            (MODEL_DIR / f"{lang}.json").write_text(json.dumps(compact(clf, lang, args), ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf8")
+            (MODEL_DIR / f"{lang}.json").write_text(json.dumps(compact(clf, lang, args), ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf8", newline="\n")
         for name in sorted(n for n in sets if lang_of(n) == lang):
             cases = [tuple(c) for c in sets[name]]
             tops = [top(p) for p in clf.predict_proba([q for q, _, _ in cases])]
@@ -208,7 +208,7 @@ def main() -> int:
         # Lo que debe dar la capa 3 sola en el navegador (la prueba de paridad lo comprueba). No depende
         # de la base: editar sus textos no obliga a reentrenar.
         summary = {"version": 1, "ratio": args.ratio, "expected": expected}
-        (MODEL_DIR / "index.json").write_text(json.dumps(summary, ensure_ascii=False, indent=1) + "\n", encoding="utf8")
+        (MODEL_DIR / "index.json").write_text(json.dumps(summary, ensure_ascii=False, indent=1) + "\n", encoding="utf8", newline="\n")
     print()
     for g, ms in totals.items():
         print(f"{'Total ' + g:<22}{ms['1']['n']:>5}" + "".join(f"{pct(ms[k], 'top1'):>8}/{pct(ms[k], 'wrong'):>4}" for k in ("1", "3", "13")))
