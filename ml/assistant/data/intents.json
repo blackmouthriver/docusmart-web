@@ -169,8 +169,8 @@
     },
     "ja": {
       "base": 871,
-      "train": 0,
-      "eval": 0
+      "train": 296,
+      "eval": 48
     },
     "ko": {
       "base": 868,
