@@ -15,6 +15,8 @@ import { dirname, join } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { chromium } from '@playwright/test'
 import { PDFDocument, StandardFonts, rgb } from 'pdf-lib'
+import * as fontkit from 'fontkit'
+import { OFFICE_SAMPLES_MORE } from './office-samples.mjs'
 import { strToU8, zipSync } from 'fflate'
 import QRCode from 'qrcode'
 import { LANGS, pagePath } from '../tools/locales/index.mjs'
@@ -354,6 +356,7 @@ const xmlEsc = (t) => String(t).replace(/&/g, '&amp;').replace(/</g, '&lt;').rep
  */
 const OFFICE_SAMPLES = {
   es: {
+    formName: 'Ana María Ejemplo',
     docx: {
       title: 'Informe de avance del proyecto',
       date: 'Noviembre de 2026',
@@ -400,6 +403,7 @@ const OFFICE_SAMPLES = {
     },
   },
   en: {
+    formName: 'Jane Example',
     docx: {
       title: 'Project progress report',
       date: 'November 2026',
@@ -445,7 +449,7 @@ const OFFICE_SAMPLES = {
     },
   },
 }
-const officeSample = (lang) => OFFICE_SAMPLES[lang] ?? OFFICE_SAMPLES.es
+const officeSample = (lang) => OFFICE_SAMPLES[lang] ?? OFFICE_SAMPLES_MORE[lang] ?? OFFICE_SAMPLES.es
 
 /** Un informe corto en Word: título, párrafos, viñetas y una tabla con encabezado de color. */
 function sampleDocx(lang = 'es') {
@@ -501,20 +505,46 @@ function sampleXlsx(lang = 'es') {
   )
 }
 
+/**
+ * Fuentes del formulario de muestra. Helvetica solo dibuja latín (WinAnsi): para ruso, japonés,
+ * chino y coreano se incrustan las mismas fuentes libres que usa la app (public/pdf-fonts/).
+ * Completas, sin subconjunto, para que los campos puedan mostrar lo que se escriba después.
+ */
+async function formFonts(doc, lang) {
+  const file = { ru: ['Carlito-Regular.ttf', 'Carlito-Bold.ttf'], ja: ['DroidSansFallbackFull.ttf'], zh: ['DroidSansFallbackFull.ttf'], ko: ['NanumGothic-Regular.ttf'] }[lang]
+  if (!file) return { regular: await doc.embedFont(StandardFonts.Helvetica), bold: await doc.embedFont(StandardFonts.HelveticaBold) }
+  doc.registerFontkit(fontkit)
+  const load = (f) => doc.embedFont(readFileSync(join(root, 'public', 'pdf-fonts', f)), { subset: false })
+  const regular = await load(file[0])
+  // Droid Sans Fallback no trae letras latinas ni cifras: esas van en Helvetica.
+  const latin = lang === 'ja' || lang === 'zh' ? await doc.embedFont(StandardFonts.Helvetica) : null
+  return { regular, bold: file[1] ? await load(file[1]) : regular, latin }
+}
+
+/** Dibuja un texto; con `latin`, los caracteres ASCII van en esa fuente y el resto en `font`. */
+function drawMixed(page, text, { x, y, size, font, latin, color }) {
+  if (!latin) return page.drawText(text, { x, y, size, font, color })
+  for (const run of text.match(/[\x20-\x7e]+|[^\x20-\x7e]+/g) ?? []) {
+    const f = /^[\x20-\x7e]/.test(run) ? latin : font
+    page.drawText(run, { x, y, size, font: f, color })
+    x += f.widthOfTextAtSize(run, size)
+  }
+}
+
 /** Un formulario de inscripción con campos rellenables (texto, lista, opciones y casilla). */
 async function sampleFormPdf(lang = 'es') {
   const t = officeSample(lang).form
   const doc = await PDFDocument.create()
-  const regular = await doc.embedFont(StandardFonts.Helvetica)
-  const bold = await doc.embedFont(StandardFonts.HelveticaBold)
+  const { regular, bold, latin } = await formFonts(doc, lang)
+  const draw = (text, o) => drawMixed(page, text, { ...o, latin })
   const page = doc.addPage([595, 842])
   const ink = rgb(0.1, 0.1, 0.12)
   const form = doc.getForm()
   page.drawRectangle({ x: 0, y: 782, width: 595, height: 60, color: rgb(0.16, 0.36, 0.62) })
-  page.drawText(t.title, { x: 50, y: 806, size: 14, font: bold, color: rgb(1, 1, 1) })
-  page.drawText(t.note, { x: 50, y: 752, size: 10, font: regular, color: ink })
+  draw(t.title, { x: 50, y: 806, size: 14, font: bold, color: rgb(1, 1, 1) })
+  draw(t.note, { x: 50, y: 752, size: 10, font: regular, color: ink })
   let y = 712
-  const label = (s) => page.drawText(s, { x: 50, y: y + 22, size: 10, font: bold, color: ink })
+  const label = (s) => draw(s, { x: 50, y: y + 22, size: 10, font: bold, color: ink })
   const text = (name, required) => {
     label(name + (required ? ' *' : ''))
     const f = form.createTextField(name)
@@ -534,12 +564,12 @@ async function sampleFormPdf(lang = 'es') {
   const turn = form.createRadioGroup(t.schedule)
   t.times.forEach((opt, i) => {
     turn.addOptionToPage(opt, page, { x: 50 + i * 120, y, width: 14, height: 14 })
-    page.drawText(opt, { x: 70 + i * 120, y: y + 3, size: 10, font: regular, color: ink })
+    draw(opt, { x: 70 + i * 120, y: y + 3, size: 10, font: regular, color: ink })
   })
   y -= 44
   const ok = form.createCheckBox(t.consent)
   ok.addToPage(page, { x: 50, y, width: 14, height: 14 })
-  page.drawText(t.consentText, { x: 72, y: y + 3, size: 10, font: regular, color: ink })
+  draw(t.consentText, { x: 72, y: y + 3, size: 10, font: regular, color: ink })
   return Buffer.from(await doc.save())
 }
 
@@ -690,7 +720,7 @@ try {
     })
     for (const loc of langs) {
       // Las muestras de texto van en el idioma de la guía.
-      const local = { ...files, ...office[loc.lang], csv: Buffer.from(sampleCsv(loc.lang), 'utf8'), text: sampleText(loc.lang, SAMPLE_TEXT), pptx: samplePptx(loc.lang, files.pptx) }
+      const local = { ...files, ...office[loc.lang], formName: officeSample(loc.lang).formName, csv: Buffer.from(sampleCsv(loc.lang), 'utf8'), text: sampleText(loc.lang, SAMPLE_TEXT), pptx: samplePptx(loc.lang, files.pptx) }
       for (const shot of shots) {
         const tool = pages.find((p) => p.slug === shot.tool)
         const page = await context.newPage()

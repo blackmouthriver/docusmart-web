@@ -137,22 +137,18 @@ describe('guías ilustradas por herramienta (W-101)', () => {
         }
   })
 
-  it('los lotes 1 a 4 están en los 12 idiomas', () => {
-    for (const g of TOOL_GUIDES.slice(0, 33)) expect(guideLangs(g), g.slug).toEqual(GUIDE_LANGS)
+  it('los lotes 1 a 5 están en los 12 idiomas', () => {
+    for (const g of TOOL_GUIDES) expect(guideLangs(g), g.slug).toEqual(GUIDE_LANGS)
   })
 
-  it('una guía a medio traducir solo existe en sus idiomas (hreflang y páginas solo de esos)', () => {
-    // Las guías nuevas se publican primero en español y se suman a cada idioma al traducirlas
-    // (hoy, las 8 del lote 5 están en español e inglés).
-    const partial = TOOL_GUIDES.filter((g) => guideLangs(g).length < GUIDE_LANGS.length)
-    expect(partial.map((g) => g.slug)).toEqual(TOOL_GUIDES.slice(33).map((g) => g.slug))
+  it('el lote 5 tiene páginas con hreflang en todos los idiomas y sus capturas', () => {
+    // Las guías nuevas se publican primero en español y se suman a cada idioma al traducirlas;
+    // las 8 del lote 5 ya están en los 12.
     const html = generatedHtml()
-    for (const g of partial) {
-      expect(guideLangs(g)).toEqual(['es', 'en'])
-      for (const lang of GUIDE_LANGS.filter((l) => l !== 'es' && l !== 'en')) expect(guidesIn(lang)).not.toContain(g)
+    for (const g of TOOL_GUIDES.slice(33)) {
+      for (const lang of GUIDE_LANGS) expect(guidesIn(lang)).toContain(g)
       const page = readFileSync(resolve(root, `site/guias/${g.slug}.html`), 'utf8')
-      expect(page).toMatch(/hreflang="en"/)
-      expect(page).not.toMatch(/hreflang="fr"/)
+      for (const lang of ['en', 'fr', 'ja', 'zh']) expect(page).toMatch(new RegExp(`hreflang="${lang}"`))
       expect(page).toContain('class="gd-shot"')
       expect(html).toContain(`guias/${g.slug}.html`)
     }
