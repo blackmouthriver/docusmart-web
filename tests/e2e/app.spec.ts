@@ -73,7 +73,7 @@ test('la barra lateral muestra las herramientas por categoría, busca y cambia d
   await expect(page).toHaveURL(/#\/herramientas\/organizar$/)
   // Modo Estudio igual: lleva a su inicio y se despliega, con su cantidad de funciones.
   const study = nav.getByRole('button', { name: /Modo Estudio/ })
-  await expect(study).toContainText('5')
+  await expect(study).toContainText('7')
   await expect(study).toHaveAttribute('aria-expanded', 'false')
   await study.click()
   await expect(study).toHaveAttribute('aria-expanded', 'true')

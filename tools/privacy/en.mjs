@@ -1,6 +1,6 @@
 // Privacy policy in English (W-156): same order as the segments of site/privacidad.html.
 export default {
-  source: 'd20a8073dcb9',
+  source: 'fd7a6fb59a79',
   slug: 'privacy',
   segments: [
     'Privacy Policy — DocuSmart',
@@ -93,6 +93,7 @@ export default {
     '<code>ds-notes</code> (local storage): your Study Mode notes. The images you add to notes are saved in the browser database <code>docusmart-study</code> (IndexedDB).',
     '<code>ds-study-history</code> (local storage) and the <code>docusmart-study</code> database (IndexedDB): the list of the last 10 documents you read in Study Mode, with the page you were on, and a copy of the last 5 (up to 30 MB each) so that you can resume reading without choosing the file again.',
     '<code>ds-study-highlights</code>, <code>ds-study-stats</code> and <code>ds-study-voice</code> (local storage): the passages you highlighted, your study statistics (listening time and completed pomodoros) and the reading voice you chose.',
+    '<code>ds-study-cards</code> (local storage): your Study Mode flashcard decks, with what you wrote on each card and when it is due for review.',
     '<code>ds-qr-history</code> (local storage): the last 50 QR codes you created or read, with their content, so that you can use them again.',
     '<code>ds-agenda</code> and <code>ds-agenda-fired</code> (local storage): your Agenda events and which ones we have already reminded you of.',
     '<code>ds-cv-autosave-v1</code> and <code>ds-cv-autosave-off</code> (local storage): the draft of your resume, without the photo. It is saved automatically as you type; if you turn off autosave, it is deleted.',
