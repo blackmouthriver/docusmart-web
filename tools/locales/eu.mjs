@@ -386,7 +386,7 @@ export default {
       faq: [
         ['Zenbat murrizten da pisua?', 'Argazkiaren araberakoa da: maila gomendatuarekin, mugikorreko argazki bat % 60 eta % 90 artean jaisten da normalean. Irudi bat optimizatuta bazegoen eta ezin bada murriztu, DocuSmartek jatorrizkoa itzultzen dizu.'],
         ['Nabaritzen da aldea?', 'Txikia eta gomendatua mailekin, begi hutsez ia ez. Maila handienak tamaina ere murrizten du 1600 px-ra alde bakoitzeko, mezularitzarako eta posta elektronikorako aproposa.'],
-        ['Eta hondo gardena duten irudiak?', 'WebP gisa gordetzen dira, gardentasuna gordetzen baitu eta PNG baino askoz gutxiago pisatzen baitu.'],
+        ['Eta hondo gardena duten irudiak?', "Gardentasuna gordetzen dute. «Jatorrizkoaren berdina» formatuarekin, PNG batek PNG izaten jarraitzen du, eta WebP-k ere gordetzen du. JPG aukeratzen baduzu bakarrik, gardentasunik onartzen ez duenez, gune gardenak zuri geratzen dira."],
         ['Nire argazkiak internetera igotzen dira?', 'Ez. Konpresioa zure nabigatzailean egiten da. Gainera, argazkiaren datu ezkutuak (EXIF) kentzen dira, GPS kokapena adibidez.'],
       ],
     },

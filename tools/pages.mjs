@@ -448,7 +448,7 @@ export const pages = [
     faq: [
       ['¿Cuánto se reduce el peso?', 'Depende de la foto: con el nivel recomendado, una foto de celular suele bajar entre 60 % y 90 %. Si una imagen ya estaba optimizada y no se puede reducir, DocuSmart te devuelve la original.'],
       ['¿Se nota la diferencia?', 'Con los niveles baja y recomendada, a simple vista casi no. El nivel máximo también reduce el tamaño a 1600 px de lado, ideal para mensajería y correo.'],
-      ['¿Qué pasa con las imágenes con fondo transparente?', 'Se guardan como WebP, que conserva la transparencia y pesa mucho menos que PNG.'],
+      ['¿Qué pasa con las imágenes con fondo transparente?', "Conservan la transparencia. Con el formato «Igual que la original», un PNG sigue siendo PNG, y si eliges WebP también se mantiene. Solo si eliges JPG, que no admite transparencia, las zonas transparentes quedan en blanco."],
       ['¿Mis fotos se suben a internet?', 'No. La compresión se hace dentro de tu navegador. Además se quitan los datos ocultos de la foto (EXIF), como la ubicación GPS.'],
     ],
   },

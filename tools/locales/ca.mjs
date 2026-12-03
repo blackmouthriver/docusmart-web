@@ -381,7 +381,7 @@ export default {
       faq: [
         ['Quant es redueix el pes?', 'Depèn de la foto: amb el nivell recomanat, una foto de mòbil sol baixar entre un 60 % i un 90 %. Si una imatge ja estava optimitzada i no es pot reduir, DocuSmart et retorna l’original.'],
         ['Es nota la diferència?', 'Amb els nivells baixa i recomanada, a simple vista gairebé no. El nivell màxim també redueix la mida a 1600 px de costat, ideal per a missatgeria i correu.'],
-        ['Què passa amb les imatges amb fons transparent?', 'Es desen com a WebP, que conserva la transparència i pesa molt menys que PNG.'],
+        ['Què passa amb les imatges amb fons transparent?', "Conserven la transparència. Amb el format «Igual que l'original», un PNG continua sent PNG, i el WebP també la manté. Només si tries JPG, que no admet transparència, les zones transparents queden en blanc."],
         ['Les meves fotos es pugen a internet?', 'No. La compressió es fa dins del teu navegador. A més, es treuen les dades ocultes de la foto (EXIF), com la ubicació GPS.'],
       ],
     },

@@ -381,7 +381,7 @@ export default {
       faq: [
         ['Wie viel kleiner werden sie?', 'Das hängt vom Foto ab: Mit der empfohlenen Stufe schrumpft ein Handyfoto meist um 60 % bis 90 %. Ist ein Bild schon optimiert und lässt sich nicht verkleinern, bekommst du das Original zurück.'],
         ['Sieht man den Unterschied?', 'Bei niedrig und empfohlen kaum mit bloßem Auge. Die maximale Stufe verkleinert zusätzlich auf 1600 px pro Seite, ideal für Messenger und E-Mail.'],
-        ['Was ist mit Bildern mit transparentem Hintergrund?', 'Sie werden als WebP gespeichert, das die Transparenz behält und viel kleiner als PNG ist.'],
+        ['Was ist mit Bildern mit transparentem Hintergrund?', "Sie behalten ihre Transparenz. Mit dem Format „Wie das Original“ bleibt ein PNG ein PNG, und auch WebP behält sie. Nur wenn du JPG wählst, das keine Transparenz kennt, werden transparente Bereiche weiß."],
         ['Werden meine Fotos ins Internet hochgeladen?', 'Nein. Die Komprimierung passiert in deinem Browser. Außerdem werden versteckte Fotodaten (EXIF) wie der GPS-Standort entfernt.'],
       ],
     },
