@@ -32,6 +32,16 @@ describe('compartir', () => {
     expect(await shareFile(file, { share: async () => Promise.reject(abort), canShare: () => true })).toBe('cancelled')
     await expect(shareFile(file, { share: async () => Promise.reject(new Error('otro')), canShare: () => true })).rejects.toThrow('otro')
   })
+
+  it('dentro de la app (W-149.7) comparte con el plugin Share aunque no haya Web Share API', async () => {
+    const file = new File([new Uint8Array([1])], 'r.pdf', { type: 'application/pdf' })
+    const native = { filesystem: { writeFile: vi.fn(async () => ({ uri: 'file:///cache/r.pdf' })) }, share: { share: vi.fn(async () => ({})) } }
+    expect(canShareFile(file, {}, native)).toBe(true)
+    expect(await shareFile(file, {}, native)).toBe('shared')
+    expect(native.share.share).toHaveBeenCalledWith({ title: 'r.pdf', files: ['file:///cache/r.pdf'] })
+    const closed = { ...native, share: { share: async () => Promise.reject(new Error('Share canceled')) } }
+    expect(await shareFile(file, {}, closed)).toBe('cancelled')
+  })
 })
 
 describe('textos', () => {

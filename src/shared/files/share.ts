@@ -5,6 +5,7 @@
  */
 import { zipSync } from 'fflate'
 import { safeFilename, safeMimeType } from './files'
+import { canSaveNatively, saveNative, type NativeDeps } from '../platform/native/nativeSave'
 import { tr } from '../i18n/translate'
 import type { Lang } from '../i18n/languages'
 // Generado por scripts/generate-tool-pages.mjs: slug en español → slug en cada idioma.
@@ -20,7 +21,9 @@ export function resultFile(data: Blob | Uint8Array, name: string, type = 'applic
 }
 
 /** ¿El navegador puede compartir este archivo? (Chrome/Safari en celular, Edge/Chrome en Windows…) */
-export function canShareFile(file: File, nav: ShareNav = navigator): boolean {
+export function canShareFile(file: File, nav: ShareNav = navigator, native: NativeDeps = {}): boolean {
+  // Dentro de la app (W-149.7) se comparte con el plugin Share, no con la Web Share API.
+  if (canSaveNatively(native)) return true
   try {
     return typeof nav.share === 'function' && typeof nav.canShare === 'function' && nav.canShare({ files: [file] })
   } catch {
@@ -28,7 +31,11 @@ export function canShareFile(file: File, nav: ShareNav = navigator): boolean {
   }
 }
 
-export async function shareFile(file: File, nav: ShareNav = navigator): Promise<ShareOutcome> {
+export async function shareFile(file: File, nav: ShareNav = navigator, native: NativeDeps = {}): Promise<ShareOutcome> {
+  if (canSaveNatively(native)) {
+    const r = await saveNative(file, safeFilename(file.name), native)
+    return r === 'cancelled' ? 'cancelled' : 'shared'
+  }
   if (!canShareFile(file, nav)) return 'unsupported'
   try {
     await nav.share!({ files: [file], title: file.name })

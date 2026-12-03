@@ -106,6 +106,22 @@ describe('descargas seguras', () => {
       expect(created?.type).toBe('application/pdf')
     })
 
+    it('dentro de la app (W-149.7) abre la hoja de compartir en vez de <a download>', async () => {
+      const writeFile = vi.fn(async () => ({ uri: 'file:///cache/a.pdf' }))
+      const share = vi.fn(async () => ({}))
+      vi.stubGlobal('Capacitor', { isNativePlatform: () => true, getPlatform: () => 'ios', Plugins: { Filesystem: { writeFile }, Share: { share } } })
+      download(new Uint8Array([1, 2, 3]), 'x/a.pdf', 'application/pdf')
+      await vi.waitFor(() => expect(share).toHaveBeenCalledWith({ title: 'x_a.pdf', files: ['file:///cache/a.pdf'] }))
+      expect(writeFile).toHaveBeenCalledWith({ path: 'x_a.pdf', data: 'AQID', directory: 'CACHE' })
+      expect(anchors).toHaveLength(0)
+    })
+
+    it('dentro de la app sin plugins vuelve a la descarga de siempre', async () => {
+      vi.stubGlobal('Capacitor', { isNativePlatform: () => true, getPlatform: () => 'ios', Plugins: {} })
+      download(new Uint8Array([1]), 'a.pdf', 'application/pdf')
+      await vi.waitFor(() => expect(anchors).toHaveLength(1))
+    })
+
     it('se niega si la URL no es un blob del propio sitio', () => {
       vi.spyOn(URL, 'createObjectURL').mockReturnValue('javascript:alert(1)')
       expect(() => download(new Uint8Array([1]), 'a.pdf', 'application/pdf')).toThrow()
