@@ -115,8 +115,54 @@ async function load() {
   return loading
 }
 
+// ── Evento único por herramienta (W-161.1) ───────────────────────────
+// Cada herramienta manda su propio evento (pdf_tool_used, ocr_done, qr_created…) y así no se pueden comparar.
+// Además de esos, al terminar o fallar cualquier herramienta del catálogo sale `tool_done` / `tool_error`
+// con `{ tool: <clave del catálogo> }` ("pdf/unir", "convertir/word-pdf"…). La herramienta abierta la fija
+// quien monta la pantalla (App o la página propia de la herramienta) con setCurrentTool.
+
+/** Eventos que significan "la herramienta entregó su resultado". */
+const DONE_EVENTS = new Set([
+  'pdf_tool_used', 'image_tool_used', 'conversion_success', 'media_done', 'ocr_done', 'image_ocr_done',
+  'transcription_done', 'scan_saved', 'qr_created', 'qr_exported', 'qr_scanned', 'text_compare',
+  'metadata_removed', 'hash_calculated', 'hash_verified', 'hash_list_verified', 'hash_compared', 'hash_certificate',
+  'files_renamed', 'cv_created', 'cover_letter_created', 'billing_created', 'archive_created', 'archive_extracted',
+  'pdf_compress_result', 'pdf_compress_batch', 'password_generated',
+])
+/** Eventos de error de una herramienta. */
+const ERROR_EVENTS = new Set(['app_error', 'conversion_error', 'media_failed'])
+/** Acciones intermedias que viajan como pdf_tool_used pero no son un resultado. */
+const NOT_A_RESULT = new Set(['form_field_add', 'form_answers_save', 'form_answers_load'])
+/** Un mismo resultado a veces manda dos eventos (comprimir: pdf_tool_used + pdf_compress_result): se cuenta una vez. */
+const SAME_RESULT_MS = 3000
+
+let currentTool: string | null = null
+let last: { name: string; tool: string; at: number } | null = null
+
+/** Herramienta del catálogo abierta ahora (null fuera de una herramienta). */
+export function setCurrentTool(key: string | null) {
+  currentTool = key
+  last = null
+}
+
+/** Qué evento unificado corresponde a `name`, o null. Exportada para las pruebas. */
+export function toolOutcome(name: string, params: Params | undefined, now = Date.now()): ['tool_done' | 'tool_error', Params] | null {
+  if (!currentTool) return null
+  const kind = DONE_EVENTS.has(name) ? 'tool_done' : ERROR_EVENTS.has(name) ? 'tool_error' : null
+  if (!kind || (kind === 'tool_done' && NOT_A_RESULT.has(String(params?.tool_name)))) return null
+  if (last && last.name === kind && last.tool === currentTool && now - last.at < SAME_RESULT_MS) return null
+  last = { name: kind, tool: currentTool, at: now }
+  return [kind, { tool: currentTool }]
+}
+
 export function track(name: string, params?: Params) {
   if (!analyticsConfigured || getConsent() !== 'granted') return
+  send(name, params)
+  const outcome = toolOutcome(name, params)
+  if (outcome) send(...outcome)
+}
+
+function send(name: string, params?: Params) {
   if (!analytics) {
     queue.push([name, params])
     void load()

@@ -9,7 +9,8 @@ import { AppContext } from '../app/state'
 import { I18nProvider } from '../shared/i18n/I18n'
 import { DEFAULT_LANG, isLang } from '../shared/i18n/languages'
 import { loadMessages, tr } from '../shared/i18n/translate'
-import { initAnalytics, track, trackScreen } from '../shared/platform/analytics'
+import { initAnalytics, setCurrentTool, track, trackScreen } from '../shared/platform/analytics'
+import { toolKeyForPage } from '../features/tools/core/catalog'
 import { mountConsentBanner } from '../shared/platform/consent'
 import { mountPageAd } from '../shared/platform/ads'
 import { rememberLangChoice } from '../shared/platform/langChoice'
@@ -144,6 +145,7 @@ mountAssistantLauncher({ lang, context: host?.dataset.slug })
 if (host) {
   const { kind, id, slug } = host.dataset
   trackScreen(`Tool/${slug ?? kind}`)
+  setCurrentTool(toolKeyForPage(kind, id))
   void loadMessages(lang).then((dict) =>
     createRoot(host).render(
       <StrictMode>
