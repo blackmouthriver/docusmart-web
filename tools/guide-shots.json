@@ -783,6 +783,14 @@
   612,
   1520
  ],
+ "en/comprimir-imagen/opciones-1280": [
+  940,
+  810
+ ],
+ "en/comprimir-imagen/opciones-390": [
+  700,
+  2110
+ ],
  "en/comprimir-pdf/resultado-1280": [
   896,
   660
@@ -855,6 +863,14 @@
   700,
   1520
  ],
+ "en/descomprimir-archivos/contenido-1280": [
+  940,
+  524
+ ],
+ "en/descomprimir-archivos/contenido-390": [
+  700,
+  1048
+ ],
  "en/dividir-pdf/elegir-1280": [
   940,
   572
@@ -886,6 +902,14 @@
  "en/escanear-documento/bordes-390": [
   700,
   1628
+ ],
+ "en/excel-a-pdf/resultado-1280": [
+  896,
+  600
+ ],
+ "en/excel-a-pdf/resultado-390": [
+  612,
+  1520
  ],
  "en/extraer-imagenes-pdf/imagenes-1280": [
   940,
@@ -950,6 +974,22 @@
  "en/imagen-a-webp/resultado-390": [
   612,
   1520
+ ],
+ "en/leer-codigo-qr/resultado-1280": [
+  940,
+  470
+ ],
+ "en/leer-codigo-qr/resultado-390": [
+  700,
+  996
+ ],
+ "en/llenar-formulario-pdf/campos-1280": [
+  940,
+  751
+ ],
+ "en/llenar-formulario-pdf/campos-390": [
+  700,
+  2200
  ],
  "en/marca-de-agua-pdf/resultado-1280": [
   896,
@@ -1063,6 +1103,14 @@
   700,
   1564
  ],
+ "en/recortar-imagen/recuadro-1280": [
+  940,
+  974
+ ],
+ "en/recortar-imagen/recuadro-390": [
+  700,
+  1594
+ ],
  "en/recortar-pdf/recorte-1280": [
   940,
   900
@@ -1126,6 +1174,14 @@
  "en/video-a-mp3/resultado-390": [
   700,
   982
+ ],
+ "en/word-a-pdf/resultado-1280": [
+  896,
+  600
+ ],
+ "en/word-a-pdf/resultado-390": [
+  612,
+  1520
  ],
  "es/audio-a-texto/texto-1280": [
   940,

@@ -116,7 +116,13 @@ test('una guía del lote 2 en ruso: captura en ruso y enlaces en ruso (W-101)', 
   await expect(page.locator('.gd-shot img').first()).toHaveAttribute('src', '/img/guides/ru/reparar-pdf/resultado-1280.webp')
   await expect(page.locator('.gd-article a[href="/reparar-pdf"]')).toHaveCount(0)
   await page.goto('/en/guides')
-  await expect(page.locator('.gd-cards > li')).toHaveCount(39)
+  // En inglés también el lote 5 (W-101): 39 + 8.
+  await expect(page.locator('.gd-cards > li')).toHaveCount(47)
+  await page.goto('/en/guides/reduce-the-size-of-a-photo')
+  await expect(page.locator('html')).toHaveAttribute('lang', 'en')
+  await expect(page.locator('h1')).toHaveText('How to reduce the file size of a photo')
+  await expect(page.locator('.gd-shot img').first()).toHaveAttribute('src', '/img/guides/en/comprimir-imagen/opciones-1280.webp')
+  await expect(page.locator('.gd-article a[href="/en/compress-image"]').first()).toBeVisible()
 })
 
 
