@@ -58,7 +58,7 @@ const answer = (lang, q) => {
   return r.clarify ? `¿Te refieres a…? ${r.suggestions.map((e) => e.id).join(' / ')}` : 'no supo'
 }
 
-const cell = (s) => String(s).replace(/\|/g, '\\|').replace(/\n/g, ' ')
+const cell = (s) => String(s).replace(/[\\|]/g, '\\$&').replace(/\n/g, ' ')
 const lines = [
   `# Preguntas de «Enviar esta pregunta» — revisión ${new Date().toISOString().slice(0, 10)}`,
   '',
