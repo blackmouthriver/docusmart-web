@@ -30,6 +30,14 @@
 {"text":"bis bald","intent":"adios","source":"base","split":"train"}
 {"text":"bis später","intent":"adios","source":"base","split":"train"}
 {"text":"ciao","intent":"adios","source":"base","split":"train"}
+{"text":"wer hat gestern das spiel gewonnen","intent":"fuera-de-tema","source":"base","split":"train"}
+{"text":"gib mir ein rezept mit hähnchen","intent":"fuera-de-tema","source":"base","split":"train"}
+{"text":"erzähl mir einen witz","intent":"fuera-de-tema","source":"base","split":"train"}
+{"text":"was gibt es heute für nachrichten","intent":"fuera-de-tema","source":"base","split":"train"}
+{"text":"ich habe kopfschmerzen was soll ich nehmen","intent":"fuera-de-tema","source":"base","split":"train"}
+{"text":"ist dieser vertrag rechtens","intent":"fuera-de-tema","source":"base","split":"train"}
+{"text":"in welche aktien soll ich investieren","intent":"fuera-de-tema","source":"base","split":"train"}
+{"text":"schreib mir ein gedicht","intent":"fuera-de-tema","source":"base","split":"train"}
 {"text":"was kannst du","intent":"ayuda","source":"base","split":"train"}
 {"text":"hilfe","intent":"ayuda","source":"base","split":"train"}
 {"text":"wie kannst du mir helfen","intent":"ayuda","source":"base","split":"train"}

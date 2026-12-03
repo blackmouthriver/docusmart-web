@@ -37,6 +37,14 @@
 {"text":"chau","intent":"adios","source":"base","split":"train"}
 {"text":"hasta pronto","intent":"adios","source":"base","split":"train"}
 {"text":"nos vemos","intent":"adios","source":"base","split":"train"}
+{"text":"quién ganó el partido de anoche","intent":"fuera-de-tema","source":"base","split":"train"}
+{"text":"dame una receta de pollo","intent":"fuera-de-tema","source":"base","split":"train"}
+{"text":"cuéntame un chiste","intent":"fuera-de-tema","source":"base","split":"train"}
+{"text":"qué noticias hay hoy","intent":"fuera-de-tema","source":"base","split":"train"}
+{"text":"me duele la cabeza qué tomo","intent":"fuera-de-tema","source":"base","split":"train"}
+{"text":"este contrato es legal","intent":"fuera-de-tema","source":"base","split":"train"}
+{"text":"en qué acciones invierto","intent":"fuera-de-tema","source":"base","split":"train"}
+{"text":"escríbeme un poema","intent":"fuera-de-tema","source":"base","split":"train"}
 {"text":"qué puedes hacer","intent":"ayuda","source":"base","split":"train"}
 {"text":"ayuda","intent":"ayuda","source":"base","split":"train"}
 {"text":"en qué me ayudas","intent":"ayuda","source":"base","split":"train"}
@@ -1365,3 +1373,11 @@
 {"text":"me voy gracias","intent":"adios","source":"manual","split":"train"}
 {"text":"hasta la proxima","intent":"adios","source":"manual","split":"train"}
 {"text":"adios smarthy","intent":"adios","source":"manual","split":"train"}
+{"text":"quien gana la liga este año","intent":"fuera-de-tema","source":"manual","split":"train"}
+{"text":"como preparo una torta de chocolate","intent":"fuera-de-tema","source":"manual","split":"train"}
+{"text":"dime algo gracioso","intent":"fuera-de-tema","source":"manual","split":"eval"}
+{"text":"que paso en las noticias","intent":"fuera-de-tema","source":"manual","split":"train"}
+{"text":"tengo fiebre que hago","intent":"fuera-de-tema","source":"manual","split":"train"}
+{"text":"me pueden demandar por esto","intent":"fuera-de-tema","source":"manual","split":"train"}
+{"text":"compro bitcoin o no","intent":"fuera-de-tema","source":"manual","split":"train"}
+{"text":"hazme una cancion","intent":"fuera-de-tema","source":"manual","split":"eval"}

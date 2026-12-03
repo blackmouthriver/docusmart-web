@@ -30,6 +30,14 @@
 {"text":"até logo","intent":"adios","source":"base","split":"train"}
 {"text":"até mais","intent":"adios","source":"base","split":"train"}
 {"text":"adeus","intent":"adios","source":"base","split":"train"}
+{"text":"quem ganhou o jogo ontem","intent":"fuera-de-tema","source":"base","split":"train"}
+{"text":"me passa uma receita de frango","intent":"fuera-de-tema","source":"base","split":"train"}
+{"text":"me conta uma piada","intent":"fuera-de-tema","source":"base","split":"train"}
+{"text":"quais são as notícias de hoje","intent":"fuera-de-tema","source":"base","split":"train"}
+{"text":"estou com dor de cabeça o que tomo","intent":"fuera-de-tema","source":"base","split":"train"}
+{"text":"esse contrato é legal","intent":"fuera-de-tema","source":"base","split":"train"}
+{"text":"em quais ações devo investir","intent":"fuera-de-tema","source":"base","split":"train"}
+{"text":"escreve um poema para mim","intent":"fuera-de-tema","source":"base","split":"train"}
 {"text":"o que você pode fazer","intent":"ayuda","source":"base","split":"train"}
 {"text":"ajuda","intent":"ayuda","source":"base","split":"train"}
 {"text":"como você pode me ajudar","intent":"ayuda","source":"base","split":"train"}

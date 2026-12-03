@@ -136,4 +136,5 @@ export default {
   'quien-te-creo': ["quien hizo este asistente", "de donde saliste", "quien te invento", "que empresa te hizo"],
   'me-recuerdas': ["te vas a acordar de esto", "sabes quien soy", "guardas mis mensajes", "recuerdas mi nombre", "se guarda este chat"],
   adios: ["bueno chao", "me voy gracias", "hasta la proxima", "nos vemos", "adios smarthy"],
+  'fuera-de-tema': ["quien gana la liga este año", "como preparo una torta de chocolate", "dime algo gracioso", "que paso en las noticias", "tengo fiebre que hago", "me pueden demandar por esto", "compro bitcoin o no", "hazme una cancion"],
 }

@@ -4,7 +4,7 @@
 import { readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { describe, expect, it } from 'vitest'
-import { clarify, classify, combine, intentOf, loadModel, ngrams, normalizeText, type Decision, type ModelJson } from '../../../../src/features/assistant/core/classifier'
+import { OFF_TOPIC, clarify, classify, combine, intentOf, loadModel, ngrams, normalizeText, type Decision, type ModelJson } from '../../../../src/features/assistant/core/classifier'
 import { reply } from '../../../../src/features/assistant/core/reply'
 import { buildIndex, search, type Kb } from '../../../../src/features/assistant/core/engine'
 import { CONTROL_EN, CONTROL_ERRORES, CONTROL_ES, CONTROL_OTHER, EVAL_EN, EVAL_ES, type EvalCase } from './eval/cases'
@@ -76,10 +76,13 @@ for (const lang of LANGS) {
   sets[`variantes-${lang}`] = rows.filter((r) => r.split === 'eval').map((r) => [r.text, [r.intent], 'herramienta'])
 }
 
-/** Suma una respuesta (o su ausencia) con las reglas de W-151.1: fuera de tema acierta si no responde. */
+/**
+ * Suma una respuesta (o su ausencia) con las reglas de W-151.1: fuera de tema acierta si no responde o si
+ * dice que no es su tema; decirlo ante una pregunta de DocuSmart es equivocarse (como train.py).
+ */
 function count(t: Tally, accepted: string[], id: string | undefined, classes: ReadonlySet<string>): void {
   t.n++
-  if (!accepted.length) return void t[id ? 'wrong' : 'top1']++
+  if (!accepted.length) return void t[id && id !== OFF_TOPIC ? 'wrong' : 'top1']++
   if (!id) return
   const ok = new Set(accepted.map((a) => intentOf(a, classes)))
   t[accepted.includes(id) || ok.has(intentOf(id, classes)) ? 'top1' : 'wrong']++

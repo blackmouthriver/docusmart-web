@@ -160,6 +160,7 @@ export default {
     { id: 'quien-te-creo', q: ["谁创造了你","谁做了你","谁开发了你","你是谁做的"], a: "我是 DocuSmart 团队开发的。", related: ['que-es', 'contacto'] },
     { id: 'me-recuerdas', q: ["你还记得我吗","你记得我吗","你会保存我写的内容吗","你会保存对话吗"], a: "我不会保存我们的任何对话：你关闭页面后，我就会忘记。这样你写的内容只留在你那里。", related: ['privacidad', 'datos-guardados'] },
     { id: 'adios', q: ["再见","拜拜","回头见","下次见"], a: "祝你处理文件顺利！需要时随时找我。" },
+    { id: 'fuera-de-tema', q: ["昨晚比赛谁赢了","给我一个鸡肉食谱","讲个笑话","今天有什么新闻","我头疼该吃什么药","这份合同合法吗","我应该买哪只股票","给我写一首诗"], a: "这不在我的范围内：我只帮你处理 DocuSmart 和文档相关的问题，不提供法律、医疗或财务建议。你可以问我，比如如何合并、转换或签署 PDF。", related: ['ayuda', 'que-es'] },
     { id: 'ayuda', q: ['你能做什么', '帮助', '你能怎么帮我'], a: '我帮你找到合适的工具并学会使用：PDF（合并、拆分、签署、压缩、加密等）、转换（Word、Excel、图片、文本）、图片、ZIP 或 RAR 文件、二维码和学习模式。也可以回答隐私、价格和安卓应用相关的问题。', actions: [['page', 'tools']], related: ['que-es', 'privacidad', 'precio'] },
     { id: 'que-es', q: ['DocuSmart 是什么', 'DocuSmart 能做什么', 'DocuSmart 有什么用'], a: 'DocuSmart 把处理文档的工具集中在一起：查看、转换、合并、签署、扫描和保护 PDF，编辑图片，创建二维码，以及用朗读功能学习。有在浏览器中使用的 DocuSmart Web，也有安卓应用。', actions: [['page', 'tools'], ['play']], related: ['web-vs-app', 'privacidad', 'precio'] },
     { id: 'web-vs-app', q: ['网站和应用有什么区别', '网站还是应用', '为什么要安装应用'], a: 'DocuSmart Web 无需安装，任何浏览器都能用。安卓应用还提供自动识别边缘的扫描仪、PIN 保护的安全文件夹、Word、Excel 和 PowerPoint、OCR，并且可以离线使用。', actions: [['play'], ['page', 'app']], related: ['app-android', 'iphone', 'carpeta-segura'] },

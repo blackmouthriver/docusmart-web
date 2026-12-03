@@ -42,8 +42,12 @@ describe('respuesta', () => {
     expect(r.related.length).toBeLessThanOrEqual(3)
     expect(r.related.map((e) => e.id)).not.toContain(r.entry.id)
   })
-  it('sin confianza: sugerencias y contacto', () => {
+  it('una pregunta ajena: «eso no es lo mío» (W-160.10)', () => {
     const r = reply(ES, 'receta de pizza', 'unir-pdf')
+    expect(r.kind === 'answer' && r.entry.id).toBe('fuera-de-tema')
+  })
+  it('sin confianza: sugerencias y contacto', () => {
+    const r = reply(ES, 'zxqw plok trumbo', 'unir-pdf')
     expect(r.kind).toBe('fallback')
     if (r.kind !== 'fallback') return
     expect(r.suggestions).toHaveLength(3)

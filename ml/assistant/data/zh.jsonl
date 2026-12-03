@@ -29,6 +29,14 @@
 {"text":"拜拜","intent":"adios","source":"base","split":"train"}
 {"text":"回头见","intent":"adios","source":"base","split":"train"}
 {"text":"下次见","intent":"adios","source":"base","split":"train"}
+{"text":"昨晚比赛谁赢了","intent":"fuera-de-tema","source":"base","split":"train"}
+{"text":"给我一个鸡肉食谱","intent":"fuera-de-tema","source":"base","split":"train"}
+{"text":"讲个笑话","intent":"fuera-de-tema","source":"base","split":"train"}
+{"text":"今天有什么新闻","intent":"fuera-de-tema","source":"base","split":"train"}
+{"text":"我头疼该吃什么药","intent":"fuera-de-tema","source":"base","split":"train"}
+{"text":"这份合同合法吗","intent":"fuera-de-tema","source":"base","split":"train"}
+{"text":"我应该买哪只股票","intent":"fuera-de-tema","source":"base","split":"train"}
+{"text":"给我写一首诗","intent":"fuera-de-tema","source":"base","split":"train"}
 {"text":"你能做什么","intent":"ayuda","source":"base","split":"train"}
 {"text":"帮助","intent":"ayuda","source":"base","split":"train"}
 {"text":"你能怎么帮我","intent":"ayuda","source":"base","split":"train"}

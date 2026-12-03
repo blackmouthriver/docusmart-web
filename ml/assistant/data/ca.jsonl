@@ -29,6 +29,14 @@
 {"text":"fins aviat","intent":"adios","source":"base","split":"train"}
 {"text":"fins després","intent":"adios","source":"base","split":"train"}
 {"text":"a reveure","intent":"adios","source":"base","split":"train"}
+{"text":"qui va guanyar el partit ahir","intent":"fuera-de-tema","source":"base","split":"train"}
+{"text":"dona’m una recepta de pollastre","intent":"fuera-de-tema","source":"base","split":"train"}
+{"text":"explica’m un acudit","intent":"fuera-de-tema","source":"base","split":"train"}
+{"text":"quines notícies hi ha avui","intent":"fuera-de-tema","source":"base","split":"train"}
+{"text":"em fa mal el cap què prenc","intent":"fuera-de-tema","source":"base","split":"train"}
+{"text":"aquest contracte és legal","intent":"fuera-de-tema","source":"base","split":"train"}
+{"text":"en quines accions invertir","intent":"fuera-de-tema","source":"base","split":"train"}
+{"text":"escriu-me un poema","intent":"fuera-de-tema","source":"base","split":"train"}
 {"text":"què pots fer","intent":"ayuda","source":"base","split":"train"}
 {"text":"ajuda","intent":"ayuda","source":"base","split":"train"}
 {"text":"en què m'ajudes","intent":"ayuda","source":"base","split":"train"}

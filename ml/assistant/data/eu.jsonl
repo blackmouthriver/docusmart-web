@@ -29,6 +29,14 @@
 {"text":"gero arte","intent":"adios","source":"base","split":"train"}
 {"text":"laster arte","intent":"adios","source":"base","split":"train"}
 {"text":"ikusi arte","intent":"adios","source":"base","split":"train"}
+{"text":"nork irabazi zuen atzoko partida","intent":"fuera-de-tema","source":"base","split":"train"}
+{"text":"eman oilasko errezeta bat","intent":"fuera-de-tema","source":"base","split":"train"}
+{"text":"kontatu txiste bat","intent":"fuera-de-tema","source":"base","split":"train"}
+{"text":"zer berri daude gaur","intent":"fuera-de-tema","source":"base","split":"train"}
+{"text":"burukoa daukat zer hartu","intent":"fuera-de-tema","source":"base","split":"train"}
+{"text":"kontratu hau legala da","intent":"fuera-de-tema","source":"base","split":"train"}
+{"text":"zein akziotan inbertitu","intent":"fuera-de-tema","source":"base","split":"train"}
+{"text":"idatzi poema bat","intent":"fuera-de-tema","source":"base","split":"train"}
 {"text":"zer egin dezakezu","intent":"ayuda","source":"base","split":"train"}
 {"text":"laguntza","intent":"ayuda","source":"base","split":"train"}
 {"text":"nola lagun zaitzaket","intent":"ayuda","source":"base","split":"train"}

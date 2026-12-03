@@ -31,6 +31,14 @@
 {"text":"до свидания","intent":"adios","source":"base","split":"train"}
 {"text":"до встречи","intent":"adios","source":"base","split":"train"}
 {"text":"всего доброго","intent":"adios","source":"base","split":"train"}
+{"text":"кто вчера выиграл матч","intent":"fuera-de-tema","source":"base","split":"train"}
+{"text":"дай рецепт курицы","intent":"fuera-de-tema","source":"base","split":"train"}
+{"text":"расскажи анекдот","intent":"fuera-de-tema","source":"base","split":"train"}
+{"text":"какие новости сегодня","intent":"fuera-de-tema","source":"base","split":"train"}
+{"text":"болит голова что принять","intent":"fuera-de-tema","source":"base","split":"train"}
+{"text":"этот договор законный","intent":"fuera-de-tema","source":"base","split":"train"}
+{"text":"в какие акции вложиться","intent":"fuera-de-tema","source":"base","split":"train"}
+{"text":"напиши стихотворение","intent":"fuera-de-tema","source":"base","split":"train"}
 {"text":"что ты умеешь","intent":"ayuda","source":"base","split":"train"}
 {"text":"помощь","intent":"ayuda","source":"base","split":"train"}
 {"text":"чем ты можешь помочь","intent":"ayuda","source":"base","split":"train"}

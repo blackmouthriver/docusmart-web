@@ -10,7 +10,7 @@
   "variantes-ca": {
    "n": 43,
    "top1": 30,
-   "wrong": 7
+   "wrong": 6
   },
   "control-de": {
    "n": 10,
@@ -39,12 +39,12 @@
   },
   "en": {
    "n": 66,
-   "top1": 61,
-   "wrong": 4
+   "top1": 62,
+   "wrong": 3
   },
   "variantes-en": {
-   "n": 65,
-   "top1": 42,
+   "n": 66,
+   "top1": 41,
    "wrong": 10
   },
   "control-errores-es": {
@@ -55,15 +55,15 @@
   "control-es": {
    "n": 20,
    "top1": 15,
-   "wrong": 0
+   "wrong": 1
   },
   "es": {
    "n": 90,
-   "top1": 83,
-   "wrong": 5
+   "top1": 84,
+   "wrong": 4
   },
   "variantes-es": {
-   "n": 61,
+   "n": 63,
    "top1": 31,
    "wrong": 12
   },
@@ -85,7 +85,7 @@
   "variantes-fr": {
    "n": 52,
    "top1": 32,
-   "wrong": 6
+   "wrong": 7
   },
   "it": {
    "n": 30,
@@ -105,7 +105,7 @@
   "variantes-ja": {
    "n": 48,
    "top1": 26,
-   "wrong": 3
+   "wrong": 4
   },
   "ko": {
    "n": 30,
@@ -129,7 +129,7 @@
   },
   "variantes-pt": {
    "n": 55,
-   "top1": 32,
+   "top1": 33,
    "wrong": 10
   },
   "control-ru": {
@@ -144,7 +144,7 @@
   },
   "variantes-ru": {
    "n": 54,
-   "top1": 30,
+   "top1": 31,
    "wrong": 14
   },
   "control-zh": {

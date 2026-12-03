@@ -165,7 +165,10 @@ export const ASK = 0.3
  * Son frases cortas que la búsqueda ya reconoce cuando de verdad se dicen; como opción solo aparecían ante
  * preguntas ajenas («¿quién es el presidente…?» → «¿Quién eres?»).
  */
-const SMALL_TALK: ReadonlySet<string> = new Set(['hola', 'gracias', 'adios', 'quien-eres', 'eres-ia', 'quien-te-creo', 'me-recuerdas'])
+/** «Eso no es mi tema» (W-160.10): la respuesta a preguntas ajenas a DocuSmart. */
+export const OFF_TOPIC = 'fuera-de-tema'
+
+const SMALL_TALK: ReadonlySet<string> = new Set(['hola', 'gracias', 'adios', 'quien-eres', 'eres-ia', 'quien-te-creo', 'me-recuerdas', OFF_TOPIC])
 
 /**
  * Cuando ninguna capa responde: hasta dos opciones para preguntar «¿Te refieres a…?» (la del buscador y

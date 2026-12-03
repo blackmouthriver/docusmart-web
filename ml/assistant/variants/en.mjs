@@ -135,4 +135,5 @@ export default {
   'quien-te-creo': ["who made this assistant", "where do you come from", "who invented you", "which company made you"],
   'me-recuerdas': ["will you remember this", "do you know who i am", "do you store my messages", "do you remember my name", "is this chat saved"],
   adios: ["ok bye", "gotta go thanks", "see ya", "talk later", "bye smarthy"],
+  'fuera-de-tema': ["who will win the league this year", "how do i bake a chocolate cake", "say something funny", "what happened in the news", "i have a fever what do i do", "can they sue me for this", "should i buy bitcoin", "make me a song"],
 }

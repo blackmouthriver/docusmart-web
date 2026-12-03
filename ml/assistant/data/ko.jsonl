@@ -31,6 +31,14 @@
 {"text":"다음에 봐요","intent":"adios","source":"base","split":"train"}
 {"text":"바이","intent":"adios","source":"base","split":"train"}
 {"text":"또 봐요","intent":"adios","source":"base","split":"train"}
+{"text":"어제 경기 누가 이겼어","intent":"fuera-de-tema","source":"base","split":"train"}
+{"text":"닭고기 레시피 알려줘","intent":"fuera-de-tema","source":"base","split":"train"}
+{"text":"농담 하나 해 줘","intent":"fuera-de-tema","source":"base","split":"train"}
+{"text":"오늘 뉴스 뭐야","intent":"fuera-de-tema","source":"base","split":"train"}
+{"text":"머리가 아픈데 뭘 먹어야 해","intent":"fuera-de-tema","source":"base","split":"train"}
+{"text":"이 계약서 합법이야","intent":"fuera-de-tema","source":"base","split":"train"}
+{"text":"어떤 주식에 투자해야 해","intent":"fuera-de-tema","source":"base","split":"train"}
+{"text":"시 하나 써 줘","intent":"fuera-de-tema","source":"base","split":"train"}
 {"text":"무엇을 할 수 있나요","intent":"ayuda","source":"base","split":"train"}
 {"text":"도움말","intent":"ayuda","source":"base","split":"train"}
 {"text":"어떻게 도와줄 수 있나요","intent":"ayuda","source":"base","split":"train"}

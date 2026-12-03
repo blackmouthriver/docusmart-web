@@ -159,6 +159,7 @@ export default {
     { id: 'quien-te-creo', q: ["誰が作ったの","だれが作りましたか","開発者は誰","作ったのは誰"], a: "DocuSmart のチームが作りました。", related: ['que-es', 'contacto'] },
     { id: 'me-recuerdas', q: ["私のことを覚えていますか","覚えてる","書いたことを保存していますか","会話は保存されますか"], a: "会話の内容は何も保存しません。ページを閉じると忘れてしまいます。書いた内容はあなたの手元だけに残ります。", related: ['privacidad', 'datos-guardados'] },
     { id: 'adios', q: ["さようなら","またね","バイバイ","じゃあね","また今度"], a: "書類作業がうまくいきますように！必要なときはいつでもどうぞ。" },
+    { id: 'fuera-de-tema', q: ["昨日の試合は誰が勝った","鶏肉のレシピを教えて","冗談を言って","今日のニュースは","頭が痛いけど何を飲めばいい","この契約は合法ですか","どの株に投資すべき","詩を書いて"], a: "それは私の専門外です。DocuSmart と書類についてのみお手伝いでき、法律・医療・金融のアドバイスはしていません。たとえば、PDF の結合・変換・署名の方法を聞いてください。", related: ['ayuda', 'que-es'] },
     { id: 'ayuda', q: ['何ができますか', 'ヘルプ', 'どう手伝ってくれますか'], a: '最適なツールを見つけて使えるようお手伝いします：PDF（結合、分割、署名、圧縮、保護など）、変換（Word、Excel、画像、テキスト）、画像、ZIP・RAR ファイル、QR コード、学習モード。プライバシー、料金、Android アプリについての質問にもお答えします。', actions: [['page', 'tools']], related: ['que-es', 'privacidad', 'precio'] },
     { id: 'que-es', q: ['DocuSmart とは', 'DocuSmart は何ができる', 'DocuSmart の使い道'], a: 'DocuSmart は文書のためのツールをひとつにまとめています：PDF の表示・変換・結合・署名・スキャン・保護、画像の編集、QR コードの作成、読み上げを使った学習。ブラウザで使える DocuSmart Web と Android アプリがあります。', actions: [['page', 'tools'], ['play']], related: ['web-vs-app', 'privacidad', 'precio'] },
     { id: 'web-vs-app', q: ['サイトとアプリの違い', 'サイトかアプリか', 'アプリを入れる理由'], a: 'DocuSmart Web はインストール不要で、どのブラウザでも使えます。Android アプリには、端を自動検出するスキャナー、PIN で守る安全なフォルダー、Word・Excel・PowerPoint、OCR があり、オフラインでも動作します。', actions: [['play'], ['page', 'app']], related: ['app-android', 'iphone', 'carpeta-segura'] },

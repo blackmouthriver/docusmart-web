@@ -68,9 +68,10 @@ describe('motor', () => {
     expect(merge[0].tool).toBe('unir-pdf')
     expect(suggestionsFor(ES, undefined, 3).map((e) => e.id)).toEqual(['que-es', 'privacidad', 'precio'])
   })
-  it('fuera de tema no responde con confianza', () => {
-    for (const q of OFF_TOPIC_ES) expect(search(ES, q).confident, q).toBe(false)
-    for (const q of OFF_TOPIC_EN) expect(search(EN, q).confident, q).toBe(false)
+  it('fuera de tema: no responde con confianza o dice que no es su tema (W-160.10)', () => {
+    const ok = (out: ReturnType<typeof search>) => !out.confident || out.results[0]?.entry.id === 'fuera-de-tema'
+    for (const q of OFF_TOPIC_ES) expect(ok(search(ES, q)), q).toBe(true)
+    for (const q of OFF_TOPIC_EN) expect(ok(search(EN, q)), q).toBe(true)
   })
 })
 

@@ -35,6 +35,14 @@
 {"text":"see you","intent":"adios","source":"base","split":"train"}
 {"text":"see you later","intent":"adios","source":"base","split":"train"}
 {"text":"bye bye","intent":"adios","source":"base","split":"train"}
+{"text":"who won the game last night","intent":"fuera-de-tema","source":"base","split":"train"}
+{"text":"give me a chicken recipe","intent":"fuera-de-tema","source":"base","split":"train"}
+{"text":"tell me a joke","intent":"fuera-de-tema","source":"base","split":"train"}
+{"text":"what's in the news today","intent":"fuera-de-tema","source":"base","split":"train"}
+{"text":"i have a headache what should i take","intent":"fuera-de-tema","source":"base","split":"train"}
+{"text":"is this contract legal","intent":"fuera-de-tema","source":"base","split":"train"}
+{"text":"which stocks should i buy","intent":"fuera-de-tema","source":"base","split":"train"}
+{"text":"write me a poem","intent":"fuera-de-tema","source":"base","split":"train"}
 {"text":"what can you do","intent":"ayuda","source":"base","split":"train"}
 {"text":"help","intent":"ayuda","source":"base","split":"train"}
 {"text":"how can you help","intent":"ayuda","source":"base","split":"train"}
@@ -1345,3 +1353,11 @@
 {"text":"see ya","intent":"adios","source":"manual","split":"train"}
 {"text":"talk later","intent":"adios","source":"manual","split":"train"}
 {"text":"bye smarthy","intent":"adios","source":"manual","split":"train"}
+{"text":"who will win the league this year","intent":"fuera-de-tema","source":"manual","split":"train"}
+{"text":"how do i bake a chocolate cake","intent":"fuera-de-tema","source":"manual","split":"train"}
+{"text":"say something funny","intent":"fuera-de-tema","source":"manual","split":"eval"}
+{"text":"what happened in the news","intent":"fuera-de-tema","source":"manual","split":"train"}
+{"text":"i have a fever what do i do","intent":"fuera-de-tema","source":"manual","split":"train"}
+{"text":"can they sue me for this","intent":"fuera-de-tema","source":"manual","split":"train"}
+{"text":"should i buy bitcoin","intent":"fuera-de-tema","source":"manual","split":"train"}
+{"text":"make me a song","intent":"fuera-de-tema","source":"manual","split":"train"}

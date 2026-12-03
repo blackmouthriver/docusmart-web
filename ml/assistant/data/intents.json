@@ -22,6 +22,7 @@
     "eres-ia",
     "estudio",
     "formatos",
+    "fuera-de-tema",
     "gracias",
     "guardar-nube",
     "guias",
@@ -130,62 +131,62 @@
   ],
   "rows": {
     "es": {
-      "base": 934,
-      "train": 372,
-      "eval": 61
+      "base": 942,
+      "train": 378,
+      "eval": 63
     },
     "en": {
-      "base": 927,
-      "train": 355,
-      "eval": 65
+      "base": 935,
+      "train": 362,
+      "eval": 66
     },
     "pt": {
-      "base": 903,
+      "base": 911,
       "train": 297,
       "eval": 55
     },
     "fr": {
-      "base": 906,
+      "base": 914,
       "train": 265,
       "eval": 52
     },
     "it": {
-      "base": 910,
+      "base": 918,
       "train": 281,
       "eval": 48
     },
     "de": {
-      "base": 903,
+      "base": 911,
       "train": 280,
       "eval": 52
     },
     "ca": {
-      "base": 904,
+      "base": 912,
       "train": 281,
       "eval": 43
     },
     "eu": {
-      "base": 904,
+      "base": 912,
       "train": 282,
       "eval": 54
     },
     "ru": {
-      "base": 895,
+      "base": 903,
       "train": 275,
       "eval": 54
     },
     "ja": {
-      "base": 909,
+      "base": 917,
       "train": 296,
       "eval": 48
     },
     "ko": {
-      "base": 906,
+      "base": 914,
       "train": 277,
       "eval": 57
     },
     "zh": {
-      "base": 898,
+      "base": 906,
       "train": 286,
       "eval": 54
     }
