@@ -5,18 +5,18 @@
  */
 
 export const LAUNCHER_TEXT: Readonly<Record<string, { label: string; teaser: string; dismiss: string }>> = {
-  es: { label: 'Asistente de DocuSmart', teaser: '¿Necesitas ayuda? Pregúntame 👋', dismiss: 'Cerrar' },
-  en: { label: 'DocuSmart assistant', teaser: 'Need help? Ask me 👋', dismiss: 'Close' },
-  pt: { label: 'Assistente do DocuSmart', teaser: 'Precisa de ajuda? Pergunte-me 👋', dismiss: 'Fechar' },
-  fr: { label: 'Assistant DocuSmart', teaser: "Besoin d'aide ? Demande-moi 👋", dismiss: 'Fermer' },
-  it: { label: 'Assistente di DocuSmart', teaser: 'Ti serve aiuto? Chiedimi 👋', dismiss: 'Chiudi' },
-  de: { label: 'DocuSmart-Assistent', teaser: 'Brauchst du Hilfe? Frag mich 👋', dismiss: 'Schließen' },
-  ca: { label: 'Assistent de DocuSmart', teaser: 'Necessites ajuda? Pregunta’m 👋', dismiss: 'Tancar' },
-  eu: { label: 'DocuSmart laguntzailea', teaser: 'Laguntza behar duzu? Galdetu 👋', dismiss: 'Itxi' },
-  ru: { label: 'Помощник DocuSmart', teaser: 'Нужна помощь? Спросите меня 👋', dismiss: 'Закрыть' },
-  ja: { label: 'DocuSmart アシスタント', teaser: 'お困りですか？聞いてください 👋', dismiss: '閉じる' },
-  ko: { label: 'DocuSmart 도우미', teaser: '도움이 필요하세요? 물어보세요 👋', dismiss: '닫기' },
-  zh: { label: 'DocuSmart 助手', teaser: '需要帮助吗？问我吧 👋', dismiss: '关闭' },
+  es: { label: "Smarthy, el asistente de DocuSmart", teaser: "¿Necesitas ayuda? Soy Smarthy, pregúntame.", dismiss: 'Cerrar' },
+  en: { label: "Smarthy, the DocuSmart assistant", teaser: "Need help? I'm Smarthy, ask me.", dismiss: 'Close' },
+  pt: { label: "Smarthy, assistente do DocuSmart", teaser: "Precisa de ajuda? Sou Smarthy, pergunte.", dismiss: 'Fechar' },
+  fr: { label: "Smarthy, l’assistant DocuSmart", teaser: "Besoin d’aide ? Je suis Smarthy, demande-moi.", dismiss: 'Fermer' },
+  it: { label: "Smarthy, l’assistente di DocuSmart", teaser: "Ti serve aiuto? Sono Smarthy, chiedimi.", dismiss: 'Chiudi' },
+  de: { label: "Smarthy, der DocuSmart-Assistent", teaser: "Brauchst du Hilfe? Ich bin Smarthy, frag mich.", dismiss: 'Schließen' },
+  ca: { label: "Smarthy, l’assistent de DocuSmart", teaser: "Necessites ajuda? Soc Smarthy, pregunta’m.", dismiss: 'Tancar' },
+  eu: { label: "Smarthy, DocuSmart-en laguntzailea", teaser: "Laguntza behar duzu? Smarthy naiz, galdetu.", dismiss: 'Itxi' },
+  ru: { label: "Smarthy, помощник DocuSmart", teaser: "Нужна помощь? Я Smarthy, спросите меня.", dismiss: 'Закрыть' },
+  ja: { label: "Smarthy（DocuSmart アシスタント）", teaser: "お困りですか？Smarthy です。聞いてください。", dismiss: '閉じる' },
+  ko: { label: "Smarthy (DocuSmart 도우미)", teaser: "도움이 필요하세요? Smarthy예요, 물어보세요.", dismiss: '닫기' },
+  zh: { label: "Smarthy（DocuSmart 助手）", teaser: "需要帮助吗？我是 Smarthy，问我吧。", dismiss: '关闭' },
 }
 
 export const launcherText = (lang: string) => LAUNCHER_TEXT[lang] ?? LAUNCHER_TEXT.en

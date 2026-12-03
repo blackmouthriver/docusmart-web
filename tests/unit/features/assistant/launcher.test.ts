@@ -12,6 +12,13 @@ describe('textos del botón', () => {
     expect(launcherText('ja').label).toContain('DocuSmart')
     expect(launcherText('xx')).toBe(LAUNCHER_TEXT.en)
   })
+  it('presentan a Smarthy, sin emojis (W-160.1)', () => {
+    for (const t of Object.values(LAUNCHER_TEXT)) {
+      expect(t.label).toContain('Smarthy')
+      expect(t.teaser).toContain('Smarthy')
+      expect(t.label + t.teaser).not.toMatch(/\p{Extended_Pictographic}/u)
+    }
+  })
 })
 
 describe('llamados de atención', () => {

@@ -151,7 +151,7 @@ test('crear un código QR', async ({ page }) => {
 
 test('el asistente responde una pregunta', async ({ page }) => {
   await page.goto('/app/')
-  await page.getByRole('button', { name: 'Asistente de DocuSmart' }).click()
+  await page.getByRole('button', { name: 'Smarthy, el asistente de DocuSmart' }).click()
   const input = page.getByPlaceholder('Escribe tu pregunta…')
   await input.fill('como uno dos pdf')
   await input.press('Enter')
@@ -191,7 +191,7 @@ test('el menú lateral se desplaza en ventanas bajas y la pestaña de plegar no 
 
 test('el asistente conoce las novedades: renombrar, guardar en la nube, guías y anuncios (W-104)', async ({ page }) => {
   await page.goto('/app/')
-  await page.getByRole('button', { name: 'Asistente de DocuSmart' }).click()
+  await page.getByRole('button', { name: 'Smarthy, el asistente de DocuSmart' }).click()
   const input = page.getByPlaceholder('Escribe tu pregunta…')
   const ask = async (q: string, expected: RegExp) => {
     await input.fill(q)

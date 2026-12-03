@@ -9,7 +9,7 @@ async function toolReady(page: Page, title: string) {
 }
 
 async function ask(page: Page, text: string) {
-  await page.getByRole('button', { name: 'Asistente de DocuSmart' }).click()
+  await page.getByRole('button', { name: 'Smarthy, el asistente de DocuSmart' }).click()
   const input = page.getByPlaceholder('Escribe tu pregunta…')
   await input.fill(text)
   await input.press('Enter')
@@ -86,7 +86,7 @@ test('contexto de la pantalla (W-151.6): tras un PDF dañado, el asistente expli
   await page.goto('/app/#/pdf/dividir')
   await upload(page, [{ name: 'roto.pdf', mimeType: 'application/pdf', buffer: Buffer.from('esto no es un pdf') }])
   await expect(page.locator('main')).toContainText('roto.pdf')
-  await page.getByRole('button', { name: 'Asistente de DocuSmart' }).click()
+  await page.getByRole('button', { name: 'Smarthy, el asistente de DocuSmart' }).click()
   await expect(page.locator('.assistant-screen-error')).toContainText('Vi que salió este aviso')
   await expect(page.locator('.assistant-screen-error')).toContainText('roto.pdf')
   await expect(page.getByRole('link', { name: /Reparar PDF/ }).first()).toBeVisible()
@@ -105,7 +105,7 @@ test('siguiente paso (W-151.7): tras unir, el asistente sugiere el siguiente y l
   await upload(page, [pdf('a.pdf'), pdf('b.pdf')])
   await page.getByRole('button', { name: 'Unir 2 PDFs' }).click()
   await expect(page.getByRole('heading', { name: '¿Y ahora?' })).toBeVisible({ timeout: 30_000 })
-  await page.getByRole('button', { name: 'Asistente de DocuSmart' }).click()
+  await page.getByRole('button', { name: 'Smarthy, el asistente de DocuSmart' }).click()
   await expect(page.locator('.assistant-bubble.bot').last()).toContainText('Lo que suele venir después:')
   const first = page.locator('.assistant-panel .assistant-actions button').first()
   const name = (await first.textContent())!.trim()
@@ -125,7 +125,7 @@ test('siguiente paso (W-151.7): tras unir, el asistente sugiere el siguiente y l
   await upload(page, [pdf('a.pdf'), pdf('b.pdf')])
   await page.getByRole('button', { name: 'Unir 2 PDFs' }).click()
   await expect(page.getByRole('heading', { name: '¿Y ahora?' })).toBeVisible({ timeout: 30_000 })
-  await page.getByRole('button', { name: 'Asistente de DocuSmart' }).click()
+  await page.getByRole('button', { name: 'Smarthy, el asistente de DocuSmart' }).click()
   await expect(page.locator('.assistant-bubble.bot').first()).toBeVisible()
   await expect(page.getByText('Lo que suele venir después:')).toHaveCount(0)
 })
