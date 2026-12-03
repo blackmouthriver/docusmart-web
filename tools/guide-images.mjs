@@ -4,6 +4,7 @@
 // (no "imagen de…") en los 12 idiomas.
 
 import { LOTE_4 } from './guides/lote4/index.mjs'
+import { LOTE_5 } from './guides/lote5/index.mjs'
 
 export const GUIDE_IMAGES = {
   'unir-pdf-en-el-celular': [
@@ -930,9 +931,10 @@ export const GUIDE_IMAGES = {
   ],
 }
 
-// Textos alternativos del lote 4 en los demás idiomas (en el orden de las capturas).
-for (const [lang, { alts }] of Object.entries(LOTE_4))
-  for (const [slug, list] of Object.entries(alts)) GUIDE_IMAGES[slug].forEach((img, i) => (img.alt[lang] = list[i]))
+// Textos alternativos de los lotes 4 y 5 en los demás idiomas (en el orden de las capturas).
+for (const lote of [LOTE_4, LOTE_5])
+  for (const [lang, { alts }] of Object.entries(lote))
+    for (const [slug, list] of Object.entries(alts)) GUIDE_IMAGES[slug].forEach((img, i) => (img.alt[lang] = list[i]))
 
 /**
  * La captura que representa la guía al compartirla (og:image, W-102): la marcada con `og`; si no hay,

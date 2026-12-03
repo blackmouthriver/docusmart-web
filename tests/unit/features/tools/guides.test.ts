@@ -141,16 +141,18 @@ describe('guías ilustradas por herramienta (W-101)', () => {
     for (const g of TOOL_GUIDES.slice(0, 33)) expect(guideLangs(g), g.slug).toEqual(GUIDE_LANGS)
   })
 
-  it('una guía todavía sin traducir solo existe en español (sin hreflang ni páginas en otros idiomas)', () => {
-    // Las guías nuevas se publican primero en español (hoy, las 8 del lote 5).
-    const pending = TOOL_GUIDES.filter((g) => guideLangs(g).length === 1)
-    expect(pending.map((g) => g.slug)).toEqual(TOOL_GUIDES.slice(33).map((g) => g.slug))
+  it('una guía a medio traducir solo existe en sus idiomas (hreflang y páginas solo de esos)', () => {
+    // Las guías nuevas se publican primero en español y se suman a cada idioma al traducirlas
+    // (hoy, las 8 del lote 5 están en español e inglés).
+    const partial = TOOL_GUIDES.filter((g) => guideLangs(g).length < GUIDE_LANGS.length)
+    expect(partial.map((g) => g.slug)).toEqual(TOOL_GUIDES.slice(33).map((g) => g.slug))
     const html = generatedHtml()
-    for (const g of pending) {
-      expect(guideLangs(g)).toEqual(['es'])
-      for (const lang of GUIDE_LANGS.filter((l) => l !== 'es')) expect(guidesIn(lang)).not.toContain(g)
+    for (const g of partial) {
+      expect(guideLangs(g)).toEqual(['es', 'en'])
+      for (const lang of GUIDE_LANGS.filter((l) => l !== 'es' && l !== 'en')) expect(guidesIn(lang)).not.toContain(g)
       const page = readFileSync(resolve(root, `site/guias/${g.slug}.html`), 'utf8')
-      expect(page).not.toMatch(/hreflang="en"/)
+      expect(page).toMatch(/hreflang="en"/)
+      expect(page).not.toMatch(/hreflang="fr"/)
       expect(page).toContain('class="gd-shot"')
       expect(html).toContain(`guias/${g.slug}.html`)
     }
