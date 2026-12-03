@@ -244,7 +244,7 @@ test('si la IA del navegador (simulada) no da una acción válida, se responde c
   })
   await page.goto('/app/')
   await ask(page, 'zxqw plok trumbo 1 mega')
-  await expect(page.getByText('No tengo una respuesta para eso', { exact: false }).or(page.getByText('No estoy seguro de haberte entendido', { exact: false })).last()).toBeVisible()
+  await expect(page.getByText('Eso todavía no lo sé', { exact: false }).or(page.getByText('No sé si te entendí bien', { exact: false })).last()).toBeVisible()
   await expect(page.locator('.assistant-plan')).toHaveCount(0)
 })
 
