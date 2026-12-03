@@ -24,7 +24,7 @@ export default {
   },
   ui: {
     title: "Smarthy, el asistente de DocuSmart",
-    greeting: "¡Hola! Soy Smarthy. Pregúntame cómo usar una herramienta o lo que quieras saber de DocuSmart.",
+    greeting: "¡Hola! Soy Smarthy. Pregúntame cómo usar una herramienta o lo que quieras saber de DocuSmart.", typing: "Smarthy está escribiendo…",
     placeholder: 'Escribe tu pregunta…',
     send: 'Enviar',
     open: "Hablar con Smarthy",

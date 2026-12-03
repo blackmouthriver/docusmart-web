@@ -2,7 +2,7 @@
 export default {
   labels: { openTool: '打开{tool}', privacy: '查看隐私政策', tools: '查看全部工具', app: '打开 DocuSmart Web', home: '返回首页', study: '打开学习模式', cards: "打开抽认卡", cite: "打开参考文献", qr: '打开二维码', viewer: '打开文档', convert: '打开转换器', play: '在 Google Play 下载', mail: '写信给客服', guides: '查看指南', facebook: 'Facebook', instagram: 'Instagram' },
   ui: {
-    title: "Smarthy（DocuSmart 助手）", greeting: "你好！我是 Smarthy。可以问我如何使用某个工具，或关于 DocuSmart 的任何问题。", placeholder: '输入你的问题…', send: '发送', open: "和 Smarthy 聊聊", close: '关闭助手', clear: '清除对话', suggestions: '推荐问题', related: '这些可能也有帮助',
+    title: "Smarthy（DocuSmart 助手）", greeting: "你好！我是 Smarthy。可以问我如何使用某个工具，或关于 DocuSmart 的任何问题。", typing: "Smarthy 正在输入…", placeholder: '输入你的问题…', send: '发送', open: "和 Smarthy 聊聊", close: '关闭助手', clear: '清除对话', suggestions: '推荐问题', related: '这些可能也有帮助',
     clarify: "我不确定有没有理解对。", clarifyOptions: "你是指下面其中一个吗？",
     fallback: "这个我还不知道。换个说法试试，或从下面的建议中选择；也可以联系我们，我们会帮你。", helpful: '有帮助吗？', yes: '是', no: '否', thanks: '感谢你的反馈！', privacyNote: '一切都在你的浏览器中完成：你输入的内容不会发送到任何地方。',
     aiBadge: "✨ 由浏览器内置 AI 根据我们的知识库撰写",

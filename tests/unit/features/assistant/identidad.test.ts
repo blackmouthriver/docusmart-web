@@ -35,6 +35,7 @@ describe.each(CASES)('%s', (lang, who, ai, maker, remember, bye) => {
   it('se presenta como Smarthy', () => {
     expect(kb.ui.title).toContain('Smarthy')
     expect(kb.ui.greeting).toContain('Smarthy')
+    expect(kb.ui.typing).toContain('Smarthy')
     expect(index.byId.get('quien-eres')?.a).toContain('Smarthy')
   })
   it('responde sobre sí mismo', () => {

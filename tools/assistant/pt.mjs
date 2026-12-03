@@ -2,7 +2,7 @@
 export default {
   labels: { openTool: 'Abrir {tool}', privacy: 'Ver a política de privacidade', tools: 'Ver todas as ferramentas', app: 'Abrir o DocuSmart Web', home: 'Ir para o início', study: 'Abrir o Modo Estudo', cards: "Abrir Cartões", cite: "Abrir Citações", qr: 'Abrir Códigos QR', viewer: 'Abrir um documento', convert: 'Abrir o conversor', play: 'Baixar no Google Play', mail: 'Escrever ao suporte', guides: 'Ver os guias', facebook: 'Facebook', instagram: 'Instagram' },
   ui: {
-    title: "Smarthy, assistente do DocuSmart", greeting: "Olá! Sou Smarthy. Pergunte como usar uma ferramenta ou o que quiser saber sobre o DocuSmart.", placeholder: 'Escreva sua pergunta…', send: 'Enviar', open: "Falar com Smarthy", close: 'Fechar o assistente', clear: 'Apagar conversa', suggestions: 'Perguntas sugeridas', related: 'Também pode ajudar',
+    title: "Smarthy, assistente do DocuSmart", greeting: "Olá! Sou Smarthy. Pergunte como usar uma ferramenta ou o que quiser saber sobre o DocuSmart.", typing: "Smarthy está escrevendo…", placeholder: 'Escreva sua pergunta…', send: 'Enviar', open: "Falar com Smarthy", close: 'Fechar o assistente', clear: 'Apagar conversa', suggestions: 'Perguntas sugeridas', related: 'Também pode ajudar',
     clarify: "Não sei se entendi bem.", clarifyOptions: "Você quis dizer uma destas?",
     fallback: "Isso eu ainda não sei. Tente perguntar de outra forma ou escolha uma destas sugestões; se preferir, escreva para nós e ajudamos.", helpful: 'Isso ajudou?', yes: 'Sim', no: 'Não', thanks: 'Obrigado por avisar!', privacyNote: 'Tudo acontece no seu navegador: o que você escreve não é enviado a lugar nenhum.',
     aiBadge: "✨ Redigida pela IA do seu navegador a partir da nossa base",

@@ -2,7 +2,7 @@
 export default {
   labels: { openTool: 'Apri {tool}', privacy: 'Leggi la privacy policy', tools: 'Vedi tutti gli strumenti', app: 'Apri DocuSmart Web', home: "Vai all'inizio", study: 'Apri la modalità Studio', cards: "Apri Flashcard", cite: "Apri Citazioni", qr: 'Apri Codici QR', viewer: 'Apri un documento', convert: 'Apri il convertitore', play: 'Scarica da Google Play', mail: "Scrivi all'assistenza", guides: 'Vedi le guide', facebook: 'Facebook', instagram: 'Instagram' },
   ui: {
-    title: "Smarthy, l’assistente di DocuSmart", greeting: "Ciao! Sono Smarthy. Chiedimi come usare uno strumento o qualsiasi cosa vuoi sapere su DocuSmart.", placeholder: 'Scrivi la tua domanda…', send: 'Invia', open: "Parla con Smarthy", close: "Chiudi l'assistente", clear: 'Cancella conversazione', suggestions: 'Domande suggerite', related: 'Potrebbe servirti anche',
+    title: "Smarthy, l’assistente di DocuSmart", greeting: "Ciao! Sono Smarthy. Chiedimi come usare uno strumento o qualsiasi cosa vuoi sapere su DocuSmart.", typing: "Smarthy sta scrivendo…", placeholder: 'Scrivi la tua domanda…', send: 'Invia', open: "Parla con Smarthy", close: "Chiudi l'assistente", clear: 'Cancella conversazione', suggestions: 'Domande suggerite', related: 'Potrebbe servirti anche',
     clarify: "Non so se ti ho capito bene.", clarifyOptions: "Intendevi una di queste?",
     fallback: "Questo non lo so ancora. Prova a chiedere in un altro modo o scegli uno di questi suggerimenti; se preferisci, scrivici e ti aiutiamo.", helpful: 'Ti è stato utile?', yes: 'Sì', no: 'No', thanks: 'Grazie per avercelo detto!', privacyNote: 'Tutto avviene nel tuo browser: quello che scrivi non viene inviato da nessuna parte.',
     aiBadge: "✨ Scritta dall’IA del tuo browser a partire dalla nostra base",

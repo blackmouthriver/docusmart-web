@@ -324,7 +324,7 @@ export function AssistantPanel({ lang, onClose: close, inApp = false, section = 
               )
             ),
           )}
-        {typing && <Typing />}
+        {typing && <Typing label={data?.kb.ui.typing} />}
       </div>
 
       <form
@@ -473,12 +473,14 @@ function errorReply(index: Index): { reply: Extract<Reply, { kind: 'answer' }>; 
   return { reply: { kind: 'answer', entry, related: [] }, lead: { key: error.entry ? 'screenError' : 'screenErrorGeneric', error: error.message, ...(error.chainStopped ? { chainStopped: true } : {}) } }
 }
 
-function Typing() {
+/** Tres puntos animados; con label, lo anuncia a los lectores de pantalla («Smarthy está escribiendo…», W-160.2). */
+function Typing({ label }: { label?: string }) {
   return (
-    <div className="assistant-typing" aria-hidden="true">
-      <i />
-      <i />
-      <i />
+    <div className="assistant-typing">
+      {label && <span className="assistant-sr">{label}</span>}
+      <i aria-hidden="true" />
+      <i aria-hidden="true" />
+      <i aria-hidden="true" />
     </div>
   )
 }

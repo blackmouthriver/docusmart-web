@@ -2,7 +2,7 @@
 export default {
   labels: { openTool: 'Obrir {tool}', privacy: 'Veure la política de privacitat', tools: 'Veure totes les eines', app: 'Obrir DocuSmart Web', home: "Anar a l'inici", study: 'Obrir el Mode Estudi', cards: "Obrir Targetes", cite: "Obrir Cites", qr: 'Obrir Codis QR', viewer: 'Obrir un document', convert: 'Obrir el convertidor', play: 'Descarregar a Google Play', mail: 'Escriure al suport', guides: 'Veure les guies', facebook: 'Facebook', instagram: 'Instagram' },
   ui: {
-    title: "Smarthy, l’assistent de DocuSmart", greeting: "Hola! Soc Smarthy. Pregunta’m com fer servir una eina o el que vulguis saber de DocuSmart.", placeholder: 'Escriu la teva pregunta…', send: 'Enviar', open: "Parlar amb Smarthy", close: "Tancar l'assistent", clear: 'Esborrar conversa', suggestions: 'Preguntes suggerides', related: 'També et pot servir',
+    title: "Smarthy, l’assistent de DocuSmart", greeting: "Hola! Soc Smarthy. Pregunta’m com fer servir una eina o el que vulguis saber de DocuSmart.", typing: "Smarthy està escrivint…", placeholder: 'Escriu la teva pregunta…', send: 'Enviar', open: "Parlar amb Smarthy", close: "Tancar l'assistent", clear: 'Esborrar conversa', suggestions: 'Preguntes suggerides', related: 'També et pot servir',
     clarify: "No sé si t’he entès bé.", clarifyOptions: "Vols dir alguna d'aquestes?",
     fallback: "Això encara no ho sé. Prova de preguntar-ho d’una altra manera o tria un d’aquests suggeriments; si vols, escriu-nos i t’ajudem.", helpful: "T'ha servit?", yes: 'Sí', no: 'No', thanks: 'Gràcies per avisar!', privacyNote: "Tot passa al teu navegador: el que escrius no s'envia enlloc.",
     aiBadge: "✨ Redactada per la IA del teu navegador a partir de la nostra base",
