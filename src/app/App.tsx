@@ -3,13 +3,13 @@ import { flushSync } from 'react-dom'
 import { withViewTransition } from '../shared/platform/motion'
 import { ScreenSkeleton } from '../shared/ui/ui'
 import { Icon, type IconName } from '../shared/ui/Icon'
-import { consentNeeded, track, trackScreen } from '../shared/platform/analytics'
+import { consentNeeded, setCurrentTool, track, trackScreen } from '../shared/platform/analytics'
 import { PLAY_URL } from '../shared/files/share'
 import { AppContext, parseHash, type Route } from './state'
 import { useT } from '../shared/i18n/I18n'
 import { LANGS } from '../shared/i18n/languages'
 import type { MessageKey } from '../shared/i18n/messages/es'
-import { CATEGORIES } from '../features/tools/core/catalog'
+import { CATEGORIES, toolKeyForRoute } from '../features/tools/core/catalog'
 import { SettingsPanel } from '../shared/ui/SettingsPanel'
 import { DesktopHelp } from '../shared/ui/DesktopHelp'
 import { loadCollapsed, saveCollapsed } from './sidebarPref'
@@ -160,6 +160,9 @@ export function App() {
     addEventListener('hashchange', onHash)
     return () => removeEventListener('hashchange', onHash)
   }, [])
+
+  // W-161.1: la herramienta abierta, para el evento unificado tool_done / tool_error.
+  useEffect(() => setCurrentTool(toolKeyForRoute(route.section, route.sub)), [route.section, route.sub])
 
   useEffect(() => {
     const name = SCREEN_NAMES[route.section] ?? 'Home'

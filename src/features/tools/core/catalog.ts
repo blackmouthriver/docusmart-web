@@ -197,3 +197,25 @@ export function groupTools(t: (key: MessageKey) => string, lang: string, query =
 /** Cuántas herramientas se ven en cada categoría (para los accesos del inicio), contando las adicionales. */
 export const countByCategory = (catalog: readonly CatalogTool[] = CATALOG): Record<CategoryId, number> =>
   Object.fromEntries(CATEGORIES.map((c) => [c.id, catalog.filter((x) => inCategory(x, c.id)).length])) as Record<CategoryId, number>
+
+/** Clave del catálogo de la pantalla `#/section/sub`, o null si no es una herramienta (W-161.1). */
+export function toolKeyForRoute(section: string, sub?: string): string | null {
+  return CATALOG.find((c) => c.section === section && c.sub === sub)?.key ?? null
+}
+
+/** Sección de la app que corresponde a cada `data-kind` de las páginas propias (tools/pages.mjs). */
+const PAGE_SECTION: Record<string, string> = {
+  pdf: 'pdf', conv: 'convertir', img: 'imagen', media: 'multimedia', archive: 'archivos', text: 'texto', qr: 'qr',
+}
+/** Páginas propias sin `data-id`, o con uno que no es la sub de la app. */
+const PAGE_DEFAULT: Record<string, string> = {
+  qr: 'qr/crear', archive: 'archivos/crear', meta: 'metadatos/quitar', hash: 'hash/calcular', doc: 'documentos/cobro',
+}
+
+/** Clave del catálogo de una página propia (/unir-pdf → "pdf/unir"), o null (W-161.1). */
+export function toolKeyForPage(kind?: string, id?: string): string | null {
+  if (!kind) return null
+  if (kind === 'doc' && id) return toolKeyForRoute('documentos', id)
+  const section = PAGE_SECTION[kind]
+  return (section && id ? toolKeyForRoute(section, id) : null) ?? PAGE_DEFAULT[kind] ?? null
+}
