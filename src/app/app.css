@@ -375,6 +375,9 @@ p { margin: 0; }
 .file-item { display: flex; align-items: center; gap: 12px; padding: 10px 10px 10px 12px; border-radius: 14px; background: var(--paper); }
 .file-item .ico { width: 38px; height: 38px; border-radius: 11px; }
 .file-item .ico svg { width: 18px; height: 18px; }
+/* Miniatura del archivo en vez del ícono (W-163.1): mismo cuadro, sin saltos. */
+.file-item .ico.file-thumb { overflow: hidden; background: var(--card); outline: 1px solid rgba(127, 127, 127, 0.25); outline-offset: -1px; }
+.file-item .ico.file-thumb img { width: 100%; height: 100%; object-fit: cover; object-position: top center; display: block; }
 .file-meta { flex: 1; min-width: 0; }
 .file-meta b { display: block; font-size: 14px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .file-meta small { color: var(--ink-faint); font-size: 12.5px; }
