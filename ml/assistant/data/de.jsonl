@@ -128,6 +128,20 @@
 {"text":"ich höre nichts beim vorlesen","intent":"voz-no-funciona","source":"base","split":"train"}
 {"text":"notizen machen","intent":"notas","source":"base","split":"train"}
 {"text":"notizen","intent":"notas","source":"base","split":"train"}
+{"text":"lernkarten","intent":"tarjetas","source":"base","split":"train"}
+{"text":"karteikarten","intent":"tarjetas","source":"base","split":"train"}
+{"text":"flashcards","intent":"tarjetas","source":"base","split":"train"}
+{"text":"quiz erstellen","intent":"tarjetas","source":"base","split":"train"}
+{"text":"für eine prüfung lernen","intent":"tarjetas","source":"base","split":"train"}
+{"text":"fragen zum lernen","intent":"tarjetas","source":"base","split":"train"}
+{"text":"apa zitieren","intent":"citas","source":"base","split":"train"}
+{"text":"zitieren nach apa","intent":"citas","source":"base","split":"train"}
+{"text":"literaturangaben","intent":"citas","source":"base","split":"train"}
+{"text":"literaturverzeichnis","intent":"citas","source":"base","split":"train"}
+{"text":"ieee zitieren","intent":"citas","source":"base","split":"train"}
+{"text":"quellenangabe","intent":"citas","source":"base","split":"train"}
+{"text":"buch zitieren","intent":"citas","source":"base","split":"train"}
+{"text":"webseite zitieren","intent":"citas","source":"base","split":"train"}
 {"text":"pomodoro","intent":"pomodoro","source":"base","split":"train"}
 {"text":"timer","intent":"pomodoro","source":"base","split":"train"}
 {"text":"konzentrieren","intent":"pomodoro","source":"base","split":"train"}

@@ -1,6 +1,6 @@
 // 도우미 지식 베이스(W-70e), 한국어. tools/assistant/es.mjs와 같은 id.
 export default {
-  labels: { openTool: '{tool} 열기', privacy: '개인정보 처리방침 보기', tools: '모든 도구 보기', app: 'DocuSmart Web 열기', home: '홈으로', study: '학습 모드 열기', qr: 'QR 코드 열기', viewer: '문서 열기', convert: '변환기 열기', play: 'Google Play에서 받기', mail: '고객지원에 메일', guides: '가이드 보기', facebook: 'Facebook', instagram: 'Instagram' },
+  labels: { openTool: '{tool} 열기', privacy: '개인정보 처리방침 보기', tools: '모든 도구 보기', app: 'DocuSmart Web 열기', home: '홈으로', study: '학습 모드 열기', cards: "단어 카드 열기", cite: "참고문헌 열기", qr: 'QR 코드 열기', viewer: '문서 열기', convert: '변환기 열기', play: 'Google Play에서 받기', mail: '고객지원에 메일', guides: '가이드 보기', facebook: 'Facebook', instagram: 'Instagram' },
   ui: {
     title: 'DocuSmart 도우미', greeting: '안녕하세요! DocuSmart 도우미입니다. 도구 사용법이나 앱과 웹사이트에 대해 궁금한 점을 무엇이든 물어보세요.', placeholder: '질문을 입력하세요…', send: '보내기', open: '도우미 열기', close: '도우미 닫기', clear: '대화 지우기', suggestions: '추천 질문', related: '이것도 도움이 될 수 있어요',
     clarify: "제대로 이해했는지 잘 모르겠어요.", clarifyOptions: "이 중 하나를 말씀하신 건가요?",
@@ -188,6 +188,8 @@ export default {
     { id: 'lectura', q: ['소리 내어 읽기', '문서 듣기', 'PDF를 읽어 줘'], a: '학습 모드 → 읽기에서 PDF나 텍스트를 불러와 "읽기"를 누르면 문단을 강조하며 소리 내어 읽어 줘요. 목소리와 속도를 고르고, 부분을 강조하고, 이어서 읽을 수 있어요.', actions: [['page', 'study']], related: ['voz-no-funciona', 'estudio'] },
     { id: 'voz-no-funciona', q: ['목소리가 안 들려요', '소리 내어 읽지 않아요', '소리가 안 나요', '읽어주기가 안 돼요', '음성이 안 나와요', '목소리가 없어요', '읽기 버튼 눌러도 조용해요'], a: '읽기는 브라우저나 시스템의 목소리를 사용해요. 볼륨을 올리거나 다른 목소리, 다른 브라우저(Chrome과 Edge에 목소리가 더 많아요)를 써 보세요. 일부 "온라인" 목소리는 인터넷이 필요해요.', related: ['lectura', 'navegador'] },
     { id: 'notas', q: ['메모하기', '메모', '노트'], a: '학습 모드 → 메모에서 메모를 쓰고 이미지를 추가하세요. 메모는 브라우저 안에만 저장돼요.', actions: [['page', 'study']], related: ['estudio', 'datos-guardados'] },
+    { id: 'tarjetas', q: ["단어 카드", "플래시카드", "복습 카드", "퀴즈 만들기", "시험 공부", "공부용 문제"], a: "학습 모드 → 단어 카드에서 덱을 직접 만들거나 메모, PDF, 노트로 카드를 추천받으세요. ‘다시’, ‘좋음’, ‘쉬움’으로 복습하면 각 카드가 알맞은 때에 다시 나오고, 객관식 퀴즈도 풀 수 있어요. 모든 내용은 이 브라우저에만 저장됩니다.", actions: [['page', 'cards']], related: ['notas', 'citas', 'estudio'] },
+    { id: 'citas', q: ["apa 인용", "참고문헌 작성", "apa 스타일", "ieee 인용", "참고문헌 목록", "책 인용하는 법", "웹사이트 인용하는 법"], a: "학습 모드 → 참고문헌에서 도서, 논문, 웹 페이지 정보를 입력하면 APA 7과 IEEE 참고문헌을 기울임꼴까지 그대로 복사할 수 있게 만들어 드려요. 여러 개를 정렬된 목록으로 모아 TXT로 내려받을 수 있으며, 저장되지는 않습니다.", actions: [['page', 'cite']], related: ['tarjetas', 'notas', 'estudio'] },
     { id: 'pomodoro', q: ['뽀모도로', '타이머', '집중하기'], a: '학습 모드 → 뽀모도로에서 25분 블록과 휴식으로 공부해요. 블록이 끝날 때마다 알려 주고 통계도 볼 수 있어요.', actions: [['page', 'study']], related: ['estudio'] },
     { id: 'qr-leer', q: ['QR 읽기', 'QR 코드 스캔', 'QR 리더'], a: 'QR 코드 → 읽기에서 카메라를 쓰거나 코드가 있는 이미지를 고르세요. DocuSmart의 보호된 QR이면 비밀번호를 물어봐요.', actions: [['tool', 'leer-codigo-qr']], related: ['qr-protegido', 'qr-historial'] },
     { id: 'qr-protegido', q: ['비밀번호 QR', '보호된 QR', '비공개 QR'], a: 'QR을 만들 때 "보호"를 고르고 비밀번호를 정하면 내용이 암호화되어, 비밀번호를 아는 사람만 DocuSmart(웹 또는 앱)로 읽을 수 있어요.', actions: [['tool', 'crear-codigo-qr']], related: ['qr-leer'] },

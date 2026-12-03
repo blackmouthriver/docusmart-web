@@ -159,6 +159,21 @@
 {"text":"tomar notas","intent":"notas","source":"base","split":"train"}
 {"text":"notas","intent":"notas","source":"base","split":"train"}
 {"text":"apuntes","intent":"notas","source":"base","split":"train"}
+{"text":"tarjetas de estudio","intent":"tarjetas","source":"base","split":"train"}
+{"text":"flashcards","intent":"tarjetas","source":"base","split":"train"}
+{"text":"tarjetas de repaso","intent":"tarjetas","source":"base","split":"train"}
+{"text":"hacer un cuestionario","intent":"tarjetas","source":"base","split":"train"}
+{"text":"repasar para un examen","intent":"tarjetas","source":"base","split":"train"}
+{"text":"preguntas para estudiar","intent":"tarjetas","source":"base","split":"train"}
+{"text":"quiz","intent":"tarjetas","source":"base","split":"train"}
+{"text":"citar en apa","intent":"citas","source":"base","split":"train"}
+{"text":"citas apa","intent":"citas","source":"base","split":"train"}
+{"text":"referencias bibliográficas","intent":"citas","source":"base","split":"train"}
+{"text":"normas apa","intent":"citas","source":"base","split":"train"}
+{"text":"citar en ieee","intent":"citas","source":"base","split":"train"}
+{"text":"bibliografía","intent":"citas","source":"base","split":"train"}
+{"text":"cómo citar un libro","intent":"citas","source":"base","split":"train"}
+{"text":"cómo citar una página web","intent":"citas","source":"base","split":"train"}
 {"text":"pomodoro","intent":"pomodoro","source":"base","split":"train"}
 {"text":"temporizador","intent":"pomodoro","source":"base","split":"train"}
 {"text":"técnica pomodoro","intent":"pomodoro","source":"base","split":"train"}
@@ -1236,6 +1251,16 @@
 {"text":"donde escribo mis apuntes","intent":"notas","source":"manual","split":"eval"}
 {"text":"hacer notas de clase","intent":"notas","source":"manual","split":"train"}
 {"text":"bloc de notas","intent":"notas","source":"manual","split":"train"}
+{"text":"quiero hacer tarjetas para estudiar","intent":"tarjetas","source":"manual","split":"eval"}
+{"text":"como hago un mazo de repaso","intent":"tarjetas","source":"manual","split":"train"}
+{"text":"sacar preguntas de mis apuntes","intent":"tarjetas","source":"manual","split":"eval"}
+{"text":"repasar con preguntas y respuestas","intent":"tarjetas","source":"manual","split":"train"}
+{"text":"armar un examen de prueba","intent":"tarjetas","source":"manual","split":"train"}
+{"text":"como pongo la bibliografia","intent":"citas","source":"manual","split":"train"}
+{"text":"referencia de un libro en apa","intent":"citas","source":"manual","split":"train"}
+{"text":"citar una pagina web en ieee","intent":"citas","source":"manual","split":"eval"}
+{"text":"hacer la lista de referencias","intent":"citas","source":"manual","split":"train"}
+{"text":"formato apa para el trabajo","intent":"citas","source":"manual","split":"train"}
 {"text":"temporizador para estudiar","intent":"pomodoro","source":"manual","split":"train"}
 {"text":"reloj de 25 minutos","intent":"pomodoro","source":"manual","split":"train"}
 {"text":"anotar la fecha de un examen","intent":"agenda","source":"manual","split":"train"}

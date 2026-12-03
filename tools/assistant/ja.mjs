@@ -1,6 +1,6 @@
 // アシスタントのナレッジベース（W-70e）、日本語。tools/assistant/es.mjs と同じ id。
 export default {
-  labels: { openTool: '{tool}を開く', privacy: 'プライバシーポリシーを見る', tools: 'すべてのツールを見る', app: 'DocuSmart Web を開く', home: 'ホームへ', study: '学習モードを開く', qr: 'QR コードを開く', viewer: '文書を開く', convert: '変換ツールを開く', play: 'Google Play で入手', mail: 'サポートにメール', guides: 'ガイドを見る', facebook: 'Facebook', instagram: 'Instagram' },
+  labels: { openTool: '{tool}を開く', privacy: 'プライバシーポリシーを見る', tools: 'すべてのツールを見る', app: 'DocuSmart Web を開く', home: 'ホームへ', study: '学習モードを開く', cards: "単語カードを開く", cite: "参考文献を開く", qr: 'QR コードを開く', viewer: '文書を開く', convert: '変換ツールを開く', play: 'Google Play で入手', mail: 'サポートにメール', guides: 'ガイドを見る', facebook: 'Facebook', instagram: 'Instagram' },
   ui: {
     title: 'DocuSmart アシスタント', greeting: 'こんにちは！DocuSmart のアシスタントです。ツールの使い方や、アプリとサイトについて知りたいことを何でも聞いてください。', placeholder: '質問を入力…', send: '送信', open: 'アシスタントを開く', close: 'アシスタントを閉じる', clear: '会話を消去', suggestions: 'おすすめの質問', related: 'こちらも参考に',
     clarify: "うまく理解できたかわかりません。", clarifyOptions: "こちらのどれかですか？",
@@ -182,6 +182,8 @@ export default {
     { id: 'lectura', q: ['読み上げ', '文書を聞く', 'PDF を読み上げて'], a: '学習モード → 読み上げで PDF かテキストを読み込み「読む」をタップすると、段落をハイライトしながら読み上げます。声と速さを選び、ハイライトを付け、続きから再開できます。', actions: [['page', 'study']], related: ['voz-no-funciona', 'estudio'] },
     { id: 'voz-no-funciona', q: ['声が聞こえない', '読み上げない', '音が出ない', '読み上げの音が出ない', '音声が再生されない', '声が選べない', '読み上げが無音'], a: '読み上げはブラウザまたはシステムの音声を使います。音量を上げる、別の声や別のブラウザ（Chrome や Edge は声が多い）を試してください。「オンライン」の声にはインターネットが必要です。', related: ['lectura', 'navegador'] },
     { id: 'notas', q: ['メモを取る', 'メモ', 'ノート'], a: '学習モード → メモでメモを書き、画像も追加できます。メモはブラウザ内にだけ保存されます。', actions: [['page', 'study']], related: ['estudio', 'datos-guardados'] },
+    { id: 'tarjetas', q: ["単語カード", "フラッシュカード", "暗記カード", "クイズを作る", "試験勉強", "復習問題"], a: "学習モード → 単語カードで、デッキを手で作るか、メモ・PDF・ノートからカードを提案させることができます。「もう一度」「できた」「かんたん」で復習すると、それぞれ適切な時期にまた出てきます。4 択のクイズも作れます。すべてこのブラウザーにのみ保存されます。", actions: [['page', 'cards']], related: ['notas', 'citas', 'estudio'] },
+    { id: 'citas', q: ["apa の引用", "参考文献の書き方", "apa スタイル", "ieee の引用", "文献リスト", "本の引用方法", "ウェブサイトの引用方法"], a: "学習モード → 参考文献で、書籍・論文・ウェブページの情報を入力すると、APA 7 と IEEE の参考文献が斜体付きでコピーできる形で作成されます。複数をまとめて並べ替えたリストにし、TXT でダウンロードできます。保存はされません。", actions: [['page', 'cite']], related: ['tarjetas', 'notas', 'estudio'] },
     { id: 'pomodoro', q: ['ポモドーロ', 'タイマー', '集中したい'], a: '学習モード → ポモドーロでは、25 分のブロックと休憩で勉強します。各ブロックの終わりに通知され、統計も確認できます。', actions: [['page', 'study']], related: ['estudio'] },
     { id: 'qr-leer', q: ['QR を読む', 'QR コードをスキャン', 'QR リーダー'], a: 'QR コード → 読み取りで、カメラを使うかコードの画像を選んでください。DocuSmart の保護された QR なら、パスワードを求められます。', actions: [['tool', 'leer-codigo-qr']], related: ['qr-protegido', 'qr-historial'] },
     { id: 'qr-protegido', q: ['パスワード付き QR', '保護された QR', '非公開の QR'], a: 'QR を作るときに「保護」を選んでパスワードを設定すると、内容が暗号化され、パスワードを知っている人だけが DocuSmart（サイトまたはアプリ）で読めます。', actions: [['tool', 'crear-codigo-qr']], related: ['qr-leer'] },

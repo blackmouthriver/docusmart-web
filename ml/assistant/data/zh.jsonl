@@ -128,6 +128,19 @@
 {"text":"点朗读没反应","intent":"voz-no-funciona","source":"base","split":"train"}
 {"text":"做笔记","intent":"notas","source":"base","split":"train"}
 {"text":"笔记","intent":"notas","source":"base","split":"train"}
+{"text":"抽认卡","intent":"tarjetas","source":"base","split":"train"}
+{"text":"学习卡片","intent":"tarjetas","source":"base","split":"train"}
+{"text":"复习卡片","intent":"tarjetas","source":"base","split":"train"}
+{"text":"做测验","intent":"tarjetas","source":"base","split":"train"}
+{"text":"备考复习","intent":"tarjetas","source":"base","split":"train"}
+{"text":"复习题","intent":"tarjetas","source":"base","split":"train"}
+{"text":"apa 引用","intent":"citas","source":"base","split":"train"}
+{"text":"参考文献格式","intent":"citas","source":"base","split":"train"}
+{"text":"apa 格式","intent":"citas","source":"base","split":"train"}
+{"text":"ieee 引用","intent":"citas","source":"base","split":"train"}
+{"text":"参考书目","intent":"citas","source":"base","split":"train"}
+{"text":"怎么引用书","intent":"citas","source":"base","split":"train"}
+{"text":"怎么引用网页","intent":"citas","source":"base","split":"train"}
 {"text":"番茄钟","intent":"pomodoro","source":"base","split":"train"}
 {"text":"计时器","intent":"pomodoro","source":"base","split":"train"}
 {"text":"专注","intent":"pomodoro","source":"base","split":"train"}

@@ -129,6 +129,19 @@
 {"text":"メモを取る","intent":"notas","source":"base","split":"train"}
 {"text":"メモ","intent":"notas","source":"base","split":"train"}
 {"text":"ノート","intent":"notas","source":"base","split":"train"}
+{"text":"単語カード","intent":"tarjetas","source":"base","split":"train"}
+{"text":"フラッシュカード","intent":"tarjetas","source":"base","split":"train"}
+{"text":"暗記カード","intent":"tarjetas","source":"base","split":"train"}
+{"text":"クイズを作る","intent":"tarjetas","source":"base","split":"train"}
+{"text":"試験勉強","intent":"tarjetas","source":"base","split":"train"}
+{"text":"復習問題","intent":"tarjetas","source":"base","split":"train"}
+{"text":"apa の引用","intent":"citas","source":"base","split":"train"}
+{"text":"参考文献の書き方","intent":"citas","source":"base","split":"train"}
+{"text":"apa スタイル","intent":"citas","source":"base","split":"train"}
+{"text":"ieee の引用","intent":"citas","source":"base","split":"train"}
+{"text":"文献リスト","intent":"citas","source":"base","split":"train"}
+{"text":"本の引用方法","intent":"citas","source":"base","split":"train"}
+{"text":"ウェブサイトの引用方法","intent":"citas","source":"base","split":"train"}
 {"text":"ポモドーロ","intent":"pomodoro","source":"base","split":"train"}
 {"text":"タイマー","intent":"pomodoro","source":"base","split":"train"}
 {"text":"集中したい","intent":"pomodoro","source":"base","split":"train"}

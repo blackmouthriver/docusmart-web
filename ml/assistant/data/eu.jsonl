@@ -127,6 +127,19 @@
 {"text":"isilik geratzen da","intent":"voz-no-funciona","source":"base","split":"train"}
 {"text":"oharrak hartu","intent":"notas","source":"base","split":"train"}
 {"text":"oharrak","intent":"notas","source":"base","split":"train"}
+{"text":"ikasteko txartelak","intent":"tarjetas","source":"base","split":"train"}
+{"text":"flashcards","intent":"tarjetas","source":"base","split":"train"}
+{"text":"errepaso-txartelak","intent":"tarjetas","source":"base","split":"train"}
+{"text":"galdetegi bat egin","intent":"tarjetas","source":"base","split":"train"}
+{"text":"azterketarako errepasatu","intent":"tarjetas","source":"base","split":"train"}
+{"text":"ikasteko galderak","intent":"tarjetas","source":"base","split":"train"}
+{"text":"apa aipua","intent":"citas","source":"base","split":"train"}
+{"text":"apa arauak","intent":"citas","source":"base","split":"train"}
+{"text":"erreferentzia bibliografikoak","intent":"citas","source":"base","split":"train"}
+{"text":"ieee aipua","intent":"citas","source":"base","split":"train"}
+{"text":"bibliografia","intent":"citas","source":"base","split":"train"}
+{"text":"nola aipatu liburu bat","intent":"citas","source":"base","split":"train"}
+{"text":"nola aipatu web orri bat","intent":"citas","source":"base","split":"train"}
 {"text":"pomodoro","intent":"pomodoro","source":"base","split":"train"}
 {"text":"tenporizadorea","intent":"pomodoro","source":"base","split":"train"}
 {"text":"kontzentratu","intent":"pomodoro","source":"base","split":"train"}
