@@ -16,7 +16,8 @@ describe('textos del botón', () => {
     for (const t of Object.values(LAUNCHER_TEXT)) {
       expect(t.label).toContain('Smarthy')
       expect(t.teaser).toContain('Smarthy')
-      expect(t.label + t.teaser).not.toMatch(/\p{Extended_Pictographic}/u)
+      expect(t.offline).toContain('Smarthy')
+      expect(t.label + t.teaser + t.offline).not.toMatch(/\p{Extended_Pictographic}/u)
     }
   })
 })

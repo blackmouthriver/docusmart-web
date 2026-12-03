@@ -11,7 +11,7 @@ import { suggestionsFor, type Index, type Kb, type KbAction, type KbEntry } from
 import { answerFor, contextForRoute, reply, type Reply } from '../core/reply'
 import { loadClassifier, loadKb } from '../infra/kbLoader'
 import type { Model } from '../core/classifier'
-import { typingDelay } from '../core/launcher'
+import { launcherText, typingDelay } from '../core/launcher'
 import { kbLangFor } from '../core/reply'
 import { localAiFor, type LocalAi } from '../infra/browserAi'
 import { questionMail } from '../core/sendQuestion'
@@ -307,7 +307,7 @@ export function AssistantPanel({ lang, onClose: close, inApp = false, section = 
 
       <div ref={list} className="assistant-list" aria-live="polite">
         {!data && !failed && <Typing />}
-        {failed && <p className="assistant-bubble bot">⚠️ {lang === 'es' ? 'Sin conexión: no se pudo cargar el asistente.' : 'Offline: the assistant could not load.'}</p>}
+        {failed && <p className="assistant-bubble bot">{launcherText(lang).offline}</p>}
         {data &&
           msgs.map((m) =>
             m.role === 'next' ? (
