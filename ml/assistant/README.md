@@ -151,9 +151,25 @@ Windows). La tabla de acierto queda en el resumen del job. Si falla, se reentren
 se sube el modelo nuevo; la prueba de Vitest del CI principal sigue exigiendo que las dos capas
 juntas no empeoren al buscador.
 
+## Revisión mensual y registro de versiones (W-151.13)
+
+```
+npm run ml:inbox -- <correos.mbox | carpeta | archivos .eml>   # hoja de revisión, local
+ml/assistant/.venv/Scripts/python ml/assistant/train.py --export --log "<qué cambió>"
+```
+
+- `inbox.mjs` (con las funciones de `inbox-parse.mjs`) lee los correos de «Enviar esta pregunta»
+  exportados de Gmail, quita correos, enlaces y números largos, junta las repetidas y anota qué
+  responde hoy Smarthy. Escribe en `ml/assistant/inbox/`, que git ignora: **el repositorio es
+  público y las preguntas de los usuarios nunca se suben**. Lo que se aprende de ellas entra como
+  variantes escritas con otras palabras.
+- `train.py --log` (con `--export`, o con `--check` para el modelo ya publicado) agrega una fila al
+  registro de versiones de `docs/CHATBOT.md` con la fecha, los datos y el acierto de las capas juntas.
+
+Los pasos completos están en `docs/CHATBOT.md`, «Revisión mensual».
+
 ## Lo que sigue
 
-- Revisar las variantes de es y en, y sumar las preguntas reales de «Enviar esta pregunta»
-  (W-151.13).
+- Revisar las variantes de es y en.
 - Problemas conocidos de la capa 3: confunde el sentido de la conversión («png a jpeg» frente a
   «jpg a png») porque no ve el orden de las palabras; en ese caso la regla prefiere no responder.
