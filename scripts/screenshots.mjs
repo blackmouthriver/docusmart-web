@@ -15,6 +15,8 @@ import { dirname, join } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { chromium } from '@playwright/test'
 import { PDFDocument, StandardFonts, rgb } from 'pdf-lib'
+import { strToU8, zipSync } from 'fflate'
+import QRCode from 'qrcode'
 import { LANGS, pagePath } from '../tools/locales/index.mjs'
 import { pages } from '../tools/pages.mjs'
 import { SHOT_WIDTHS, SHOTS } from '../tools/guide-shots.mjs'
@@ -340,6 +342,137 @@ const SAMPLE_TEXT = [
   'Si cada familia ahorra un poco de agua cada día, al final del año el ahorro es enorme. El agua que no gastamos hoy es el agua que tendremos mañana.',
 ].join('\n\n')
 
+/* ───────────── Lote 5: Word, Excel, formulario, QR y ZIP de muestra (datos inventados) ───────────── */
+
+const W_NS = 'xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships"'
+const X_NS = 'xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships"'
+const xmlEsc = (t) => String(t).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
+
+/** Un informe corto en Word: título, párrafos, viñetas y una tabla con encabezado de color. */
+function sampleDocx() {
+  const run = (t, props = '') => `<w:r>${props ? `<w:rPr>${props}</w:rPr>` : ''}<w:t xml:space="preserve">${xmlEsc(t)}</w:t></w:r>`
+  const p = (t, props = '', pPr = '') => `<w:p>${pPr ? `<w:pPr>${pPr}</w:pPr>` : ''}${run(t, props)}</w:p>`
+  const bullet = (t) => `<w:p><w:pPr><w:ind w:left="720" w:hanging="360"/></w:pPr>${run('•\t')}${run(t)}</w:p>`
+  const cell = (t, w, head) => `<w:tc><w:tcPr><w:tcW w:w="${w}" w:type="dxa"/>${head ? '<w:shd w:val="clear" w:fill="1F4E79"/>' : ''}</w:tcPr>${p(t, head ? '<w:b/><w:color w:val="FFFFFF"/>' : '')}</w:tc>`
+  const widths = [4200, 2400, 2400]
+  const rows = [
+    ['Actividad', 'Responsable', 'Avance'],
+    ['Diseño de la encuesta', 'Laura', '100 %'],
+    ['Trabajo de campo', 'Andrés', '75 %'],
+    ['Análisis de resultados', 'Camila', '40 %'],
+    ['Informe final', 'Equipo', '10 %'],
+  ]
+  const border = '<w:top w:val="single" w:sz="4" w:color="9AA5B1"/><w:left w:val="single" w:sz="4" w:color="9AA5B1"/><w:bottom w:val="single" w:sz="4" w:color="9AA5B1"/><w:right w:val="single" w:sz="4" w:color="9AA5B1"/><w:insideH w:val="single" w:sz="4" w:color="9AA5B1"/><w:insideV w:val="single" w:sz="4" w:color="9AA5B1"/>'
+  const table = `<w:tbl><w:tblPr><w:tblW w:w="9000" w:type="dxa"/><w:tblBorders>${border}</w:tblBorders></w:tblPr><w:tblGrid>${widths.map((w) => `<w:gridCol w:w="${w}"/>`).join('')}</w:tblGrid>${rows.map((r, i) => `<w:tr>${r.map((t, j) => cell(t, widths[j], i === 0)).join('')}</w:tr>`).join('')}</w:tbl>`
+  const body = [
+    p('Informe de avance del proyecto', '<w:b/><w:sz w:val="40"/><w:color w:val="1F4E79"/>', '<w:spacing w:after="120"/>'),
+    p('Noviembre de 2026', '<w:i/><w:color w:val="5A6472"/>', '<w:spacing w:after="240"/>'),
+    p('Resumen', '<w:b/><w:sz w:val="28"/><w:color w:val="1F4E79"/>', '<w:spacing w:before="120" w:after="120"/>'),
+    p('Este mes avanzamos en el trabajo de campo y empezamos el análisis de los primeros resultados. La encuesta llegó a 240 personas de tres barrios, por encima de la meta inicial.', '', '<w:spacing w:after="160" w:line="300" w:lineRule="auto"/>'),
+    bullet('Se completó el diseño de la encuesta.'),
+    bullet('El trabajo de campo va en un 75 %.'),
+    bullet('El informe final se entrega en febrero.'),
+    p('Estado por actividad', '<w:b/><w:sz w:val="28"/><w:color w:val="1F4E79"/>', '<w:spacing w:before="240" w:after="120"/>'),
+    table,
+    p('Próximos pasos: cerrar el trabajo de campo, revisar los datos y preparar la presentación para el comité.', '', '<w:spacing w:before="200" w:line="300" w:lineRule="auto"/>'),
+    '<w:sectPr><w:footerReference w:type="default" r:id="rF"/><w:pgSz w:w="12240" w:h="15840"/><w:pgMar w:top="1440" w:right="1440" w:bottom="1440" w:left="1440" w:header="708" w:footer="708"/></w:sectPr>',
+  ].join('')
+  return Buffer.from(
+    zipSync({
+      'word/document.xml': strToU8(`<w:document ${W_NS}><w:body>${body}</w:body></w:document>`),
+      'word/footer1.xml': strToU8(`<w:ftr ${W_NS}><w:p><w:pPr><w:jc w:val="center"/></w:pPr><w:r><w:t xml:space="preserve">Página </w:t></w:r><w:fldSimple w:instr="PAGE"><w:r><w:t>1</w:t></w:r></w:fldSimple></w:p></w:ftr>`),
+      'word/_rels/document.xml.rels': strToU8('<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rF" Type="x/footer" Target="footer1.xml"/></Relationships>'),
+    }),
+  )
+}
+
+/** Una cotización en Excel: productos, cantidades, precios y totales (fórmulas con su resultado). */
+function sampleXlsx() {
+  const items = [
+    ['Cuaderno argollado', 12, 8500],
+    ['Lápiz negro (caja x 12)', 4, 9900],
+    ['Resma de papel carta', 6, 21500],
+    ['Marcador borrable', 10, 3200],
+    ['Carpeta plástica', 15, 2100],
+    ['Calculadora básica', 2, 28000],
+    ['Cinta adhesiva', 8, 2600],
+  ]
+  const str = (ref, t) => `<c r="${ref}" t="inlineStr"><is><t>${xmlEsc(t)}</t></is></c>`
+  const num = (ref, v, s = 0, f = '') => `<c r="${ref}"${s ? ` s="${s}"` : ''}>${f ? `<f>${f}</f>` : ''}<v>${v}</v></c>`
+  const rows = [`<row r="1">${str('A1', 'Producto')}${str('B1', 'Cantidad')}${str('C1', 'Precio unitario')}${str('D1', 'Total')}</row>`]
+  items.forEach(([name, qty, price], i) => {
+    const r = i + 2
+    rows.push(`<row r="${r}">${str(`A${r}`, name)}${num(`B${r}`, qty)}${num(`C${r}`, price, 1)}${num(`D${r}`, qty * price, 1, `B${r}*C${r}`)}</row>`)
+  })
+  const last = items.length + 1
+  const total = items.reduce((s, [, q, p]) => s + q * p, 0)
+  rows.push(`<row r="${last + 1}">${str(`A${last + 1}`, 'Total')}${num(`D${last + 1}`, total, 1, `SUM(D2:D${last})`)}</row>`)
+  return Buffer.from(
+    zipSync({
+      'xl/workbook.xml': strToU8(`<workbook ${X_NS}><sheets><sheet name="Cotización" sheetId="1" r:id="rId1"/></sheets></workbook>`),
+      'xl/_rels/workbook.xml.rels': strToU8('<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Target="worksheets/sheet1.xml"/></Relationships>'),
+      'xl/styles.xml': strToU8(`<styleSheet ${X_NS}><numFmts><numFmt numFmtId="164" formatCode="&quot;/* ───────────── Servidor y navegador ───────────── */quot; #,##0"/></numFmts><cellXfs><xf/><xf numFmtId="164"/></cellXfs></styleSheet>`),
+      'xl/worksheets/sheet1.xml': strToU8(`<worksheet ${X_NS}><sheetData>${rows.join('')}</sheetData></worksheet>`),
+    }),
+  )
+}
+
+/** Un formulario de inscripción con campos rellenables (texto, lista, opciones y casilla). */
+async function sampleFormPdf() {
+  const doc = await PDFDocument.create()
+  const regular = await doc.embedFont(StandardFonts.Helvetica)
+  const bold = await doc.embedFont(StandardFonts.HelveticaBold)
+  const page = doc.addPage([595, 842])
+  const ink = rgb(0.1, 0.1, 0.12)
+  const form = doc.getForm()
+  page.drawRectangle({ x: 0, y: 782, width: 595, height: 60, color: rgb(0.16, 0.36, 0.62) })
+  page.drawText('FORMULARIO DE INSCRIPCIÓN - CURSO DE VERANO', { x: 50, y: 806, size: 14, font: bold, color: rgb(1, 1, 1) })
+  page.drawText('Llena todos los campos marcados con * y envía el formulario antes del 15 de enero.', { x: 50, y: 752, size: 10, font: regular, color: ink })
+  let y = 712
+  const label = (t) => page.drawText(t, { x: 50, y: y + 22, size: 10, font: bold, color: ink })
+  const text = (name, t, required) => {
+    label(t + (required ? ' *' : ''))
+    const f = form.createTextField(name)
+    if (required) f.enableRequired()
+    f.addToPage(page, { x: 50, y, width: 495, height: 20, font: regular })
+    y -= 54
+    return f
+  }
+  text('Nombre completo', 'Nombre completo', true)
+  text('Número de documento', 'Número de documento', true)
+  text('Correo electrónico', 'Correo electrónico', true)
+  label('Ciudad *')
+  const city = form.createDropdown('Ciudad')
+  city.addOptions(['Bogotá', 'Medellín', 'Cali', 'Barranquilla', 'Otra'])
+  city.enableRequired()
+  city.addToPage(page, { x: 50, y, width: 240, height: 20, font: regular })
+  y -= 54
+  label('Horario preferido')
+  const turn = form.createRadioGroup('Horario preferido')
+  ;['Mañana', 'Tarde'].forEach((opt, i) => {
+    turn.addOptionToPage(opt, page, { x: 50 + i * 120, y, width: 14, height: 14 })
+    page.drawText(opt, { x: 70 + i * 120, y: y + 3, size: 10, font: regular, color: ink })
+  })
+  y -= 44
+  const ok = form.createCheckBox('Acepto el tratamiento de mis datos')
+  ok.addToPage(page, { x: 50, y, width: 14, height: 14 })
+  page.drawText('Acepto el tratamiento de mis datos para esta inscripción.', { x: 72, y: y + 3, size: 10, font: regular, color: ink })
+  return Buffer.from(await doc.save())
+}
+
+/** Un ZIP con fotos en una carpeta, dos PDF y una nota de texto. */
+function sampleZip(files) {
+  return Buffer.from(
+    zipSync({
+      'Fotos/foto-1.jpg': new Uint8Array(files.photos[0]),
+      'Fotos/foto-2.jpg': new Uint8Array(files.photos[1]),
+      'contrato.pdf': new Uint8Array(files.contract[0]),
+      'informe.pdf': new Uint8Array(files.pdfs[0]),
+      'notas.txt': strToU8('Documentos para la reunión del lunes.\nRevisar la cláusula segunda del contrato.\n'),
+    }),
+  )
+}
+
 /* ───────────── Servidor y navegador ───────────── */
 
 function startPreview() {
@@ -447,6 +580,12 @@ try {
   files.product = await productPhoto(helper)
   // Una foto de celular con cámara, fecha y GPS (para Quitar metadatos): datos inventados.
   files.metaPhoto = Buffer.from(jpegWithMeta(photos[0], buildExif({ make: 'Apple', model: 'iPhone 15', date: '2026:11:20 09:41:00', gps: [4.6097, -74.0817] }), false))
+  // Lote 5: Word, Excel, formulario, QR y ZIP de muestra (datos inventados).
+  files.docx = sampleDocx()
+  files.xlsx = sampleXlsx()
+  files.form = await sampleFormPdf()
+  files.qr = await QRCode.toBuffer('https://docusmart.online', { width: 400, margin: 2 })
+  files.zip = sampleZip(files)
   for (const [w, width] of Object.entries(SHOT_WIDTHS)) {
     const context = await browser.newContext({
       viewport: { width, height: w === 'movil' ? 844 : 900 },
@@ -473,8 +612,8 @@ try {
           await page.goto(BASE + pagePath(tool, loc))
           await page.addStyleTag({ content: HIDE })
           const host = page.locator('#tool')
-          // La herramienta ya cargó (el Generador de contraseñas no tiene selector de archivos).
-          await host.locator('input[type=file], .pw-out').first().waitFor({ state: 'attached' })
+          // La herramienta ya cargó (el Generador de contraseñas y el lector de QR con cámara no tienen selector de archivos).
+          await host.locator('input[type=file], .pw-out, #qr-read').first().waitFor({ state: 'attached' })
           // Cada paso de la herramienta, en orden; se captura el que corresponde.
           for (const step of shot.steps) {
             await step.run({ page, host, files: local, lang: loc.lang })

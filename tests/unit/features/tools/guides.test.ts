@@ -142,7 +142,7 @@ describe('guías ilustradas por herramienta (W-101)', () => {
   })
 
   it('una guía todavía sin traducir solo existe en español (sin hreflang ni páginas en otros idiomas)', () => {
-    // Las guías nuevas se publican primero en español (hoy no hay ninguna).
+    // Las guías nuevas se publican primero en español (hoy, las 8 del lote 5).
     const pending = TOOL_GUIDES.filter((g) => guideLangs(g).length === 1)
     expect(pending.map((g) => g.slug)).toEqual(TOOL_GUIDES.slice(33).map((g) => g.slug))
     const html = generatedHtml()
