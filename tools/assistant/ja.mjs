@@ -2,13 +2,13 @@
 export default {
   labels: { openTool: '{tool}を開く', privacy: 'プライバシーポリシーを見る', tools: 'すべてのツールを見る', app: 'DocuSmart Web を開く', home: 'ホームへ', study: '学習モードを開く', cards: "単語カードを開く", cite: "参考文献を開く", qr: 'QR コードを開く', viewer: '文書を開く', convert: '変換ツールを開く', play: 'Google Play で入手', mail: 'サポートにメール', guides: 'ガイドを見る', facebook: 'Facebook', instagram: 'Instagram' },
   ui: {
-    title: 'DocuSmart アシスタント', greeting: 'こんにちは！DocuSmart のアシスタントです。ツールの使い方や、アプリとサイトについて知りたいことを何でも聞いてください。', placeholder: '質問を入力…', send: '送信', open: 'アシスタントを開く', close: 'アシスタントを閉じる', clear: '会話を消去', suggestions: 'おすすめの質問', related: 'こちらも参考に',
-    clarify: "うまく理解できたかわかりません。", clarifyOptions: "こちらのどれかですか？",
-    fallback: 'その質問にはお答えできません。言い方を変えるか、下の候補から選んでください。サポートに連絡していただければお手伝いします。', helpful: '役に立ちましたか？', yes: 'はい', no: 'いいえ', thanks: 'ご意見ありがとうございます！', privacyNote: 'すべてブラウザ内で動作します。入力した内容はどこにも送信されません。',
+    title: "Smarthy（DocuSmart アシスタント）", greeting: "こんにちは！Smarthy です。ツールの使い方や、DocuSmart について知りたいことを何でも聞いてください。", typing: "Smarthy が入力中…", placeholder: '質問を入力…', send: '送信', open: "Smarthy と話す", close: 'アシスタントを閉じる', clear: '会話を消去', suggestions: 'おすすめの質問', related: 'こちらも参考に',
+    clarify: "正しく理解できたかわかりません。", clarifyOptions: "こちらのどれかですか？",
+    fallback: "それはまだわかりません。言い方を変えるか、下の候補から選んでください。ご連絡いただければお手伝いします。", helpful: '役に立ちましたか？', yes: 'はい', no: 'いいえ', thanks: 'ご意見ありがとうございます！', privacyNote: 'すべてブラウザ内で動作します。入力した内容はどこにも送信されません。',
     aiBadge: "✨ ブラウザ内蔵の AI が当社のナレッジベースをもとに作成",
     sendQuestion: "この質問を送る",
-    sendSubject: "DocuSmart アシスタントへの質問",
-    sendIntro: "こんにちは。アシスタントが次の質問に答えられませんでした：",
+    sendSubject: "Smarthy への質問（DocuSmart）",
+    sendIntro: "こんにちは。Smarthy が次の質問に答えられませんでした：",
     sendNote: "質問が入力された状態でメールアプリが開きます。送信するかどうかはあなたが決めます。",
     // Tarjeta «Hacer / Cambiar» (W-151.5).
     planIntro: 'この設定で準備できます：',
@@ -26,7 +26,7 @@ export default {
     screenError: '「{error}」というメッセージが出ていました。こちらで解決できます：',
     screenErrorGeneric: '「{error}」というメッセージが出ていました。また起きる場合はご連絡ください：',
     // Siguiente paso (W-151.7).
-    nextTitle: '次によく使われるもの：',
+    nextTitle: "完了しました！次によく使われるもの：",
     // Varios pasos (W-151.8).
     planSteps: '{n} ステップでできます：',
     chainStopped: 'このステップでプランが止まりました。',
@@ -152,8 +152,14 @@ export default {
     'imagen-a-webp': ['写真をWebPにしたい', 'ブログ用にWebPで保存したい'],
   },
   entries: [
-    { id: 'hola', q: ['こんにちは', 'こんばんは', 'おはよう', 'はじめまして'], a: 'こんにちは！何をお手伝いしましょう？PDF の結合・変換・署名・圧縮、QR コードの作成、学習モードの使い方、ファイルの保護についてご案内できます。', related: ['ayuda', 'que-es', 'privacidad'] },
-    { id: 'gracias', q: ['ありがとう', 'ありがとうございます', '助かりました', '完璧'], a: 'どういたしまして！ほかにも何かあれば、いつでもどうぞ。' },
+    { id: 'hola', q: ['こんにちは', 'こんばんは', 'おはよう', 'はじめまして'], a: "こんにちは！今日は何をお手伝いしましょう？PDF の結合・変換・署名・圧縮、QR コードの作成、学習モードの使い方、ファイルの保護についてご案内できます。", related: ['ayuda', 'que-es', 'privacidad'] },
+    { id: 'gracias', q: ['ありがとう', 'ありがとうございます', '助かりました', '完璧'], a: "どういたしまして！ほかにも何かあれば、いつでもどうぞ。" },
+    { id: 'quien-eres', q: ["あなたは誰","あなたはだれですか","名前は何","お名前は","smarthyとは","smarthyって誰"], a: "Smarthy です。DocuSmart のアシスタントとして、必要なツールを見つけて使えるようにお手伝いし、アプリとサイトについての質問にお答えします。", related: ['ayuda', 'que-es', 'privacidad'] },
+    { id: 'eres-ia', q: ["あなたはaiですか","ロボットですか","ボットですか","人間ですか","人と話していますか","chatgptですか"], a: "自動のアシスタントです。DocuSmart の情報と、ブラウザの中で動く小さなモデルを使ってお答えしています。人間ではありません。チームの誰かと話したい場合は、ご連絡ください。", actions: [['mail']], related: ['contacto', 'privacidad'] },
+    { id: 'quien-te-creo', q: ["誰が作ったの","だれが作りましたか","開発者は誰","作ったのは誰"], a: "DocuSmart のチームが作りました。", related: ['que-es', 'contacto'] },
+    { id: 'me-recuerdas', q: ["私のことを覚えていますか","覚えてる","書いたことを保存していますか","会話は保存されますか"], a: "会話の内容は何も保存しません。ページを閉じると忘れてしまいます。書いた内容はあなたの手元だけに残ります。", related: ['privacidad', 'datos-guardados'] },
+    { id: 'adios', q: ["さようなら","またね","バイバイ","じゃあね","また今度"], a: "書類作業がうまくいきますように！必要なときはいつでもどうぞ。" },
+    { id: 'fuera-de-tema', q: ["昨日の試合は誰が勝った","鶏肉のレシピを教えて","冗談を言って","今日のニュースは","頭が痛いけど何を飲めばいい","この契約は合法ですか","どの株に投資すべき","詩を書いて"], a: "それは私の専門外です。DocuSmart と書類についてのみお手伝いでき、法律・医療・金融のアドバイスはしていません。たとえば、PDF の結合・変換・署名の方法を聞いてください。", related: ['ayuda', 'que-es'] },
     { id: 'ayuda', q: ['何ができますか', 'ヘルプ', 'どう手伝ってくれますか'], a: '最適なツールを見つけて使えるようお手伝いします：PDF（結合、分割、署名、圧縮、保護など）、変換（Word、Excel、画像、テキスト）、画像、ZIP・RAR ファイル、QR コード、学習モード。プライバシー、料金、Android アプリについての質問にもお答えします。', actions: [['page', 'tools']], related: ['que-es', 'privacidad', 'precio'] },
     { id: 'que-es', q: ['DocuSmart とは', 'DocuSmart は何ができる', 'DocuSmart の使い道'], a: 'DocuSmart は文書のためのツールをひとつにまとめています：PDF の表示・変換・結合・署名・スキャン・保護、画像の編集、QR コードの作成、読み上げを使った学習。ブラウザで使える DocuSmart Web と Android アプリがあります。', actions: [['page', 'tools'], ['play']], related: ['web-vs-app', 'privacidad', 'precio'] },
     { id: 'web-vs-app', q: ['サイトとアプリの違い', 'サイトかアプリか', 'アプリを入れる理由'], a: 'DocuSmart Web はインストール不要で、どのブラウザでも使えます。Android アプリには、端を自動検出するスキャナー、PIN で守る安全なフォルダー、Word・Excel・PowerPoint、OCR があり、オフラインでも動作します。', actions: [['play'], ['page', 'app']], related: ['app-android', 'iphone', 'carpeta-segura'] },

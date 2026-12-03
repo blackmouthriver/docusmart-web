@@ -9,7 +9,7 @@ async function toolReady(page: Page, title: string) {
 }
 
 async function ask(page: Page, text: string) {
-  await page.getByRole('button', { name: 'Asistente de DocuSmart' }).click()
+  await page.getByRole('button', { name: 'Smarthy, el asistente de DocuSmart' }).click()
   const input = page.getByPlaceholder('Escribe tu pregunta…')
   await input.fill(text)
   await input.press('Enter')
@@ -86,7 +86,7 @@ test('contexto de la pantalla (W-151.6): tras un PDF dañado, el asistente expli
   await page.goto('/app/#/pdf/dividir')
   await upload(page, [{ name: 'roto.pdf', mimeType: 'application/pdf', buffer: Buffer.from('esto no es un pdf') }])
   await expect(page.locator('main')).toContainText('roto.pdf')
-  await page.getByRole('button', { name: 'Asistente de DocuSmart' }).click()
+  await page.getByRole('button', { name: 'Smarthy, el asistente de DocuSmart' }).click()
   await expect(page.locator('.assistant-screen-error')).toContainText('Vi que salió este aviso')
   await expect(page.locator('.assistant-screen-error')).toContainText('roto.pdf')
   await expect(page.getByRole('link', { name: /Reparar PDF/ }).first()).toBeVisible()
@@ -105,7 +105,7 @@ test('siguiente paso (W-151.7): tras unir, el asistente sugiere el siguiente y l
   await upload(page, [pdf('a.pdf'), pdf('b.pdf')])
   await page.getByRole('button', { name: 'Unir 2 PDFs' }).click()
   await expect(page.getByRole('heading', { name: '¿Y ahora?' })).toBeVisible({ timeout: 30_000 })
-  await page.getByRole('button', { name: 'Asistente de DocuSmart' }).click()
+  await page.getByRole('button', { name: 'Smarthy, el asistente de DocuSmart' }).click()
   await expect(page.locator('.assistant-bubble.bot').last()).toContainText('Lo que suele venir después:')
   const first = page.locator('.assistant-panel .assistant-actions button').first()
   const name = (await first.textContent())!.trim()
@@ -125,7 +125,7 @@ test('siguiente paso (W-151.7): tras unir, el asistente sugiere el siguiente y l
   await upload(page, [pdf('a.pdf'), pdf('b.pdf')])
   await page.getByRole('button', { name: 'Unir 2 PDFs' }).click()
   await expect(page.getByRole('heading', { name: '¿Y ahora?' })).toBeVisible({ timeout: 30_000 })
-  await page.getByRole('button', { name: 'Asistente de DocuSmart' }).click()
+  await page.getByRole('button', { name: 'Smarthy, el asistente de DocuSmart' }).click()
   await expect(page.locator('.assistant-bubble.bot').first()).toBeVisible()
   await expect(page.getByText('Lo que suele venir después:')).toHaveCount(0)
 })
@@ -207,7 +207,7 @@ test('memoria corta: «une estos pdf» y luego «ahora comprímelo» responde co
   await page.getByRole('button', { name: 'Borrar conversación' }).click()
   await input.fill('ahora comprímelo')
   await input.press('Enter')
-  await expect(page.getByText('No tengo una respuesta para eso', { exact: false }).or(page.getByText('No estoy seguro de haberte entendido', { exact: false })).last()).toBeVisible()
+  await expect(page.getByText('Eso todavía no lo sé', { exact: false }).or(page.getByText('No sé si te entendí bien', { exact: false })).last()).toBeVisible()
 })
 
 test('pedido que nadie entiende: la IA del navegador (simulada) propone la tarjeta, marcada (W-151.14)', async ({ page }) => {
@@ -244,6 +244,19 @@ test('si la IA del navegador (simulada) no da una acción válida, se responde c
   })
   await page.goto('/app/')
   await ask(page, 'zxqw plok trumbo 1 mega')
-  await expect(page.getByText('No tengo una respuesta para eso', { exact: false }).or(page.getByText('No estoy seguro de haberte entendido', { exact: false })).last()).toBeVisible()
+  await expect(page.getByText('Eso todavía no lo sé', { exact: false }).or(page.getByText('No sé si te entendí bien', { exact: false })).last()).toBeVisible()
   await expect(page.locator('.assistant-plan')).toHaveCount(0)
+})
+
+test('llamar a Smarthy por su nombre (W-160.4): «Smarthy, comprime este pdf a 2 megas» da la misma tarjeta', async ({ page }) => {
+  await page.goto('/app/')
+  await ask(page, 'Smarthy, comprime este pdf a 2 megas')
+  await expect(page.locator('.assistant-bubble.user').last()).toHaveText('Smarthy, comprime este pdf a 2 megas')
+  const card = page.locator('.assistant-plan')
+  await expect(card).toContainText('Comprimir PDF')
+  await expect(card).toContainText('Tamaño máximo: 2 MB')
+  const input = page.getByPlaceholder('Escribe tu pregunta…')
+  await input.fill('¿quién es Smarthy?')
+  await input.press('Enter')
+  await expect(page.locator('.assistant-bubble.bot').last()).toContainText('Soy Smarthy')
 })

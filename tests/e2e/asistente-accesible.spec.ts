@@ -21,7 +21,7 @@ async function fitsWidth(page: Page) {
   })
 }
 async function ask(page: Page, text: string) {
-  await page.getByRole('button', { name: 'Asistente de DocuSmart' }).click()
+  await page.getByRole('button', { name: 'Smarthy, el asistente de DocuSmart' }).click()
   const input = page.getByPlaceholder('Escribe tu pregunta…')
   await input.fill(text)
   await input.press('Enter')
@@ -38,7 +38,7 @@ test('tarjeta «Hacer / Cambiar»: sin problemas de accesibilidad y cabe en la p
 test('aviso de error y siguiente paso: sin problemas de accesibilidad y caben en la pantalla @movil', async ({ page }) => {
   await page.goto('/app/#/pdf/dividir')
   await upload(page, [{ name: 'roto.pdf', mimeType: 'application/pdf', buffer: Buffer.from('esto no es un pdf') }])
-  await page.getByRole('button', { name: 'Asistente de DocuSmart' }).click()
+  await page.getByRole('button', { name: 'Smarthy, el asistente de DocuSmart' }).click()
   await expect(page.locator('.assistant-screen-error')).toBeVisible()
   expect(await auditPanel(page)).toEqual([])
   expect(await fitsWidth(page)).toEqual({ inside: true, overflowing: 0 })
@@ -52,7 +52,7 @@ test('aviso de error y siguiente paso: sin problemas de accesibilidad y caben en
   await upload(page, [{ name: 'a.pdf', mimeType: 'application/pdf', buffer: makePdf(1) }, { name: 'b.pdf', mimeType: 'application/pdf', buffer: makePdf(1) }])
   await page.getByRole('button', { name: 'Unir 2 PDFs' }).click()
   await expect(page.getByRole('heading', { name: '¿Y ahora?' })).toBeVisible({ timeout: 30_000 })
-  await page.getByRole('button', { name: 'Asistente de DocuSmart' }).click()
+  await page.getByRole('button', { name: 'Smarthy, el asistente de DocuSmart' }).click()
   await expect(page.getByText('Lo que suele venir después:')).toBeVisible()
   expect(await auditPanel(page)).toEqual([])
   expect(await fitsWidth(page)).toEqual({ inside: true, overflowing: 0 })
@@ -62,7 +62,7 @@ test('solo con el teclado: «comprime este pdf a 1 mega» termina con el PDF com
   // En Safari, Tab solo recorre los campos de formulario; para llegar a los botones se usa Opción+Tab (como en una Mac).
   const TAB = browserName === 'webkit' ? 'Alt+Tab' : 'Tab'
   await page.goto('/app/')
-  await page.getByRole('button', { name: 'Asistente de DocuSmart' }).focus()
+  await page.getByRole('button', { name: 'Smarthy, el asistente de DocuSmart' }).focus()
   await page.keyboard.press('Enter')
   // Al abrirse, el foco va al campo de la pregunta.
   await expect(page.getByPlaceholder('Escribe tu pregunta…')).toBeFocused()

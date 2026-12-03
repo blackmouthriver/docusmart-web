@@ -2,13 +2,13 @@
 export default {
   labels: { openTool: '{tool} öffnen', privacy: 'Datenschutzerklärung ansehen', tools: 'Alle Tools ansehen', app: 'DocuSmart Web öffnen', home: 'Zur Startseite', study: 'Lernmodus öffnen', cards: "Lernkarten öffnen", cite: "Zitate öffnen", qr: 'QR-Codes öffnen', viewer: 'Ein Dokument öffnen', convert: 'Konverter öffnen', play: 'Bei Google Play laden', mail: 'Support anschreiben', guides: 'Anleitungen ansehen', facebook: 'Facebook', instagram: 'Instagram' },
   ui: {
-    title: 'DocuSmart-Assistent', greeting: 'Hallo! Ich bin der DocuSmart-Assistent. Frag mich, wie ein Tool funktioniert, oder alles, was du über die App und die Website wissen willst.', placeholder: 'Schreib deine Frage…', send: 'Senden', open: 'Assistent öffnen', close: 'Assistent schließen', clear: 'Unterhaltung löschen', suggestions: 'Vorgeschlagene Fragen', related: 'Das könnte dir auch helfen',
-    clarify: "Ich bin nicht sicher, ob ich dich verstanden habe.", clarifyOptions: "Meintest du eines davon?",
-    fallback: 'Darauf habe ich keine Antwort. Versuch es mit einer anderen Formulierung oder wähle einen dieser Vorschläge; wenn du willst, schreib uns und wir helfen dir.', helpful: 'War das hilfreich?', yes: 'Ja', no: 'Nein', thanks: 'Danke für dein Feedback!', privacyNote: 'Alles passiert in deinem Browser: Was du schreibst, wird nirgendwohin gesendet.',
+    title: "Smarthy, der DocuSmart-Assistent", greeting: "Hallo! Ich bin Smarthy. Frag mich, wie ein Tool funktioniert, oder alles, was du über DocuSmart wissen willst.", typing: "Smarthy schreibt…", placeholder: 'Schreib deine Frage…', send: 'Senden', open: "Mit Smarthy sprechen", close: 'Assistent schließen', clear: 'Unterhaltung löschen', suggestions: 'Vorgeschlagene Fragen', related: 'Das könnte dir auch helfen',
+    clarify: "Ich weiß nicht, ob ich dich richtig verstanden habe.", clarifyOptions: "Meintest du eines davon?",
+    fallback: "Das weiß ich noch nicht. Versuch es mit einer anderen Formulierung oder wähle einen dieser Vorschläge; wenn du willst, schreib uns und wir helfen dir.", helpful: 'War das hilfreich?', yes: 'Ja', no: 'Nein', thanks: 'Danke für dein Feedback!', privacyNote: 'Alles passiert in deinem Browser: Was du schreibst, wird nirgendwohin gesendet.',
     aiBadge: "✨ Von der KI deines Browsers aus unserer Wissensbasis formuliert",
     sendQuestion: "Diese Frage senden",
-    sendSubject: "Frage an den DocuSmart-Assistenten",
-    sendIntro: "Hallo, der Assistent konnte diese Frage nicht beantworten:",
+    sendSubject: "Frage an Smarthy (DocuSmart)",
+    sendIntro: "Hallo, Smarthy konnte diese Frage nicht beantworten:",
     sendNote: "Deine E-Mail-App öffnet sich mit der Frage; du entscheidest, ob du sie sendest.",
     // Tarjeta «Hacer / Cambiar» (W-151.5).
     planIntro: 'Ich kann es vorbereiten:',
@@ -26,7 +26,7 @@ export default {
     screenError: 'Ich habe diese Meldung gesehen: „{error}“. So löst du das:',
     screenErrorGeneric: 'Ich habe diese Meldung gesehen: „{error}“. Wenn es wieder passiert, schreib uns:',
     // Siguiente paso (W-151.7).
-    nextTitle: 'Was meistens als Nächstes kommt:',
+    nextTitle: "Fertig! Was meistens als Nächstes kommt:",
     // Varios pasos (W-151.8).
     planSteps: 'Ich kann es in {n} Schritten erledigen:',
     chainStopped: 'Der Plan hat bei diesem Schritt angehalten.',
@@ -148,8 +148,14 @@ export default {
     'imagen-a-webp': ["Fotos als webp speichern", "leichtere Bilder für die Webseite"],
   },
   entries: [
-    { id: 'hola', q: ['hallo', 'hi', 'guten tag', 'guten morgen'], a: 'Hallo! Wie kann ich helfen? Ich erkläre dir, wie du PDFs zusammenfügst, umwandelst, unterschreibst oder komprimierst, einen QR-Code erstellst, den Lernmodus nutzt oder wie wir deine Dateien schützen.', related: ['ayuda', 'que-es', 'privacidad'] },
-    { id: 'gracias', q: ['danke', 'vielen dank', 'perfekt', 'super'], a: 'Gern geschehen! Wenn du noch etwas brauchst, bin ich da.' },
+    { id: 'hola', q: ['hallo', 'hi', 'guten tag', 'guten morgen'], a: "Hallo! Wie kann ich dir heute helfen? Ich erkläre dir, wie du PDFs zusammenfügst, umwandelst, unterschreibst oder komprimierst, einen QR-Code erstellst, den Lernmodus nutzt oder wie wir deine Dateien schützen.", related: ['ayuda', 'que-es', 'privacidad'] },
+    { id: 'gracias', q: ['danke', 'vielen dank', 'perfekt', 'super'], a: "Gern geschehen! Ich bin da, wenn du noch etwas brauchst." },
+    { id: 'quien-eres', q: ["wer bist du","wie heißt du","was ist dein name","wer ist smarthy","was ist smarthy"], a: "Ich bin Smarthy, der DocuSmart-Assistent. Ich helfe dir, das passende Tool zu finden und zu benutzen, und beantworte Fragen zur App und zur Website.", related: ['ayuda', 'que-es', 'privacidad'] },
+    { id: 'eres-ia', q: ["bist du eine ki","bist du ein roboter","bist du ein bot","bist du ein mensch","rede ich mit einem menschen","bist du chatgpt"], a: "Ich bin ein automatischer Assistent: Ich antworte mit den Informationen von DocuSmart und einem kleinen Modell, das in deinem Browser läuft. Ich bin kein Mensch; wenn du mit jemandem aus dem Team sprechen möchtest, schreib uns.", actions: [['mail']], related: ['contacto', 'privacidad'] },
+    { id: 'quien-te-creo', q: ["wer hat dich gemacht","wer hat dich erstellt","wer hat dich programmiert","wer hat dich entwickelt"], a: "Mich hat das DocuSmart-Team entwickelt.", related: ['que-es', 'contacto'] },
+    { id: 'me-recuerdas', q: ["erinnerst du dich an mich","kennst du mich noch","speicherst du, was ich schreibe","speicherst du das gespräch"], a: "Ich speichere nichts aus unseren Gesprächen: Wenn du die Seite schließt, vergesse ich alles. So bleibt, was du schreibst, bei dir.", related: ['privacidad', 'datos-guardados'] },
+    { id: 'adios', q: ["tschüss","auf wiedersehen","bis bald","bis später","ciao"], a: "Viel Erfolg mit deinen Dokumenten! Ich bin da, wenn du mich brauchst." },
+    { id: 'fuera-de-tema', q: ["wer hat gestern das spiel gewonnen","gib mir ein rezept mit hähnchen","erzähl mir einen witz","was gibt es heute für nachrichten","ich habe kopfschmerzen was soll ich nehmen","ist dieser vertrag rechtens","in welche aktien soll ich investieren","schreib mir ein gedicht"], a: "Das ist nicht mein Gebiet: Ich helfe nur mit DocuSmart und deinen Dokumenten und gebe keine rechtlichen, medizinischen oder finanziellen Ratschläge. Frag mich zum Beispiel, wie du ein PDF zusammenfügst, umwandelst oder unterschreibst.", related: ['ayuda', 'que-es'] },
     { id: 'ayuda', q: ['was kannst du', 'hilfe', 'wie kannst du mir helfen'], a: 'Ich helfe dir, das richtige Tool zu finden und zu nutzen: PDF (zusammenfügen, teilen, unterschreiben, komprimieren, schützen…), Umwandlungen (Word, Excel, Bild, Text), Bilder, ZIP- oder RAR-Dateien, QR-Codes und Lernmodus. Ich beantworte auch Fragen zu Datenschutz, Preisen und der Android-App.', actions: [['page', 'tools']], related: ['que-es', 'privacidad', 'precio'] },
     { id: 'que-es', q: ['was ist DocuSmart', 'was macht DocuSmart', 'wofür ist DocuSmart'], a: 'DocuSmart vereint die Tools für deine Dokumente: PDFs ansehen, umwandeln, zusammenfügen, unterschreiben, scannen und schützen, mit Bildern arbeiten, QR-Codes erstellen und mit Vorlesen lernen. Es gibt DocuSmart Web im Browser und die App für Android.', actions: [['page', 'tools'], ['play']], related: ['web-vs-app', 'privacidad', 'precio'] },
     { id: 'web-vs-app', q: ['unterschied zwischen website und app', 'website oder app', 'warum die app installieren'], a: 'DocuSmart Web funktioniert in jedem Browser, ohne Installation. Die Android-App bietet zusätzlich einen Scanner mit Kantenerkennung, einen PIN-geschützten Ordner, Word, Excel und PowerPoint, OCR und funktioniert offline.', actions: [['play'], ['page', 'app']], related: ['app-android', 'iphone', 'carpeta-segura'] },

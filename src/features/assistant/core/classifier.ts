@@ -161,6 +161,16 @@ export function combine(layer1: { id?: string; confident: boolean }, layer3: { i
 export const ASK = 0.3
 
 /**
+ * Charla con Smarthy (saludos y preguntas sobre sí mismo, W-160.3): nunca se ofrecen en «¿Te refieres a…?».
+ * Son frases cortas que la búsqueda ya reconoce cuando de verdad se dicen; como opción solo aparecían ante
+ * preguntas ajenas («¿quién es el presidente…?» → «¿Quién eres?»).
+ */
+/** «Eso no es mi tema» (W-160.10): la respuesta a preguntas ajenas a DocuSmart. */
+export const OFF_TOPIC = 'fuera-de-tema'
+
+const SMALL_TALK: ReadonlySet<string> = new Set(['hola', 'gracias', 'adios', 'quien-eres', 'eres-ia', 'quien-te-creo', 'me-recuerdas', OFF_TOPIC])
+
+/**
  * Cuando ninguna capa responde: hasta dos opciones para preguntar «¿Te refieres a…?» (la del buscador y
  * la del modelo), si el modelo reparte al menos `ask` de probabilidad entre sus dos primeras. Con las
  * preguntas de la evaluación pregunta en la mitad de los «no sé», la buena está entre las opciones 3 de
@@ -171,7 +181,7 @@ export function clarify(layer1Id: string | undefined, layer3: Classified, rule: 
   const out: string[] = []
   const seen = new Set<string>()
   for (const id of [layer1Id, layer3.intent]) {
-    if (!id) continue
+    if (!id || SMALL_TALK.has(id)) continue
     const intent = intentOf(id, classes) ?? id
     if (seen.has(intent)) continue
     seen.add(intent)

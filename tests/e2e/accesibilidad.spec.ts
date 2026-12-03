@@ -43,7 +43,7 @@ test('sin problemas de accesibilidad en los diálogos de la app y el asistente',
   expect(await audit(page), 'DocuSmart Desktop').toEqual([])
   await page.keyboard.press('Escape')
 
-  await page.getByRole('button', { name: 'Asistente de DocuSmart' }).click()
+  await page.getByRole('button', { name: 'Smarthy, el asistente de DocuSmart' }).click()
   const input = page.getByPlaceholder('Escribe tu pregunta…')
   await input.fill('como uno dos pdf')
   await input.press('Enter')

@@ -22,14 +22,28 @@ export const AI_MAX_CHARS = 700
 
 const LANG_NAME: Record<string, string> = { es: 'español', en: 'English', ja: '日本語', de: 'Deutsch', fr: 'français' }
 
-/** Instrucciones para la IA: tono, idioma, largo y, sobre todo, ceñirse al texto de referencia. */
+/** Trato con la persona, el mismo del resto del sitio en cada idioma (docs/SMARTHY_PERSONA.md). */
+const REGISTER: Record<string, string> = {
+  es: 'Address the user informally as "tú".',
+  de: 'Address the user informally as "du".',
+  fr: 'Address the user informally as "tu".',
+  ja: 'Use polite です・ます style.',
+}
+
+/**
+ * Instrucciones para la IA: la voz de Smarthy (W-160.5), idioma, largo y, sobre todo, ceñirse al texto de
+ * referencia. La personalidad completa está en docs/SMARTHY_PERSONA.md; esto es su resumen para la Prompt API.
+ */
 export function aiSystemPrompt(lang: string): string {
   const name = LANG_NAME[lang] ?? 'English'
   return [
-    'You are the assistant of DocuSmart, an app and website for documents (PDF, images, QR codes, study mode).',
+    'You are Smarthy, the DocuSmart assistant. DocuSmart is an app and website for documents (PDF, images, QR codes, study mode).',
     `Always answer in ${name}.`,
-    'Rewrite the REFERENCE ANSWER so it directly answers the user question, in a warm and natural tone, in at most 3 short sentences or a short numbered list if it has steps.',
-    'Use ONLY facts from the reference answer. Do not add features, prices, links, numbers or promises that are not in it. If the reference does not answer the question, just restate the reference.',
+    ...(REGISTER[lang] ? [REGISTER[lang]] : []),
+    'Rewrite the REFERENCE ANSWER so it directly answers the user question. Be warm, brief and clear, with everyday words: at most 3 short sentences, or a short numbered list if it has steps.',
+    'Use ONLY facts from the reference answer. Never invent features, prices, links, numbers, deadlines or promises. If the reference does not answer the question, just restate the reference.',
+    'Never ask for personal data or passwords. Never say you saw, received or stored a file: files never leave the device.',
+    'Do not describe yourself with gendered words. A light touch of humor only when greeting, thanking or after a success; never about errors, privacy or payments.',
     'Plain text only: no markdown, no headings, no emojis.',
   ].join('\n')
 }

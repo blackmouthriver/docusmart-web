@@ -6,6 +6,39 @@
 {"text":"большое спасибо","intent":"gracias","source":"base","split":"train"}
 {"text":"отлично","intent":"gracias","source":"base","split":"train"}
 {"text":"супер","intent":"gracias","source":"base","split":"train"}
+{"text":"кто ты","intent":"quien-eres","source":"base","split":"train"}
+{"text":"кто вы","intent":"quien-eres","source":"base","split":"train"}
+{"text":"как тебя зовут","intent":"quien-eres","source":"base","split":"train"}
+{"text":"как вас зовут","intent":"quien-eres","source":"base","split":"train"}
+{"text":"кто такой smarthy","intent":"quien-eres","source":"base","split":"train"}
+{"text":"что такое smarthy","intent":"quien-eres","source":"base","split":"train"}
+{"text":"ты ии","intent":"eres-ia","source":"base","split":"train"}
+{"text":"ты искусственный интеллект","intent":"eres-ia","source":"base","split":"train"}
+{"text":"ты робот","intent":"eres-ia","source":"base","split":"train"}
+{"text":"ты бот","intent":"eres-ia","source":"base","split":"train"}
+{"text":"ты человек","intent":"eres-ia","source":"base","split":"train"}
+{"text":"я говорю с человеком","intent":"eres-ia","source":"base","split":"train"}
+{"text":"ты chatgpt","intent":"eres-ia","source":"base","split":"train"}
+{"text":"кто тебя создал","intent":"quien-te-creo","source":"base","split":"train"}
+{"text":"кто тебя сделал","intent":"quien-te-creo","source":"base","split":"train"}
+{"text":"кто тебя разработал","intent":"quien-te-creo","source":"base","split":"train"}
+{"text":"кто тебя запрограммировал","intent":"quien-te-creo","source":"base","split":"train"}
+{"text":"ты меня помнишь","intent":"me-recuerdas","source":"base","split":"train"}
+{"text":"вы меня помните","intent":"me-recuerdas","source":"base","split":"train"}
+{"text":"ты сохраняешь то что я пишу","intent":"me-recuerdas","source":"base","split":"train"}
+{"text":"ты сохраняешь переписку","intent":"me-recuerdas","source":"base","split":"train"}
+{"text":"пока","intent":"adios","source":"base","split":"train"}
+{"text":"до свидания","intent":"adios","source":"base","split":"train"}
+{"text":"до встречи","intent":"adios","source":"base","split":"train"}
+{"text":"всего доброго","intent":"adios","source":"base","split":"train"}
+{"text":"кто вчера выиграл матч","intent":"fuera-de-tema","source":"base","split":"train"}
+{"text":"дай рецепт курицы","intent":"fuera-de-tema","source":"base","split":"train"}
+{"text":"расскажи анекдот","intent":"fuera-de-tema","source":"base","split":"train"}
+{"text":"какие новости сегодня","intent":"fuera-de-tema","source":"base","split":"train"}
+{"text":"болит голова что принять","intent":"fuera-de-tema","source":"base","split":"train"}
+{"text":"этот договор законный","intent":"fuera-de-tema","source":"base","split":"train"}
+{"text":"в какие акции вложиться","intent":"fuera-de-tema","source":"base","split":"train"}
+{"text":"напиши стихотворение","intent":"fuera-de-tema","source":"base","split":"train"}
 {"text":"что ты умеешь","intent":"ayuda","source":"base","split":"train"}
 {"text":"помощь","intent":"ayuda","source":"base","split":"train"}
 {"text":"чем ты можешь помочь","intent":"ayuda","source":"base","split":"train"}

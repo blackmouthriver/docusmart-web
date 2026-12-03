@@ -125,17 +125,22 @@ def combine(id1: str | None, sure1: bool, intent3: str, ratio: float, args, inte
     return ("3", intent3) if ratio >= args.lo else None
 
 
+OFF_TOPIC = "fuera-de-tema"
+
+
 def score(cases: list, answers: list, intents: set[str]) -> dict:
     """Acierto (primera respuesta correcta), sin respuesta y equivocada, como la capa 1 en W-151.1:
-    en las preguntas fuera de tema acierta si no responde."""
+    en las preguntas fuera de tema acierta si no responde o si dice que no es su tema (OFF_TOPIC);
+    decir eso ante una pregunta de DocuSmart cuenta como equivocada."""
     tally = {"n": 0, "top1": 0, "none": 0, "wrong": 0}
     misses = []
     for (q, accepted, cat), ans in zip(cases, answers):
         tally["n"] += 1
         ok = {i for i in (to_intent(a, intents) for a in accepted) if i}
         if not accepted:
-            tally["top1" if ans is None else "wrong"] += 1
-            if ans is not None:
+            fine = ans is None or ans[1] == OFF_TOPIC
+            tally["top1" if fine else "wrong"] += 1
+            if not fine:
                 misses.append(f"[{cat}] {q} → {ans[1]} (no debía responder)")
             continue
         if ans is None:
