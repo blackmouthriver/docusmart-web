@@ -25,6 +25,7 @@ import { followUpPlan, rememberReply, toolOfEntry } from '../core/memory'
 import { withoutName } from '../core/name'
 import { asksWhy, type Lexicon } from '../core/parser'
 import { screenSnapshot } from '../../../shared/files/screenContext'
+import { toolsForFiles } from '../core/fileTools'
 import { suggestNextSteps, type ResultKind } from '../../tools/core/nextSteps'
 import type { CatalogTool } from '../../tools/core/catalog'
 import { nextStepsEnabled } from '../core/prefs'
@@ -68,6 +69,8 @@ export function AssistantPanel({ lang, onClose: close, inApp = false, section = 
   const [model, setModel] = useState<Model | null>(null)
   /** Memoria corta: la última herramienta de la conversación («ahora comprímelo», «¿y a Excel?»). */
   const [lastTool, setLastTool] = useState<string | undefined>(undefined)
+  /** W-151.6: herramientas para los archivos elegidos en esta pantalla, al abrir el panel. */
+  const [fileTools] = useState(() => toolsForFiles(screenSnapshot().files))
   const [msgs, setMsgs] = useState<Msg[]>([{ id: 0, role: 'bot', reply: { kind: 'greeting' } }])
   const [typing, setTyping] = useState(false)
   /** IA integrada del navegador, si ya está disponible (W-70f); si no, respuestas fijas. */
@@ -320,7 +323,7 @@ export function AssistantPanel({ lang, onClose: close, inApp = false, section = 
               m.plan ? (
                 <PlanCard key={m.id} plan={m.plan} ai={!!m.planAi} ui={data.kb.ui} lang={data.kb.lang} onRun={runPlan} withFile={!!m.plan.action.useCurrentFile && (context === m.plan.action.tool || (inApp && screenFiles().length > 0))} />
               ) : (
-                <BotMessage key={m.id} msg={m} kb={data.kb} index={data.index} context={context} onChoose={choose} onClarify={chooseClarify} onAction={onAction} onFeedback={feedback} />
+                <BotMessage key={m.id} msg={m} kb={data.kb} index={data.index} context={context} fileTools={fileTools} onChoose={choose} onClarify={chooseClarify} onAction={onAction} onFeedback={feedback} />
               )
             ),
           )}
@@ -490,6 +493,7 @@ function BotMessage({
   kb,
   index,
   context,
+  fileTools,
   onChoose,
   onClarify,
   onAction,
@@ -499,6 +503,7 @@ function BotMessage({
   kb: Kb
   index: Index
   context?: string
+  fileTools?: readonly string[]
   onChoose: (e: KbEntry) => void
   onClarify: (e: KbEntry, position: number) => void
   onAction: (a: KbAction, ev?: { preventDefault: () => void }) => void
@@ -510,7 +515,7 @@ function BotMessage({
     return (
       <div className="assistant-bot">
         <p className="assistant-bubble bot">{ui.greeting}</p>
-        <Chips title={ui.suggestions} entries={suggestionsFor(index, context, 4)} onChoose={onChoose} />
+        <Chips title={ui.suggestions} entries={suggestionsFor(index, context, 4, fileTools)} onChoose={onChoose} />
       </div>
     )
   }
