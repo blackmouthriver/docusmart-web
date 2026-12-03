@@ -131,4 +131,9 @@ export default {
   'abrir-en-app': ['el enlace me abre la app', 'quiero abrirlo en el navegador no en la app', 'evitar que se abra la aplicacion'],
   publicidad: ['por que hay anuncios', 'quitar la publicidad', 'tiene propagandas'],
   contacto: ['como me comunico con ustedes', 'correo de soporte', 'quiero hablar con una persona'],
+  'quien-eres': ["como te llamas tu", "tu quien eres", "cual es tu nombre asistente", "eres el asistente de docusmart", "quien me esta ayudando"],
+  'eres-ia': ["eres inteligencia artificial", "me responde un humano o una maquina", "hay alguien real ahi", "eres un chatbot", "esto es automatico"],
+  'quien-te-creo': ["quien hizo este asistente", "de donde saliste", "quien te invento", "que empresa te hizo"],
+  'me-recuerdas': ["te vas a acordar de esto", "sabes quien soy", "guardas mis mensajes", "recuerdas mi nombre", "se guarda este chat"],
+  adios: ["bueno chao", "me voy gracias", "hasta la proxima", "nos vemos", "adios smarthy"],
 }

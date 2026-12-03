@@ -6,6 +6,32 @@
 {"text":"merci beaucoup","intent":"gracias","source":"base","split":"train"}
 {"text":"parfait","intent":"gracias","source":"base","split":"train"}
 {"text":"super","intent":"gracias","source":"base","split":"train"}
+{"text":"qui es-tu","intent":"quien-eres","source":"base","split":"train"}
+{"text":"tu es qui","intent":"quien-eres","source":"base","split":"train"}
+{"text":"comment tu t’appelles","intent":"quien-eres","source":"base","split":"train"}
+{"text":"quel est ton nom","intent":"quien-eres","source":"base","split":"train"}
+{"text":"qui est smarthy","intent":"quien-eres","source":"base","split":"train"}
+{"text":"c’est quoi smarthy","intent":"quien-eres","source":"base","split":"train"}
+{"text":"es-tu une ia","intent":"eres-ia","source":"base","split":"train"}
+{"text":"tu es un robot","intent":"eres-ia","source":"base","split":"train"}
+{"text":"es-tu un bot","intent":"eres-ia","source":"base","split":"train"}
+{"text":"es-tu une personne","intent":"eres-ia","source":"base","split":"train"}
+{"text":"je parle à un humain","intent":"eres-ia","source":"base","split":"train"}
+{"text":"tu es humain","intent":"eres-ia","source":"base","split":"train"}
+{"text":"es-tu chatgpt","intent":"eres-ia","source":"base","split":"train"}
+{"text":"qui t’a créé","intent":"quien-te-creo","source":"base","split":"train"}
+{"text":"qui t’a fait","intent":"quien-te-creo","source":"base","split":"train"}
+{"text":"qui t’a programmé","intent":"quien-te-creo","source":"base","split":"train"}
+{"text":"qui t’a développé","intent":"quien-te-creo","source":"base","split":"train"}
+{"text":"tu te souviens de moi","intent":"me-recuerdas","source":"base","split":"train"}
+{"text":"tu te rappelles de moi","intent":"me-recuerdas","source":"base","split":"train"}
+{"text":"tu gardes ce que j’écris","intent":"me-recuerdas","source":"base","split":"train"}
+{"text":"tu enregistres la conversation","intent":"me-recuerdas","source":"base","split":"train"}
+{"text":"au revoir","intent":"adios","source":"base","split":"train"}
+{"text":"à bientôt","intent":"adios","source":"base","split":"train"}
+{"text":"à plus tard","intent":"adios","source":"base","split":"train"}
+{"text":"bonne journée","intent":"adios","source":"base","split":"train"}
+{"text":"bye","intent":"adios","source":"base","split":"train"}
 {"text":"que peux-tu faire","intent":"ayuda","source":"base","split":"train"}
 {"text":"aide","intent":"ayuda","source":"base","split":"train"}
 {"text":"comment peux-tu m’aider","intent":"ayuda","source":"base","split":"train"}

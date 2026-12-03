@@ -6,6 +6,29 @@
 {"text":"moltes gràcies","intent":"gracias","source":"base","split":"train"}
 {"text":"perfecte","intent":"gracias","source":"base","split":"train"}
 {"text":"genial","intent":"gracias","source":"base","split":"train"}
+{"text":"qui ets","intent":"quien-eres","source":"base","split":"train"}
+{"text":"com et dius","intent":"quien-eres","source":"base","split":"train"}
+{"text":"quin és el teu nom","intent":"quien-eres","source":"base","split":"train"}
+{"text":"qui és smarthy","intent":"quien-eres","source":"base","split":"train"}
+{"text":"què és smarthy","intent":"quien-eres","source":"base","split":"train"}
+{"text":"ets una ia","intent":"eres-ia","source":"base","split":"train"}
+{"text":"ets un robot","intent":"eres-ia","source":"base","split":"train"}
+{"text":"ets un bot","intent":"eres-ia","source":"base","split":"train"}
+{"text":"ets una persona","intent":"eres-ia","source":"base","split":"train"}
+{"text":"estic parlant amb una persona","intent":"eres-ia","source":"base","split":"train"}
+{"text":"ets humà","intent":"eres-ia","source":"base","split":"train"}
+{"text":"ets chatgpt","intent":"eres-ia","source":"base","split":"train"}
+{"text":"qui t’ha creat","intent":"quien-te-creo","source":"base","split":"train"}
+{"text":"qui t’ha fet","intent":"quien-te-creo","source":"base","split":"train"}
+{"text":"qui t’ha programat","intent":"quien-te-creo","source":"base","split":"train"}
+{"text":"te’n recordes de mi","intent":"me-recuerdas","source":"base","split":"train"}
+{"text":"em recordes","intent":"me-recuerdas","source":"base","split":"train"}
+{"text":"guardes el que escric","intent":"me-recuerdas","source":"base","split":"train"}
+{"text":"guardes la conversa","intent":"me-recuerdas","source":"base","split":"train"}
+{"text":"adéu","intent":"adios","source":"base","split":"train"}
+{"text":"fins aviat","intent":"adios","source":"base","split":"train"}
+{"text":"fins després","intent":"adios","source":"base","split":"train"}
+{"text":"a reveure","intent":"adios","source":"base","split":"train"}
 {"text":"què pots fer","intent":"ayuda","source":"base","split":"train"}
 {"text":"ajuda","intent":"ayuda","source":"base","split":"train"}
 {"text":"en què m'ajudes","intent":"ayuda","source":"base","split":"train"}

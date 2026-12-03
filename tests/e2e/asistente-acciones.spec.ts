@@ -207,7 +207,7 @@ test('memoria corta: «une estos pdf» y luego «ahora comprímelo» responde co
   await page.getByRole('button', { name: 'Borrar conversación' }).click()
   await input.fill('ahora comprímelo')
   await input.press('Enter')
-  await expect(page.getByText('No tengo una respuesta para eso', { exact: false }).or(page.getByText('No estoy seguro de haberte entendido', { exact: false })).last()).toBeVisible()
+  await expect(page.getByText('Eso todavía no lo sé', { exact: false }).or(page.getByText('No sé si te entendí bien', { exact: false })).last()).toBeVisible()
 })
 
 test('pedido que nadie entiende: la IA del navegador (simulada) propone la tarjeta, marcada (W-151.14)', async ({ page }) => {

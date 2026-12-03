@@ -6,6 +6,29 @@
 {"text":"mila esker","intent":"gracias","source":"base","split":"train"}
 {"text":"primeran","intent":"gracias","source":"base","split":"train"}
 {"text":"bikain","intent":"gracias","source":"base","split":"train"}
+{"text":"nor zara","intent":"quien-eres","source":"base","split":"train"}
+{"text":"nola duzu izena","intent":"quien-eres","source":"base","split":"train"}
+{"text":"zein da zure izena","intent":"quien-eres","source":"base","split":"train"}
+{"text":"nor da smarthy","intent":"quien-eres","source":"base","split":"train"}
+{"text":"zer da smarthy","intent":"quien-eres","source":"base","split":"train"}
+{"text":"adimen artifiziala zara","intent":"eres-ia","source":"base","split":"train"}
+{"text":"robot bat zara","intent":"eres-ia","source":"base","split":"train"}
+{"text":"bot bat zara","intent":"eres-ia","source":"base","split":"train"}
+{"text":"pertsona bat zara","intent":"eres-ia","source":"base","split":"train"}
+{"text":"pertsona batekin ari naiz hitz egiten","intent":"eres-ia","source":"base","split":"train"}
+{"text":"gizakia zara","intent":"eres-ia","source":"base","split":"train"}
+{"text":"chatgpt zara","intent":"eres-ia","source":"base","split":"train"}
+{"text":"nork sortu zaitu","intent":"quien-te-creo","source":"base","split":"train"}
+{"text":"nork egin zaitu","intent":"quien-te-creo","source":"base","split":"train"}
+{"text":"nork programatu zaitu","intent":"quien-te-creo","source":"base","split":"train"}
+{"text":"gogoratzen nauzu","intent":"me-recuerdas","source":"base","split":"train"}
+{"text":"gogoratzen zara nitaz","intent":"me-recuerdas","source":"base","split":"train"}
+{"text":"idazten dudana gordetzen duzu","intent":"me-recuerdas","source":"base","split":"train"}
+{"text":"elkarrizketa gordetzen duzu","intent":"me-recuerdas","source":"base","split":"train"}
+{"text":"agur","intent":"adios","source":"base","split":"train"}
+{"text":"gero arte","intent":"adios","source":"base","split":"train"}
+{"text":"laster arte","intent":"adios","source":"base","split":"train"}
+{"text":"ikusi arte","intent":"adios","source":"base","split":"train"}
 {"text":"zer egin dezakezu","intent":"ayuda","source":"base","split":"train"}
 {"text":"laguntza","intent":"ayuda","source":"base","split":"train"}
 {"text":"nola lagun zaitzaket","intent":"ayuda","source":"base","split":"train"}

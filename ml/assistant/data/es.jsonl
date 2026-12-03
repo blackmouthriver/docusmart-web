@@ -9,6 +9,32 @@
 {"text":"genial","intent":"gracias","source":"base","split":"train"}
 {"text":"perfecto","intent":"gracias","source":"base","split":"train"}
 {"text":"excelente","intent":"gracias","source":"base","split":"train"}
+{"text":"quién eres","intent":"quien-eres","source":"base","split":"train"}
+{"text":"cómo te llamas","intent":"quien-eres","source":"base","split":"train"}
+{"text":"cuál es tu nombre","intent":"quien-eres","source":"base","split":"train"}
+{"text":"eres smarthy","intent":"quien-eres","source":"base","split":"train"}
+{"text":"smarthy","intent":"quien-eres","source":"base","split":"train"}
+{"text":"eres una ia","intent":"eres-ia","source":"base","split":"train"}
+{"text":"eres un robot","intent":"eres-ia","source":"base","split":"train"}
+{"text":"eres un bot","intent":"eres-ia","source":"base","split":"train"}
+{"text":"eres una persona","intent":"eres-ia","source":"base","split":"train"}
+{"text":"estoy hablando con una persona","intent":"eres-ia","source":"base","split":"train"}
+{"text":"eres humano","intent":"eres-ia","source":"base","split":"train"}
+{"text":"eres chatgpt","intent":"eres-ia","source":"base","split":"train"}
+{"text":"quién te creó","intent":"quien-te-creo","source":"base","split":"train"}
+{"text":"quién te hizo","intent":"quien-te-creo","source":"base","split":"train"}
+{"text":"quién te programó","intent":"quien-te-creo","source":"base","split":"train"}
+{"text":"quién te desarrolló","intent":"quien-te-creo","source":"base","split":"train"}
+{"text":"te acuerdas de mí","intent":"me-recuerdas","source":"base","split":"train"}
+{"text":"me recuerdas","intent":"me-recuerdas","source":"base","split":"train"}
+{"text":"recuerdas lo que hablamos","intent":"me-recuerdas","source":"base","split":"train"}
+{"text":"guardas lo que escribo","intent":"me-recuerdas","source":"base","split":"train"}
+{"text":"guardas la conversación","intent":"me-recuerdas","source":"base","split":"train"}
+{"text":"adiós","intent":"adios","source":"base","split":"train"}
+{"text":"chao","intent":"adios","source":"base","split":"train"}
+{"text":"chau","intent":"adios","source":"base","split":"train"}
+{"text":"hasta pronto","intent":"adios","source":"base","split":"train"}
+{"text":"nos vemos","intent":"adios","source":"base","split":"train"}
 {"text":"qué puedes hacer","intent":"ayuda","source":"base","split":"train"}
 {"text":"ayuda","intent":"ayuda","source":"base","split":"train"}
 {"text":"en qué me ayudas","intent":"ayuda","source":"base","split":"train"}
@@ -1314,3 +1340,26 @@
 {"text":"como me comunico con ustedes","intent":"contacto","source":"manual","split":"train"}
 {"text":"correo de soporte","intent":"contacto","source":"manual","split":"train"}
 {"text":"quiero hablar con una persona","intent":"contacto","source":"manual","split":"eval"}
+{"text":"como te llamas tu","intent":"quien-eres","source":"manual","split":"train"}
+{"text":"tu quien eres","intent":"quien-eres","source":"manual","split":"eval"}
+{"text":"cual es tu nombre asistente","intent":"quien-eres","source":"manual","split":"train"}
+{"text":"eres el asistente de docusmart","intent":"quien-eres","source":"manual","split":"train"}
+{"text":"quien me esta ayudando","intent":"quien-eres","source":"manual","split":"train"}
+{"text":"eres inteligencia artificial","intent":"eres-ia","source":"manual","split":"train"}
+{"text":"me responde un humano o una maquina","intent":"eres-ia","source":"manual","split":"train"}
+{"text":"hay alguien real ahi","intent":"eres-ia","source":"manual","split":"train"}
+{"text":"eres un chatbot","intent":"eres-ia","source":"manual","split":"train"}
+{"text":"esto es automatico","intent":"eres-ia","source":"manual","split":"train"}
+{"text":"quien hizo este asistente","intent":"quien-te-creo","source":"manual","split":"train"}
+{"text":"de donde saliste","intent":"quien-te-creo","source":"manual","split":"train"}
+{"text":"quien te invento","intent":"quien-te-creo","source":"manual","split":"train"}
+{"text":"que empresa te hizo","intent":"quien-te-creo","source":"manual","split":"train"}
+{"text":"te vas a acordar de esto","intent":"me-recuerdas","source":"manual","split":"train"}
+{"text":"sabes quien soy","intent":"me-recuerdas","source":"manual","split":"train"}
+{"text":"guardas mis mensajes","intent":"me-recuerdas","source":"manual","split":"train"}
+{"text":"recuerdas mi nombre","intent":"me-recuerdas","source":"manual","split":"eval"}
+{"text":"se guarda este chat","intent":"me-recuerdas","source":"manual","split":"train"}
+{"text":"bueno chao","intent":"adios","source":"manual","split":"train"}
+{"text":"me voy gracias","intent":"adios","source":"manual","split":"train"}
+{"text":"hasta la proxima","intent":"adios","source":"manual","split":"train"}
+{"text":"adios smarthy","intent":"adios","source":"manual","split":"train"}

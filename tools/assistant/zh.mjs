@@ -2,13 +2,13 @@
 export default {
   labels: { openTool: '打开{tool}', privacy: '查看隐私政策', tools: '查看全部工具', app: '打开 DocuSmart Web', home: '返回首页', study: '打开学习模式', cards: "打开抽认卡", cite: "打开参考文献", qr: '打开二维码', viewer: '打开文档', convert: '打开转换器', play: '在 Google Play 下载', mail: '写信给客服', guides: '查看指南', facebook: 'Facebook', instagram: 'Instagram' },
   ui: {
-    title: 'DocuSmart 助手', greeting: '你好！我是 DocuSmart 助手。可以问我如何使用某个工具，或关于应用和网站的任何问题。', placeholder: '输入你的问题…', send: '发送', open: '打开助手', close: '关闭助手', clear: '清除对话', suggestions: '推荐问题', related: '这些可能也有帮助',
-    clarify: "我不确定是否理解了你的意思。", clarifyOptions: "你是指下面其中一个吗？",
-    fallback: '这个问题我暂时无法回答。换个说法试试，或从下面的建议中选择；也可以联系我们，我们会帮你。', helpful: '有帮助吗？', yes: '是', no: '否', thanks: '感谢你的反馈！', privacyNote: '一切都在你的浏览器中完成：你输入的内容不会发送到任何地方。',
+    title: "Smarthy（DocuSmart 助手）", greeting: "你好！我是 Smarthy。可以问我如何使用某个工具，或关于 DocuSmart 的任何问题。", placeholder: '输入你的问题…', send: '发送', open: "和 Smarthy 聊聊", close: '关闭助手', clear: '清除对话', suggestions: '推荐问题', related: '这些可能也有帮助',
+    clarify: "我不确定有没有理解对。", clarifyOptions: "你是指下面其中一个吗？",
+    fallback: "这个我还不知道。换个说法试试，或从下面的建议中选择；也可以联系我们，我们会帮你。", helpful: '有帮助吗？', yes: '是', no: '否', thanks: '感谢你的反馈！', privacyNote: '一切都在你的浏览器中完成：你输入的内容不会发送到任何地方。',
     aiBadge: "✨ 由浏览器内置 AI 根据我们的知识库撰写",
     sendQuestion: "发送这个问题",
-    sendSubject: "向 DocuSmart 助手提问",
-    sendIntro: "你好，助手无法回答这个问题：",
+    sendSubject: "向 Smarthy 提问（DocuSmart）",
+    sendIntro: "你好，Smarthy 无法回答这个问题：",
     sendNote: "将打开你的邮件应用并填好问题；是否发送由你决定。",
     // Tarjeta «Hacer / Cambiar» (W-151.5).
     planIntro: '我可以帮你设置好：',
@@ -26,7 +26,7 @@ export default {
     screenError: '我看到出现了这个提示：“{error}”。可以这样解决：',
     screenErrorGeneric: '我看到出现了这个提示：“{error}”。如果再次出现，请联系我们：',
     // Siguiente paso (W-151.7).
-    nextTitle: '接下来常用的：',
+    nextTitle: "完成了！接下来常用的：",
     // Varios pasos (W-151.8).
     planSteps: '我可以分 {n} 步完成：',
     chainStopped: '计划在这一步停止了。',
@@ -153,8 +153,13 @@ export default {
     'imagen-a-webp': ['照片转WebP', '博客用WebP格式保存'],
   },
   entries: [
-    { id: 'hola', q: ['你好', '您好', '早上好', '嗨'], a: '你好！有什么可以帮你？我可以讲解如何合并、转换、签署或压缩 PDF，如何创建二维码、使用学习模式，以及我们如何保护你的文件。', related: ['ayuda', 'que-es', 'privacidad'] },
-    { id: 'gracias', q: ['谢谢', '非常感谢', '太好了', '完美'], a: '不客气！还有其他需要，随时找我。' },
+    { id: 'hola', q: ['你好', '您好', '早上好', '嗨'], a: "你好！今天有什么可以帮你？我可以讲解如何合并、转换、签署或压缩 PDF，如何创建二维码、使用学习模式，以及我们如何保护你的文件。", related: ['ayuda', 'que-es', 'privacidad'] },
+    { id: 'gracias', q: ['谢谢', '非常感谢', '太好了', '完美'], a: "不客气！还有其他需要，随时找我。" },
+    { id: 'quien-eres', q: ["你是谁","你叫什么名字","你的名字是什么","smarthy是谁","smarthy是什么"], a: "我是 Smarthy，DocuSmart 的助手。我帮你找到需要的工具并学会使用，也回答关于应用和网站的问题。", related: ['ayuda', 'que-es', 'privacidad'] },
+    { id: 'eres-ia', q: ["你是ai吗","你是人工智能吗","你是机器人吗","你是真人吗","我在和人聊天吗","你是chatgpt吗"], a: "我是自动助手：我根据 DocuSmart 的资料和在你浏览器里运行的小模型来回答。我不是真人；如果想和团队成员沟通，请联系我们。", actions: [['mail']], related: ['contacto', 'privacidad'] },
+    { id: 'quien-te-creo', q: ["谁创造了你","谁做了你","谁开发了你","你是谁做的"], a: "我是 DocuSmart 团队开发的。", related: ['que-es', 'contacto'] },
+    { id: 'me-recuerdas', q: ["你还记得我吗","你记得我吗","你会保存我写的内容吗","你会保存对话吗"], a: "我不会保存我们的任何对话：你关闭页面后，我就会忘记。这样你写的内容只留在你那里。", related: ['privacidad', 'datos-guardados'] },
+    { id: 'adios', q: ["再见","拜拜","回头见","下次见"], a: "祝你处理文件顺利！需要时随时找我。" },
     { id: 'ayuda', q: ['你能做什么', '帮助', '你能怎么帮我'], a: '我帮你找到合适的工具并学会使用：PDF（合并、拆分、签署、压缩、加密等）、转换（Word、Excel、图片、文本）、图片、ZIP 或 RAR 文件、二维码和学习模式。也可以回答隐私、价格和安卓应用相关的问题。', actions: [['page', 'tools']], related: ['que-es', 'privacidad', 'precio'] },
     { id: 'que-es', q: ['DocuSmart 是什么', 'DocuSmart 能做什么', 'DocuSmart 有什么用'], a: 'DocuSmart 把处理文档的工具集中在一起：查看、转换、合并、签署、扫描和保护 PDF，编辑图片，创建二维码，以及用朗读功能学习。有在浏览器中使用的 DocuSmart Web，也有安卓应用。', actions: [['page', 'tools'], ['play']], related: ['web-vs-app', 'privacidad', 'precio'] },
     { id: 'web-vs-app', q: ['网站和应用有什么区别', '网站还是应用', '为什么要安装应用'], a: 'DocuSmart Web 无需安装，任何浏览器都能用。安卓应用还提供自动识别边缘的扫描仪、PIN 保护的安全文件夹、Word、Excel 和 PowerPoint、OCR，并且可以离线使用。', actions: [['play'], ['page', 'app']], related: ['app-android', 'iphone', 'carpeta-segura'] },

@@ -2,13 +2,13 @@
 export default {
   labels: { openTool: '{tool} 열기', privacy: '개인정보 처리방침 보기', tools: '모든 도구 보기', app: 'DocuSmart Web 열기', home: '홈으로', study: '학습 모드 열기', cards: "단어 카드 열기", cite: "참고문헌 열기", qr: 'QR 코드 열기', viewer: '문서 열기', convert: '변환기 열기', play: 'Google Play에서 받기', mail: '고객지원에 메일', guides: '가이드 보기', facebook: 'Facebook', instagram: 'Instagram' },
   ui: {
-    title: 'DocuSmart 도우미', greeting: '안녕하세요! DocuSmart 도우미입니다. 도구 사용법이나 앱과 웹사이트에 대해 궁금한 점을 무엇이든 물어보세요.', placeholder: '질문을 입력하세요…', send: '보내기', open: '도우미 열기', close: '도우미 닫기', clear: '대화 지우기', suggestions: '추천 질문', related: '이것도 도움이 될 수 있어요',
+    title: "Smarthy (DocuSmart 도우미)", greeting: "안녕하세요! Smarthy예요. 도구 사용법이나 DocuSmart에 대해 궁금한 점을 무엇이든 물어보세요.", placeholder: '질문을 입력하세요…', send: '보내기', open: "Smarthy와 대화하기", close: '도우미 닫기', clear: '대화 지우기', suggestions: '추천 질문', related: '이것도 도움이 될 수 있어요',
     clarify: "제대로 이해했는지 잘 모르겠어요.", clarifyOptions: "이 중 하나를 말씀하신 건가요?",
-    fallback: '그 질문에는 답이 없어요. 다르게 물어보시거나 아래 추천 중에서 골라 주세요. 원하시면 저희에게 연락해 주시면 도와드릴게요.', helpful: '도움이 되었나요?', yes: '예', no: '아니요', thanks: '알려 주셔서 감사합니다!', privacyNote: '모든 것이 브라우저 안에서 이루어져요. 입력한 내용은 어디에도 전송되지 않아요.',
+    fallback: "그건 아직 몰라요. 다르게 물어보시거나 아래 추천 중에서 골라 주세요. 원하시면 저희에게 연락해 주시면 도와드릴게요.", helpful: '도움이 되었나요?', yes: '예', no: '아니요', thanks: '알려 주셔서 감사합니다!', privacyNote: '모든 것이 브라우저 안에서 이루어져요. 입력한 내용은 어디에도 전송되지 않아요.',
     aiBadge: "✨ 브라우저 내장 AI가 저희 지식 베이스를 바탕으로 작성",
     sendQuestion: "이 질문 보내기",
-    sendSubject: "DocuSmart 도우미에게 질문",
-    sendIntro: "안녕하세요, 도우미가 다음 질문에 답하지 못했습니다:",
+    sendSubject: "Smarthy에게 질문 (DocuSmart)",
+    sendIntro: "안녕하세요, Smarthy가 다음 질문에 답하지 못했어요:",
     sendNote: "질문이 입력된 상태로 메일 앱이 열립니다. 보낼지는 직접 결정하세요.",
     // Tarjeta «Hacer / Cambiar» (W-151.5).
     planIntro: '이렇게 준비해 드릴게요:',
@@ -26,7 +26,7 @@ export default {
     screenError: '“{error}” 안내가 나왔네요. 이렇게 해결할 수 있어요:',
     screenErrorGeneric: '“{error}” 안내가 나왔네요. 다시 생기면 알려 주세요:',
     // Siguiente paso (W-151.7).
-    nextTitle: '다음에 자주 하는 작업:',
+    nextTitle: "완료했어요! 다음에 자주 하는 작업:",
     // Varios pasos (W-151.8).
     planSteps: '{n}단계로 할 수 있어요:',
     chainStopped: '이 단계에서 계획이 멈췄어요.',
@@ -158,8 +158,13 @@ export default {
     'imagen-a-webp': ['사진을 WebP로', '블로그용 WebP로 저장'],
   },
   entries: [
-    { id: 'hola', q: ['안녕하세요', '안녕', '반가워요', '좋은 아침'], a: '안녕하세요! 무엇을 도와드릴까요? PDF 합치기·변환·서명·압축, QR 코드 만들기, 학습 모드 사용법, 파일 보호 방법을 안내해 드릴 수 있어요.', related: ['ayuda', 'que-es', 'privacidad'] },
-    { id: 'gracias', q: ['감사합니다', '고마워요', '완벽해요', '좋아요'], a: '천만에요! 더 필요한 게 있으면 언제든지 말씀하세요.' },
+    { id: 'hola', q: ['안녕하세요', '안녕', '반가워요', '좋은 아침'], a: "안녕하세요! 오늘은 무엇을 도와드릴까요? PDF 합치기·변환·서명·압축, QR 코드 만들기, 학습 모드 사용법, 파일 보호 방법을 안내해 드릴 수 있어요.", related: ['ayuda', 'que-es', 'privacidad'] },
+    { id: 'gracias', q: ['감사합니다', '고마워요', '완벽해요', '좋아요'], a: "천만에요! 더 필요한 게 있으면 언제든지 말씀하세요." },
+    { id: 'quien-eres', q: ["누구세요","너는 누구야","이름이 뭐예요","이름이 뭐야","smarthy가 뭐예요","smarthy는 누구예요"], a: "저는 Smarthy예요. DocuSmart 도우미로, 필요한 도구를 찾고 사용하도록 도와드리고 앱과 웹사이트에 대한 질문에 답해 드려요.", related: ['ayuda', 'que-es', 'privacidad'] },
+    { id: 'eres-ia', q: ["ai인가요","로봇이에요","봇이에요","사람이에요","사람이랑 대화하는 건가요","chatgpt예요"], a: "저는 자동 도우미예요. DocuSmart의 정보와 브라우저에서 작동하는 작은 모델로 답해 드려요. 사람은 아니에요. 팀원과 이야기하고 싶으시면 저희에게 연락해 주세요.", actions: [['mail']], related: ['contacto', 'privacidad'] },
+    { id: 'quien-te-creo', q: ["누가 만들었어요","누가 너를 만들었어","개발자가 누구예요","누가 프로그래밍했어요"], a: "DocuSmart 팀이 저를 만들었어요.", related: ['que-es', 'contacto'] },
+    { id: 'me-recuerdas', q: ["저를 기억하세요","나 기억해","제가 쓴 내용을 저장하나요","대화를 저장하나요"], a: "대화 내용은 아무것도 저장하지 않아요. 페이지를 닫으면 잊어버려요. 그래서 쓰신 내용은 사용자에게만 남아요.", related: ['privacidad', 'datos-guardados'] },
+    { id: 'adios', q: ["안녕히 계세요","잘 있어요","다음에 봐요","바이","또 봐요"], a: "문서 작업 잘 되시길 바라요! 필요할 때 언제든지 찾아 주세요." },
     { id: 'ayuda', q: ['무엇을 할 수 있나요', '도움말', '어떻게 도와줄 수 있나요'], a: '알맞은 도구를 찾고 사용하도록 도와드려요: PDF(합치기, 나누기, 서명, 압축, 보호 등), 변환(Word, Excel, 이미지, 텍스트), 이미지, ZIP·RAR 파일, QR 코드, 학습 모드. 개인정보, 요금, Android 앱에 대한 질문에도 답해 드려요.', actions: [['page', 'tools']], related: ['que-es', 'privacidad', 'precio'] },
     { id: 'que-es', q: ['DocuSmart가 뭐예요', 'DocuSmart는 무엇을 하나요', 'DocuSmart의 용도'], a: 'DocuSmart는 문서를 위한 도구를 한곳에 모았어요: PDF 보기·변환·합치기·서명·스캔·보호, 이미지 작업, QR 코드 만들기, 소리 내어 읽기로 공부하기. 브라우저에서 쓰는 DocuSmart Web과 Android 앱이 있어요.', actions: [['page', 'tools'], ['play']], related: ['web-vs-app', 'privacidad', 'precio'] },
     { id: 'web-vs-app', q: ['웹사이트와 앱의 차이', '웹 또는 앱', '앱을 설치하는 이유'], a: 'DocuSmart Web은 설치 없이 어떤 브라우저에서든 작동해요. Android 앱에는 가장자리를 감지하는 스캐너, PIN으로 잠그는 보안 폴더, Word·Excel·PowerPoint, OCR이 더해지고 오프라인에서도 작동해요.', actions: [['play'], ['page', 'app']], related: ['app-android', 'iphone', 'carpeta-segura'] },

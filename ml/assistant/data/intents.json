@@ -2,6 +2,7 @@
   "intents": [
     "abrir-documento",
     "abrir-en-app",
+    "adios",
     "agenda",
     "analitica",
     "apariencia",
@@ -18,6 +19,7 @@
     "desktop",
     "desktop-actualizar",
     "desktop-icono",
+    "eres-ia",
     "estudio",
     "formatos",
     "gracias",
@@ -29,6 +31,7 @@
     "lectura",
     "lento",
     "limites",
+    "me-recuerdas",
     "navegador",
     "notas",
     "nube-permisos",
@@ -45,6 +48,8 @@
     "qr-leer",
     "qr-protegido",
     "que-es",
+    "quien-eres",
+    "quien-te-creo",
     "renombrar",
     "sin-cuenta",
     "tamano",
@@ -125,62 +130,62 @@
   ],
   "rows": {
     "es": {
-      "base": 906,
-      "train": 351,
-      "eval": 59
-    },
-    "en": {
-      "base": 900,
-      "train": 336,
+      "base": 932,
+      "train": 372,
       "eval": 61
     },
+    "en": {
+      "base": 926,
+      "train": 355,
+      "eval": 65
+    },
     "pt": {
-      "base": 879,
+      "base": 903,
       "train": 297,
       "eval": 55
     },
     "fr": {
-      "base": 880,
+      "base": 906,
       "train": 265,
       "eval": 52
     },
     "it": {
-      "base": 886,
+      "base": 910,
       "train": 281,
       "eval": 48
     },
     "de": {
-      "base": 879,
+      "base": 903,
       "train": 280,
       "eval": 52
     },
     "ca": {
-      "base": 881,
+      "base": 904,
       "train": 281,
       "eval": 43
     },
     "eu": {
-      "base": 881,
+      "base": 904,
       "train": 282,
       "eval": 54
     },
     "ru": {
-      "base": 870,
+      "base": 895,
       "train": 275,
       "eval": 54
     },
     "ja": {
-      "base": 884,
+      "base": 909,
       "train": 296,
       "eval": 48
     },
     "ko": {
-      "base": 881,
+      "base": 906,
       "train": 277,
       "eval": 57
     },
     "zh": {
-      "base": 875,
+      "base": 898,
       "train": 286,
       "eval": 54
     }

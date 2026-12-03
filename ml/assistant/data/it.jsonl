@@ -6,6 +6,30 @@
 {"text":"grazie mille","intent":"gracias","source":"base","split":"train"}
 {"text":"perfetto","intent":"gracias","source":"base","split":"train"}
 {"text":"ottimo","intent":"gracias","source":"base","split":"train"}
+{"text":"chi sei","intent":"quien-eres","source":"base","split":"train"}
+{"text":"come ti chiami","intent":"quien-eres","source":"base","split":"train"}
+{"text":"qual è il tuo nome","intent":"quien-eres","source":"base","split":"train"}
+{"text":"chi è smarthy","intent":"quien-eres","source":"base","split":"train"}
+{"text":"cos’è smarthy","intent":"quien-eres","source":"base","split":"train"}
+{"text":"sei un’ia","intent":"eres-ia","source":"base","split":"train"}
+{"text":"sei un robot","intent":"eres-ia","source":"base","split":"train"}
+{"text":"sei un bot","intent":"eres-ia","source":"base","split":"train"}
+{"text":"sei una persona","intent":"eres-ia","source":"base","split":"train"}
+{"text":"sto parlando con una persona","intent":"eres-ia","source":"base","split":"train"}
+{"text":"sei umano","intent":"eres-ia","source":"base","split":"train"}
+{"text":"sei chatgpt","intent":"eres-ia","source":"base","split":"train"}
+{"text":"chi ti ha creato","intent":"quien-te-creo","source":"base","split":"train"}
+{"text":"chi ti ha fatto","intent":"quien-te-creo","source":"base","split":"train"}
+{"text":"chi ti ha programmato","intent":"quien-te-creo","source":"base","split":"train"}
+{"text":"ti ricordi di me","intent":"me-recuerdas","source":"base","split":"train"}
+{"text":"mi riconosci","intent":"me-recuerdas","source":"base","split":"train"}
+{"text":"salvi quello che scrivo","intent":"me-recuerdas","source":"base","split":"train"}
+{"text":"salvi la conversazione","intent":"me-recuerdas","source":"base","split":"train"}
+{"text":"arrivederci","intent":"adios","source":"base","split":"train"}
+{"text":"ciao ciao","intent":"adios","source":"base","split":"train"}
+{"text":"a presto","intent":"adios","source":"base","split":"train"}
+{"text":"alla prossima","intent":"adios","source":"base","split":"train"}
+{"text":"buona giornata","intent":"adios","source":"base","split":"train"}
 {"text":"cosa sai fare","intent":"ayuda","source":"base","split":"train"}
 {"text":"aiuto","intent":"ayuda","source":"base","split":"train"}
 {"text":"come puoi aiutarmi","intent":"ayuda","source":"base","split":"train"}

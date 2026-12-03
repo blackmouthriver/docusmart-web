@@ -6,6 +6,31 @@
 {"text":"고마워요","intent":"gracias","source":"base","split":"train"}
 {"text":"완벽해요","intent":"gracias","source":"base","split":"train"}
 {"text":"좋아요","intent":"gracias","source":"base","split":"train"}
+{"text":"누구세요","intent":"quien-eres","source":"base","split":"train"}
+{"text":"너는 누구야","intent":"quien-eres","source":"base","split":"train"}
+{"text":"이름이 뭐예요","intent":"quien-eres","source":"base","split":"train"}
+{"text":"이름이 뭐야","intent":"quien-eres","source":"base","split":"train"}
+{"text":"smarthy가 뭐예요","intent":"quien-eres","source":"base","split":"train"}
+{"text":"smarthy는 누구예요","intent":"quien-eres","source":"base","split":"train"}
+{"text":"ai인가요","intent":"eres-ia","source":"base","split":"train"}
+{"text":"로봇이에요","intent":"eres-ia","source":"base","split":"train"}
+{"text":"봇이에요","intent":"eres-ia","source":"base","split":"train"}
+{"text":"사람이에요","intent":"eres-ia","source":"base","split":"train"}
+{"text":"사람이랑 대화하는 건가요","intent":"eres-ia","source":"base","split":"train"}
+{"text":"chatgpt예요","intent":"eres-ia","source":"base","split":"train"}
+{"text":"누가 만들었어요","intent":"quien-te-creo","source":"base","split":"train"}
+{"text":"누가 너를 만들었어","intent":"quien-te-creo","source":"base","split":"train"}
+{"text":"개발자가 누구예요","intent":"quien-te-creo","source":"base","split":"train"}
+{"text":"누가 프로그래밍했어요","intent":"quien-te-creo","source":"base","split":"train"}
+{"text":"저를 기억하세요","intent":"me-recuerdas","source":"base","split":"train"}
+{"text":"나 기억해","intent":"me-recuerdas","source":"base","split":"train"}
+{"text":"제가 쓴 내용을 저장하나요","intent":"me-recuerdas","source":"base","split":"train"}
+{"text":"대화를 저장하나요","intent":"me-recuerdas","source":"base","split":"train"}
+{"text":"안녕히 계세요","intent":"adios","source":"base","split":"train"}
+{"text":"잘 있어요","intent":"adios","source":"base","split":"train"}
+{"text":"다음에 봐요","intent":"adios","source":"base","split":"train"}
+{"text":"바이","intent":"adios","source":"base","split":"train"}
+{"text":"또 봐요","intent":"adios","source":"base","split":"train"}
 {"text":"무엇을 할 수 있나요","intent":"ayuda","source":"base","split":"train"}
 {"text":"도움말","intent":"ayuda","source":"base","split":"train"}
 {"text":"어떻게 도와줄 수 있나요","intent":"ayuda","source":"base","split":"train"}

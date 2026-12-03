@@ -130,4 +130,9 @@ export default {
   'abrir-en-app': ['the link opens the app', 'i want it in the browser not the app', 'stop the app from opening'],
   publicidad: ['why are there ads', 'remove the ads', 'does it have advertising'],
   contacto: ['how do i contact you', 'support email', 'i want to talk to a person'],
+  'quien-eres': ["whats ur name", "who am i talking to", "tell me your name", "are you the docusmart assistant", "who is helping me"],
+  'eres-ia': ["are you artificial intelligence", "is this a human or a machine", "is there a real person there", "are you a chatbot", "is this automated"],
+  'quien-te-creo': ["who made this assistant", "where do you come from", "who invented you", "which company made you"],
+  'me-recuerdas': ["will you remember this", "do you know who i am", "do you store my messages", "do you remember my name", "is this chat saved"],
+  adios: ["ok bye", "gotta go thanks", "see ya", "talk later", "bye smarthy"],
 }
