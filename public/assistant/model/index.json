@@ -59,12 +59,12 @@
   },
   "es": {
    "n": 90,
-   "top1": 84,
-   "wrong": 4
+   "top1": 83,
+   "wrong": 5
   },
   "variantes-es": {
    "n": 61,
-   "top1": 32,
+   "top1": 31,
    "wrong": 12
   },
   "eu": {

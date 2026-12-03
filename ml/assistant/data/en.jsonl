@@ -11,6 +11,7 @@
 {"text":"who are you","intent":"quien-eres","source":"base","split":"train"}
 {"text":"what's your name","intent":"quien-eres","source":"base","split":"train"}
 {"text":"who is smarthy","intent":"quien-eres","source":"base","split":"train"}
+{"text":"what is smarthy","intent":"quien-eres","source":"base","split":"train"}
 {"text":"are you smarthy","intent":"quien-eres","source":"base","split":"train"}
 {"text":"smarthy","intent":"quien-eres","source":"base","split":"train"}
 {"text":"are you an ai","intent":"eres-ia","source":"base","split":"train"}

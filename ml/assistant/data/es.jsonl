@@ -12,6 +12,8 @@
 {"text":"quién eres","intent":"quien-eres","source":"base","split":"train"}
 {"text":"cómo te llamas","intent":"quien-eres","source":"base","split":"train"}
 {"text":"cuál es tu nombre","intent":"quien-eres","source":"base","split":"train"}
+{"text":"quién es smarthy","intent":"quien-eres","source":"base","split":"train"}
+{"text":"qué es smarthy","intent":"quien-eres","source":"base","split":"train"}
 {"text":"eres smarthy","intent":"quien-eres","source":"base","split":"train"}
 {"text":"smarthy","intent":"quien-eres","source":"base","split":"train"}
 {"text":"eres una ia","intent":"eres-ia","source":"base","split":"train"}

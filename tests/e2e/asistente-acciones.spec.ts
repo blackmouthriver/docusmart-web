@@ -247,3 +247,16 @@ test('si la IA del navegador (simulada) no da una acción válida, se responde c
   await expect(page.getByText('No tengo una respuesta para eso', { exact: false }).or(page.getByText('No estoy seguro de haberte entendido', { exact: false })).last()).toBeVisible()
   await expect(page.locator('.assistant-plan')).toHaveCount(0)
 })
+
+test('llamar a Smarthy por su nombre (W-160.4): «Smarthy, comprime este pdf a 2 megas» da la misma tarjeta', async ({ page }) => {
+  await page.goto('/app/')
+  await ask(page, 'Smarthy, comprime este pdf a 2 megas')
+  await expect(page.locator('.assistant-bubble.user').last()).toHaveText('Smarthy, comprime este pdf a 2 megas')
+  const card = page.locator('.assistant-plan')
+  await expect(card).toContainText('Comprimir PDF')
+  await expect(card).toContainText('Tamaño máximo: 2 MB')
+  const input = page.getByPlaceholder('Escribe tu pregunta…')
+  await input.fill('¿quién es Smarthy?')
+  await input.press('Enter')
+  await expect(page.locator('.assistant-bubble.bot').last()).toContainText('Soy Smarthy')
+})
