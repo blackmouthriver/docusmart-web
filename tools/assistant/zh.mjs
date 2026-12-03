@@ -1,13 +1,14 @@
 // 助手知识库（W-70e），中文。与 tools/assistant/es.mjs 相同的 id。
 export default {
-  labels: { openTool: '打开{tool}', privacy: '查看隐私政策', tools: '查看全部工具', app: '打开 DocuSmart Web', home: '返回首页', study: '打开学习模式', qr: '打开二维码', viewer: '打开文档', convert: '打开转换器', play: '在 Google Play 下载', mail: '写信给客服', guides: '查看指南', facebook: 'Facebook', instagram: 'Instagram' },
+  labels: { openTool: '打开{tool}', privacy: '查看隐私政策', tools: '查看全部工具', app: '打开 DocuSmart Web', home: '返回首页', study: '打开学习模式', cards: "打开抽认卡", cite: "打开参考文献", qr: '打开二维码', viewer: '打开文档', convert: '打开转换器', play: '在 Google Play 下载', mail: '写信给客服', guides: '查看指南', facebook: 'Facebook', instagram: 'Instagram' },
   ui: {
-    title: 'DocuSmart 助手', greeting: '你好！我是 DocuSmart 助手。可以问我如何使用某个工具，或关于应用和网站的任何问题。', placeholder: '输入你的问题…', send: '发送', open: '打开助手', close: '关闭助手', clear: '清除对话', suggestions: '推荐问题', related: '这些可能也有帮助',
-    fallback: '这个问题我暂时无法回答。换个说法试试，或从下面的建议中选择；也可以联系我们，我们会帮你。', helpful: '有帮助吗？', yes: '是', no: '否', thanks: '感谢你的反馈！', privacyNote: '一切都在你的浏览器中完成：你输入的内容不会发送到任何地方。',
+    title: "Smarthy（DocuSmart 助手）", greeting: "你好！我是 Smarthy。可以问我如何使用某个工具，或关于 DocuSmart 的任何问题。", typing: "Smarthy 正在输入…", placeholder: '输入你的问题…', send: '发送', open: "和 Smarthy 聊聊", close: '关闭助手', clear: '清除对话', suggestions: '推荐问题', related: '这些可能也有帮助',
+    clarify: "我不确定有没有理解对。", clarifyOptions: "你是指下面其中一个吗？",
+    fallback: "这个我还不知道。换个说法试试，或从下面的建议中选择；也可以联系我们，我们会帮你。", helpful: '有帮助吗？', yes: '是', no: '否', thanks: '感谢你的反馈！', privacyNote: '一切都在你的浏览器中完成：你输入的内容不会发送到任何地方。',
     aiBadge: "✨ 由浏览器内置 AI 根据我们的知识库撰写",
     sendQuestion: "发送这个问题",
-    sendSubject: "向 DocuSmart 助手提问",
-    sendIntro: "你好，助手无法回答这个问题：",
+    sendSubject: "向 Smarthy 提问（DocuSmart）",
+    sendIntro: "你好，Smarthy 无法回答这个问题：",
     sendNote: "将打开你的邮件应用并填好问题；是否发送由你决定。",
     // Tarjeta «Hacer / Cambiar» (W-151.5).
     planIntro: '我可以帮你设置好：',
@@ -25,13 +26,13 @@ export default {
     screenError: '我看到出现了这个提示：“{error}”。可以这样解决：',
     screenErrorGeneric: '我看到出现了这个提示：“{error}”。如果再次出现，请联系我们：',
     // Siguiente paso (W-151.7).
-    nextTitle: '接下来常用的：',
+    nextTitle: "完成了！接下来常用的：",
     // Varios pasos (W-151.8).
     planSteps: '我可以分 {n} 步完成：',
     chainStopped: '计划在这一步停止了。',
     // De dónde salió la respuesta (W-151.16).
     sourceKb: '来自 DocuSmart 知识库的回答',
-    sourcePlan: '我理解了你的请求：点“执行”前请先确认',
+    sourcePlan: '我理解了你的请求：点“执行”前请先确认', aiPlanBadge: "✨ 由你的浏览器 AI 理解：点“执行”前请先确认",
     sourceScreen: '根据此页面上发生的情况',
     optQuality: '质量',
     optFormat: '格式',
@@ -152,8 +153,14 @@ export default {
     'imagen-a-webp': ['照片转WebP', '博客用WebP格式保存'],
   },
   entries: [
-    { id: 'hola', q: ['你好', '您好', '早上好', '嗨'], a: '你好！有什么可以帮你？我可以讲解如何合并、转换、签署或压缩 PDF，如何创建二维码、使用学习模式，以及我们如何保护你的文件。', related: ['ayuda', 'que-es', 'privacidad'] },
-    { id: 'gracias', q: ['谢谢', '非常感谢', '太好了', '完美'], a: '不客气！还有其他需要，随时找我。' },
+    { id: 'hola', q: ['你好', '您好', '早上好', '嗨'], a: "你好！今天有什么可以帮你？我可以讲解如何合并、转换、签署或压缩 PDF，如何创建二维码、使用学习模式，以及我们如何保护你的文件。", related: ['ayuda', 'que-es', 'privacidad'] },
+    { id: 'gracias', q: ['谢谢', '非常感谢', '太好了', '完美'], a: "不客气！还有其他需要，随时找我。" },
+    { id: 'quien-eres', q: ["你是谁","你叫什么名字","你的名字是什么","smarthy是谁","smarthy是什么"], a: "我是 Smarthy，DocuSmart 的助手。我帮你找到需要的工具并学会使用，也回答关于应用和网站的问题。", related: ['ayuda', 'que-es', 'privacidad'] },
+    { id: 'eres-ia', q: ["你是ai吗","你是人工智能吗","你是机器人吗","你是真人吗","我在和人聊天吗","你是chatgpt吗"], a: "我是自动助手：我根据 DocuSmart 的资料和在你浏览器里运行的小模型来回答。我不是真人；如果想和团队成员沟通，请联系我们。", actions: [['mail']], related: ['contacto', 'privacidad'] },
+    { id: 'quien-te-creo', q: ["谁创造了你","谁做了你","谁开发了你","你是谁做的"], a: "我是 DocuSmart 团队开发的。", related: ['que-es', 'contacto'] },
+    { id: 'me-recuerdas', q: ["你还记得我吗","你记得我吗","你会保存我写的内容吗","你会保存对话吗"], a: "我不会保存我们的任何对话：你关闭页面后，我就会忘记。这样你写的内容只留在你那里。", related: ['privacidad', 'datos-guardados'] },
+    { id: 'adios', q: ["再见","拜拜","回头见","下次见"], a: "祝你处理文件顺利！需要时随时找我。" },
+    { id: 'fuera-de-tema', q: ["昨晚比赛谁赢了","给我一个鸡肉食谱","讲个笑话","今天有什么新闻","我头疼该吃什么药","这份合同合法吗","我应该买哪只股票","给我写一首诗"], a: "这不在我的范围内：我只帮你处理 DocuSmart 和文档相关的问题，不提供法律、医疗或财务建议。你可以问我，比如如何合并、转换或签署 PDF。", related: ['ayuda', 'que-es'] },
     { id: 'ayuda', q: ['你能做什么', '帮助', '你能怎么帮我'], a: '我帮你找到合适的工具并学会使用：PDF（合并、拆分、签署、压缩、加密等）、转换（Word、Excel、图片、文本）、图片、ZIP 或 RAR 文件、二维码和学习模式。也可以回答隐私、价格和安卓应用相关的问题。', actions: [['page', 'tools']], related: ['que-es', 'privacidad', 'precio'] },
     { id: 'que-es', q: ['DocuSmart 是什么', 'DocuSmart 能做什么', 'DocuSmart 有什么用'], a: 'DocuSmart 把处理文档的工具集中在一起：查看、转换、合并、签署、扫描和保护 PDF，编辑图片，创建二维码，以及用朗读功能学习。有在浏览器中使用的 DocuSmart Web，也有安卓应用。', actions: [['page', 'tools'], ['play']], related: ['web-vs-app', 'privacidad', 'precio'] },
     { id: 'web-vs-app', q: ['网站和应用有什么区别', '网站还是应用', '为什么要安装应用'], a: 'DocuSmart Web 无需安装，任何浏览器都能用。安卓应用还提供自动识别边缘的扫描仪、PIN 保护的安全文件夹、Word、Excel 和 PowerPoint、OCR，并且可以离线使用。', actions: [['play'], ['page', 'app']], related: ['app-android', 'iphone', 'carpeta-segura'] },
@@ -182,6 +189,8 @@ export default {
     { id: 'lectura', q: ['朗读', '听文档', '把 PDF 读给我听'], a: '在学习模式 → 朗读中载入 PDF 或文本，点击“朗读”：它会一边高亮段落一边朗读。你可以选择声音和语速、高亮内容，并从上次的位置继续。', actions: [['page', 'study']], related: ['voz-no-funciona', 'estudio'] },
     { id: 'voz-no-funciona', q: ['听不到声音', '不朗读', '没有声音', '朗读没声音', '语音播放不了', '没有可选的语音', '点朗读没反应'], a: '朗读使用浏览器或系统自带的语音。调高音量，或换一个声音、换一个浏览器（Chrome 和 Edge 的语音更多）。部分“在线”语音需要联网。', related: ['lectura', 'navegador'] },
     { id: 'notas', q: ['做笔记', '笔记'], a: '在学习模式 → 笔记中写下你的笔记并添加图片。笔记只保存在你的浏览器中。', actions: [['page', 'study']], related: ['estudio', 'datos-guardados'] },
+    { id: 'tarjetas', q: ["抽认卡", "学习卡片", "复习卡片", "做测验", "备考复习", "复习题"], a: "在学习模式 → 抽认卡中，可以手动创建卡组，或让它根据你的笔记、PDF 或便签推荐卡片。用“再来一次”“记住了”“很简单”复习，每张卡片会在合适的时候再次出现；也可以做选择题测验。所有内容只保存在你的浏览器中。", actions: [['page', 'cards']], related: ['notas', 'citas', 'estudio'] },
+    { id: 'citas', q: ["apa 引用", "参考文献格式", "apa 格式", "ieee 引用", "参考书目", "怎么引用书", "怎么引用网页"], a: "在学习模式 → 参考文献中，填写图书、文章或网页的信息，即可得到 APA 7 和 IEEE 格式的参考文献，连同斜体一起复制。还可以把多条整理成排序好的列表并下载为 TXT。不会保存。", actions: [['page', 'cite']], related: ['tarjetas', 'notas', 'estudio'] },
     { id: 'pomodoro', q: ['番茄钟', '计时器', '专注'], a: '在学习模式 → 番茄钟中，以 25 分钟为一个时段学习并适当休息；每个时段结束时会提醒你，并可查看统计。', actions: [['page', 'study']], related: ['estudio'] },
     { id: 'qr-leer', q: ['读取二维码', '扫描二维码', '二维码识别'], a: '在二维码 → 读取中使用摄像头，或选择含有二维码的图片。如果是 DocuSmart 加密的二维码，会要求输入密码。', actions: [['tool', 'leer-codigo-qr']], related: ['qr-protegido', 'qr-historial'] },
     { id: 'qr-protegido', q: ['带密码的二维码', '加密二维码', '私密二维码'], a: '创建二维码时选择“加密”并设置密码：内容会被加密，只有知道密码的人才能用 DocuSmart（网站或应用）读取。', actions: [['tool', 'crear-codigo-qr']], related: ['qr-leer'] },

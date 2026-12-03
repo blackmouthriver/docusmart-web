@@ -215,6 +215,9 @@ function unglue(t: string, lex: Lexicon): string {
   return t.replace(re, (whole, stem: string) => (whole.length > 4 ? stem : whole))
 }
 
+/** El texto sin los pronombres pegados a los verbos («comprímelo» → «compri»), para buscar (memoria corta). */
+export const withoutPronouns = (text: string, lex: Lexicon | undefined): string => (lex ? unglue(normalizeForSearch(text), lex) : text)
+
 /** La herramienta de una respuesta: la suya, o la de una respuesta general que se llama igual que una herramienta. */
 const toolOf = (entry: { id: string; tool?: string }) => entry.tool ?? (TOOL_SLUGS.has(entry.id) ? entry.id : undefined)
 

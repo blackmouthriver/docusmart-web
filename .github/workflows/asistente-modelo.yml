@@ -1,0 +1,68 @@
+name: Modelo del asistente
+
+# W-151.11: el clasificador del asistente (public/assistant/model/) tiene que salir de los datos que
+# están en el repositorio. Cuando cambian los datos, el entrenamiento o la evaluación, este job
+# reentrena con las versiones fijas de ml/assistant/requirements.txt y falla si el modelo publicado
+# no corresponde (alguien cambió los datos sin reentrenar). La calidad (que las dos capas juntas no
+# empeoren al buscador) la comprueba la prueba de Vitest del CI principal, que no necesita Python.
+on:
+  pull_request:
+    paths:
+      - 'ml/**'
+      - 'public/assistant/model/**'
+      - 'tests/unit/features/assistant/eval/**'
+      - '.github/workflows/asistente-modelo.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: asistente-modelo-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  reentrenar:
+    name: Reentrenar y comparar
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: 24
+          cache: npm
+
+      - run: npm ci
+
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.11'
+          cache: pip
+          cache-dependency-path: ml/assistant/requirements.txt
+
+      - name: Instalar scikit-learn y sus dependencias (versiones fijas)
+        run: 'python -m pip install --only-binary=:all: -r ml/assistant/requirements.txt'
+
+      - name: Datos de entrenamiento al día
+        run: node ml/assistant/build-data.mjs --check
+
+      - name: Reentrenar y comparar con el modelo publicado
+        env:
+          PYTHONUTF8: '1'
+        run: |
+          # El resumen se escribe también cuando falla: ahí se ve qué conjunto cambió.
+          status=0
+          python ml/assistant/train.py --check > reporte.txt 2>&1 || status=$?
+          cat reporte.txt
+          {
+            echo '### Modelo del asistente'
+            echo
+            echo 'Acierto / equivocadas (%) de la capa 1 (buscador), la capa 3 (modelo) y las dos juntas.'
+            echo
+            echo '```'
+            cat reporte.txt
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+          exit "$status"

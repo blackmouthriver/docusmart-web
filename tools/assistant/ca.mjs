@@ -1,13 +1,14 @@
 // Base de l'assistent (W-70e), català. Mateixos ids que tools/assistant/es.mjs.
 export default {
-  labels: { openTool: 'Obrir {tool}', privacy: 'Veure la política de privacitat', tools: 'Veure totes les eines', app: 'Obrir DocuSmart Web', home: "Anar a l'inici", study: 'Obrir el Mode Estudi', qr: 'Obrir Codis QR', viewer: 'Obrir un document', convert: 'Obrir el convertidor', play: 'Descarregar a Google Play', mail: 'Escriure al suport', guides: 'Veure les guies', facebook: 'Facebook', instagram: 'Instagram' },
+  labels: { openTool: 'Obrir {tool}', privacy: 'Veure la política de privacitat', tools: 'Veure totes les eines', app: 'Obrir DocuSmart Web', home: "Anar a l'inici", study: 'Obrir el Mode Estudi', cards: "Obrir Targetes", cite: "Obrir Cites", qr: 'Obrir Codis QR', viewer: 'Obrir un document', convert: 'Obrir el convertidor', play: 'Descarregar a Google Play', mail: 'Escriure al suport', guides: 'Veure les guies', facebook: 'Facebook', instagram: 'Instagram' },
   ui: {
-    title: 'Assistent de DocuSmart', greeting: "Hola! Soc l'assistent de DocuSmart. Pregunta'm com fer servir una eina o el que vulguis saber de l'app i el web.", placeholder: 'Escriu la teva pregunta…', send: 'Enviar', open: "Obrir l'assistent", close: "Tancar l'assistent", clear: 'Esborrar conversa', suggestions: 'Preguntes suggerides', related: 'També et pot servir',
-    fallback: "No tinc resposta per a això. Prova de preguntar-ho d'una altra manera o tria un d'aquests suggeriments; si vols, escriu-nos i t'ajudem.", helpful: "T'ha servit?", yes: 'Sí', no: 'No', thanks: 'Gràcies per avisar!', privacyNote: "Tot passa al teu navegador: el que escrius no s'envia enlloc.",
+    title: "Smarthy, l’assistent de DocuSmart", greeting: "Hola! Soc Smarthy. Pregunta’m com fer servir una eina o el que vulguis saber de DocuSmart.", typing: "Smarthy està escrivint…", placeholder: 'Escriu la teva pregunta…', send: 'Enviar', open: "Parlar amb Smarthy", close: "Tancar l'assistent", clear: 'Esborrar conversa', suggestions: 'Preguntes suggerides', related: 'També et pot servir',
+    clarify: "No sé si t’he entès bé.", clarifyOptions: "Vols dir alguna d'aquestes?",
+    fallback: "Això encara no ho sé. Prova de preguntar-ho d’una altra manera o tria un d’aquests suggeriments; si vols, escriu-nos i t’ajudem.", helpful: "T'ha servit?", yes: 'Sí', no: 'No', thanks: 'Gràcies per avisar!', privacyNote: "Tot passa al teu navegador: el que escrius no s'envia enlloc.",
     aiBadge: "✨ Redactada per la IA del teu navegador a partir de la nostra base",
     sendQuestion: "Envia aquesta pregunta",
-    sendSubject: "Pregunta per a l’assistent de DocuSmart",
-    sendIntro: "Hola, l’assistent no ha sabut respondre aquesta pregunta:",
+    sendSubject: "Pregunta per a Smarthy (DocuSmart)",
+    sendIntro: "Hola, Smarthy no ha sabut respondre aquesta pregunta:",
     sendNote: "S’obre la teva app de correu amb la pregunta escrita; tu decideixes si l’envies.",
     // Tarjeta «Hacer / Cambiar» (W-151.5).
     planIntro: 'Ho puc deixar a punt:',
@@ -25,13 +26,13 @@ export default {
     screenError: 'He vist aquest avís: «{error}». Això ho resol:',
     screenErrorGeneric: 'He vist aquest avís: «{error}». Si torna a passar, escriu-nos:',
     // Siguiente paso (W-151.7).
-    nextTitle: 'El que sol venir després:',
+    nextTitle: "Fet! El que sol venir després:",
     // Varios pasos (W-151.8).
     planSteps: 'Ho puc fer en {n} passos:',
     chainStopped: 'El pla s’ha aturat en aquest pas.',
     // De dónde salió la respuesta (W-151.16).
     sourceKb: 'Resposta de la base de DocuSmart',
-    sourcePlan: 'He entès la teva petició: revisa-la abans de tocar «Fes-ho»',
+    sourcePlan: 'He entès la teva petició: revisa-la abans de tocar «Fes-ho»', aiPlanBadge: "✨ L’ha entesa la IA del teu navegador: revisa-la abans de tocar «Fes-ho»",
     sourceScreen: 'Pel que ha passat en aquesta pantalla',
     optQuality: 'Qualitat',
     optFormat: 'Format',
@@ -148,8 +149,14 @@ export default {
     'imagen-a-webp': ["desar fotos en webp", "imatges més lleugeres per a un web"],
   },
   entries: [
-    { id: 'hola', q: ['hola', 'bon dia', 'bona tarda', 'ei'], a: "Hola! En què t'ajudo? Puc explicar-te com unir, convertir, signar o comprimir un PDF, crear un QR, fer servir el Mode Estudi o com cuidem els teus fitxers.", related: ['ayuda', 'que-es', 'privacidad'] },
-    { id: 'gracias', q: ['gràcies', 'moltes gràcies', 'perfecte', 'genial'], a: 'De res! Si necessites alguna cosa més, aquí em tens.' },
+    { id: 'hola', q: ['hola', 'bon dia', 'bona tarda', 'ei'], a: "Hola! En què t'ajudo avui? Puc explicar-te com unir, convertir, signar o comprimir un PDF, crear un QR, fer servir el Mode Estudi o com cuidem els teus fitxers.", related: ['ayuda', 'que-es', 'privacidad'] },
+    { id: 'gracias', q: ['gràcies', 'moltes gràcies', 'perfecte', 'genial'], a: "De res! Aquí em tens si necessites alguna cosa més." },
+    { id: 'quien-eres', q: ["qui ets","com et dius","quin és el teu nom","qui és smarthy","què és smarthy"], a: "Soc Smarthy, l’assistent de DocuSmart. T’ajudo a trobar l’eina que necessites i a fer-la servir, i responc dubtes sobre l’app i el web.", related: ['ayuda', 'que-es', 'privacidad'] },
+    { id: 'eres-ia', q: ["ets una ia","ets un robot","ets un bot","ets una persona","estic parlant amb una persona","ets humà","ets chatgpt"], a: "Soc un assistent automàtic: responc amb la informació de DocuSmart i un petit model que funciona al teu navegador. No soc una persona; si vols parlar amb algú de l’equip, escriu-nos.", actions: [['mail']], related: ['contacto', 'privacidad'] },
+    { id: 'quien-te-creo', q: ["qui t’ha creat","qui t’ha fet","qui t’ha programat"], a: "Em va crear l’equip de DocuSmart.", related: ['que-es', 'contacto'] },
+    { id: 'me-recuerdas', q: ["te’n recordes de mi","em recordes","guardes el que escric","guardes la conversa"], a: "No guardo res de les nostres converses: quan tanques la pàgina, ho oblido. Així el que escrius queda només amb tu.", related: ['privacidad', 'datos-guardados'] },
+    { id: 'adios', q: ["adéu","fins aviat","fins després","a reveure"], a: "Molta sort amb els teus documents! Aquí em tens quan em necessitis." },
+    { id: 'fuera-de-tema', q: ["qui va guanyar el partit ahir","dona’m una recepta de pollastre","explica’m un acudit","quines notícies hi ha avui","em fa mal el cap què prenc","aquest contracte és legal","en quines accions invertir","escriu-me un poema"], a: "Això no és el meu tema: només t’ajudo amb DocuSmart i els teus documents, i no dono consells legals, mèdics ni financers. Pregunta’m, per exemple, com unir, convertir o signar un PDF.", related: ['ayuda', 'que-es'] },
     { id: 'ayuda', q: ['què pots fer', 'ajuda', "en què m'ajudes"], a: "T'ajudo a trobar l'eina adequada i a fer-la servir: PDF (unir, dividir, signar, comprimir, protegir…), conversions (Word, Excel, imatge, text), imatges, fitxers ZIP o RAR, codis QR i Mode Estudi. També responc dubtes sobre privacitat, preus i l'app Android.", actions: [['page', 'tools']], related: ['que-es', 'privacidad', 'precio'] },
     { id: 'que-es', q: ['què és DocuSmart', 'què fa DocuSmart', 'per a què serveix DocuSmart'], a: "DocuSmart reuneix les eines per als teus documents: veure, convertir, unir, signar, escanejar i protegir PDF, treballar amb imatges, crear codis QR i estudiar amb lectura en veu alta. Hi ha DocuSmart Web, que funciona al navegador, i l'app per a Android.", actions: [['page', 'tools'], ['play']], related: ['web-vs-app', 'privacidad', 'precio'] },
     { id: 'web-vs-app', q: ["diferència entre el web i l'app", 'web o app', "per què instal·lar l'app"], a: "DocuSmart Web funciona en qualsevol navegador, sense instal·lar res. L'app per a Android afegeix escàner amb detecció de vores, carpeta segura amb PIN, Word, Excel i PowerPoint, OCR i funciona sense connexió.", actions: [['play'], ['page', 'app']], related: ['app-android', 'iphone', 'carpeta-segura'] },
@@ -178,6 +185,8 @@ export default {
     { id: 'lectura', q: ['llegir en veu alta', 'escoltar un document', 'que em llegeixi el pdf'], a: "A Mode Estudi → Lectura carrega un PDF o un text i toca «Llegir»: te'l llegeix en veu alta ressaltant el paràgraf. Tries la veu i la velocitat, ressaltes parts i reprens on eres.", actions: [['page', 'study']], related: ['voz-no-funciona', 'estudio'] },
     { id: 'voz-no-funciona', q: ["no se sent la veu", 'no llegeix en veu alta', 'no sona', 'la veu no funciona', 'no surt so', 'no hi ha veus', 'la lectura no fa soroll'], a: "La lectura fa servir les veus del teu navegador o sistema. Apuja el volum, prova una altra veu o un altre navegador (Chrome i Edge en tenen més). Algunes veus «en línia» necessiten internet.", related: ['lectura', 'navegador'] },
     { id: 'notas', q: ['prendre notes', 'notes', 'apunts'], a: "A Mode Estudi → Notes escriu els teus apunts i afegeix imatges. Es guarden només al teu navegador.", actions: [['page', 'study']], related: ['estudio', 'datos-guardados'] },
+    { id: 'tarjetas', q: ["targetes d’estudi", "flashcards", "targetes de repàs", "fer un qüestionari", "repassar per a un examen", "preguntes per estudiar"], a: "Al Mode Estudi → Targetes crea paquets a mà o deixa que et suggereixi targetes a partir dels teus apunts, d’un PDF o d’una nota. Repassa-les amb «Una altra vegada», «Bé» o «Fàcil» (cadascuna torna quan toca) o fes un qüestionari d’opció múltiple. Tot es desa només al teu navegador.", actions: [['page', 'cards']], related: ['notas', 'citas', 'estudio'] },
+    { id: 'citas', q: ["citar en apa", "cites apa", "referències bibliogràfiques", "normes apa", "citar en ieee", "bibliografia", "com citar un llibre", "com citar una pàgina web"], a: "Al Mode Estudi → Cites escriu les dades d’un llibre, un article o una pàgina web i obtens la referència en APA 7 i en IEEE, llesta per copiar amb la cursiva. Pots ajuntar-ne diverses en una llista ordenada i baixar-la en TXT. No es desen.", actions: [['page', 'cite']], related: ['tarjetas', 'notas', 'estudio'] },
     { id: 'pomodoro', q: ['pomodoro', 'temporitzador', 'concentrar-me'], a: "A Mode Estudi → Pomodoro estudies en blocs de 25 minuts amb descansos; t'avisa en acabar cada bloc i veus les teves estadístiques.", actions: [['page', 'study']], related: ['estudio'] },
     { id: 'qr-leer', q: ['llegir un qr', 'escanejar un codi qr', 'lector de qr'], a: "A Codis QR → Llegir fes servir la càmera o tria una imatge amb el codi. Si és un QR protegit de DocuSmart, et demana la contrasenya.", actions: [['tool', 'leer-codigo-qr']], related: ['qr-protegido', 'qr-historial'] },
     { id: 'qr-protegido', q: ['qr amb contrasenya', 'qr protegit', 'qr privat'], a: "En crear un QR tria «Protegit» i posa-hi una contrasenya: el contingut queda xifrat i només es llegeix amb DocuSmart (web o app) sabent la contrasenya.", actions: [['tool', 'crear-codigo-qr']], related: ['qr-leer'] },

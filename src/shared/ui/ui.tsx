@@ -6,7 +6,7 @@ import { AppContext } from '../../app/state'
 import { useT } from '../i18n/I18n'
 import { tr } from '../i18n/translate'
 import { PrivacySeal } from './PrivacySeal'
-import { takeChainedFiles } from '../files/handoff'
+import { rememberScreenFiles, takeChainedFiles } from '../files/handoff'
 import { reportError, reportFiles } from '../files/screenContext'
 import { signalMood } from '../platform/mood'
 
@@ -74,12 +74,13 @@ export function DropZone({
   const expect = check ? expectFromAccept(accept) : null
   /** Entrega los archivos que sirven y anota los que no. */
   const deliver = async (files: File[]) => {
-    if (!expect) return (reportFiles(files), onFiles(files))
+    if (!expect) return (reportFiles(files), rememberScreenFiles(files), onFiles(files))
     const problems = await Promise.all(files.map((f) => checkFile(f, expect)))
     const bad = files.flatMap((f, i) => (problems[i] ? [`${f.name}: ${problemMessage(problems[i])}`] : []))
     setRejected(bad)
     const ok = files.filter((_, i) => !problems[i])
     reportFiles(ok)
+    rememberScreenFiles(ok)
     // Un archivo rechazado (vacío o dañado): si es un PDF, el asistente sugiere repararlo (W-151.6).
     if (bad.length) reportError(expect === 'pdf' ? 'pdf-danado' : null, bad[0])
     if (ok.length) onFiles(ok)

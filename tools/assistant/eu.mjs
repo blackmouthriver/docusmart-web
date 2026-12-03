@@ -1,13 +1,14 @@
 // Laguntzailearen oinarria (W-70e), euskara. tools/assistant/es.mjs-ren id berberak.
 export default {
-  labels: { openTool: 'Ireki: {tool}', privacy: 'Ikusi pribatutasun-politika', tools: 'Ikusi tresna guztiak', app: 'Ireki DocuSmart Web', home: 'Joan hasierara', study: 'Ireki Ikasketa modua', qr: 'Ireki QR kodeak', viewer: 'Ireki dokumentu bat', convert: 'Ireki bihurgailua', play: 'Deskargatu Google Play-n', mail: 'Idatzi laguntzari', guides: 'Ikusi gidak', facebook: 'Facebook', instagram: 'Instagram' },
+  labels: { openTool: 'Ireki: {tool}', privacy: 'Ikusi pribatutasun-politika', tools: 'Ikusi tresna guztiak', app: 'Ireki DocuSmart Web', home: 'Joan hasierara', study: 'Ireki Ikasketa modua', cards: "Ireki Txartelak", cite: "Ireki Aipuak", qr: 'Ireki QR kodeak', viewer: 'Ireki dokumentu bat', convert: 'Ireki bihurgailua', play: 'Deskargatu Google Play-n', mail: 'Idatzi laguntzari', guides: 'Ikusi gidak', facebook: 'Facebook', instagram: 'Instagram' },
   ui: {
-    title: 'DocuSmart laguntzailea', greeting: 'Kaixo! DocuSmart-en laguntzailea naiz. Galdetu tresna bat nola erabili edo aplikazioari eta webari buruz jakin nahi duzuna.', placeholder: 'Idatzi zure galdera…', send: 'Bidali', open: 'Ireki laguntzailea', close: 'Itxi laguntzailea', clear: 'Ezabatu elkarrizketa', suggestions: 'Iradokitako galderak', related: 'Hau ere lagungarri izan daiteke',
-    fallback: 'Ez daukat horren erantzunik. Saiatu beste modu batera galdetzen edo aukeratu iradokizun hauetako bat; nahi baduzu, idatzi iezaguzu eta lagunduko dizugu.', helpful: 'Lagungarria izan da?', yes: 'Bai', no: 'Ez', thanks: 'Eskerrik asko abisatzeagatik!', privacyNote: 'Dena zure nabigatzailean gertatzen da: idazten duzuna ez da inora bidaltzen.',
+    title: "Smarthy, DocuSmart-en laguntzailea", greeting: "Kaixo! Smarthy naiz. Galdetu tresna bat nola erabili edo DocuSmart-i buruz jakin nahi duzuna.", typing: "Smarthy idazten ari da…", placeholder: 'Idatzi zure galdera…', send: 'Bidali', open: "Hitz egin Smarthyrekin", close: 'Itxi laguntzailea', clear: 'Ezabatu elkarrizketa', suggestions: 'Iradokitako galderak', related: 'Hau ere lagungarri izan daiteke',
+    clarify: "Ez dakit ondo ulertu dizudan.", clarifyOptions: "Hauetako bat esan nahi duzu?",
+    fallback: "Hori oraindik ez dakit. Saiatu beste modu batera galdetzen edo aukeratu iradokizun hauetako bat; nahi baduzu, idatzi iezaguzu eta lagunduko dizugu.", helpful: 'Lagungarria izan da?', yes: 'Bai', no: 'Ez', thanks: 'Eskerrik asko abisatzeagatik!', privacyNote: 'Dena zure nabigatzailean gertatzen da: idazten duzuna ez da inora bidaltzen.',
     aiBadge: "✨ Zure nabigatzailearen AAk idatzia, gure oinarritik abiatuta",
     sendQuestion: "Bidali galdera hau",
-    sendSubject: "Galdera DocuSmart-en laguntzailearentzat",
-    sendIntro: "Kaixo, laguntzaileak ez du galdera honi erantzuten jakin:",
+    sendSubject: "Galdera Smarthyrentzat (DocuSmart)",
+    sendIntro: "Kaixo, Smarthyk ez du galdera honi erantzuten jakin:",
     sendNote: "Zure posta-aplikazioa irekiko da galdera idatzita; zuk erabakitzen duzu bidali ala ez.",
     // Tarjeta «Hacer / Cambiar» (W-151.5).
     planIntro: 'Prest utz dezaket:',
@@ -25,13 +26,13 @@ export default {
     screenError: 'Ohar hau agertu dela ikusi dut: «{error}». Honek konpontzen du:',
     screenErrorGeneric: 'Ohar hau agertu dela ikusi dut: «{error}». Berriro gertatzen bada, idatzi iezaguzu:',
     // Siguiente paso (W-151.7).
-    nextTitle: 'Normalean ondoren datorrena:',
+    nextTitle: "Eginda! Normalean ondoren datorrena:",
     // Varios pasos (W-151.8).
     planSteps: '{n} urratsetan egin dezaket:',
     chainStopped: 'Plana urrats honetan gelditu da.',
     // De dónde salió la respuesta (W-151.16).
     sourceKb: 'DocuSmart-en oinarriko erantzuna',
-    sourcePlan: 'Zure eskaera ulertu dut: berrikusi «Egin» sakatu aurretik',
+    sourcePlan: 'Zure eskaera ulertu dut: berrikusi «Egin» sakatu aurretik', aiPlanBadge: "✨ Zure nabigatzailearen AAk ulertu du: berrikusi «Egin» sakatu aurretik",
     sourceScreen: 'Pantaila honetan gertatutakoaren arabera',
     optQuality: 'Kalitatea',
     optFormat: 'Formatua',
@@ -169,8 +170,14 @@ export default {
     'imagen-a-webp': ['argazkiak WebP bihurtu', 'blogerako WebP irudiak'],
   },
   entries: [
-    { id: 'hola', q: ['kaixo', 'egun on', 'arratsalde on', 'aupa'], a: 'Kaixo! Zertan lagun zaitzaket? PDF bat batu, bihurtu, sinatu edo konprimitzen azal diezazuket, QR bat sortzen, Ikasketa modua erabiltzen edo zure fitxategiak nola zaintzen ditugun.', related: ['ayuda', 'que-es', 'privacidad'] },
-    { id: 'gracias', q: ['eskerrik asko', 'mila esker', 'primeran', 'bikain'], a: 'Ez horregatik! Beste zerbait behar baduzu, hemen nago.' },
+    { id: 'hola', q: ['kaixo', 'egun on', 'arratsalde on', 'aupa'], a: "Kaixo! Zertan lagun zaitzaket gaur? PDF bat batu, bihurtu, sinatu edo konprimitzen azal diezazuket, QR bat sortzen, Ikasketa modua erabiltzen edo zure fitxategiak nola zaintzen ditugun.", related: ['ayuda', 'que-es', 'privacidad'] },
+    { id: 'gracias', q: ['eskerrik asko', 'mila esker', 'primeran', 'bikain'], a: "Ez horregatik! Hemen nago beste zerbait behar baduzu." },
+    { id: 'quien-eres', q: ["nor zara","nola duzu izena","zein da zure izena","nor da smarthy","zer da smarthy"], a: "Smarthy naiz, DocuSmart-en laguntzailea. Behar duzun tresna aurkitzen eta erabiltzen laguntzen dizut, eta aplikazioari eta webari buruzko zalantzak argitzen ditut.", related: ['ayuda', 'que-es', 'privacidad'] },
+    { id: 'eres-ia', q: ["adimen artifiziala zara","robot bat zara","bot bat zara","pertsona bat zara","pertsona batekin ari naiz hitz egiten","gizakia zara","chatgpt zara"], a: "Laguntzaile automatikoa naiz: DocuSmart-en informazioarekin eta zure nabigatzailean dabilen eredu txiki batekin erantzuten dut. Ez naiz pertsona bat; taldeko norbaitekin hitz egin nahi baduzu, idatzi iezaguzu.", actions: [['mail']], related: ['contacto', 'privacidad'] },
+    { id: 'quien-te-creo', q: ["nork sortu zaitu","nork egin zaitu","nork programatu zaitu"], a: "DocuSmart-en taldeak sortu nau.", related: ['que-es', 'contacto'] },
+    { id: 'me-recuerdas', q: ["gogoratzen nauzu","gogoratzen zara nitaz","idazten dudana gordetzen duzu","elkarrizketa gordetzen duzu"], a: "Ez dut gure elkarrizketetatik ezer gordetzen: orria ixten duzunean, ahaztu egiten dut. Horrela, idazten duzuna zurekin bakarrik geratzen da.", related: ['privacidad', 'datos-guardados'] },
+    { id: 'adios', q: ["agur","gero arte","laster arte","ikusi arte"], a: "Zorte on zure dokumentuekin! Hemen nago behar nauzunean." },
+    { id: 'fuera-de-tema', q: ["nork irabazi zuen atzoko partida","eman oilasko errezeta bat","kontatu txiste bat","zer berri daude gaur","burukoa daukat zer hartu","kontratu hau legala da","zein akziotan inbertitu","idatzi poema bat"], a: "Hori ez da nire gaia: DocuSmart-ekin eta zure dokumentuekin bakarrik laguntzen dut, eta ez dut lege, mediku edo finantza aholkurik ematen. Galdetu, adibidez, nola batu, bihurtu edo sinatu PDF bat.", related: ['ayuda', 'que-es'] },
     { id: 'ayuda', q: ['zer egin dezakezu', 'laguntza', 'nola lagun zaitzaket'], a: 'Tresna egokia aurkitzen eta erabiltzen laguntzen dizut: PDF (batu, zatitu, sinatu, konprimitu, babestu…), bihurketak (Word, Excel, irudia, testua), irudiak, ZIP edo RAR fitxategiak, QR kodeak eta Ikasketa modua. Pribatutasunari, prezioei eta Android aplikazioari buruzko zalantzak ere erantzuten ditut.', actions: [['page', 'tools']], related: ['que-es', 'privacidad', 'precio'] },
     { id: 'que-es', q: ['zer da DocuSmart', 'zer egiten du DocuSmartek', 'zertarako da DocuSmart'], a: 'DocuSmartek zure dokumentuetarako tresnak biltzen ditu: PDFak ikusi, bihurtu, batu, sinatu, eskaneatu eta babestu, irudiekin lan egin, QR kodeak sortu eta ozen irakurriz ikasi. DocuSmart Web dago, nabigatzailean dabilena, eta Androiderako aplikazioa.', actions: [['page', 'tools'], ['play']], related: ['web-vs-app', 'privacidad', 'precio'] },
     { id: 'web-vs-app', q: ['webaren eta aplikazioaren arteko aldea', 'weba edo aplikazioa', 'zergatik instalatu aplikazioa'], a: 'DocuSmart Web edozein nabigatzailetan dabil, ezer instalatu gabe. Android aplikazioak ertzak detektatzen dituen eskanerra, PINdun karpeta segurua, Word, Excel eta PowerPoint, OCR eta konexiorik gabe funtzionatzea gehitzen ditu.', actions: [['play'], ['page', 'app']], related: ['app-android', 'iphone', 'carpeta-segura'] },
@@ -199,6 +206,8 @@ export default {
     { id: 'lectura', q: ['ozen irakurri', 'dokumentu bat entzun', 'pdfa irakur diezadala'], a: 'Ikasketa modua → Irakurketa atalean kargatu PDF edo testu bat eta sakatu «Irakurri»: ozen irakurtzen dizu paragrafoa nabarmenduz. Ahotsa eta abiadura aukeratzen dituzu, zatiak nabarmentzen dituzu eta utzitako lekutik jarraitzen duzu.', actions: [['page', 'study']], related: ['voz-no-funciona', 'estudio'] },
     { id: 'voz-no-funciona', q: ['ez da ahotsa entzuten', 'ez du ozen irakurtzen', 'ez da soinurik', 'ahotsak ez du ezer esaten', 'ozen irakurtzeak ez du funtzionatzen', 'ez dago ahotsik', 'isilik geratzen da'], a: 'Irakurketak zure nabigatzailearen edo sistemaren ahotsak erabiltzen ditu. Igo bolumena, probatu beste ahots bat edo beste nabigatzaile bat (Chrome eta Edge-k ahots gehiago dituzte). «Linean» dauden ahots batzuek internet behar dute.', related: ['lectura', 'navegador'] },
     { id: 'notas', q: ['oharrak hartu', 'oharrak'], a: 'Ikasketa modua → Oharrak atalean idatzi zure oharrak eta gehitu irudiak. Zure nabigatzailean bakarrik gordetzen dira.', actions: [['page', 'study']], related: ['estudio', 'datos-guardados'] },
+    { id: 'tarjetas', q: ["ikasteko txartelak", "flashcards", "errepaso-txartelak", "galdetegi bat egin", "azterketarako errepasatu", "ikasteko galderak"], a: "Ikasketa moduan → Txartelak, sortu sortak eskuz edo utzi zure apunteetatik, PDF batetik edo ohar batetik txartelak iradokitzen. Errepasatu «Berriro», «Ondo» edo «Erraza» erabiliz (bakoitza bere garaian itzultzen da) edo egin aukera anitzeko galdetegi bat. Dena zure nabigatzailean bakarrik gordetzen da.", actions: [['page', 'cards']], related: ['notas', 'citas', 'estudio'] },
+    { id: 'citas', q: ["apa aipua", "apa arauak", "erreferentzia bibliografikoak", "ieee aipua", "bibliografia", "nola aipatu liburu bat", "nola aipatu web orri bat"], a: "Ikasketa moduan → Aipuak, idatzi liburu, artikulu edo web orri baten datuak eta APA 7 eta IEEE erreferentzia lortuko duzu, letra etzanarekin kopiatzeko prest. Hainbat bil ditzakezu zerrenda ordenatu batean eta TXT gisa deskargatu. Ez dira gordetzen.", actions: [['page', 'cite']], related: ['tarjetas', 'notas', 'estudio'] },
     { id: 'pomodoro', q: ['pomodoro', 'tenporizadorea', 'kontzentratu'], a: 'Ikasketa modua → Pomodoro atalean 25 minutuko blokeetan ikasten duzu atsedenaldiekin; bloke bakoitza amaitzean abisatzen dizu eta zure estatistikak ikusten dituzu.', actions: [['page', 'study']], related: ['estudio'] },
     { id: 'qr-leer', q: ['qr bat irakurri', 'qr kode bat eskaneatu', 'qr irakurgailua'], a: 'QR kodeak → Irakurri atalean erabili kamera edo aukeratu kodea duen irudi bat. DocuSmart-en QR babestua bada, pasahitza eskatzen du.', actions: [['tool', 'leer-codigo-qr']], related: ['qr-protegido', 'qr-historial'] },
     { id: 'qr-protegido', q: ['qr pasahitzarekin', 'qr babestua', 'qr pribatua'], a: 'QR bat sortzean aukeratu «Babestua» eta jarri pasahitza: edukia zifratuta geratzen da eta DocuSmart-ekin (weba edo aplikazioa) pasahitza jakinda bakarrik irakurtzen da.', actions: [['tool', 'crear-codigo-qr']], related: ['qr-leer'] },

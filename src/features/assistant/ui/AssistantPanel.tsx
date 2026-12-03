@@ -9,15 +9,20 @@ import { track } from '../../../shared/platform/analytics'
 import { prefersReducedMotion } from '../../../shared/platform/motion'
 import { suggestionsFor, type Index, type Kb, type KbAction, type KbEntry } from '../core/engine'
 import { answerFor, contextForRoute, reply, type Reply } from '../core/reply'
-import { loadKb } from '../infra/kbLoader'
-import { typingDelay } from '../core/launcher'
+import { loadClassifier, loadKb } from '../infra/kbLoader'
+import type { Model } from '../core/classifier'
+import { launcherText, typingDelay } from '../core/launcher'
 import { kbLangFor } from '../core/reply'
 import { localAiFor, type LocalAi } from '../infra/browserAi'
 import { questionMail } from '../core/sendQuestion'
 import { FEEDBACK_EMAIL } from '../../../shared/files/share'
 import { setToolOptions } from '../../../shared/files/toolOptions'
 import { startChain } from '../../../shared/files/assistantChain'
-import { planFor, planLines, type Plan } from '../core/plan'
+import { screenFiles, setChainedFiles } from '../../../shared/files/handoff'
+import { planFor, planFromAction, planLines, type Plan } from '../core/plan'
+import { aiPlanTools } from '../core/aiPlan'
+import { followUpPlan, rememberReply, toolOfEntry } from '../core/memory'
+import { withoutName } from '../core/name'
 import { asksWhy, type Lexicon } from '../core/parser'
 import { screenSnapshot } from '../../../shared/files/screenContext'
 import { suggestNextSteps, type ResultKind } from '../../tools/core/nextSteps'
@@ -34,7 +39,7 @@ const CLOSE_MS = 200
 /** text/ai: respuesta redactada por la IA del navegador (W-70f), mientras se escribe ('writing') y al terminar ('done'). */
 type Msg =
   | { id: number; role: 'user'; text: string }
-  | { id: number; role: 'bot'; reply: Reply | { kind: 'greeting' }; feedback?: 'up' | 'down'; text?: string; ai?: 'writing' | 'done'; question?: string; plan?: Plan; lead?: ScreenLead }
+  | { id: number; role: 'bot'; reply: Reply | { kind: 'greeting' }; feedback?: 'up' | 'down'; text?: string; ai?: 'writing' | 'done'; question?: string; plan?: Plan; planAi?: boolean; lead?: ScreenLead }
   | { id: number; role: 'next'; tools: CatalogTool[] }
 
 export type PanelProps = {
@@ -59,6 +64,10 @@ export function AssistantPanel({ lang, onClose: close, inApp = false, section = 
   }
   const [data, setData] = useState<{ kb: Kb; index: Index } | null>(null)
   const [failed, setFailed] = useState(false)
+  /** Clasificador entrenado (W-151.12): llega después de la base; mientras tanto responde el buscador. */
+  const [model, setModel] = useState<Model | null>(null)
+  /** Memoria corta: la última herramienta de la conversación («ahora comprímelo», «¿y a Excel?»). */
+  const [lastTool, setLastTool] = useState<string | undefined>(undefined)
   const [msgs, setMsgs] = useState<Msg[]>([{ id: 0, role: 'bot', reply: { kind: 'greeting' } }])
   const [typing, setTyping] = useState(false)
   /** IA integrada del navegador, si ya está disponible (W-70f); si no, respuestas fijas. */
@@ -75,7 +84,11 @@ export function AssistantPanel({ lang, onClose: close, inApp = false, section = 
   useEffect(() => {
     let alive = true
     loadKb(lang).then(
-      (d) => alive && setData(d),
+      (d) => {
+        if (!alive) return
+        setData(d)
+        void loadClassifier(lang).then((m) => alive && setModel(m))
+      },
       () => alive && setFailed(true),
     )
     track('assistant_opened', { screen })
@@ -131,10 +144,14 @@ export function AssistantPanel({ lang, onClose: close, inApp = false, section = 
     track(final ? 'assistant_ai' : 'assistant_ai_fallback', { answer_id: r.entry.id })
   }
 
-  const push = (user: string, r: Reply) => {
-    setMsgs((m) => [...m, { id: nextId.current++, role: 'user', text: user }])
-    if (r.kind === 'answer') track('assistant_answer', { answer_id: r.entry.id })
-    else track('assistant_fallback', { screen })
+  /** echo: false cuando el mensaje de la persona ya se mostró (mientras pensaba la IA del navegador). */
+  const push = (user: string, r: Reply, echo = true) => {
+    if (echo) setMsgs((m) => [...m, { id: nextId.current++, role: 'user', text: user }])
+    const tool = r.kind === 'answer' && data ? toolOfEntry(data.index, r.entry) : undefined
+    if (tool) setLastTool(tool)
+    // W-151.18: solo ids (la respuesta, de qué capa salió, cuántas opciones se ofrecieron); nunca lo escrito.
+    if (r.kind === 'answer') track('assistant_answer', { answer_id: r.entry.id, layer: r.source ?? 'suggestion' })
+    else track('assistant_fallback', { screen, clarify: r.clarify ? r.suggestions.length : 0 })
     if (ai && r.kind === 'answer' && r.entry.id !== 'gracias') {
       void writeWithAi(ai, user, r)
       return
@@ -152,37 +169,61 @@ export function AssistantPanel({ lang, onClose: close, inApp = false, section = 
     )
   }
   /** Pedido que se puede dejar listo (W-151.5): tarjeta con la herramienta, sus opciones y «Hacer / Cambiar». */
-  const pushPlan = (user: string, plan: Plan) => {
-    setMsgs((m) => [...m, { id: nextId.current++, role: 'user', text: user }])
-    track('assistant_plan', { tool: plan.action.tool })
+  const pushPlan = (user: string, plan: Plan, fromMemory = false, viaAi = false, echo = true) => {
+    if (echo) setMsgs((m) => [...m, { id: nextId.current++, role: 'user', text: user }])
+    setLastTool((plan.steps?.at(-1) ?? plan).action.tool)
+    track('assistant_plan', { tool: plan.action.tool, steps: plan.steps?.length ?? 1, memory: fromMemory ? 1 : 0 })
     setTyping(true)
     window.setTimeout(
       () => {
         setTyping(false)
-        setMsgs((m) => [...m, { id: nextId.current++, role: 'bot', reply: { kind: 'answer', entry: plan.entry, related: [] }, plan }])
+        setMsgs((m) => [...m, { id: nextId.current++, role: 'bot', reply: { kind: 'answer', entry: plan.entry, related: [] }, plan, ...(viaAi ? { planAi: true } : {}) }])
       },
       prefersReducedMotion() ? 0 : typingDelay(80),
     )
   }
+  /**
+   * W-151.14: un pedido que nadie entendió se le pasa a la IA del navegador para que proponga una acción
+   * del catálogo (validada). Si propone una tarjeta, se muestra marcada; si no, la respuesta de siempre.
+   */
+  const askAi = async (user: string, request: string, fallback: Reply, localAi: LocalAi) => {
+    if (!data) return
+    setMsgs((m) => [...m, { id: nextId.current++, role: 'user', text: user }])
+    setTyping(true)
+    const action = await localAi.planAction(request, aiPlanTools(data.index))
+    setTyping(false)
+    const plan = action ? planFromAction(data.index, action) : null
+    if (plan) pushPlan(user, plan, false, true, false)
+    else push(user, fallback, false)
+  }
   const ask = () => {
-    const q = text.trim()
-    if (!q || !data || typing || writing) return
+    const said = text.trim()
+    if (!said || !data || typing || writing) return
     setText('')
-    const plan = planFor(data.index, data.kb, q)
-    if (plan) return pushPlan(q, plan)
-    const r = reply(data.index, q, context)
+    // W-160.4: «Smarthy, …» solo lo llama; se responde al pedido sin el nombre (en el chat queda lo escrito).
+    const q = withoutName(data.index, said)
+    // Memoria corta: la última herramienta de la conversación o, si todavía no hay, la de la pantalla.
+    const last = lastTool ?? context
+    const direct = planFor(data.index, data.kb, q)
+    const plan = direct ?? followUpPlan(data.index, q, last, (text) => planFor(data.index, data.kb, text))
+    if (plan) return pushPlan(said, plan, !direct)
+    const r = rememberReply(data.index, q, reply(data.index, q, context, model), last, (data.kb as { parse?: Lexicon }).parse, (entry): Reply => ({ ...answerFor(data.index, entry), source: 'memory' }))
     // «¿Por qué no me deja?» (o algo que el buscador no sabe) con un error reciente en esta pantalla: se explica ese error.
     const err = r.kind === 'fallback' || asksWhy((data.kb as { parse?: Lexicon }).parse, q) ? errorReply(data.index) : null
     if (err) {
-      setMsgs((m) => [...m, { id: nextId.current++, role: 'user', text: q }, { id: nextId.current++, role: 'bot', ...err }])
+      setMsgs((m) => [...m, { id: nextId.current++, role: 'user', text: said }, { id: nextId.current++, role: 'bot', ...err }])
       track('assistant_screen_error', { answer_id: err.reply.entry.id })
-    } else push(q, r)
+    } else if (r.kind === 'fallback' && ai) void askAi(said, q, r, ai)
+    else push(said, r)
   }
   /** «Hacer» deja las opciones puestas; «Cambiar» abre la herramienta sin ellas, para elegirlas a mano. */
   const runPlan = (plan: Plan, withOptions: boolean) => {
     track(withOptions ? 'assistant_plan_do' : 'assistant_plan_change', { tool: plan.action.tool, steps: plan.steps?.length ?? 1 })
     if (withOptions && plan.action.options) setToolOptions(plan.action.tool, plan.action.options)
     const open = plan.entry.actions?.[0]
+    // «Con este archivo» (W-151.5): el archivo elegido en esta pantalla viaja a la otra herramienta, como en
+    // «¿Y ahora?». Solo dentro de la app: al cargar otra página la memoria se pierde.
+    if (withOptions && plan.action.useCurrentFile && inApp && context !== plan.action.tool && screenFiles().length) setChainedFiles(screenFiles())
     // Varios pasos (W-151.8): el plan se guarda y cada paso se abre en la app, donde «Continuar» lleva al siguiente.
     if (withOptions && plan.steps && open?.kind === 'tool') {
       startChain(plan.steps.map((s) => ({ tool: s.action.tool, route: s.entry.actions?.[0]?.kind === 'tool' ? s.entry.actions[0].app : '', ...(s.action.options ? { options: s.action.options } : {}) })))
@@ -196,11 +237,19 @@ export function AssistantPanel({ lang, onClose: close, inApp = false, section = 
     location.href = open.href
   }
   const choose = (e: KbEntry) => data && !typing && !writing && push(capitalize(e.q[0]), answerFor(data.index, e))
+  /** Opción elegida en «¿Te refieres a…?» (W-151.18): cuál (1 o 2) y a qué respuesta llevó. */
+  const chooseClarify = (e: KbEntry, position: number) => {
+    track('assistant_clarify_pick', { answer_id: e.id, position })
+    choose(e)
+  }
   const feedback = (id: number, answerId: string, value: 'up' | 'down') => {
     setMsgs((m) => m.map((x) => (x.id === id && x.role === 'bot' ? { ...x, feedback: value } : x)))
     track('assistant_feedback', { answer_id: answerId, value })
   }
-  const clear = () => setMsgs([{ id: nextId.current++, role: 'bot', reply: { kind: 'greeting' } }])
+  const clear = () => {
+    setLastTool(undefined)
+    setMsgs([{ id: nextId.current++, role: 'bot', reply: { kind: 'greeting' } }])
+  }
 
   // Esc cierra y Tab no sale del panel.
   const onKeyDown = (e: ReactKeyboardEvent) => {
@@ -258,7 +307,7 @@ export function AssistantPanel({ lang, onClose: close, inApp = false, section = 
 
       <div ref={list} className="assistant-list" aria-live="polite">
         {!data && !failed && <Typing />}
-        {failed && <p className="assistant-bubble bot">⚠️ {lang === 'es' ? 'Sin conexión: no se pudo cargar el asistente.' : 'Offline: the assistant could not load.'}</p>}
+        {failed && <p className="assistant-bubble bot">{launcherText(lang).offline}</p>}
         {data &&
           msgs.map((m) =>
             m.role === 'next' ? (
@@ -269,13 +318,13 @@ export function AssistantPanel({ lang, onClose: close, inApp = false, section = 
               </p>
             ) : (
               m.plan ? (
-                <PlanCard key={m.id} plan={m.plan} ui={data.kb.ui} lang={data.kb.lang} onRun={runPlan} />
+                <PlanCard key={m.id} plan={m.plan} ai={!!m.planAi} ui={data.kb.ui} lang={data.kb.lang} onRun={runPlan} withFile={!!m.plan.action.useCurrentFile && (context === m.plan.action.tool || (inApp && screenFiles().length > 0))} />
               ) : (
-                <BotMessage key={m.id} msg={m} kb={data.kb} index={data.index} context={context} onChoose={choose} onAction={onAction} onFeedback={feedback} />
+                <BotMessage key={m.id} msg={m} kb={data.kb} index={data.index} context={context} onChoose={choose} onClarify={chooseClarify} onAction={onAction} onFeedback={feedback} />
               )
             ),
           )}
-        {typing && <Typing />}
+        {typing && <Typing label={data?.kb.ui.typing} />}
       </div>
 
       <form
@@ -366,7 +415,9 @@ function NextCard({ tools, title, onPick }: { tools: CatalogTool[]; title: strin
 }
 
 /** Tarjeta de un pedido listo para hacer (W-151.5). */
-function PlanCard({ plan, ui, lang, onRun }: { plan: Plan; ui: Record<string, string>; lang: string; onRun: (p: Plan, withOptions: boolean) => void }) {
+/** withFile: el archivo abierto llega a la herramienta (si no, no se promete). */
+/** ai: la propuso la IA del navegador (W-151.14), y así se avisa. */
+function PlanCard({ plan, ui, lang, onRun, withFile, ai }: { plan: Plan; ui: Record<string, string>; lang: string; onRun: (p: Plan, withOptions: boolean) => void; withFile: boolean; ai: boolean }) {
   return (
     <div className="assistant-bot">
       <div className="assistant-bubble bot assistant-plan">
@@ -393,9 +444,9 @@ function PlanCard({ plan, ui, lang, onRun }: { plan: Plan; ui: Record<string, st
             </ul>
           </>
         )}
-        {plan.action.useCurrentFile && <small>{ui.planCurrentFile}</small>}
+        {withFile && <small>{ui.planCurrentFile}</small>}
       </div>
-      <small className="assistant-ai-badge">{ui.sourcePlan}</small>
+      <small className="assistant-ai-badge">{(ai && ui.aiPlanBadge) || ui.sourcePlan}</small>
       <div className="assistant-actions">
         <button type="button" className="as-action is-primary" onClick={() => onRun(plan, true)}>
           {ui.planDo}
@@ -422,12 +473,14 @@ function errorReply(index: Index): { reply: Extract<Reply, { kind: 'answer' }>; 
   return { reply: { kind: 'answer', entry, related: [] }, lead: { key: error.entry ? 'screenError' : 'screenErrorGeneric', error: error.message, ...(error.chainStopped ? { chainStopped: true } : {}) } }
 }
 
-function Typing() {
+/** Tres puntos animados; con label, lo anuncia a los lectores de pantalla («Smarthy está escribiendo…», W-160.2). */
+function Typing({ label }: { label?: string }) {
   return (
-    <div className="assistant-typing" aria-hidden="true">
-      <i />
-      <i />
-      <i />
+    <div className="assistant-typing">
+      {label && <span className="assistant-sr">{label}</span>}
+      <i aria-hidden="true" />
+      <i aria-hidden="true" />
+      <i aria-hidden="true" />
     </div>
   )
 }
@@ -438,6 +491,7 @@ function BotMessage({
   index,
   context,
   onChoose,
+  onClarify,
   onAction,
   onFeedback,
 }: {
@@ -446,6 +500,7 @@ function BotMessage({
   index: Index
   context?: string
   onChoose: (e: KbEntry) => void
+  onClarify: (e: KbEntry, position: number) => void
   onAction: (a: KbAction, ev?: { preventDefault: () => void }) => void
   onFeedback: (id: number, answerId: string, value: 'up' | 'down') => void
 }) {
@@ -466,10 +521,13 @@ function BotMessage({
     const actions = send ? [send, ...contact] : contact
     return (
       <div className="assistant-bot">
-        <p className="assistant-bubble bot">{ui.fallback}</p>
+        {/* «¿Te refieres a…?» (W-151.12): primero las opciones; si no es ninguna, enviar la pregunta. Justo
+            después de publicar, el service worker puede dar una vez la base anterior, sin estos textos. */}
+        <p className="assistant-bubble bot">{r.clarify && ui.clarify && ui.clarifyOptions ? `${ui.clarify} ${ui.clarifyOptions}` : ui.fallback}</p>
+        {r.clarify && <Chips title={ui.clarifyOptions || ui.suggestions} entries={r.suggestions} onChoose={(e) => onClarify(e, r.suggestions.indexOf(e) + 1)} />}
         {actions.length > 0 && <Actions actions={actions} onAction={onAction} />}
         {send && <small className="assistant-send-note">{ui.sendNote}</small>}
-        <Chips title={ui.suggestions} entries={r.suggestions} onChoose={onChoose} />
+        {!r.clarify && <Chips title={ui.suggestions} entries={r.suggestions} onChoose={onChoose} />}
       </div>
     )
   }

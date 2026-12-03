@@ -1,0 +1,1263 @@
+{"text":"olá","intent":"hola","source":"base","split":"train"}
+{"text":"oi","intent":"hola","source":"base","split":"train"}
+{"text":"bom dia","intent":"hola","source":"base","split":"train"}
+{"text":"boa tarde","intent":"hola","source":"base","split":"train"}
+{"text":"obrigado","intent":"gracias","source":"base","split":"train"}
+{"text":"obrigada","intent":"gracias","source":"base","split":"train"}
+{"text":"valeu","intent":"gracias","source":"base","split":"train"}
+{"text":"perfeito","intent":"gracias","source":"base","split":"train"}
+{"text":"quem é você","intent":"quien-eres","source":"base","split":"train"}
+{"text":"qual é o seu nome","intent":"quien-eres","source":"base","split":"train"}
+{"text":"como você se chama","intent":"quien-eres","source":"base","split":"train"}
+{"text":"quem é smarthy","intent":"quien-eres","source":"base","split":"train"}
+{"text":"o que é smarthy","intent":"quien-eres","source":"base","split":"train"}
+{"text":"você é uma ia","intent":"eres-ia","source":"base","split":"train"}
+{"text":"você é um robô","intent":"eres-ia","source":"base","split":"train"}
+{"text":"você é um bot","intent":"eres-ia","source":"base","split":"train"}
+{"text":"você é uma pessoa","intent":"eres-ia","source":"base","split":"train"}
+{"text":"estou falando com uma pessoa","intent":"eres-ia","source":"base","split":"train"}
+{"text":"você é humano","intent":"eres-ia","source":"base","split":"train"}
+{"text":"você é o chatgpt","intent":"eres-ia","source":"base","split":"train"}
+{"text":"quem criou você","intent":"quien-te-creo","source":"base","split":"train"}
+{"text":"quem te criou","intent":"quien-te-creo","source":"base","split":"train"}
+{"text":"quem fez você","intent":"quien-te-creo","source":"base","split":"train"}
+{"text":"quem te programou","intent":"quien-te-creo","source":"base","split":"train"}
+{"text":"você se lembra de mim","intent":"me-recuerdas","source":"base","split":"train"}
+{"text":"lembra de mim","intent":"me-recuerdas","source":"base","split":"train"}
+{"text":"você guarda o que eu escrevo","intent":"me-recuerdas","source":"base","split":"train"}
+{"text":"você salva a conversa","intent":"me-recuerdas","source":"base","split":"train"}
+{"text":"tchau","intent":"adios","source":"base","split":"train"}
+{"text":"até logo","intent":"adios","source":"base","split":"train"}
+{"text":"até mais","intent":"adios","source":"base","split":"train"}
+{"text":"adeus","intent":"adios","source":"base","split":"train"}
+{"text":"quem ganhou o jogo ontem","intent":"fuera-de-tema","source":"base","split":"train"}
+{"text":"me passa uma receita de frango","intent":"fuera-de-tema","source":"base","split":"train"}
+{"text":"me conta uma piada","intent":"fuera-de-tema","source":"base","split":"train"}
+{"text":"quais são as notícias de hoje","intent":"fuera-de-tema","source":"base","split":"train"}
+{"text":"estou com dor de cabeça o que tomo","intent":"fuera-de-tema","source":"base","split":"train"}
+{"text":"esse contrato é legal","intent":"fuera-de-tema","source":"base","split":"train"}
+{"text":"em quais ações devo investir","intent":"fuera-de-tema","source":"base","split":"train"}
+{"text":"escreve um poema para mim","intent":"fuera-de-tema","source":"base","split":"train"}
+{"text":"o que você pode fazer","intent":"ayuda","source":"base","split":"train"}
+{"text":"ajuda","intent":"ayuda","source":"base","split":"train"}
+{"text":"como você pode me ajudar","intent":"ayuda","source":"base","split":"train"}
+{"text":"o que é o DocuSmart","intent":"que-es","source":"base","split":"train"}
+{"text":"o que o DocuSmart faz","intent":"que-es","source":"base","split":"train"}
+{"text":"para que serve o DocuSmart","intent":"que-es","source":"base","split":"train"}
+{"text":"diferença entre o site e o app","intent":"web-vs-app","source":"base","split":"train"}
+{"text":"site ou app","intent":"web-vs-app","source":"base","split":"train"}
+{"text":"por que instalar o app","intent":"web-vs-app","source":"base","split":"train"}
+{"text":"meus arquivos são enviados para algum servidor","intent":"privacidad","source":"base","split":"train"}
+{"text":"é seguro","intent":"privacidad","source":"base","split":"train"}
+{"text":"privacidade","intent":"privacidad","source":"base","split":"train"}
+{"text":"vocês veem meus documentos","intent":"privacidad","source":"base","split":"train"}
+{"text":"meus dados estão seguros","intent":"privacidad","source":"base","split":"train"}
+{"text":"é seguro usar com meus documentos de identidade","intent":"privacidad","source":"base","split":"train"}
+{"text":"vocês usam cookies","intent":"analitica","source":"base","split":"train"}
+{"text":"análise de uso","intent":"analitica","source":"base","split":"train"}
+{"text":"vocês me rastreiam","intent":"analitica","source":"base","split":"train"}
+{"text":"que dados coletam","intent":"analitica","source":"base","split":"train"}
+{"text":"o que o navegador guarda","intent":"datos-guardados","source":"base","split":"train"}
+{"text":"histórico","intent":"datos-guardados","source":"base","split":"train"}
+{"text":"como apago meus dados","intent":"datos-guardados","source":"base","split":"train"}
+{"text":"preciso de uma conta","intent":"sin-cuenta","source":"base","split":"train"}
+{"text":"tenho que me cadastrar","intent":"sin-cuenta","source":"base","split":"train"}
+{"text":"precisa fazer login","intent":"sin-cuenta","source":"base","split":"train"}
+{"text":"precisa criar conta","intent":"sin-cuenta","source":"base","split":"train"}
+{"text":"tem que fazer cadastro","intent":"sin-cuenta","source":"base","split":"train"}
+{"text":"pede e-mail pra usar","intent":"sin-cuenta","source":"base","split":"train"}
+{"text":"dá pra usar sem login","intent":"sin-cuenta","source":"base","split":"train"}
+{"text":"é grátis","intent":"precio","source":"base","split":"train"}
+{"text":"quanto custa","intent":"precio","source":"base","split":"train"}
+{"text":"preço","intent":"precio","source":"base","split":"train"}
+{"text":"tem que pagar","intent":"precio","source":"base","split":"train"}
+{"text":"o que inclui o premium","intent":"premium","source":"base","split":"train"}
+{"text":"premium","intent":"premium","source":"base","split":"train"}
+{"text":"assinatura","intent":"premium","source":"base","split":"train"}
+{"text":"teste grátis","intent":"prueba","source":"base","split":"train"}
+{"text":"teste do premium","intent":"prueba","source":"base","split":"train"}
+{"text":"dias grátis","intent":"prueba","source":"base","split":"train"}
+{"text":"como cancelo a assinatura","intent":"cancelar","source":"base","split":"train"}
+{"text":"cancelar premium","intent":"cancelar","source":"base","split":"train"}
+{"text":"reembolso","intent":"cancelar","source":"base","split":"train"}
+{"text":"limite de uso","intent":"limites","source":"base","split":"train"}
+{"text":"quantas vezes posso usar","intent":"limites","source":"base","split":"train"}
+{"text":"limite diário","intent":"limites","source":"base","split":"train"}
+{"text":"tamanho máximo","intent":"tamano","source":"base","split":"train"}
+{"text":"arquivo muito grande","intent":"tamano","source":"base","split":"train"}
+{"text":"limite de tamanho","intent":"tamano","source":"base","split":"train"}
+{"text":"o arquivo é grande demais","intent":"tamano","source":"base","split":"train"}
+{"text":"qual o limite em mb","intent":"tamano","source":"base","split":"train"}
+{"text":"aceita arquivo pesado","intent":"tamano","source":"base","split":"train"}
+{"text":"qual o tamanho limite em mega","intent":"tamano","source":"base","split":"train"}
+{"text":"está lento","intent":"lento","source":"base","split":"train"}
+{"text":"demora muito","intent":"lento","source":"base","split":"train"}
+{"text":"travou","intent":"lento","source":"base","split":"train"}
+{"text":"não responde","intent":"lento","source":"base","split":"train"}
+{"text":"fica carregando","intent":"lento","source":"base","split":"train"}
+{"text":"tá muito devagar","intent":"lento","source":"base","split":"train"}
+{"text":"congelou a página","intent":"lento","source":"base","split":"train"}
+{"text":"nunca termina","intent":"lento","source":"base","split":"train"}
+{"text":"demora demais pra processar","intent":"lento","source":"base","split":"train"}
+{"text":"funciona sem internet","intent":"offline","source":"base","split":"train"}
+{"text":"preciso de internet","intent":"offline","source":"base","split":"train"}
+{"text":"sem conexão","intent":"offline","source":"base","split":"train"}
+{"text":"funciona offline","intent":"offline","source":"base","split":"train"}
+{"text":"dá pra usar sem wi-fi","intent":"offline","source":"base","split":"train"}
+{"text":"funciona sem dados móveis","intent":"offline","source":"base","split":"train"}
+{"text":"precisa estar conectado","intent":"offline","source":"base","split":"train"}
+{"text":"funciona no celular","intent":"celular","source":"base","split":"train"}
+{"text":"posso usar no telefone","intent":"celular","source":"base","split":"train"}
+{"text":"tablet","intent":"celular","source":"base","split":"train"}
+{"text":"tem app para iphone","intent":"iphone","source":"base","split":"train"}
+{"text":"ios","intent":"iphone","source":"base","split":"train"}
+{"text":"ipad","intent":"iphone","source":"base","split":"train"}
+{"text":"app store","intent":"iphone","source":"base","split":"train"}
+{"text":"funciona no iphone","intent":"iphone","source":"base","split":"train"}
+{"text":"tem versão pra ios","intent":"iphone","source":"base","split":"train"}
+{"text":"dá pra usar no ipad","intent":"iphone","source":"base","split":"train"}
+{"text":"tem na app store","intent":"iphone","source":"base","split":"train"}
+{"text":"baixar o app","intent":"app-android","source":"base","split":"train"}
+{"text":"onde baixo o app","intent":"app-android","source":"base","split":"train"}
+{"text":"google play","intent":"app-android","source":"base","split":"train"}
+{"text":"app para android","intent":"app-android","source":"base","split":"train"}
+{"text":"tem app pra celular","intent":"app-android","source":"base","split":"train"}
+{"text":"tá na play store","intent":"app-android","source":"base","split":"train"}
+{"text":"como instalo o app","intent":"app-android","source":"base","split":"train"}
+{"text":"aplicativo para android","intent":"app-android","source":"base","split":"train"}
+{"text":"pasta segura","intent":"carpeta-segura","source":"base","split":"train"}
+{"text":"guardar arquivos com pin","intent":"carpeta-segura","source":"base","split":"train"}
+{"text":"esconder documentos","intent":"carpeta-segura","source":"base","split":"train"}
+{"text":"qual navegador usar","intent":"navegador","source":"base","split":"train"}
+{"text":"navegadores compatíveis","intent":"navegador","source":"base","split":"train"}
+{"text":"não funciona no meu navegador","intent":"navegador","source":"base","split":"train"}
+{"text":"mudar o idioma","intent":"idiomas","source":"base","split":"train"}
+{"text":"em quais idiomas está","intent":"idiomas","source":"base","split":"train"}
+{"text":"idioma","intent":"idiomas","source":"base","split":"train"}
+{"text":"modo escuro","intent":"apariencia","source":"base","split":"train"}
+{"text":"mudar o tema","intent":"apariencia","source":"base","split":"train"}
+{"text":"cor de destaque","intent":"apariencia","source":"base","split":"train"}
+{"text":"tamanho da letra","intent":"apariencia","source":"base","split":"train"}
+{"text":"fundo animado","intent":"apariencia","source":"base","split":"train"}
+{"text":"quais formatos posso converter","intent":"formatos","source":"base","split":"train"}
+{"text":"formatos compatíveis","intent":"formatos","source":"base","split":"train"}
+{"text":"o que posso converter","intent":"formatos","source":"base","split":"train"}
+{"text":"abrir um documento","intent":"abrir-documento","source":"base","split":"train"}
+{"text":"ver um pdf","intent":"abrir-documento","source":"base","split":"train"}
+{"text":"visualizador","intent":"abrir-documento","source":"base","split":"train"}
+{"text":"abrir arquivo","intent":"abrir-documento","source":"base","split":"train"}
+{"text":"modo estudo","intent":"estudio","source":"base","split":"train"}
+{"text":"estudar","intent":"estudio","source":"base","split":"train"}
+{"text":"ler em voz alta","intent":"lectura","source":"base","split":"train"}
+{"text":"ouvir um documento","intent":"lectura","source":"base","split":"train"}
+{"text":"que leia o pdf para mim","intent":"lectura","source":"base","split":"train"}
+{"text":"não ouço a voz","intent":"voz-no-funciona","source":"base","split":"train"}
+{"text":"não lê em voz alta","intent":"voz-no-funciona","source":"base","split":"train"}
+{"text":"não tem som","intent":"voz-no-funciona","source":"base","split":"train"}
+{"text":"a leitura não sai som","intent":"voz-no-funciona","source":"base","split":"train"}
+{"text":"a voz não funciona","intent":"voz-no-funciona","source":"base","split":"train"}
+{"text":"tá mudo","intent":"voz-no-funciona","source":"base","split":"train"}
+{"text":"não aparece nenhuma voz","intent":"voz-no-funciona","source":"base","split":"train"}
+{"text":"fazer anotações","intent":"notas","source":"base","split":"train"}
+{"text":"notas","intent":"notas","source":"base","split":"train"}
+{"text":"cartões de estudo","intent":"tarjetas","source":"base","split":"train"}
+{"text":"flashcards","intent":"tarjetas","source":"base","split":"train"}
+{"text":"cartões de revisão","intent":"tarjetas","source":"base","split":"train"}
+{"text":"fazer um questionário","intent":"tarjetas","source":"base","split":"train"}
+{"text":"revisar para a prova","intent":"tarjetas","source":"base","split":"train"}
+{"text":"perguntas para estudar","intent":"tarjetas","source":"base","split":"train"}
+{"text":"citar em apa","intent":"citas","source":"base","split":"train"}
+{"text":"citação apa","intent":"citas","source":"base","split":"train"}
+{"text":"referências bibliográficas","intent":"citas","source":"base","split":"train"}
+{"text":"normas apa","intent":"citas","source":"base","split":"train"}
+{"text":"citação ieee","intent":"citas","source":"base","split":"train"}
+{"text":"bibliografia","intent":"citas","source":"base","split":"train"}
+{"text":"como citar um livro","intent":"citas","source":"base","split":"train"}
+{"text":"como citar um site","intent":"citas","source":"base","split":"train"}
+{"text":"pomodoro","intent":"pomodoro","source":"base","split":"train"}
+{"text":"temporizador","intent":"pomodoro","source":"base","split":"train"}
+{"text":"concentrar","intent":"pomodoro","source":"base","split":"train"}
+{"text":"ler um qr","intent":"qr-leer","source":"base","split":"train"}
+{"text":"escanear um código qr","intent":"qr-leer","source":"base","split":"train"}
+{"text":"leitor de qr","intent":"qr-leer","source":"base","split":"train"}
+{"text":"qr com senha","intent":"qr-protegido","source":"base","split":"train"}
+{"text":"qr protegido","intent":"qr-protegido","source":"base","split":"train"}
+{"text":"qr privado","intent":"qr-protegido","source":"base","split":"train"}
+{"text":"histórico de qr","intent":"qr-historial","source":"base","split":"train"}
+{"text":"qr que criei","intent":"qr-historial","source":"base","split":"train"}
+{"text":"o pdf tem senha","intent":"pdf-protegido","source":"base","split":"train"}
+{"text":"pdf bloqueado","intent":"pdf-protegido","source":"base","split":"train"}
+{"text":"não consigo abrir o pdf","intent":"pdf-protegido","source":"base","split":"train"}
+{"text":"o pdf pede senha pra abrir","intent":"pdf-protegido","source":"base","split":"train"}
+{"text":"pdf trancado com senha","intent":"pdf-protegido","source":"base","split":"train"}
+{"text":"não abre porque tem senha","intent":"pdf-protegido","source":"base","split":"train"}
+{"text":"pdf danificado","intent":"pdf-danado","source":"base","split":"train"}
+{"text":"o pdf não abre","intent":"pdf-danado","source":"base","split":"train"}
+{"text":"pdf corrompido","intent":"pdf-danado","source":"base","split":"train"}
+{"text":"o arquivo pdf quebrou","intent":"pdf-danado","source":"base","split":"train"}
+{"text":"deu erro ao abrir o pdf","intent":"pdf-danado","source":"base","split":"train"}
+{"text":"pdf estragado","intent":"pdf-danado","source":"base","split":"train"}
+{"text":"o pdf tá com defeito","intent":"pdf-danado","source":"base","split":"train"}
+{"text":"não baixa","intent":"descarga","source":"base","split":"train"}
+{"text":"onde ficou o arquivo","intent":"descarga","source":"base","split":"train"}
+{"text":"como salvo o resultado","intent":"descarga","source":"base","split":"train"}
+{"text":"o download não começa","intent":"descarga","source":"base","split":"train"}
+{"text":"cadê o arquivo que baixei","intent":"descarga","source":"base","split":"train"}
+{"text":"o botão de baixar não funciona","intent":"descarga","source":"base","split":"train"}
+{"text":"não aparece nos downloads","intent":"descarga","source":"base","split":"train"}
+{"text":"compartilhar o arquivo","intent":"compartir","source":"base","split":"train"}
+{"text":"enviar pelo whatsapp","intent":"compartir","source":"base","split":"train"}
+{"text":"mandar por e-mail","intent":"compartir","source":"base","split":"train"}
+{"text":"o que é o DocuSmart Desktop","intent":"desktop","source":"base","split":"train"}
+{"text":"instalar no computador","intent":"desktop","source":"base","split":"train"}
+{"text":"baixar para pc","intent":"desktop","source":"base","split":"train"}
+{"text":"programa para windows","intent":"desktop","source":"base","split":"train"}
+{"text":"app para desktop","intent":"desktop","source":"base","split":"train"}
+{"text":"versão para computador","intent":"desktop","source":"base","split":"train"}
+{"text":"como instalo o DocuSmart Desktop","intent":"desktop","source":"base","split":"train"}
+{"text":"programa para mac","intent":"desktop","source":"base","split":"train"}
+{"text":"app para linux","intent":"desktop","source":"base","split":"train"}
+{"text":"instalar no mac","intent":"desktop","source":"base","split":"train"}
+{"text":"criar ícone na área de trabalho","intent":"desktop-icono","source":"base","split":"train"}
+{"text":"atalho na área de trabalho","intent":"desktop-icono","source":"base","split":"train"}
+{"text":"fixar na barra de tarefas","intent":"desktop-icono","source":"base","split":"train"}
+{"text":"não aparece a opção de ícone na área de trabalho","intent":"desktop-icono","source":"base","split":"train"}
+{"text":"adicionar ao dock","intent":"desktop-icono","source":"base","split":"train"}
+{"text":"ícone no dock","intent":"desktop-icono","source":"base","split":"train"}
+{"text":"fixar no painel do linux","intent":"desktop-icono","source":"base","split":"train"}
+{"text":"como o DocuSmart Desktop se atualiza","intent":"desktop-actualizar","source":"base","split":"train"}
+{"text":"atualizar a versão para computador","intent":"desktop-actualizar","source":"base","split":"train"}
+{"text":"instalou duas vezes","intent":"desktop-actualizar","source":"base","split":"train"}
+{"text":"abrem várias janelas","intent":"desktop-actualizar","source":"base","split":"train"}
+{"text":"desinstalar o DocuSmart Desktop","intent":"desktop-actualizar","source":"base","split":"train"}
+{"text":"há uma nova versão","intent":"desktop-actualizar","source":"base","split":"train"}
+{"text":"tem guias","intent":"guias","source":"base","split":"train"}
+{"text":"tutoriais","intent":"guias","source":"base","split":"train"}
+{"text":"guia passo a passo","intent":"guias","source":"base","split":"train"}
+{"text":"instruções","intent":"guias","source":"base","split":"train"}
+{"text":"manual de uso","intent":"guias","source":"base","split":"train"}
+{"text":"como usar o DocuSmart","intent":"guias","source":"base","split":"train"}
+{"text":"aprender a usar o DocuSmart","intent":"guias","source":"base","split":"train"}
+{"text":"onde estão os guias","intent":"guias","source":"base","split":"train"}
+{"text":"salvar no google drive","intent":"guardar-nube","source":"base","split":"train"}
+{"text":"salvar no dropbox","intent":"guardar-nube","source":"base","split":"train"}
+{"text":"enviar para a nuvem","intent":"guardar-nube","source":"base","split":"train"}
+{"text":"salvar no drive","intent":"guardar-nube","source":"base","split":"train"}
+{"text":"mandar para o dropbox","intent":"guardar-nube","source":"base","split":"train"}
+{"text":"onde fica o arquivo no drive","intent":"guardar-nube","source":"base","split":"train"}
+{"text":"pasta DocuSmart","intent":"guardar-nube","source":"base","split":"train"}
+{"text":"salvar na minha conta do google","intent":"guardar-nube","source":"base","split":"train"}
+{"text":"remover o acesso do DocuSmart ao google drive","intent":"nube-permisos","source":"base","split":"train"}
+{"text":"revogar a permissão do dropbox","intent":"nube-permisos","source":"base","split":"train"}
+{"text":"o DocuSmart vê todo o meu drive","intent":"nube-permisos","source":"base","split":"train"}
+{"text":"quais permissões pede","intent":"nube-permisos","source":"base","split":"train"}
+{"text":"desconectar o google drive","intent":"nube-permisos","source":"base","split":"train"}
+{"text":"aviso do dropbox antes de conectar o app","intent":"nube-permisos","source":"base","split":"train"}
+{"text":"trocar o nome de um arquivo","intent":"renombrar","source":"base","split":"train"}
+{"text":"mudar o nome do arquivo","intent":"renombrar","source":"base","split":"train"}
+{"text":"renomear o pdf","intent":"renombrar","source":"base","split":"train"}
+{"text":"dar nome ao arquivo","intent":"renombrar","source":"base","split":"train"}
+{"text":"o arquivo baixa com outro nome","intent":"renombrar","source":"base","split":"train"}
+{"text":"como renomeio o resultado","intent":"renombrar","source":"base","split":"train"}
+{"text":"escolher o nome do arquivo","intent":"renombrar","source":"base","split":"train"}
+{"text":"os links abrem o aplicativo","intent":"abrir-en-app","source":"base","split":"train"}
+{"text":"abrir o link no app","intent":"abrir-en-app","source":"base","split":"train"}
+{"text":"não quero que o app abra","intent":"abrir-en-app","source":"base","split":"train"}
+{"text":"abrir no navegador em vez do app","intent":"abrir-en-app","source":"base","split":"train"}
+{"text":"o link me leva para o app","intent":"abrir-en-app","source":"base","split":"train"}
+{"text":"links do app","intent":"abrir-en-app","source":"base","split":"train"}
+{"text":"por que tem anúncios","intent":"publicidad","source":"base","split":"train"}
+{"text":"publicidade","intent":"publicidad","source":"base","split":"train"}
+{"text":"propaganda","intent":"publicidad","source":"base","split":"train"}
+{"text":"tirar os anúncios","intent":"publicidad","source":"base","split":"train"}
+{"text":"os anúncios veem meus arquivos","intent":"publicidad","source":"base","split":"train"}
+{"text":"privacidade e cookies","intent":"publicidad","source":"base","split":"train"}
+{"text":"adsense","intent":"publicidad","source":"base","split":"train"}
+{"text":"calcular hash","intent":"tool:calcular-hash","source":"base","split":"train"}
+{"text":"sha256","intent":"tool:calcular-hash","source":"base","split":"train"}
+{"text":"md5","intent":"tool:calcular-hash","source":"base","split":"train"}
+{"text":"checksum","intent":"tool:calcular-hash","source":"base","split":"train"}
+{"text":"soma de verificação","intent":"tool:calcular-hash","source":"base","split":"train"}
+{"text":"verificar a integridade de um arquivo","intent":"tool:calcular-hash","source":"base","split":"train"}
+{"text":"saber se um arquivo foi modificado","intent":"tool:calcular-hash","source":"base","split":"train"}
+{"text":"comparar dois arquivos","intent":"tool:calcular-hash","source":"base","split":"train"}
+{"text":"impressão digital de um documento","intent":"tool:calcular-hash","source":"base","split":"train"}
+{"text":"certificado de integridade","intent":"tool:calcular-hash","source":"base","split":"train"}
+{"text":"Calcular e verificar hash (SHA-256, MD5)","intent":"tool:calcular-hash","source":"base","split":"train"}
+{"text":"Impressão digital de arquivos","intent":"tool:calcular-hash","source":"base","split":"train"}
+{"text":"Como calcular ou verificar o hash de um arquivo em 3 passos","intent":"tool:calcular-hash","source":"base","split":"train"}
+{"text":"Calcule o hash SHA-256, SHA-512, SHA-1 ou MD5 de qualquer arquivo, verifique se coincide ou compare dois arquivos. Grátis e sem enviar nada: tudo no seu navegador.","intent":"tool:calcular-hash","source":"base","split":"train"}
+{"text":"conferir se o arquivo não foi alterado","intent":"tool:calcular-hash","source":"base","split":"train"}
+{"text":"gerar o código sha256 ou md5 de um arquivo","intent":"tool:calcular-hash","source":"base","split":"train"}
+{"text":"remover fundo de foto","intent":"tool:quitar-fondo","source":"base","split":"train"}
+{"text":"tirar o fundo da imagem","intent":"tool:quitar-fondo","source":"base","split":"train"}
+{"text":"fundo transparente","intent":"tool:quitar-fondo","source":"base","split":"train"}
+{"text":"recortar pessoa da foto","intent":"tool:quitar-fondo","source":"base","split":"train"}
+{"text":"png sem fundo","intent":"tool:quitar-fondo","source":"base","split":"train"}
+{"text":"colocar fundo branco na foto","intent":"tool:quitar-fondo","source":"base","split":"train"}
+{"text":"apagar fundo da imagem","intent":"tool:quitar-fondo","source":"base","split":"train"}
+{"text":"remove background","intent":"tool:quitar-fondo","source":"base","split":"train"}
+{"text":"Remover fundo de uma imagem","intent":"tool:quitar-fondo","source":"base","split":"train"}
+{"text":"Recorte com IA, sem enviar a foto","intent":"tool:quitar-fondo","source":"base","split":"train"}
+{"text":"Como remover o fundo de uma imagem em 3 passos","intent":"tool:quitar-fondo","source":"base","split":"train"}
+{"text":"Elimine o fundo de fotos de pessoas, produtos ou animais com IA que funciona no seu navegador. PNG transparente ou fundo colorido, grátis e sem enviar nada.","intent":"tool:quitar-fondo","source":"base","split":"train"}
+{"text":"foto sem fundo","intent":"tool:quitar-fondo","source":"base","split":"train"}
+{"text":"fundo transparente para logo ou produto","intent":"tool:quitar-fondo","source":"base","split":"train"}
+{"text":"apagar o fundo de uma foto","intent":"tool:quitar-fondo","source":"base","split":"train"}
+{"text":"foto para passaporte","intent":"tool:foto-tamano-documento","source":"base","split":"train"}
+{"text":"foto para documento","intent":"tool:foto-tamano-documento","source":"base","split":"train"}
+{"text":"foto para visto","intent":"tool:foto-tamano-documento","source":"base","split":"train"}
+{"text":"foto 3x4","intent":"tool:foto-tamano-documento","source":"base","split":"train"}
+{"text":"foto para o RG","intent":"tool:foto-tamano-documento","source":"base","split":"train"}
+{"text":"foto com fundo branco para documento","intent":"tool:foto-tamano-documento","source":"base","split":"train"}
+{"text":"foto 2x2","intent":"tool:foto-tamano-documento","source":"base","split":"train"}
+{"text":"passport photo","intent":"tool:foto-tamano-documento","source":"base","split":"train"}
+{"text":"foto 3x4 online","intent":"tool:foto-tamano-documento","source":"base","split":"train"}
+{"text":"Passaporte, visto ou RG","intent":"tool:foto-tamano-documento","source":"base","split":"train"}
+{"text":"Como fazer a foto para documento em 3 passos","intent":"tool:foto-tamano-documento","source":"base","split":"train"}
+{"text":"Faça a foto do passaporte, visto ou RG: 3,5 × 4,5 cm, 2 × 2 pol., 3 × 4 cm ou outra medida, com fundo branco e folha 10 × 15 cm. Sem enviar nada.","intent":"tool:foto-tamano-documento","source":"base","split":"train"}
+{"text":"foto 3x4 para o rg","intent":"tool:foto-tamano-documento","source":"base","split":"train"}
+{"text":"foto com fundo branco para um documento","intent":"tool:foto-tamano-documento","source":"base","split":"train"}
+{"text":"heic para jpg","intent":"tool:heic-a-jpg","source":"base","split":"train"}
+{"text":"converter heic","intent":"tool:heic-a-jpg","source":"base","split":"train"}
+{"text":"abrir arquivo heic","intent":"tool:heic-a-jpg","source":"base","split":"train"}
+{"text":"fotos do iphone no windows","intent":"tool:heic-a-jpg","source":"base","split":"train"}
+{"text":"converter fotos do iphone para jpg","intent":"tool:heic-a-jpg","source":"base","split":"train"}
+{"text":"arquivo heif","intent":"tool:heic-a-jpg","source":"base","split":"train"}
+{"text":"não consigo abrir fotos do iphone","intent":"tool:heic-a-jpg","source":"base","split":"train"}
+{"text":"heic to jpg","intent":"tool:heic-a-jpg","source":"base","split":"train"}
+{"text":"Fotos do iPhone para JPG","intent":"tool:heic-a-jpg","source":"base","split":"train"}
+{"text":"Como converter HEIC para JPG em 3 passos","intent":"tool:heic-a-jpg","source":"base","split":"train"}
+{"text":"Transforme suas fotos HEIC do iPhone em JPG ou PNG no navegador. Várias de uma vez, qualidade ajustável, grátis e sem enviar suas fotos.","intent":"tool:heic-a-jpg","source":"base","split":"train"}
+{"text":"as fotos do iphone não abrem no computador","intent":"tool:heic-a-jpg","source":"base","split":"train"}
+{"text":"o site não aceita foto heic","intent":"tool:heic-a-jpg","source":"base","split":"train"}
+{"text":"marca d’água em fotos","intent":"tool:marca-de-agua-imagen","source":"base","split":"train"}
+{"text":"colocar meu logo em uma foto","intent":"tool:marca-de-agua-imagen","source":"base","split":"train"}
+{"text":"marca d'agua em imagem","intent":"tool:marca-de-agua-imagen","source":"base","split":"train"}
+{"text":"proteger minhas fotos","intent":"tool:marca-de-agua-imagen","source":"base","split":"train"}
+{"text":"colocar meu nome nas fotos","intent":"tool:marca-de-agua-imagen","source":"base","split":"train"}
+{"text":"marca d’água em várias fotos","intent":"tool:marca-de-agua-imagen","source":"base","split":"train"}
+{"text":"watermark","intent":"tool:marca-de-agua-imagen","source":"base","split":"train"}
+{"text":"Marca d’água em imagens","intent":"tool:marca-de-agua-imagen","source":"base","split":"train"}
+{"text":"Texto ou logo nas suas fotos","intent":"tool:marca-de-agua-imagen","source":"base","split":"train"}
+{"text":"Como colocar marca d’água em uma foto em 3 passos","intent":"tool:marca-de-agua-imagen","source":"base","split":"train"}
+{"text":"Coloque seu nome ou logo nas suas fotos no navegador: posição, tamanho, opacidade ou em mosaico, em várias de uma vez. Grátis e sem enviar suas imagens.","intent":"tool:marca-de-agua-imagen","source":"base","split":"train"}
+{"text":"colocar meu nome ou logo em cima da foto","intent":"tool:marca-de-agua-imagen","source":"base","split":"train"}
+{"text":"evitar que copiem minhas fotos","intent":"tool:marca-de-agua-imagen","source":"base","split":"train"}
+{"text":"ajustar brilho de uma foto","intent":"tool:ajustar-imagen","source":"base","split":"train"}
+{"text":"clarear foto escura","intent":"tool:ajustar-imagen","source":"base","split":"train"}
+{"text":"aumentar o contraste","intent":"tool:ajustar-imagen","source":"base","split":"train"}
+{"text":"foto em preto e branco","intent":"tool:ajustar-imagen","source":"base","split":"train"}
+{"text":"endireitar foto torta","intent":"tool:ajustar-imagen","source":"base","split":"train"}
+{"text":"saturação da imagem","intent":"tool:ajustar-imagen","source":"base","split":"train"}
+{"text":"melhorar uma foto","intent":"tool:ajustar-imagen","source":"base","split":"train"}
+{"text":"Ajustar imagem","intent":"tool:ajustar-imagen","source":"base","split":"train"}
+{"text":"Brilho, contraste, cor e endireitar","intent":"tool:ajustar-imagen","source":"base","split":"train"}
+{"text":"Como ajustar o brilho e a cor de uma foto em 3 passos","intent":"tool:ajustar-imagen","source":"base","split":"train"}
+{"text":"Melhore suas fotos no navegador: brilho, contraste, saturação, preto e branco e endireitar, com pré-visualização e em várias de uma vez. Grátis, sem enviar.","intent":"tool:ajustar-imagen","source":"base","split":"train"}
+{"text":"clarear uma foto escura","intent":"tool:ajustar-imagen","source":"base","split":"train"}
+{"text":"deixar a foto mais nítida e com mais cor","intent":"tool:ajustar-imagen","source":"base","split":"train"}
+{"text":"a foto ficou torta, endireitar","intent":"tool:ajustar-imagen","source":"base","split":"train"}
+{"text":"converter para gif","intent":"tool:imagen-a-gif","source":"base","split":"train"}
+{"text":"png para gif","intent":"tool:imagen-a-gif","source":"base","split":"train"}
+{"text":"jpg para gif","intent":"tool:imagen-a-gif","source":"base","split":"train"}
+{"text":"imagem para gif","intent":"tool:imagen-a-gif","source":"base","split":"train"}
+{"text":"foto para gif","intent":"tool:imagen-a-gif","source":"base","split":"train"}
+{"text":"Converta imagens para GIF","intent":"tool:imagen-a-gif","source":"base","split":"train"}
+{"text":"Como converter uma imagem para GIF em 3 passos","intent":"tool:imagen-a-gif","source":"base","split":"train"}
+{"text":"Converta suas imagens JPG, PNG ou WebP para GIF no navegador, mantendo a transparência. Várias de uma vez, grátis e sem enviar suas fotos.","intent":"tool:imagen-a-gif","source":"base","split":"train"}
+{"text":"fazer um gif animado com fotos","intent":"tool:imagen-a-gif","source":"base","split":"train"}
+{"text":"juntar fotos num gif","intent":"tool:imagen-a-gif","source":"base","split":"train"}
+{"text":"converter para avif","intent":"tool:imagen-a-avif","source":"base","split":"train"}
+{"text":"jpg para avif","intent":"tool:imagen-a-avif","source":"base","split":"train"}
+{"text":"png para avif","intent":"tool:imagen-a-avif","source":"base","split":"train"}
+{"text":"imagem para avif","intent":"tool:imagen-a-avif","source":"base","split":"train"}
+{"text":"formato avif","intent":"tool:imagen-a-avif","source":"base","split":"train"}
+{"text":"Converta imagens para AVIF","intent":"tool:imagen-a-avif","source":"base","split":"train"}
+{"text":"Como converter uma imagem para AVIF em 3 passos","intent":"tool:imagen-a-avif","source":"base","split":"train"}
+{"text":"Converta suas imagens para AVIF, o formato mais leve para a web, no navegador. Várias de uma vez, com transparência, grátis e sem enviar suas fotos.","intent":"tool:imagen-a-avif","source":"base","split":"train"}
+{"text":"salvar imagem em avif","intent":"tool:imagen-a-avif","source":"base","split":"train"}
+{"text":"formato avif para o meu site","intent":"tool:imagen-a-avif","source":"base","split":"train"}
+{"text":"criar favicon","intent":"tool:png-a-ico","source":"base","split":"train"}
+{"text":"png para ico","intent":"tool:png-a-ico","source":"base","split":"train"}
+{"text":"converter para ico","intent":"tool:png-a-ico","source":"base","split":"train"}
+{"text":"ícone para meu site","intent":"tool:png-a-ico","source":"base","split":"train"}
+{"text":"favicon.ico","intent":"tool:png-a-ico","source":"base","split":"train"}
+{"text":"PNG para ICO (favicon)","intent":"tool:png-a-ico","source":"base","split":"train"}
+{"text":"Crie um favicon .ico","intent":"tool:png-a-ico","source":"base","split":"train"}
+{"text":"Como criar um favicon .ico em 3 passos","intent":"tool:png-a-ico","source":"base","split":"train"}
+{"text":"Crie o favicon do seu site a partir de um PNG, JPG ou SVG: um .ico com tamanhos de 16 a 256 px, no navegador, grátis e sem enviar seu logo.","intent":"tool:png-a-ico","source":"base","split":"train"}
+{"text":"fazer o ícone do meu site","intent":"tool:png-a-ico","source":"base","split":"train"}
+{"text":"ícone .ico para página web","intent":"tool:png-a-ico","source":"base","split":"train"}
+{"text":"svg para png","intent":"tool:svg-a-png","source":"base","split":"train"}
+{"text":"converter svg","intent":"tool:svg-a-png","source":"base","split":"train"}
+{"text":"abrir arquivo svg","intent":"tool:svg-a-png","source":"base","split":"train"}
+{"text":"svg para imagem","intent":"tool:svg-a-png","source":"base","split":"train"}
+{"text":"logo svg para png","intent":"tool:svg-a-png","source":"base","split":"train"}
+{"text":"Converta SVG para PNG","intent":"tool:svg-a-png","source":"base","split":"train"}
+{"text":"Como converter um SVG para PNG em 3 passos","intent":"tool:svg-a-png","source":"base","split":"train"}
+{"text":"Converta seus desenhos e logos SVG para PNG em alta resolução, com fundo transparente, no navegador. Vários de uma vez, grátis e sem enviar arquivos.","intent":"tool:svg-a-png","source":"base","split":"train"}
+{"text":"transformar um logo svg em png","intent":"tool:svg-a-png","source":"base","split":"train"}
+{"text":"salvar svg como imagem png","intent":"tool:svg-a-png","source":"base","split":"train"}
+{"text":"tiff para jpg","intent":"tool:tiff-a-jpg","source":"base","split":"train"}
+{"text":"tif para jpg","intent":"tool:tiff-a-jpg","source":"base","split":"train"}
+{"text":"converter tiff","intent":"tool:tiff-a-jpg","source":"base","split":"train"}
+{"text":"abrir arquivo tif","intent":"tool:tiff-a-jpg","source":"base","split":"train"}
+{"text":"digitalização tiff","intent":"tool:tiff-a-jpg","source":"base","split":"train"}
+{"text":"Converta TIFF para JPG","intent":"tool:tiff-a-jpg","source":"base","split":"train"}
+{"text":"Como converter um TIFF para JPG em 3 passos","intent":"tool:tiff-a-jpg","source":"base","split":"train"}
+{"text":"Converta suas digitalizações e fotos TIFF para JPG no navegador, para abrir e enviar em qualquer lugar. Vários de uma vez, grátis e sem enviar arquivos.","intent":"tool:tiff-a-jpg","source":"base","split":"train"}
+{"text":"abrir um arquivo tif","intent":"tool:tiff-a-jpg","source":"base","split":"train"}
+{"text":"passar tif para jpeg","intent":"tool:tiff-a-jpg","source":"base","split":"train"}
+{"text":"agenda","intent":"agenda","source":"base","split":"train"}
+{"text":"calendário","intent":"agenda","source":"base","split":"train"}
+{"text":"lembrete de prova","intent":"agenda","source":"base","split":"train"}
+{"text":"anotar uma entrega","intent":"agenda","source":"base","split":"train"}
+{"text":"eventos","intent":"agenda","source":"base","split":"train"}
+{"text":"exportar para o outlook","intent":"agenda","source":"base","split":"train"}
+{"text":"arquivo ics","intent":"agenda","source":"base","split":"train"}
+{"text":"lembrar de uma aula","intent":"agenda","source":"base","split":"train"}
+{"text":"recibo","intent":"tool:cuenta-de-cobro","source":"base","split":"train"}
+{"text":"fazer um orçamento","intent":"tool:cuenta-de-cobro","source":"base","split":"train"}
+{"text":"recibo de pagamento","intent":"tool:cuenta-de-cobro","source":"base","split":"train"}
+{"text":"cobrar um serviço","intent":"tool:cuenta-de-cobro","source":"base","split":"train"}
+{"text":"modelo de recibo","intent":"tool:cuenta-de-cobro","source":"base","split":"train"}
+{"text":"orçamento em pdf","intent":"tool:cuenta-de-cobro","source":"base","split":"train"}
+{"text":"cobrança para autônomo","intent":"tool:cuenta-de-cobro","source":"base","split":"train"}
+{"text":"Recibo, orçamento e cobrança","intent":"tool:cuenta-de-cobro","source":"base","split":"train"}
+{"text":"Recibos e orçamentos em PDF","intent":"tool:cuenta-de-cobro","source":"base","split":"train"}
+{"text":"Como fazer um recibo em 3 passos","intent":"tool:cuenta-de-cobro","source":"base","split":"train"}
+{"text":"Faça seu recibo, orçamento ou cobrança em minutos: numeração, impostos e retenção, totais e assinatura, em PDF. Grátis e sem enviar seus dados.","intent":"tool:cuenta-de-cobro","source":"base","split":"train"}
+{"text":"fazer um recibo de prestação de serviço","intent":"tool:cuenta-de-cobro","source":"base","split":"train"}
+{"text":"cobrar um cliente como autônomo","intent":"tool:cuenta-de-cobro","source":"base","split":"train"}
+{"text":"orçamento para um cliente","intent":"tool:cuenta-de-cobro","source":"base","split":"train"}
+{"text":"currículo","intent":"tool:hoja-de-vida","source":"base","split":"train"}
+{"text":"fazer meu currículo","intent":"tool:hoja-de-vida","source":"base","split":"train"}
+{"text":"cv","intent":"tool:hoja-de-vida","source":"base","split":"train"}
+{"text":"currículo com foto","intent":"tool:hoja-de-vida","source":"base","split":"train"}
+{"text":"modelo de currículo","intent":"tool:hoja-de-vida","source":"base","split":"train"}
+{"text":"currículo em word","intent":"tool:hoja-de-vida","source":"base","split":"train"}
+{"text":"curriculum vitae","intent":"tool:hoja-de-vida","source":"base","split":"train"}
+{"text":"resume","intent":"tool:hoja-de-vida","source":"base","split":"train"}
+{"text":"Currículo em PDF ou Word","intent":"tool:hoja-de-vida","source":"base","split":"train"}
+{"text":"Seu currículo em PDF ou Word","intent":"tool:hoja-de-vida","source":"base","split":"train"}
+{"text":"Como fazer seu currículo em 3 passos","intent":"tool:hoja-de-vida","source":"base","split":"train"}
+{"text":"Faça seu currículo em minutos: modelo clássico (ATS) ou com foto, experiência, formação, habilidades e idiomas, em PDF ou Word. Grátis e sem cadastro.","intent":"tool:hoja-de-vida","source":"base","split":"train"}
+{"text":"currículo para mandar numa vaga","intent":"tool:hoja-de-vida","source":"base","split":"train"}
+{"text":"cv em pdf","intent":"tool:hoja-de-vida","source":"base","split":"train"}
+{"text":"áudio para texto","intent":"tool:audio-a-texto","source":"base","split":"train"}
+{"text":"transcrever áudio","intent":"tool:audio-a-texto","source":"base","split":"train"}
+{"text":"áudio do whatsapp para texto","intent":"tool:audio-a-texto","source":"base","split":"train"}
+{"text":"transcrever reunião","intent":"tool:audio-a-texto","source":"base","split":"train"}
+{"text":"vídeo para texto","intent":"tool:audio-a-texto","source":"base","split":"train"}
+{"text":"criar legendas","intent":"tool:audio-a-texto","source":"base","split":"train"}
+{"text":"legendas srt","intent":"tool:audio-a-texto","source":"base","split":"train"}
+{"text":"ditado por voz","intent":"tool:audio-a-texto","source":"base","split":"train"}
+{"text":"audio to text","intent":"tool:audio-a-texto","source":"base","split":"train"}
+{"text":"Áudio para texto (transcrição)","intent":"tool:audio-a-texto","source":"base","split":"train"}
+{"text":"Áudios e vídeos para texto","intent":"tool:audio-a-texto","source":"base","split":"train"}
+{"text":"Como passar um áudio para texto em 3 passos","intent":"tool:audio-a-texto","source":"base","split":"train"}
+{"text":"Transcreva áudios, reuniões, aulas e vídeos em texto e crie legendas SRT sem enviar o áudio: o reconhecimento de voz roda direto no seu navegador.","intent":"tool:audio-a-texto","source":"base","split":"train"}
+{"text":"passar um áudio do whatsapp pra texto","intent":"tool:audio-a-texto","source":"base","split":"train"}
+{"text":"transcrever uma gravação","intent":"tool:audio-a-texto","source":"base","split":"train"}
+{"text":"powerpoint para pdf","intent":"tool:powerpoint-a-pdf","source":"base","split":"train"}
+{"text":"converter pptx em pdf","intent":"tool:powerpoint-a-pdf","source":"base","split":"train"}
+{"text":"apresentação para pdf","intent":"tool:powerpoint-a-pdf","source":"base","split":"train"}
+{"text":"passar slides para pdf","intent":"tool:powerpoint-a-pdf","source":"base","split":"train"}
+{"text":"ppt para pdf","intent":"tool:powerpoint-a-pdf","source":"base","split":"train"}
+{"text":"salvar powerpoint como pdf","intent":"tool:powerpoint-a-pdf","source":"base","split":"train"}
+{"text":"powerpoint to pdf","intent":"tool:powerpoint-a-pdf","source":"base","split":"train"}
+{"text":"Apresentações .pptx para PDF","intent":"tool:powerpoint-a-pdf","source":"base","split":"train"}
+{"text":"Como converter PowerPoint em PDF em 3 passos","intent":"tool:powerpoint-a-pdf","source":"base","split":"train"}
+{"text":"Converta uma apresentação do PowerPoint (.pptx) em PDF, uma página por slide, com texto, imagens, formas e tabelas. Grátis e sem enviar o arquivo.","intent":"tool:powerpoint-a-pdf","source":"base","split":"train"}
+{"text":"salvar os slides em pdf","intent":"tool:powerpoint-a-pdf","source":"base","split":"train"}
+{"text":"mandar a apresentação em pdf","intent":"tool:powerpoint-a-pdf","source":"base","split":"train"}
+{"text":"pdf para powerpoint","intent":"tool:pdf-a-powerpoint","source":"base","split":"train"}
+{"text":"converter pdf em pptx","intent":"tool:pdf-a-powerpoint","source":"base","split":"train"}
+{"text":"pdf para slides","intent":"tool:pdf-a-powerpoint","source":"base","split":"train"}
+{"text":"pdf para ppt","intent":"tool:pdf-a-powerpoint","source":"base","split":"train"}
+{"text":"apresentar um pdf","intent":"tool:pdf-a-powerpoint","source":"base","split":"train"}
+{"text":"transformar pdf em apresentação","intent":"tool:pdf-a-powerpoint","source":"base","split":"train"}
+{"text":"pdf to powerpoint","intent":"tool:pdf-a-powerpoint","source":"base","split":"train"}
+{"text":"Cada página, um slide","intent":"tool:pdf-a-powerpoint","source":"base","split":"train"}
+{"text":"Como converter um PDF em PowerPoint em 3 passos","intent":"tool:pdf-a-powerpoint","source":"base","split":"train"}
+{"text":"Transforme cada página de um PDF em um slide do PowerPoint (.pptx), pronto para apresentar ou adicionar notas. Grátis, sem cadastro e sem enviar o arquivo.","intent":"tool:pdf-a-powerpoint","source":"base","split":"train"}
+{"text":"transformar um pdf em slides","intent":"tool:pdf-a-powerpoint","source":"base","split":"train"}
+{"text":"pdf para apresentação editável","intent":"tool:pdf-a-powerpoint","source":"base","split":"train"}
+{"text":"csv para excel","intent":"tool:csv-a-excel","source":"base","split":"train"}
+{"text":"converter csv em xlsx","intent":"tool:csv-a-excel","source":"base","split":"train"}
+{"text":"abrir csv no excel","intent":"tool:csv-a-excel","source":"base","split":"train"}
+{"text":"csv com acentos estranhos","intent":"tool:csv-a-excel","source":"base","split":"train"}
+{"text":"csv para planilha","intent":"tool:csv-a-excel","source":"base","split":"train"}
+{"text":"importar csv no excel","intent":"tool:csv-a-excel","source":"base","split":"train"}
+{"text":"csv to excel","intent":"tool:csv-a-excel","source":"base","split":"train"}
+{"text":"Dados CSV em uma planilha .xlsx","intent":"tool:csv-a-excel","source":"base","split":"train"}
+{"text":"Como converter CSV em Excel em 3 passos","intent":"tool:csv-a-excel","source":"base","split":"train"}
+{"text":"Converta um arquivo CSV em uma planilha do Excel (.xlsx) com colunas separadas, números como números e acentos corretos. Grátis e sem enviar o arquivo.","intent":"tool:csv-a-excel","source":"base","split":"train"}
+{"text":"abrir um csv no excel sem bagunçar","intent":"tool:csv-a-excel","source":"base","split":"train"}
+{"text":"transformar csv em xlsx","intent":"tool:csv-a-excel","source":"base","split":"train"}
+{"text":"excel para csv","intent":"tool:excel-a-csv","source":"base","split":"train"}
+{"text":"converter xlsx em csv","intent":"tool:excel-a-csv","source":"base","split":"train"}
+{"text":"exportar excel para csv","intent":"tool:excel-a-csv","source":"base","split":"train"}
+{"text":"csv separado por ponto e vírgula","intent":"tool:excel-a-csv","source":"base","split":"train"}
+{"text":"salvar excel como csv","intent":"tool:excel-a-csv","source":"base","split":"train"}
+{"text":"planilha para csv","intent":"tool:excel-a-csv","source":"base","split":"train"}
+{"text":"excel to csv","intent":"tool:excel-a-csv","source":"base","split":"train"}
+{"text":"Planilhas .xlsx para CSV","intent":"tool:excel-a-csv","source":"base","split":"train"}
+{"text":"Como converter Excel em CSV em 3 passos","intent":"tool:excel-a-csv","source":"base","split":"train"}
+{"text":"Exporte as planilhas de uma pasta de trabalho do Excel (.xlsx) para CSV com vírgula, ponto e vírgula ou tabulação, em UTF-8 com acentos corretos. Grátis.","intent":"tool:excel-a-csv","source":"base","split":"train"}
+{"text":"exportar uma planilha para csv","intent":"tool:excel-a-csv","source":"base","split":"train"}
+{"text":"salvar o excel como csv","intent":"tool:excel-a-csv","source":"base","split":"train"}
+{"text":"contar palavras","intent":"tool:contador-de-palabras","source":"base","split":"train"}
+{"text":"contador de palavras","intent":"tool:contador-de-palabras","source":"base","split":"train"}
+{"text":"contar caracteres","intent":"tool:contador-de-palabras","source":"base","split":"train"}
+{"text":"quantas palavras tem","intent":"tool:contador-de-palabras","source":"base","split":"train"}
+{"text":"contador de caracteres","intent":"tool:contador-de-palabras","source":"base","split":"train"}
+{"text":"tempo de leitura","intent":"tool:contador-de-palabras","source":"base","split":"train"}
+{"text":"caracteres sem espaços","intent":"tool:contador-de-palabras","source":"base","split":"train"}
+{"text":"word counter","intent":"tool:contador-de-palabras","source":"base","split":"train"}
+{"text":"Contador de palavras e caracteres","intent":"tool:contador-de-palabras","source":"base","split":"train"}
+{"text":"Palavras, caracteres e tempo de leitura","intent":"tool:contador-de-palabras","source":"base","split":"train"}
+{"text":"Como contar as palavras de um texto em 3 passos","intent":"tool:contador-de-palabras","source":"base","split":"train"}
+{"text":"Conte palavras, caracteres com e sem espaços, frases e parágrafos, e calcule o tempo de leitura do seu texto na hora. Grátis e sem enviar o seu texto.","intent":"tool:contador-de-palabras","source":"base","split":"train"}
+{"text":"quantas palavras tem minha redação","intent":"tool:contador-de-palabras","source":"base","split":"train"}
+{"text":"contar letras de um texto","intent":"tool:contador-de-palabras","source":"base","split":"train"}
+{"text":"comparar textos","intent":"tool:comparar-textos","source":"base","split":"train"}
+{"text":"diferenças entre dois textos","intent":"tool:comparar-textos","source":"base","split":"train"}
+{"text":"comparar duas versões","intent":"tool:comparar-textos","source":"base","split":"train"}
+{"text":"encontrar mudanças em um texto","intent":"tool:comparar-textos","source":"base","split":"train"}
+{"text":"diff de texto","intent":"tool:comparar-textos","source":"base","split":"train"}
+{"text":"comparar documentos de texto","intent":"tool:comparar-textos","source":"base","split":"train"}
+{"text":"compare texts","intent":"tool:comparar-textos","source":"base","split":"train"}
+{"text":"Adições e remoções, marcadas","intent":"tool:comparar-textos","source":"base","split":"train"}
+{"text":"Como comparar dois textos em 3 passos","intent":"tool:comparar-textos","source":"base","split":"train"}
+{"text":"Cole duas versões de um texto e veja na hora o que foi adicionado e o que foi removido, palavra por palavra ou linha por linha. Grátis e sem enviar textos.","intent":"tool:comparar-textos","source":"base","split":"train"}
+{"text":"ver o que mudou entre dois parágrafos","intent":"tool:comparar-textos","source":"base","split":"train"}
+{"text":"diferença entre duas versões de um texto","intent":"tool:comparar-textos","source":"base","split":"train"}
+{"text":"gerar senha","intent":"tool:generador-de-contrasenas","source":"base","split":"train"}
+{"text":"gerador de senhas","intent":"tool:generador-de-contrasenas","source":"base","split":"train"}
+{"text":"senha segura","intent":"tool:generador-de-contrasenas","source":"base","split":"train"}
+{"text":"criar uma senha","intent":"tool:generador-de-contrasenas","source":"base","split":"train"}
+{"text":"senha aleatória","intent":"tool:generador-de-contrasenas","source":"base","split":"train"}
+{"text":"senha forte","intent":"tool:generador-de-contrasenas","source":"base","split":"train"}
+{"text":"password generator","intent":"tool:generador-de-contrasenas","source":"base","split":"train"}
+{"text":"Gerador de senhas seguras","intent":"tool:generador-de-contrasenas","source":"base","split":"train"}
+{"text":"Senhas fortes e aleatórias","intent":"tool:generador-de-contrasenas","source":"base","split":"train"}
+{"text":"Como criar uma senha segura em 3 passos","intent":"tool:generador-de-contrasenas","source":"base","split":"train"}
+{"text":"Crie senhas fortes e aleatórias com letras, números e símbolos, do tamanho que quiser. São geradas no seu navegador e não são salvas nem enviadas.","intent":"tool:generador-de-contrasenas","source":"base","split":"train"}
+{"text":"criar uma senha forte","intent":"tool:generador-de-contrasenas","source":"base","split":"train"}
+{"text":"inventar uma senha difícil","intent":"tool:generador-de-contrasenas","source":"base","split":"train"}
+{"text":"imagem para texto","intent":"tool:imagen-a-texto","source":"base","split":"train"}
+{"text":"extrair texto de uma foto","intent":"tool:imagen-a-texto","source":"base","split":"train"}
+{"text":"copiar texto de uma imagem","intent":"tool:imagen-a-texto","source":"base","split":"train"}
+{"text":"ocr de imagem","intent":"tool:imagen-a-texto","source":"base","split":"train"}
+{"text":"foto para texto","intent":"tool:imagen-a-texto","source":"base","split":"train"}
+{"text":"captura para texto","intent":"tool:imagen-a-texto","source":"base","split":"train"}
+{"text":"imagem para word","intent":"tool:imagen-a-texto","source":"base","split":"train"}
+{"text":"converter foto em texto","intent":"tool:imagen-a-texto","source":"base","split":"train"}
+{"text":"image to text","intent":"tool:imagen-a-texto","source":"base","split":"train"}
+{"text":"Imagem para texto (OCR)","intent":"tool:imagen-a-texto","source":"base","split":"train"}
+{"text":"Copie o texto de qualquer foto","intent":"tool:imagen-a-texto","source":"base","split":"train"}
+{"text":"Como passar uma imagem para texto em 3 passos","intent":"tool:imagen-a-texto","source":"base","split":"train"}
+{"text":"Extraia o texto de fotos, capturas e documentos digitalizados para copiar, editar ou salvar em Word ou .txt. Grátis, sem cadastro e sem enviar imagens.","intent":"tool:imagen-a-texto","source":"base","split":"train"}
+{"text":"copiar o texto de uma foto","intent":"tool:imagen-a-texto","source":"base","split":"train"}
+{"text":"pegar as letras de um print","intent":"tool:imagen-a-texto","source":"base","split":"train"}
+{"text":"remover metadados","intent":"tool:quitar-metadatos","source":"base","split":"train"}
+{"text":"apagar metadados","intent":"tool:quitar-metadatos","source":"base","split":"train"}
+{"text":"remover exif","intent":"tool:quitar-metadatos","source":"base","split":"train"}
+{"text":"tirar localização da foto","intent":"tool:quitar-metadatos","source":"base","split":"train"}
+{"text":"apagar gps da foto","intent":"tool:quitar-metadatos","source":"base","split":"train"}
+{"text":"remover autor do pdf","intent":"tool:quitar-metadatos","source":"base","split":"train"}
+{"text":"metadados do word","intent":"tool:quitar-metadatos","source":"base","split":"train"}
+{"text":"dados ocultos de um arquivo","intent":"tool:quitar-metadatos","source":"base","split":"train"}
+{"text":"remove metadata","intent":"tool:quitar-metadatos","source":"base","split":"train"}
+{"text":"Remover metadados (EXIF, GPS e autor)","intent":"tool:quitar-metadatos","source":"base","split":"train"}
+{"text":"Apague os dados ocultos antes de compartilhar","intent":"tool:quitar-metadatos","source":"base","split":"train"}
+{"text":"Como remover metadados em 3 passos","intent":"tool:quitar-metadatos","source":"base","split":"train"}
+{"text":"Veja e apague os dados ocultos dos seus arquivos: localização GPS e câmera das fotos, autor e datas de PDF, Word e Excel. Grátis e sem enviar nada.","intent":"tool:quitar-metadatos","source":"base","split":"train"}
+{"text":"tirar a localização de uma foto antes de postar","intent":"tool:quitar-metadatos","source":"base","split":"train"}
+{"text":"apagar o autor de um documento","intent":"tool:quitar-metadatos","source":"base","split":"train"}
+{"text":"informações escondidas de uma foto","intent":"tool:quitar-metadatos","source":"base","split":"train"}
+{"text":"video para mp3","intent":"tool:video-a-mp3","source":"base","split":"train"}
+{"text":"extrair audio de video","intent":"tool:video-a-mp3","source":"base","split":"train"}
+{"text":"tirar o audio de um video","intent":"tool:video-a-mp3","source":"base","split":"train"}
+{"text":"converter video para mp3","intent":"tool:video-a-mp3","source":"base","split":"train"}
+{"text":"converter audio para mp3","intent":"tool:video-a-mp3","source":"base","split":"train"}
+{"text":"mp4 para mp3","intent":"tool:video-a-mp3","source":"base","split":"train"}
+{"text":"m4a para mp3","intent":"tool:video-a-mp3","source":"base","split":"train"}
+{"text":"video to mp3","intent":"tool:video-a-mp3","source":"base","split":"train"}
+{"text":"Vídeo para MP3: extrair o áudio","intent":"tool:video-a-mp3","source":"base","split":"train"}
+{"text":"O áudio do seu vídeo em MP3","intent":"tool:video-a-mp3","source":"base","split":"train"}
+{"text":"Como transformar um vídeo em MP3 em 3 passos","intent":"tool:video-a-mp3","source":"base","split":"train"}
+{"text":"Extraia o áudio de um vídeo em MP3, M4A, WAV ou OGG, ou converta um áudio para outro formato. Grátis, sem cadastro e sem enviar seus arquivos.","intent":"tool:video-a-mp3","source":"base","split":"train"}
+{"text":"tirar a música de um vídeo","intent":"tool:video-a-mp3","source":"base","split":"train"}
+{"text":"ficar só com o som do vídeo","intent":"tool:video-a-mp3","source":"base","split":"train"}
+{"text":"converter video","intent":"tool:convertir-video","source":"base","split":"train"}
+{"text":"mov para mp4","intent":"tool:convertir-video","source":"base","split":"train"}
+{"text":"webm para mp4","intent":"tool:convertir-video","source":"base","split":"train"}
+{"text":"mkv para mp4","intent":"tool:convertir-video","source":"base","split":"train"}
+{"text":"video para mp4","intent":"tool:convertir-video","source":"base","split":"train"}
+{"text":"tirar o som de um video","intent":"tool:convertir-video","source":"base","split":"train"}
+{"text":"convert video","intent":"tool:convertir-video","source":"base","split":"train"}
+{"text":"Converter vídeo para MP4 ou WebM","intent":"tool:convertir-video","source":"base","split":"train"}
+{"text":"Seu vídeo em MP4 ou WebM","intent":"tool:convertir-video","source":"base","split":"train"}
+{"text":"Como converter um vídeo em 3 passos","intent":"tool:convertir-video","source":"base","split":"train"}
+{"text":"Converta vídeos MOV, WebM ou MKV para MP4 (ou WebM) no seu navegador, com ou sem som. Grátis, sem marca d'água e sem enviar seus arquivos.","intent":"tool:convertir-video","source":"base","split":"train"}
+{"text":"o vídeo não roda no outro celular","intent":"tool:convertir-video","source":"base","split":"train"}
+{"text":"mudar o formato de um vídeo","intent":"tool:convertir-video","source":"base","split":"train"}
+{"text":"cortar video","intent":"tool:recortar-audio-video","source":"base","split":"train"}
+{"text":"recortar video","intent":"tool:recortar-audio-video","source":"base","split":"train"}
+{"text":"cortar audio","intent":"tool:recortar-audio-video","source":"base","split":"train"}
+{"text":"cortar uma musica","intent":"tool:recortar-audio-video","source":"base","split":"train"}
+{"text":"cortar mensagem de voz","intent":"tool:recortar-audio-video","source":"base","split":"train"}
+{"text":"cortar mp3","intent":"tool:recortar-audio-video","source":"base","split":"train"}
+{"text":"encurtar video","intent":"tool:recortar-audio-video","source":"base","split":"train"}
+{"text":"trim video","intent":"tool:recortar-audio-video","source":"base","split":"train"}
+{"text":"Cortar áudio ou vídeo","intent":"tool:recortar-audio-video","source":"base","split":"train"}
+{"text":"Corte o início e o fim","intent":"tool:recortar-audio-video","source":"base","split":"train"}
+{"text":"Como cortar um vídeo ou um áudio em 3 passos","intent":"tool:recortar-audio-video","source":"base","split":"train"}
+{"text":"Corte o início e o fim de um vídeo ou áudio (MP4, MOV, WebM, MP3, M4A, WAV) com precisão de um décimo de segundo, no navegador. Grátis e sem cadastro.","intent":"tool:recortar-audio-video","source":"base","split":"train"}
+{"text":"cortar um trecho de um vídeo","intent":"tool:recortar-audio-video","source":"base","split":"train"}
+{"text":"cortar uma música ou áudio","intent":"tool:recortar-audio-video","source":"base","split":"train"}
+{"text":"tirar o começo de um vídeo","intent":"tool:recortar-audio-video","source":"base","split":"train"}
+{"text":"comprimir video","intent":"tool:comprimir-video","source":"base","split":"train"}
+{"text":"diminuir tamanho de video","intent":"tool:comprimir-video","source":"base","split":"train"}
+{"text":"deixar video mais leve","intent":"tool:comprimir-video","source":"base","split":"train"}
+{"text":"video para whatsapp","intent":"tool:comprimir-video","source":"base","split":"train"}
+{"text":"reduzir video","intent":"tool:comprimir-video","source":"base","split":"train"}
+{"text":"comprimir mp4","intent":"tool:comprimir-video","source":"base","split":"train"}
+{"text":"compress video","intent":"tool:comprimir-video","source":"base","split":"train"}
+{"text":"Vídeos mais leves, em MP4","intent":"tool:comprimir-video","source":"base","split":"train"}
+{"text":"Como comprimir um vídeo em 3 passos","intent":"tool:comprimir-video","source":"base","split":"train"}
+{"text":"Diminua o tamanho de um vídeo no navegador: escolha a compressão e a resolução (1080p, 720p ou 480p) e baixe em MP4. Grátis e sem enviar o arquivo.","intent":"tool:comprimir-video","source":"base","split":"train"}
+{"text":"o vídeo é pesado demais pro whatsapp","intent":"tool:comprimir-video","source":"base","split":"train"}
+{"text":"diminuir o tamanho de um vídeo","intent":"tool:comprimir-video","source":"base","split":"train"}
+{"text":"contato","intent":"contacto","source":"base","split":"train"}
+{"text":"suporte","intent":"contacto","source":"base","split":"train"}
+{"text":"falar com alguém","intent":"contacto","source":"base","split":"train"}
+{"text":"tenho um problema","intent":"contacto","source":"base","split":"train"}
+{"text":"relatar um erro","intent":"contacto","source":"base","split":"train"}
+{"text":"Juntar PDF","intent":"tool:unir-pdf","source":"base","split":"train"}
+{"text":"Combine vários PDFs em um","intent":"tool:unir-pdf","source":"base","split":"train"}
+{"text":"Como juntar PDFs em 3 passos","intent":"tool:unir-pdf","source":"base","split":"train"}
+{"text":"Junte vários PDFs em um só pelo navegador. Grátis, sem cadastro e sem enviar seus arquivos: tudo é processado no seu aparelho.","intent":"tool:unir-pdf","source":"base","split":"train"}
+{"text":"colocar vários documentos num arquivo só","intent":"tool:unir-pdf","source":"base","split":"train"}
+{"text":"juntar o rg e o comprovante num pdf","intent":"tool:unir-pdf","source":"base","split":"train"}
+{"text":"mandar tudo num pdf só","intent":"tool:unir-pdf","source":"base","split":"train"}
+{"text":"pediram todos os documentos em um único arquivo","intent":"tool:unir-pdf","source":"base","split":"train"}
+{"text":"Dividir PDF","intent":"tool:dividir-pdf","source":"base","split":"train"}
+{"text":"Extraia ou separe páginas","intent":"tool:dividir-pdf","source":"base","split":"train"}
+{"text":"Como dividir um PDF em 3 passos","intent":"tool:dividir-pdf","source":"base","split":"train"}
+{"text":"Separe um PDF em vários arquivos ou extraia só as páginas de que precisa. Grátis, sem cadastro e sem enviar o documento.","intent":"tool:dividir-pdf","source":"base","split":"train"}
+{"text":"tirar uma página de um pdf","intent":"tool:dividir-pdf","source":"base","split":"train"}
+{"text":"ficar só com algumas páginas","intent":"tool:dividir-pdf","source":"base","split":"train"}
+{"text":"separar as folhas de um pdf","intent":"tool:dividir-pdf","source":"base","split":"train"}
+{"text":"apagar páginas de um pdf","intent":"tool:dividir-pdf","source":"base","split":"train"}
+{"text":"Girar PDF","intent":"tool:rotar-pdf","source":"base","split":"train"}
+{"text":"Endireite páginas giradas","intent":"tool:rotar-pdf","source":"base","split":"train"}
+{"text":"Como girar um PDF em 3 passos","intent":"tool:rotar-pdf","source":"base","split":"train"}
+{"text":"Gire as páginas de um PDF que ficaram de lado ou de cabeça para baixo. Gire uma página ou todas, grátis e sem enviar o arquivo.","intent":"tool:rotar-pdf","source":"base","split":"train"}
+{"text":"o pdf ficou de cabeça pra baixo","intent":"tool:rotar-pdf","source":"base","split":"train"}
+{"text":"o pdf escaneado saiu de lado","intent":"tool:rotar-pdf","source":"base","split":"train"}
+{"text":"páginas do pdf viradas","intent":"tool:rotar-pdf","source":"base","split":"train"}
+{"text":"Digitalizar documento","intent":"tool:escanear-documento","source":"base","split":"train"}
+{"text":"Foto → PDF limpo","intent":"tool:escanear-documento","source":"base","split":"train"}
+{"text":"Como digitalizar um documento em 3 passos","intent":"tool:escanear-documento","source":"base","split":"train"}
+{"text":"Transforme fotos de documentos em um PDF com cara de digitalizado: detecta a folha, corrige a perspectiva e clareia o papel. Várias páginas e OCR opcional. Sem instalar nada.","intent":"tool:escanear-documento","source":"base","split":"train"}
+{"text":"escanear pelo celular","intent":"tool:escanear-documento","source":"base","split":"train"}
+{"text":"tirar foto de um documento e ficar como escaneado","intent":"tool:escanear-documento","source":"base","split":"train"}
+{"text":"digitalizar papéis sem scanner","intent":"tool:escanear-documento","source":"base","split":"train"}
+{"text":"Preencher formulário PDF","intent":"tool:llenar-formulario-pdf","source":"base","split":"train"}
+{"text":"Complete PDFs preenchíveis","intent":"tool:llenar-formulario-pdf","source":"base","split":"train"}
+{"text":"Como preencher um formulário PDF em 3 passos","intent":"tool:llenar-formulario-pdf","source":"base","split":"train"}
+{"text":"Preencha os campos de um formulário PDF pelo navegador: textos, caixas, opções e listas, com a página à vista. Nivele-o para enviar. Grátis e sem enviar o arquivo.","intent":"tool:llenar-formulario-pdf","source":"base","split":"train"}
+{"text":"preencher uma ficha sem imprimir","intent":"tool:llenar-formulario-pdf","source":"base","split":"train"}
+{"text":"escrever nos campos de um pdf","intent":"tool:llenar-formulario-pdf","source":"base","split":"train"}
+{"text":"marcar as caixinhas de um formulário","intent":"tool:llenar-formulario-pdf","source":"base","split":"train"}
+{"text":"Editar PDF","intent":"tool:editar-pdf","source":"base","split":"train"}
+{"text":"Texto, imagens e formas","intent":"tool:editar-pdf","source":"base","split":"train"}
+{"text":"Como editar um PDF em 3 passos","intent":"tool:editar-pdf","source":"base","split":"train"}
+{"text":"Escreva sobre um PDF, adicione imagens, retângulos e círculos, destaque texto ou cubra o que não quer que apareça. Grátis, sem cadastro e sem enviar o arquivo.","intent":"tool:editar-pdf","source":"base","split":"train"}
+{"text":"corrigir uma informação num pdf","intent":"tool:editar-pdf","source":"base","split":"train"}
+{"text":"escrever em cima de um pdf","intent":"tool:editar-pdf","source":"base","split":"train"}
+{"text":"mudar um texto de um pdf","intent":"tool:editar-pdf","source":"base","split":"train"}
+{"text":"Extrair imagens de um PDF","intent":"tool:extraer-imagenes-pdf","source":"base","split":"train"}
+{"text":"Fotos em qualidade original","intent":"tool:extraer-imagenes-pdf","source":"base","split":"train"}
+{"text":"Como extrair as imagens de um PDF em 3 passos","intent":"tool:extraer-imagenes-pdf","source":"base","split":"train"}
+{"text":"Tire todas as fotos e gráficos de um PDF com a resolução original: os JPEG saem idênticos e os demais como PNG. Baixe um por um ou em ZIP, sem enviar o arquivo.","intent":"tool:extraer-imagenes-pdf","source":"base","split":"train"}
+{"text":"tirar as fotos que estão dentro de um pdf","intent":"tool:extraer-imagenes-pdf","source":"base","split":"train"}
+{"text":"salvar as figuras de um pdf","intent":"tool:extraer-imagenes-pdf","source":"base","split":"train"}
+{"text":"Comparar PDF","intent":"tool:comparar-pdf","source":"base","split":"train"}
+{"text":"O que mudou entre duas versões","intent":"tool:comparar-pdf","source":"base","split":"train"}
+{"text":"Como comparar dois PDFs em 3 passos","intent":"tool:comparar-pdf","source":"base","split":"train"}
+{"text":"Compare duas versões de um PDF e veja palavra por palavra o que foi adicionado e removido, com a página de cada mudança. Grátis e sem enviar os arquivos.","intent":"tool:comparar-pdf","source":"base","split":"train"}
+{"text":"ver o que alteraram no arquivo revisado","intent":"tool:comparar-pdf","source":"base","split":"train"}
+{"text":"achar as diferenças entre dois pdf","intent":"tool:comparar-pdf","source":"base","split":"train"}
+{"text":"Ocultar dados do PDF","intent":"tool:censurar-pdf","source":"base","split":"train"}
+{"text":"Elimine dados sensíveis","intent":"tool:censurar-pdf","source":"base","split":"train"}
+{"text":"Como ocultar dados de um PDF em 3 passos","intent":"tool:censurar-pdf","source":"base","split":"train"}
+{"text":"Cubra nomes, documentos, telefones ou e-mails em um PDF e elimine-os de verdade, não só com um retângulo por cima. Busque e marque tudo de uma vez. Grátis e sem enviar o arquivo.","intent":"tool:censurar-pdf","source":"base","split":"train"}
+{"text":"esconder meu cpf num pdf","intent":"tool:censurar-pdf","source":"base","split":"train"}
+{"text":"riscar dados pessoais de um pdf","intent":"tool:censurar-pdf","source":"base","split":"train"}
+{"text":"Assinar PDF","intent":"tool:firmar-pdf","source":"base","split":"train"}
+{"text":"Desenhe ou envie sua assinatura","intent":"tool:firmar-pdf","source":"base","split":"train"}
+{"text":"Como assinar um PDF em 3 passos","intent":"tool:firmar-pdf","source":"base","split":"train"}
+{"text":"Assine um PDF pelo navegador: desenhe sua assinatura com o dedo ou o mouse, digite-a ou envie uma foto, e coloque-a onde quiser. Grátis e sem enviar o arquivo.","intent":"tool:firmar-pdf","source":"base","split":"train"}
+{"text":"assinar um contrato sem imprimir","intent":"tool:firmar-pdf","source":"base","split":"train"}
+{"text":"assinar com o dedo no celular","intent":"tool:firmar-pdf","source":"base","split":"train"}
+{"text":"Cortar PDF","intent":"tool:recortar-pdf","source":"base","split":"train"}
+{"text":"Remova margens ou deixe uma área","intent":"tool:recortar-pdf","source":"base","split":"train"}
+{"text":"Como cortar um PDF em 3 passos","intent":"tool:recortar-pdf","source":"base","split":"train"}
+{"text":"Corte as páginas de um PDF: remova as margens em branco com um toque ou escolha à mão a área que quer manter. Grátis e sem enviar o arquivo.","intent":"tool:recortar-pdf","source":"base","split":"train"}
+{"text":"tirar as bordas brancas de um pdf","intent":"tool:recortar-pdf","source":"base","split":"train"}
+{"text":"aparar a página do pdf","intent":"tool:recortar-pdf","source":"base","split":"train"}
+{"text":"Comprimir PDF","intent":"tool:comprimir-pdf","source":"base","split":"train"}
+{"text":"Reduza o tamanho de um PDF","intent":"tool:comprimir-pdf","source":"base","split":"train"}
+{"text":"Como comprimir um PDF em 3 passos","intent":"tool:comprimir-pdf","source":"base","split":"train"}
+{"text":"Reduza o tamanho de um PDF pelo navegador: sem perda de qualidade ou ao máximo para digitalizações. Grátis, sem cadastro e sem enviar seu arquivo.","intent":"tool:comprimir-pdf","source":"base","split":"train"}
+{"text":"o pdf tá muito pesado pra enviar","intent":"tool:comprimir-pdf","source":"base","split":"train"}
+{"text":"o site diz que o arquivo é grande demais","intent":"tool:comprimir-pdf","source":"base","split":"train"}
+{"text":"não consigo anexar o pdf por causa do tamanho","intent":"tool:comprimir-pdf","source":"base","split":"train"}
+{"text":"deixar o pdf com menos de 2 mb","intent":"tool:comprimir-pdf","source":"base","split":"train"}
+{"text":"diminuir os mb de um pdf","intent":"tool:comprimir-pdf","source":"base","split":"train"}
+{"text":"o e-mail não deixa anexar o pdf","intent":"tool:comprimir-pdf","source":"base","split":"train"}
+{"text":"Proteger PDF com senha","intent":"tool:proteger-pdf","source":"base","split":"train"}
+{"text":"Coloque senha em um PDF","intent":"tool:proteger-pdf","source":"base","split":"train"}
+{"text":"Como proteger um PDF com senha em 3 passos","intent":"tool:proteger-pdf","source":"base","split":"train"}
+{"text":"Coloque senha em um PDF com criptografia AES-256 e decida se pode ser impresso, copiado ou modificado. Grátis, sem cadastro e sem enviar o arquivo.","intent":"tool:proteger-pdf","source":"base","split":"train"}
+{"text":"ninguém abrir meu pdf sem senha","intent":"tool:proteger-pdf","source":"base","split":"train"}
+{"text":"Desbloquear PDF","intent":"tool:desbloquear-pdf","source":"base","split":"train"}
+{"text":"Tire a senha de um PDF","intent":"tool:desbloquear-pdf","source":"base","split":"train"}
+{"text":"Como desbloquear um PDF em 3 passos","intent":"tool:desbloquear-pdf","source":"base","split":"train"}
+{"text":"Tire a senha ou as restrições de impressão e cópia de um PDF cuja senha você conhece. Grátis, sem cadastro e sem enviar o arquivo.","intent":"tool:desbloquear-pdf","source":"base","split":"train"}
+{"text":"o pdf pede senha e eu sei qual é","intent":"tool:desbloquear-pdf","source":"base","split":"train"}
+{"text":"tirar a senha de um pdf que me mandaram","intent":"tool:desbloquear-pdf","source":"base","split":"train"}
+{"text":"Reparar PDF","intent":"tool:reparar-pdf","source":"base","split":"train"}
+{"text":"Recupere PDFs que não abrem","intent":"tool:reparar-pdf","source":"base","split":"train"}
+{"text":"Como reparar um PDF em 3 passos","intent":"tool:reparar-pdf","source":"base","split":"train"}
+{"text":"Recupere PDFs danificados que não abrem ou dão erro: reconstrói a estrutura interna pelo navegador. Grátis, sem cadastro e sem enviar o arquivo.","intent":"tool:reparar-pdf","source":"base","split":"train"}
+{"text":"o pdf abre em branco","intent":"tool:reparar-pdf","source":"base","split":"train"}
+{"text":"o pdf fica preto ou dá erro","intent":"tool:reparar-pdf","source":"base","split":"train"}
+{"text":"consertar um pdf corrompido","intent":"tool:reparar-pdf","source":"base","split":"train"}
+{"text":"PDF para PDF/A","intent":"tool:pdf-a-pdfa","source":"base","split":"train"}
+{"text":"Formato de arquivamento de longo prazo","intent":"tool:pdf-a-pdfa","source":"base","split":"train"}
+{"text":"Como converter um PDF para PDF/A em 3 passos","intent":"tool:pdf-a-pdfa","source":"base","split":"train"}
+{"text":"Converta um PDF para o formato de arquivamento PDF/A-2b exigido por órgãos públicos, tribunais e universidades: fontes e cores incluídas. Grátis, sem cadastro e sem enviar o arquivo.","intent":"tool:pdf-a-pdfa","source":"base","split":"train"}
+{"text":"o tribunal pede pdf/a","intent":"tool:pdf-a-pdfa","source":"base","split":"train"}
+{"text":"pdf para peticionamento eletrônico ou arquivo","intent":"tool:pdf-a-pdfa","source":"base","split":"train"}
+{"text":"Comprimir imagem","intent":"tool:comprimir-imagen","source":"base","split":"train"}
+{"text":"Fotos mais leves","intent":"tool:comprimir-imagen","source":"base","split":"train"}
+{"text":"Como comprimir imagens em 3 passos","intent":"tool:comprimir-imagen","source":"base","split":"train"}
+{"text":"Reduza o tamanho das suas fotos e imagens sem que se note: JPG, PNG e WebP, várias de uma vez. Grátis, sem cadastro e sem enviar as imagens a nenhum servidor.","intent":"tool:comprimir-imagen","source":"base","split":"train"}
+{"text":"diminuir o tamanho de uma foto","intent":"tool:comprimir-imagen","source":"base","split":"train"}
+{"text":"a foto é pesada demais pro formulário","intent":"tool:comprimir-imagen","source":"base","split":"train"}
+{"text":"deixar uma foto com menos de 200 kb","intent":"tool:comprimir-imagen","source":"base","split":"train"}
+{"text":"o site não aceita a foto porque é muito pesada","intent":"tool:comprimir-imagen","source":"base","split":"train"}
+{"text":"Redimensionar imagem","intent":"tool:redimensionar-imagen","source":"base","split":"train"}
+{"text":"Mude o tamanho de fotos","intent":"tool:redimensionar-imagen","source":"base","split":"train"}
+{"text":"Como redimensionar imagens em 3 passos","intent":"tool:redimensionar-imagen","source":"base","split":"train"}
+{"text":"Mude o tamanho de uma ou várias imagens para os pixels exatos ou uma porcentagem, mantendo a proporção. Grátis e sem enviar as fotos.","intent":"tool:redimensionar-imagen","source":"base","split":"train"}
+{"text":"mudar as medidas de uma foto","intent":"tool:redimensionar-imagen","source":"base","split":"train"}
+{"text":"deixar a imagem com tantos pixels de largura","intent":"tool:redimensionar-imagen","source":"base","split":"train"}
+{"text":"Cortar imagem","intent":"tool:recortar-imagen","source":"base","split":"train"}
+{"text":"Livre ou em 1:1, 4:3, 16:9…","intent":"tool:recortar-imagen","source":"base","split":"train"}
+{"text":"Como cortar uma imagem em 3 passos","intent":"tool:recortar-imagen","source":"base","split":"train"}
+{"text":"Corte uma foto arrastando o retângulo ou com uma proporção fixa (quadrada para perfil, 16:9 para capas). Grátis, rápido e sem enviar a imagem.","intent":"tool:recortar-imagen","source":"base","split":"train"}
+{"text":"deixar a foto quadrada","intent":"tool:recortar-imagen","source":"base","split":"train"}
+{"text":"aparar as bordas de uma foto","intent":"tool:recortar-imagen","source":"base","split":"train"}
+{"text":"cortar um pedaço da foto","intent":"tool:recortar-imagen","source":"base","split":"train"}
+{"text":"Girar e espelhar imagem","intent":"tool:rotar-imagen","source":"base","split":"train"}
+{"text":"Gire 90° ou espelhe","intent":"tool:rotar-imagen","source":"base","split":"train"}
+{"text":"Como girar uma imagem em 3 passos","intent":"tool:rotar-imagen","source":"base","split":"train"}
+{"text":"Gire fotos 90° para a esquerda ou para a direita, ou espelhe-as, uma ou várias de uma vez. Grátis e sem enviar as imagens.","intent":"tool:rotar-imagen","source":"base","split":"train"}
+{"text":"a foto ficou deitada","intent":"tool:rotar-imagen","source":"base","split":"train"}
+{"text":"endireitar uma foto","intent":"tool:rotar-imagen","source":"base","split":"train"}
+{"text":"virar uma imagem","intent":"tool:rotar-imagen","source":"base","split":"train"}
+{"text":"Ler código QR","intent":"tool:leer-codigo-qr","source":"base","split":"train"}
+{"text":"Escaneie um QR com a câmera ou uma foto","intent":"tool:leer-codigo-qr","source":"base","split":"train"}
+{"text":"Como ler um código QR em 3 passos","intent":"tool:leer-codigo-qr","source":"base","split":"train"}
+{"text":"Escaneie um código QR com a câmera ou de uma foto ou print: abra links, copie textos, salve contatos e veja a senha do Wi-Fi. Grátis e sem apps.","intent":"tool:leer-codigo-qr","source":"base","split":"train"}
+{"text":"ler qr sem baixar app","intent":"tool:leer-codigo-qr","source":"base","split":"train"}
+{"text":"abrir um qr de um print","intent":"tool:leer-codigo-qr","source":"base","split":"train"}
+{"text":"Resumir PDF","intent":"tool:resumir-pdf","source":"base","split":"train"}
+{"text":"Ideias principais de um PDF ou texto","intent":"tool:resumir-pdf","source":"base","split":"train"}
+{"text":"Como resumir um PDF em 3 passos","intent":"tool:resumir-pdf","source":"base","split":"train"}
+{"text":"Resuma um PDF, um Word ou um texto em segundos e obtenha as ideias principais e palavras-chave, em 12 idiomas. Grátis, sem cadastro e sem enviar o arquivo.","intent":"tool:resumir-pdf","source":"base","split":"train"}
+{"text":"resumo de um documento longo","intent":"tool:resumir-pdf","source":"base","split":"train"}
+{"text":"pontos principais de um artigo","intent":"tool:resumir-pdf","source":"base","split":"train"}
+{"text":"Compactar arquivos (ZIP e 7Z)","intent":"tool:comprimir-archivos","source":"base","split":"train"}
+{"text":"Crie um ZIP ou 7Z","intent":"tool:comprimir-archivos","source":"base","split":"train"}
+{"text":"Como compactar arquivos em ZIP ou 7Z em 3 passos","intent":"tool:comprimir-archivos","source":"base","split":"train"}
+{"text":"Crie um ZIP ou 7Z com seus arquivos ou pastas pelo navegador, com senha AES-256 opcional. Grátis, sem cadastro e sem enviar nada.","intent":"tool:comprimir-archivos","source":"base","split":"train"}
+{"text":"juntar vários arquivos num zip","intent":"tool:comprimir-archivos","source":"base","split":"train"}
+{"text":"mandar uma pasta inteira num arquivo só","intent":"tool:comprimir-archivos","source":"base","split":"train"}
+{"text":"Descompactar RAR, ZIP e 7Z","intent":"tool:descomprimir-archivos","source":"base","split":"train"}
+{"text":"Abra RAR, ZIP e 7Z","intent":"tool:descomprimir-archivos","source":"base","split":"train"}
+{"text":"Como descompactar um RAR, ZIP ou 7Z em 3 passos","intent":"tool:descomprimir-archivos","source":"base","split":"train"}
+{"text":"Descompacte arquivos RAR, ZIP, 7Z, TAR e GZ pelo navegador, inclusive com senha. Grátis, sem instalar nada e sem enviar o arquivo.","intent":"tool:descomprimir-archivos","source":"base","split":"train"}
+{"text":"abrir um zip no celular","intent":"tool:descomprimir-archivos","source":"base","split":"train"}
+{"text":"extrair arquivos de um rar","intent":"tool:descomprimir-archivos","source":"base","split":"train"}
+{"text":"OCR: reconhecer texto","intent":"tool:ocr-pdf","source":"base","split":"train"}
+{"text":"Texto de digitalizações e fotos","intent":"tool:ocr-pdf","source":"base","split":"train"}
+{"text":"Como reconhecer texto com OCR em 3 passos","intent":"tool:ocr-pdf","source":"base","split":"train"}
+{"text":"Reconheça o texto de um PDF digitalizado ou de uma foto e transforme-o em texto editável ou em um PDF pesquisável. Em 12 idiomas, grátis e sem enviar o arquivo.","intent":"tool:ocr-pdf","source":"base","split":"train"}
+{"text":"pdf escaneado não deixa copiar o texto","intent":"tool:ocr-pdf","source":"base","split":"train"}
+{"text":"deixar um pdf escaneado pesquisável","intent":"tool:ocr-pdf","source":"base","split":"train"}
+{"text":"Imagem para PDF","intent":"tool:imagen-a-pdf","source":"base","split":"train"}
+{"text":"Junte fotos em um PDF","intent":"tool:imagen-a-pdf","source":"base","split":"train"}
+{"text":"Como converter imagens para PDF em 3 passos","intent":"tool:imagen-a-pdf","source":"base","split":"train"}
+{"text":"Converta fotos e imagens JPG, PNG ou WebP para PDF e junte várias em um único documento. Grátis, sem cadastro e sem enviar suas fotos.","intent":"tool:imagen-a-pdf","source":"base","split":"train"}
+{"text":"transformar as fotos do rg em pdf","intent":"tool:imagen-a-pdf","source":"base","split":"train"}
+{"text":"fazer um pdf com várias fotos","intent":"tool:imagen-a-pdf","source":"base","split":"train"}
+{"text":"converter fotos do celular num documento pdf","intent":"tool:imagen-a-pdf","source":"base","split":"train"}
+{"text":"PDF para JPG","intent":"tool:pdf-a-jpg","source":"base","split":"train"}
+{"text":"Cada página como imagem","intent":"tool:pdf-a-jpg","source":"base","split":"train"}
+{"text":"Como converter um PDF para JPG em 3 passos","intent":"tool:pdf-a-jpg","source":"base","split":"train"}
+{"text":"Transforme cada página de um PDF em uma imagem JPG ou PNG de alta qualidade. Grátis, sem cadastro e sem enviar o documento.","intent":"tool:pdf-a-jpg","source":"base","split":"train"}
+{"text":"transformar as páginas de um pdf em fotos","intent":"tool:pdf-a-jpg","source":"base","split":"train"}
+{"text":"salvar um pdf como imagem","intent":"tool:pdf-a-jpg","source":"base","split":"train"}
+{"text":"PDF para Word","intent":"tool:pdf-a-word","source":"base","split":"train"}
+{"text":"Documento editável (.docx)","intent":"tool:pdf-a-word","source":"base","split":"train"}
+{"text":"Como converter um PDF para Word em 3 passos","intent":"tool:pdf-a-word","source":"base","split":"train"}
+{"text":"Converta um PDF em um documento do Word (.docx) editável: mantém títulos, negritos, listas, tabelas e imagens. Grátis, sem cadastro e sem enviar o arquivo.","intent":"tool:pdf-a-word","source":"base","split":"train"}
+{"text":"editar um pdf no word","intent":"tool:pdf-a-word","source":"base","split":"train"}
+{"text":"transformar pdf em docx","intent":"tool:pdf-a-word","source":"base","split":"train"}
+{"text":"PDF para Excel","intent":"tool:pdf-a-excel","source":"base","split":"train"}
+{"text":"Tabelas para planilha","intent":"tool:pdf-a-excel","source":"base","split":"train"}
+{"text":"Como converter um PDF para Excel em 3 passos","intent":"tool:pdf-a-excel","source":"base","split":"train"}
+{"text":"Transforme as tabelas de um PDF em uma planilha do Excel (.xlsx): colunas no lugar e números prontos para somar. Ideal para extratos, faturas e relatórios. Grátis e sem enviar o arquivo.","intent":"tool:pdf-a-excel","source":"base","split":"train"}
+{"text":"passar uma tabela do pdf pro excel","intent":"tool:pdf-a-excel","source":"base","split":"train"}
+{"text":"extrato do banco em pdf para planilha","intent":"tool:pdf-a-excel","source":"base","split":"train"}
+{"text":"Word para PDF","intent":"tool:word-a-pdf","source":"base","split":"train"}
+{"text":"Documento .docx para PDF","intent":"tool:word-a-pdf","source":"base","split":"train"}
+{"text":"Como converter Word para PDF em 3 passos","intent":"tool:word-a-pdf","source":"base","split":"train"}
+{"text":"Converta um documento do Word (.docx) em PDF pelo navegador: títulos, negritos, listas, tabelas e imagens. Grátis, sem cadastro e sem enviar o arquivo.","intent":"tool:word-a-pdf","source":"base","split":"train"}
+{"text":"salvar um documento do word como pdf","intent":"tool:word-a-pdf","source":"base","split":"train"}
+{"text":"transformar docx em pdf","intent":"tool:word-a-pdf","source":"base","split":"train"}
+{"text":"Excel para PDF","intent":"tool:excel-a-pdf","source":"base","split":"train"}
+{"text":"Planilhas .xlsx para PDF","intent":"tool:excel-a-pdf","source":"base","split":"train"}
+{"text":"Como converter Excel para PDF em 3 passos","intent":"tool:excel-a-pdf","source":"base","split":"train"}
+{"text":"Converta uma pasta de trabalho do Excel (.xlsx) em PDF: cada planilha como uma tabela, com o cabeçalho repetido em cada página e página horizontal se houver muitas colunas. Grátis e sem enviar o arquivo.","intent":"tool:excel-a-pdf","source":"base","split":"train"}
+{"text":"salvar uma planilha como pdf","intent":"tool:excel-a-pdf","source":"base","split":"train"}
+{"text":"transformar xlsx em pdf","intent":"tool:excel-a-pdf","source":"base","split":"train"}
+{"text":"PDF para texto","intent":"tool:pdf-a-texto","source":"base","split":"train"}
+{"text":"Extraia o texto de um PDF","intent":"tool:pdf-a-texto","source":"base","split":"train"}
+{"text":"Como extrair o texto de um PDF em 3 passos","intent":"tool:pdf-a-texto","source":"base","split":"train"}
+{"text":"Extraia o texto de um PDF e baixe como TXT ou copie com um clique. Grátis, sem cadastro e sem enviar o arquivo.","intent":"tool:pdf-a-texto","source":"base","split":"train"}
+{"text":"copiar todo o texto de um pdf","intent":"tool:pdf-a-texto","source":"base","split":"train"}
+{"text":"salvar um pdf como txt","intent":"tool:pdf-a-texto","source":"base","split":"train"}
+{"text":"Criar e ler códigos QR","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
+{"text":"Gere e leia QR","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
+{"text":"Como criar um código QR em 3 passos","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
+{"text":"Gere códigos QR para links ou texto, proteja-os com senha e leia-os com a câmera ou de uma imagem. Grátis e sem cadastro.","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
+{"text":"fazer um qr para minha loja","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
+{"text":"qr para um link ou cardápio","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
+{"text":"qr com a senha do wi-fi","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
+{"text":"Organizar páginas PDF","intent":"tool:ordenar-paginas-pdf","source":"base","split":"train"}
+{"text":"Mude a ordem das páginas","intent":"tool:ordenar-paginas-pdf","source":"base","split":"train"}
+{"text":"Como organizar as páginas de um PDF em 3 passos","intent":"tool:ordenar-paginas-pdf","source":"base","split":"train"}
+{"text":"Mude a ordem das páginas de um PDF e remova as que sobram, vendo cada página. Grátis, sem cadastro e sem enviar o documento.","intent":"tool:ordenar-paginas-pdf","source":"base","split":"train"}
+{"text":"trocar as folhas de lugar no pdf","intent":"tool:ordenar-paginas-pdf","source":"base","split":"train"}
+{"text":"colocar as páginas do pdf em outra sequência","intent":"tool:ordenar-paginas-pdf","source":"base","split":"train"}
+{"text":"Numerar páginas PDF","intent":"tool:numerar-paginas-pdf","source":"base","split":"train"}
+{"text":"Adicione números de página","intent":"tool:numerar-paginas-pdf","source":"base","split":"train"}
+{"text":"Como numerar as páginas de um PDF em 3 passos","intent":"tool:numerar-paginas-pdf","source":"base","split":"train"}
+{"text":"Adicione números de página a um PDF, embaixo no centro ou à direita, como \"1, 2, 3\" ou \"1 / 10\". Grátis, sem cadastro e sem enviar o arquivo.","intent":"tool:numerar-paginas-pdf","source":"base","split":"train"}
+{"text":"colocar número nas páginas do pdf","intent":"tool:numerar-paginas-pdf","source":"base","split":"train"}
+{"text":"paginar um documento","intent":"tool:numerar-paginas-pdf","source":"base","split":"train"}
+{"text":"Marca d’água em PDF","intent":"tool:marca-de-agua-pdf","source":"base","split":"train"}
+{"text":"Coloque um texto em cada página","intent":"tool:marca-de-agua-pdf","source":"base","split":"train"}
+{"text":"Como colocar marca d’água em um PDF em 3 passos","intent":"tool:marca-de-agua-pdf","source":"base","split":"train"}
+{"text":"Coloque um texto como marca d’água em todas as páginas de um PDF, como \"CONFIDENCIAL\" ou \"CÓPIA\". Grátis, sem cadastro e sem enviar o documento.","intent":"tool:marca-de-agua-pdf","source":"base","split":"train"}
+{"text":"escrever rascunho ou cópia por cima do pdf","intent":"tool:marca-de-agua-pdf","source":"base","split":"train"}
+{"text":"carimbo de confidencial no pdf","intent":"tool:marca-de-agua-pdf","source":"base","split":"train"}
+{"text":"JPG para PNG","intent":"tool:jpg-a-png","source":"base","split":"train"}
+{"text":"Converta imagens para PNG","intent":"tool:jpg-a-png","source":"base","split":"train"}
+{"text":"Como converter JPG para PNG em 3 passos","intent":"tool:jpg-a-png","source":"base","split":"train"}
+{"text":"Converta imagens JPG (e WebP, GIF ou BMP) para PNG sem perder qualidade. Várias de uma vez, grátis, sem cadastro e sem enviar suas fotos.","intent":"tool:jpg-a-png","source":"base","split":"train"}
+{"text":"passar uma foto jpg para png","intent":"tool:jpg-a-png","source":"base","split":"train"}
+{"text":"salvar jpeg como png","intent":"tool:jpg-a-png","source":"base","split":"train"}
+{"text":"PNG para JPG","intent":"tool:png-a-jpg","source":"base","split":"train"}
+{"text":"Converta imagens para JPG","intent":"tool:png-a-jpg","source":"base","split":"train"}
+{"text":"Como converter PNG para JPG em 3 passos","intent":"tool:png-a-jpg","source":"base","split":"train"}
+{"text":"Converta imagens PNG (e WebP, GIF ou BMP) para JPG para que fiquem menores e abram em qualquer lugar. Várias de uma vez, grátis e sem enviá-las.","intent":"tool:png-a-jpg","source":"base","split":"train"}
+{"text":"salvar um print png como jpg","intent":"tool:png-a-jpg","source":"base","split":"train"}
+{"text":"passar png para jpeg","intent":"tool:png-a-jpg","source":"base","split":"train"}
+{"text":"Imagem para WebP","intent":"tool:imagen-a-webp","source":"base","split":"train"}
+{"text":"Converta imagens para WebP","intent":"tool:imagen-a-webp","source":"base","split":"train"}
+{"text":"Como converter imagens para WebP em 3 passos","intent":"tool:imagen-a-webp","source":"base","split":"train"}
+{"text":"Converta JPG, PNG e outras imagens para WebP, o formato moderno que é mais leve e faz seu site carregar mais rápido. Grátis e sem enviá-las.","intent":"tool:imagen-a-webp","source":"base","split":"train"}
+{"text":"salvar fotos em webp","intent":"tool:imagen-a-webp","source":"base","split":"train"}
+{"text":"imagens mais leves para o site","intent":"tool:imagen-a-webp","source":"base","split":"train"}
+{"text":"Girar vídeo","intent":"tool:girar-video","source":"base","split":"train"}
+{"text":"Endireite ou espelhe um vídeo","intent":"tool:girar-video","source":"base","split":"train"}
+{"text":"Como girar um vídeo em 3 passos","intent":"tool:girar-video","source":"base","split":"train"}
+{"text":"Endireite um vídeo gravado de lado ou de cabeça para baixo: gire 90° ou espelhe, sem recomprimir. Grátis e sem enviar o vídeo.","intent":"tool:girar-video","source":"base","split":"train"}
+{"text":"Vídeo para GIF","intent":"tool:video-a-gif","source":"base","split":"train"}
+{"text":"Um trecho do vídeo em GIF","intent":"tool:video-a-gif","source":"base","split":"train"}
+{"text":"Como transformar um vídeo em GIF em 3 passos","intent":"tool:video-a-gif","source":"base","split":"train"}
+{"text":"Transforme um trecho de um vídeo em GIF animado: escolha o início, o fim, a largura e a fluidez. Grátis, sem marca d’água e sem enviar o vídeo.","intent":"tool:video-a-gif","source":"base","split":"train"}
+{"text":"Juntar vídeos","intent":"tool:unir-videos","source":"base","split":"train"}
+{"text":"Vários vídeos em um só","intent":"tool:unir-videos","source":"base","split":"train"}
+{"text":"Como juntar vídeos em 3 passos","intent":"tool:unir-videos","source":"base","split":"train"}
+{"text":"Junte dois ou mais vídeos em um só e ordene-os com as setas, até 20 de uma vez. Grátis, sem marca d’água e sem enviar seus vídeos para nenhum servidor.","intent":"tool:unir-videos","source":"base","split":"train"}
+{"text":"Renomear arquivos","intent":"tool:renombrar-archivos","source":"base","split":"train"}
+{"text":"Renomeie muitos arquivos","intent":"tool:renombrar-archivos","source":"base","split":"train"}
+{"text":"Como renomear vários arquivos em 3 passos","intent":"tool:renombrar-archivos","source":"base","split":"train"}
+{"text":"Mude o nome de muitos arquivos de uma só vez: localizar e substituir, texto no início ou no fim, numeração e maiúsculas. Grátis e sem enviá-los.","intent":"tool:renombrar-archivos","source":"base","split":"train"}
+{"text":"Imagem para BMP","intent":"tool:imagen-a-bmp","source":"base","split":"train"}
+{"text":"Bitmap sem compressão","intent":"tool:imagen-a-bmp","source":"base","split":"train"}
+{"text":"Como converter uma imagem em BMP em 3 passos","intent":"tool:imagen-a-bmp","source":"base","split":"train"}
+{"text":"Converta imagens JPG, PNG ou WebP para BMP, o bitmap sem compressão que alguns programas e máquinas pedem. Várias de uma vez, grátis e sem enviá-las.","intent":"tool:imagen-a-bmp","source":"base","split":"train"}
+{"text":"como junto varios pdf","intent":"tool:unir-pdf","source":"manual","split":"train"}
+{"text":"colocar tres pdfs em um so","intent":"tool:unir-pdf","source":"manual","split":"train"}
+{"text":"combinar arquivos pdf","intent":"tool:unir-pdf","source":"manual","split":"train"}
+{"text":"grudar um pdf depois do outro","intent":"tool:unir-pdf","source":"manual","split":"train"}
+{"text":"tenho 5 pdf e preciso de um so","intent":"tool:unir-pdf","source":"manual","split":"train"}
+{"text":"cortar um pdf em dois","intent":"tool:dividir-pdf","source":"manual","split":"eval"}
+{"text":"separar o pdf pela metade","intent":"tool:dividir-pdf","source":"manual","split":"train"}
+{"text":"salvar as paginas 2 a 4 em outro arquivo","intent":"tool:dividir-pdf","source":"manual","split":"train"}
+{"text":"o pdf e muito grande e so preciso de uma parte","intent":"tool:dividir-pdf","source":"manual","split":"train"}
+{"text":"girar as folhas de um pdf","intent":"tool:rotar-pdf","source":"manual","split":"train"}
+{"text":"o documento ficou de lado","intent":"tool:rotar-pdf","source":"manual","split":"train"}
+{"text":"desvirar um pdf de cabeca pra baixo","intent":"tool:rotar-pdf","source":"manual","split":"train"}
+{"text":"endireitar as paginas do pdf","intent":"tool:rotar-pdf","source":"manual","split":"eval"}
+{"text":"tirar foto de um papel e ficar como escaneado","intent":"tool:escanear-documento","source":"manual","split":"eval"}
+{"text":"escanear com a camera do celular","intent":"tool:escanear-documento","source":"manual","split":"train"}
+{"text":"digitalizar uma folha","intent":"tool:escanear-documento","source":"manual","split":"eval"}
+{"text":"nao tenho scanner como faco","intent":"tool:escanear-documento","source":"manual","split":"train"}
+{"text":"preencher um formulario em pdf","intent":"tool:llenar-formulario-pdf","source":"manual","split":"train"}
+{"text":"escrever nos campos do pdf","intent":"tool:llenar-formulario-pdf","source":"manual","split":"train"}
+{"text":"completar uma ficha em pdf sem imprimir","intent":"tool:llenar-formulario-pdf","source":"manual","split":"eval"}
+{"text":"adicionar texto num pdf","intent":"tool:editar-pdf","source":"manual","split":"train"}
+{"text":"modificar um pdf","intent":"tool:editar-pdf","source":"manual","split":"eval"}
+{"text":"escrever uma data em cima do pdf","intent":"tool:editar-pdf","source":"manual","split":"train"}
+{"text":"anotar num documento pdf","intent":"tool:editar-pdf","source":"manual","split":"train"}
+{"text":"tirar as fotos de dentro do pdf","intent":"tool:extraer-imagenes-pdf","source":"manual","split":"train"}
+{"text":"salvar as imagens de um pdf","intent":"tool:extraer-imagenes-pdf","source":"manual","split":"train"}
+{"text":"baixar as figuras do pdf","intent":"tool:extraer-imagenes-pdf","source":"manual","split":"train"}
+{"text":"ver o que mudou entre dois pdf","intent":"tool:comparar-pdf","source":"manual","split":"eval"}
+{"text":"diferencas entre duas versoes do contrato","intent":"tool:comparar-pdf","source":"manual","split":"train"}
+{"text":"comparar dois documentos pdf","intent":"tool:comparar-pdf","source":"manual","split":"train"}
+{"text":"tapar informacoes de um pdf","intent":"tool:censurar-pdf","source":"manual","split":"train"}
+{"text":"esconder meu cpf no pdf","intent":"tool:censurar-pdf","source":"manual","split":"train"}
+{"text":"passar tarja preta num texto","intent":"tool:censurar-pdf","source":"manual","split":"train"}
+{"text":"apagar dados sensiveis do pdf","intent":"tool:censurar-pdf","source":"manual","split":"train"}
+{"text":"assinar um documento pdf","intent":"tool:firmar-pdf","source":"manual","split":"train"}
+{"text":"colocar minha assinatura no contrato","intent":"tool:firmar-pdf","source":"manual","split":"train"}
+{"text":"assinar sem impressora","intent":"tool:firmar-pdf","source":"manual","split":"train"}
+{"text":"assinatura digital no pdf","intent":"tool:firmar-pdf","source":"manual","split":"train"}
+{"text":"tirar as margens de um pdf","intent":"tool:recortar-pdf","source":"manual","split":"eval"}
+{"text":"cortar as bordas das paginas","intent":"tool:recortar-pdf","source":"manual","split":"train"}
+{"text":"cortar a borda branca do pdf","intent":"tool:recortar-pdf","source":"manual","split":"eval"}
+{"text":"diminuir o tamanho do pdf","intent":"tool:comprimir-pdf","source":"manual","split":"train"}
+{"text":"o pdf esta muito pesado","intent":"tool:comprimir-pdf","source":"manual","split":"train"}
+{"text":"deixar o pdf com menos de 1 mb","intent":"tool:comprimir-pdf","source":"manual","split":"train"}
+{"text":"reduzir os mega do pdf","intent":"tool:comprimir-pdf","source":"manual","split":"train"}
+{"text":"compactar um pdf pra enviar","intent":"tool:comprimir-pdf","source":"manual","split":"train"}
+{"text":"colocar senha num pdf","intent":"tool:proteger-pdf","source":"manual","split":"train"}
+{"text":"trancar um pdf","intent":"tool:proteger-pdf","source":"manual","split":"eval"}
+{"text":"criptografar um documento pdf","intent":"tool:proteger-pdf","source":"manual","split":"train"}
+{"text":"tirar a senha de um pdf","intent":"tool:desbloquear-pdf","source":"manual","split":"eval"}
+{"text":"abrir pdf com senha que eu sei","intent":"tool:desbloquear-pdf","source":"manual","split":"train"}
+{"text":"desproteger um pdf","intent":"tool:desbloquear-pdf","source":"manual","split":"train"}
+{"text":"consertar um pdf danificado","intent":"tool:reparar-pdf","source":"manual","split":"eval"}
+{"text":"o pdf esta corrompido","intent":"tool:reparar-pdf","source":"manual","split":"train"}
+{"text":"recuperar um pdf que nao abre","intent":"tool:reparar-pdf","source":"manual","split":"train"}
+{"text":"tirar o sha256 de um arquivo","intent":"tool:calcular-hash","source":"manual","split":"train"}
+{"text":"codigo hash de um documento","intent":"tool:calcular-hash","source":"manual","split":"train"}
+{"text":"converter para pdf/a","intent":"tool:pdf-a-pdfa","source":"manual","split":"train"}
+{"text":"pdf para arquivamento","intent":"tool:pdf-a-pdfa","source":"manual","split":"eval"}
+{"text":"pedem o documento em pdfa","intent":"tool:pdf-a-pdfa","source":"manual","split":"train"}
+{"text":"fazer um resumo de um pdf","intent":"tool:resumir-pdf","source":"manual","split":"train"}
+{"text":"resumir um documento grande","intent":"tool:resumir-pdf","source":"manual","split":"train"}
+{"text":"pegar as ideias principais do pdf","intent":"tool:resumir-pdf","source":"manual","split":"train"}
+{"text":"deixar o pdf escaneado pesquisavel","intent":"tool:ocr-pdf","source":"manual","split":"train"}
+{"text":"reconhecer o texto de um pdf escaneado","intent":"tool:ocr-pdf","source":"manual","split":"train"}
+{"text":"o pdf e uma imagem e nao consigo selecionar o texto","intent":"tool:ocr-pdf","source":"manual","split":"train"}
+{"text":"mudar a ordem das paginas","intent":"tool:ordenar-paginas-pdf","source":"manual","split":"train"}
+{"text":"mover paginas do pdf","intent":"tool:ordenar-paginas-pdf","source":"manual","split":"train"}
+{"text":"colocar a ultima pagina primeiro","intent":"tool:ordenar-paginas-pdf","source":"manual","split":"train"}
+{"text":"colocar numero nas paginas","intent":"tool:numerar-paginas-pdf","source":"manual","split":"train"}
+{"text":"numerar as folhas do pdf","intent":"tool:numerar-paginas-pdf","source":"manual","split":"train"}
+{"text":"numeracao no rodape","intent":"tool:numerar-paginas-pdf","source":"manual","split":"train"}
+{"text":"colocar marca dagua no pdf","intent":"tool:marca-de-agua-pdf","source":"manual","split":"train"}
+{"text":"escrever confidencial em todas as paginas","intent":"tool:marca-de-agua-pdf","source":"manual","split":"train"}
+{"text":"carimbar o pdf com meu nome","intent":"tool:marca-de-agua-pdf","source":"manual","split":"train"}
+{"text":"transformar fotos em pdf","intent":"tool:imagen-a-pdf","source":"manual","split":"train"}
+{"text":"passar uma imagem pra pdf","intent":"tool:imagen-a-pdf","source":"manual","split":"train"}
+{"text":"juntar fotos num pdf","intent":"tool:imagen-a-pdf","source":"manual","split":"train"}
+{"text":"converter jpg em pdf","intent":"tool:imagen-a-pdf","source":"manual","split":"train"}
+{"text":"transformar pdf em foto","intent":"tool:pdf-a-jpg","source":"manual","split":"train"}
+{"text":"converter pdf em imagem","intent":"tool:pdf-a-jpg","source":"manual","split":"train"}
+{"text":"salvar uma pagina do pdf como jpg","intent":"tool:pdf-a-jpg","source":"manual","split":"train"}
+{"text":"passar pdf pra word","intent":"tool:pdf-a-word","source":"manual","split":"train"}
+{"text":"converter pdf em docx","intent":"tool:pdf-a-word","source":"manual","split":"train"}
+{"text":"abrir o pdf no word pra editar","intent":"tool:pdf-a-word","source":"manual","split":"train"}
+{"text":"converter pdf para excel","intent":"tool:pdf-a-excel","source":"manual","split":"train"}
+{"text":"tirar uma tabela do pdf","intent":"tool:pdf-a-excel","source":"manual","split":"train"}
+{"text":"passar o extrato do banco pra excel","intent":"tool:pdf-a-excel","source":"manual","split":"train"}
+{"text":"converter word em pdf","intent":"tool:word-a-pdf","source":"manual","split":"train"}
+{"text":"salvar docx como pdf","intent":"tool:word-a-pdf","source":"manual","split":"train"}
+{"text":"passar meu curriculo do word pra pdf","intent":"tool:word-a-pdf","source":"manual","split":"train"}
+{"text":"converter excel em pdf","intent":"tool:excel-a-pdf","source":"manual","split":"eval"}
+{"text":"passar planilha pra pdf","intent":"tool:excel-a-pdf","source":"manual","split":"eval"}
+{"text":"salvar o xlsx como pdf","intent":"tool:excel-a-pdf","source":"manual","split":"eval"}
+{"text":"passar slides pra pdf","intent":"tool:powerpoint-a-pdf","source":"manual","split":"train"}
+{"text":"salvar a apresentacao como pdf","intent":"tool:powerpoint-a-pdf","source":"manual","split":"train"}
+{"text":"converter pdf em slides","intent":"tool:pdf-a-powerpoint","source":"manual","split":"eval"}
+{"text":"passar pdf pra pptx","intent":"tool:pdf-a-powerpoint","source":"manual","split":"train"}
+{"text":"fazer apresentacao a partir de um pdf","intent":"tool:pdf-a-powerpoint","source":"manual","split":"train"}
+{"text":"o csv aparece tudo numa coluna","intent":"tool:csv-a-excel","source":"manual","split":"train"}
+{"text":"exportar a planilha pra csv","intent":"tool:excel-a-csv","source":"manual","split":"train"}
+{"text":"tirar o texto de um pdf","intent":"tool:pdf-a-texto","source":"manual","split":"eval"}
+{"text":"copiar todo o texto do pdf","intent":"tool:pdf-a-texto","source":"manual","split":"train"}
+{"text":"converter pdf em txt","intent":"tool:pdf-a-texto","source":"manual","split":"train"}
+{"text":"diminuir o peso de uma foto","intent":"tool:comprimir-imagen","source":"manual","split":"train"}
+{"text":"a foto esta muito pesada","intent":"tool:comprimir-imagen","source":"manual","split":"train"}
+{"text":"comprimir fotos pra mandar","intent":"tool:comprimir-imagen","source":"manual","split":"train"}
+{"text":"reduzir os kb da imagem","intent":"tool:comprimir-imagen","source":"manual","split":"train"}
+{"text":"mudar o tamanho da foto em pixels","intent":"tool:redimensionar-imagen","source":"manual","split":"train"}
+{"text":"deixar a imagem menor","intent":"tool:redimensionar-imagen","source":"manual","split":"train"}
+{"text":"aumentar uma imagem","intent":"tool:redimensionar-imagen","source":"manual","split":"train"}
+{"text":"cortar uma foto","intent":"tool:recortar-imagen","source":"manual","split":"train"}
+{"text":"recortar parte da imagem","intent":"tool:recortar-imagen","source":"manual","split":"train"}
+{"text":"deixar so o rosto na foto","intent":"tool:recortar-imagen","source":"manual","split":"eval"}
+{"text":"girar uma foto","intent":"tool:rotar-imagen","source":"manual","split":"train"}
+{"text":"a foto ficou de lado","intent":"tool:rotar-imagen","source":"manual","split":"train"}
+{"text":"apagar o fundo da foto","intent":"tool:quitar-fondo","source":"manual","split":"train"}
+{"text":"deixar a imagem com fundo transparente","intent":"tool:quitar-fondo","source":"manual","split":"eval"}
+{"text":"fundo branco pra foto de produto","intent":"tool:quitar-fondo","source":"manual","split":"train"}
+{"text":"foto pra passaporte ou visto","intent":"tool:foto-tamano-documento","source":"manual","split":"train"}
+{"text":"ajustar a foto ao tamanho do formulario","intent":"tool:foto-tamano-documento","source":"manual","split":"eval"}
+{"text":"colocar meu logo na foto","intent":"tool:marca-de-agua-imagen","source":"manual","split":"train"}
+{"text":"marca dagua em imagens","intent":"tool:marca-de-agua-imagen","source":"manual","split":"train"}
+{"text":"escrever meu nome em cima da foto","intent":"tool:marca-de-agua-imagen","source":"manual","split":"train"}
+{"text":"aumentar o brilho de uma foto","intent":"tool:ajustar-imagen","source":"manual","split":"train"}
+{"text":"deixar a imagem preto e branco","intent":"tool:ajustar-imagen","source":"manual","split":"train"}
+{"text":"tirar o texto de uma foto","intent":"tool:imagen-a-texto","source":"manual","split":"train"}
+{"text":"copiar o que esta escrito na imagem","intent":"tool:imagen-a-texto","source":"manual","split":"train"}
+{"text":"ler as letras de um print","intent":"tool:imagen-a-texto","source":"manual","split":"train"}
+{"text":"converter jpg pra png","intent":"tool:jpg-a-png","source":"manual","split":"train"}
+{"text":"passar jpeg para png","intent":"tool:jpg-a-png","source":"manual","split":"train"}
+{"text":"salvar a imagem como png","intent":"tool:jpg-a-png","source":"manual","split":"eval"}
+{"text":"converter png pra jpg","intent":"tool:png-a-jpg","source":"manual","split":"train"}
+{"text":"o site nao aceita png","intent":"tool:png-a-jpg","source":"manual","split":"train"}
+{"text":"as fotos do iphone nao abrem no pc","intent":"tool:heic-a-jpg","source":"manual","split":"train"}
+{"text":"converter heic em jpeg","intent":"tool:heic-a-jpg","source":"manual","split":"eval"}
+{"text":"abrir fotos heic","intent":"tool:heic-a-jpg","source":"manual","split":"train"}
+{"text":"fazer um gif com fotos","intent":"tool:imagen-a-gif","source":"manual","split":"eval"}
+{"text":"converter imagem em gif","intent":"tool:imagen-a-gif","source":"manual","split":"train"}
+{"text":"gif animado com varias imagens","intent":"tool:imagen-a-gif","source":"manual","split":"eval"}
+{"text":"converter imagem pra avif","intent":"tool:imagen-a-avif","source":"manual","split":"train"}
+{"text":"fotos em avif pro site","intent":"tool:imagen-a-avif","source":"manual","split":"train"}
+{"text":"criar um favicon","intent":"tool:png-a-ico","source":"manual","split":"train"}
+{"text":"converter png em ico","intent":"tool:png-a-ico","source":"manual","split":"train"}
+{"text":"fazer um icone pro meu site","intent":"tool:png-a-ico","source":"manual","split":"train"}
+{"text":"converter svg pra png","intent":"tool:svg-a-png","source":"manual","split":"eval"}
+{"text":"passar vetor para imagem","intent":"tool:svg-a-png","source":"manual","split":"eval"}
+{"text":"exportar svg como png","intent":"tool:svg-a-png","source":"manual","split":"train"}
+{"text":"converter tif pra jpg","intent":"tool:tiff-a-jpg","source":"manual","split":"train"}
+{"text":"abrir arquivo tiff","intent":"tool:tiff-a-jpg","source":"manual","split":"train"}
+{"text":"passar tiff para jpeg","intent":"tool:tiff-a-jpg","source":"manual","split":"train"}
+{"text":"converter imagem pra webp","intent":"tool:imagen-a-webp","source":"manual","split":"train"}
+{"text":"passar jpg para webp","intent":"tool:imagen-a-webp","source":"manual","split":"train"}
+{"text":"fotos webp pro site","intent":"tool:imagen-a-webp","source":"manual","split":"train"}
+{"text":"converter imagem pra bmp","intent":"tool:imagen-a-bmp","source":"manual","split":"eval"}
+{"text":"passar jpg para bmp","intent":"tool:imagen-a-bmp","source":"manual","split":"train"}
+{"text":"salvar como bitmap","intent":"tool:imagen-a-bmp","source":"manual","split":"train"}
+{"text":"ler um qr code de uma foto","intent":"tool:leer-codigo-qr","source":"manual","split":"train"}
+{"text":"escanear qr com a camera","intent":"tool:leer-codigo-qr","source":"manual","split":"train"}
+{"text":"o que diz esse qr","intent":"tool:leer-codigo-qr","source":"manual","split":"train"}
+{"text":"fazer um qr code","intent":"tool:crear-codigo-qr","source":"manual","split":"train"}
+{"text":"gerar qr com um link","intent":"tool:crear-codigo-qr","source":"manual","split":"train"}
+{"text":"qr code do wifi","intent":"tool:crear-codigo-qr","source":"manual","split":"eval"}
+{"text":"qr pro meu negocio","intent":"tool:crear-codigo-qr","source":"manual","split":"train"}
+{"text":"converter video em mp3","intent":"tool:video-a-mp3","source":"manual","split":"train"}
+{"text":"converter mov em mp4","intent":"tool:convertir-video","source":"manual","split":"train"}
+{"text":"o video nao roda no celular","intent":"tool:convertir-video","source":"manual","split":"train"}
+{"text":"cortar um pedaco do video","intent":"tool:recortar-audio-video","source":"manual","split":"train"}
+{"text":"tirar o comeco de um audio","intent":"tool:recortar-audio-video","source":"manual","split":"eval"}
+{"text":"diminuir o tamanho do video","intent":"tool:comprimir-video","source":"manual","split":"train"}
+{"text":"o video e grande demais pro whatsapp","intent":"tool:comprimir-video","source":"manual","split":"train"}
+{"text":"compactar um mp4","intent":"tool:comprimir-video","source":"manual","split":"eval"}
+{"text":"girar um video","intent":"tool:girar-video","source":"manual","split":"train"}
+{"text":"o video ficou de lado","intent":"tool:girar-video","source":"manual","split":"train"}
+{"text":"virar um video gravado em pe","intent":"tool:girar-video","source":"manual","split":"eval"}
+{"text":"converter video em gif","intent":"tool:video-a-gif","source":"manual","split":"train"}
+{"text":"fazer gif de um trecho","intent":"tool:video-a-gif","source":"manual","split":"train"}
+{"text":"mp4 pra gif","intent":"tool:video-a-gif","source":"manual","split":"eval"}
+{"text":"juntar dois videos","intent":"tool:unir-videos","source":"manual","split":"train"}
+{"text":"unir clipes num so","intent":"tool:unir-videos","source":"manual","split":"train"}
+{"text":"colar videos um depois do outro","intent":"tool:unir-videos","source":"manual","split":"train"}
+{"text":"transcrever um audio","intent":"tool:audio-a-texto","source":"manual","split":"train"}
+{"text":"passar audio do whatsapp pra texto","intent":"tool:audio-a-texto","source":"manual","split":"train"}
+{"text":"transformar gravacao em texto","intent":"tool:audio-a-texto","source":"manual","split":"train"}
+{"text":"fazer um zip","intent":"tool:comprimir-archivos","source":"manual","split":"train"}
+{"text":"compactar uma pasta","intent":"tool:comprimir-archivos","source":"manual","split":"train"}
+{"text":"colocar varios arquivos num zip","intent":"tool:comprimir-archivos","source":"manual","split":"train"}
+{"text":"abrir arquivo zip","intent":"tool:descomprimir-archivos","source":"manual","split":"train"}
+{"text":"descompactar um rar","intent":"tool:descomprimir-archivos","source":"manual","split":"train"}
+{"text":"extrair arquivos de um zip","intent":"tool:descomprimir-archivos","source":"manual","split":"train"}
+{"text":"mudar o nome de varios arquivos de uma vez","intent":"tool:renombrar-archivos","source":"manual","split":"train"}
+{"text":"renomear fotos em lote","intent":"tool:renombrar-archivos","source":"manual","split":"eval"}
+{"text":"numerar arquivos em ordem","intent":"tool:renombrar-archivos","source":"manual","split":"train"}
+{"text":"apagar dados escondidos da foto","intent":"tool:quitar-metadatos","source":"manual","split":"eval"}
+{"text":"tirar a localizacao gps da imagem","intent":"tool:quitar-metadatos","source":"manual","split":"train"}
+{"text":"limpar metadados","intent":"tool:quitar-metadatos","source":"manual","split":"eval"}
+{"text":"quantas palavras tem meu texto","intent":"tool:contador-de-palabras","source":"manual","split":"train"}
+{"text":"contar caracteres de um texto","intent":"tool:contador-de-palabras","source":"manual","split":"train"}
+{"text":"contar letras da redacao","intent":"tool:contador-de-palabras","source":"manual","split":"train"}
+{"text":"comparar dois textos","intent":"tool:comparar-textos","source":"manual","split":"train"}
+{"text":"ver diferencas entre dois paragrafos","intent":"tool:comparar-textos","source":"manual","split":"eval"}
+{"text":"o que mudou entre duas versoes do texto","intent":"tool:comparar-textos","source":"manual","split":"train"}
+{"text":"gerar senha aleatoria","intent":"tool:generador-de-contrasenas","source":"manual","split":"train"}
+{"text":"fazer uma conta de cobranca","intent":"tool:cuenta-de-cobro","source":"manual","split":"train"}
+{"text":"documento de cobranca para prestador na colombia","intent":"tool:cuenta-de-cobro","source":"manual","split":"train"}
+{"text":"cobrar honorarios com um documento","intent":"tool:cuenta-de-cobro","source":"manual","split":"train"}
+{"text":"criar um cv","intent":"tool:hoja-de-vida","source":"manual","split":"eval"}
+{"text":"modelo de curriculo gratis","intent":"tool:hoja-de-vida","source":"manual","split":"eval"}
+{"text":"oi tudo bem","intent":"hola","source":"manual","split":"train"}
+{"text":"boa noite","intent":"hola","source":"manual","split":"train"}
+{"text":"e ai","intent":"hola","source":"manual","split":"eval"}
+{"text":"muito obrigado","intent":"gracias","source":"manual","split":"train"}
+{"text":"valeu pela ajuda","intent":"gracias","source":"manual","split":"train"}
+{"text":"brigado","intent":"gracias","source":"manual","split":"train"}
+{"text":"show","intent":"gracias","source":"manual","split":"train"}
+{"text":"o que voce faz","intent":"ayuda","source":"manual","split":"eval"}
+{"text":"me ajuda","intent":"ayuda","source":"manual","split":"train"}
+{"text":"preciso de ajuda","intent":"ayuda","source":"manual","split":"train"}
+{"text":"como funciona isso","intent":"ayuda","source":"manual","split":"train"}
+{"text":"o que e isso","intent":"que-es","source":"manual","split":"train"}
+{"text":"do que se trata o docusmart","intent":"que-es","source":"manual","split":"train"}
+{"text":"o que esse site oferece","intent":"que-es","source":"manual","split":"train"}
+{"text":"e melhor o app ou o site","intent":"web-vs-app","source":"manual","split":"train"}
+{"text":"o site faz o mesmo que o app","intent":"web-vs-app","source":"manual","split":"train"}
+{"text":"pra que baixar o app se tem o site","intent":"web-vs-app","source":"manual","split":"train"}
+{"text":"voces veem o que eu envio","intent":"privacidad","source":"manual","split":"train"}
+{"text":"meus documentos ficam salvos em algum lugar","intent":"privacidad","source":"manual","split":"train"}
+{"text":"e seguro mandar meu rg","intent":"privacidad","source":"manual","split":"train"}
+{"text":"pra onde vao meus arquivos","intent":"privacidad","source":"manual","split":"train"}
+{"text":"que informacoes voces coletam","intent":"analitica","source":"manual","split":"train"}
+{"text":"tem cookies de rastreamento","intent":"analitica","source":"manual","split":"train"}
+{"text":"voces me espionam","intent":"analitica","source":"manual","split":"train"}
+{"text":"como apago o que o site salvou","intent":"datos-guardados","source":"manual","split":"train"}
+{"text":"fica rastro no navegador","intent":"datos-guardados","source":"manual","split":"train"}
+{"text":"limpar os dados do site","intent":"datos-guardados","source":"manual","split":"eval"}
+{"text":"tem que se cadastrar","intent":"sin-cuenta","source":"manual","split":"train"}
+{"text":"precisa criar usuario","intent":"sin-cuenta","source":"manual","split":"train"}
+{"text":"precisa de email pra usar","intent":"sin-cuenta","source":"manual","split":"train"}
+{"text":"e pago","intent":"precio","source":"manual","split":"train"}
+{"text":"cobram alguma coisa","intent":"precio","source":"manual","split":"train"}
+{"text":"e de graca mesmo","intent":"precio","source":"manual","split":"train"}
+{"text":"o que tem na versao premium","intent":"premium","source":"manual","split":"train"}
+{"text":"o que ganho se pagar","intent":"premium","source":"manual","split":"train"}
+{"text":"pra que serve o premium","intent":"premium","source":"manual","split":"train"}
+{"text":"tem teste gratis","intent":"prueba","source":"manual","split":"train"}
+{"text":"posso testar o premium de graca","intent":"prueba","source":"manual","split":"train"}
+{"text":"quantos dias de teste","intent":"prueba","source":"manual","split":"train"}
+{"text":"quero cancelar a assinatura","intent":"cancelar","source":"manual","split":"train"}
+{"text":"como paro de pagar","intent":"cancelar","source":"manual","split":"train"}
+{"text":"tirar a renovacao automatica","intent":"cancelar","source":"manual","split":"train"}
+{"text":"quantos arquivos posso converter por dia","intent":"limites","source":"manual","split":"eval"}
+{"text":"tem limite de uso","intent":"limites","source":"manual","split":"train"}
+{"text":"diz que cheguei no limite","intent":"limites","source":"manual","split":"train"}
+{"text":"ate quantos mega aceita","intent":"tamano","source":"manual","split":"train"}
+{"text":"qual o tamanho maximo do arquivo","intent":"tamano","source":"manual","split":"train"}
+{"text":"aceita arquivo de 500 mb","intent":"tamano","source":"manual","split":"train"}
+{"text":"esta demorando muito","intent":"lento","source":"manual","split":"train"}
+{"text":"o site esta muito lento","intent":"lento","source":"manual","split":"train"}
+{"text":"ficou travado carregando","intent":"lento","source":"manual","split":"train"}
+{"text":"da pra usar sem wifi","intent":"offline","source":"manual","split":"eval"}
+{"text":"funciona no android","intent":"celular","source":"manual","split":"train"}
+{"text":"posso usar no celular","intent":"celular","source":"manual","split":"train"}
+{"text":"funciona no tablet","intent":"celular","source":"manual","split":"train"}
+{"text":"tem pra iphone","intent":"iphone","source":"manual","split":"train"}
+{"text":"acho na app store","intent":"iphone","source":"manual","split":"train"}
+{"text":"link do aplicativo","intent":"app-android","source":"manual","split":"train"}
+{"text":"baixar docusmart no android","intent":"app-android","source":"manual","split":"train"}
+{"text":"esconder arquivos com senha","intent":"carpeta-segura","source":"manual","split":"train"}
+{"text":"guardar documentos privados com pin","intent":"carpeta-segura","source":"manual","split":"train"}
+{"text":"cofre pros meus documentos","intent":"carpeta-segura","source":"manual","split":"train"}
+{"text":"em qual navegador funciona","intent":"navegador","source":"manual","split":"train"}
+{"text":"funciona no firefox","intent":"navegador","source":"manual","split":"train"}
+{"text":"funciona no safari","intent":"navegador","source":"manual","split":"train"}
+{"text":"mudar pra ingles","intent":"idiomas","source":"manual","split":"train"}
+{"text":"trocar o idioma","intent":"idiomas","source":"manual","split":"eval"}
+{"text":"tem em espanhol","intent":"idiomas","source":"manual","split":"train"}
+{"text":"deixar o site escuro","intent":"apariencia","source":"manual","split":"eval"}
+{"text":"mudar as cores","intent":"apariencia","source":"manual","split":"train"}
+{"text":"letra maior","intent":"apariencia","source":"manual","split":"train"}
+{"text":"que tipos de arquivo aceita","intent":"formatos","source":"manual","split":"train"}
+{"text":"quais conversoes tem","intent":"formatos","source":"manual","split":"train"}
+{"text":"lista de formatos","intent":"formatos","source":"manual","split":"train"}
+{"text":"quero ver um pdf","intent":"abrir-documento","source":"manual","split":"train"}
+{"text":"abrir um arquivo pra ler","intent":"abrir-documento","source":"manual","split":"train"}
+{"text":"visualizador de documentos","intent":"abrir-documento","source":"manual","split":"train"}
+{"text":"ferramentas pra estudante","intent":"estudio","source":"manual","split":"train"}
+{"text":"o que tem no modo estudo","intent":"estudio","source":"manual","split":"train"}
+{"text":"algo pra estudar melhor","intent":"estudio","source":"manual","split":"train"}
+{"text":"ler um documento em voz alta","intent":"lectura","source":"manual","split":"train"}
+{"text":"escutar um pdf","intent":"lectura","source":"manual","split":"train"}
+{"text":"transformar texto em audio","intent":"lectura","source":"manual","split":"train"}
+{"text":"nao sai som na leitura","intent":"voz-no-funciona","source":"manual","split":"eval"}
+{"text":"a leitura nao tem voz","intent":"voz-no-funciona","source":"manual","split":"train"}
+{"text":"nao aparecem vozes","intent":"voz-no-funciona","source":"manual","split":"train"}
+{"text":"onde escrevo minhas anotacoes","intent":"notas","source":"manual","split":"train"}
+{"text":"fazer anotacoes da aula","intent":"notas","source":"manual","split":"train"}
+{"text":"bloco de notas","intent":"notas","source":"manual","split":"train"}
+{"text":"cronometro pra estudar","intent":"pomodoro","source":"manual","split":"train"}
+{"text":"tecnica pomodoro","intent":"pomodoro","source":"manual","split":"train"}
+{"text":"timer de 25 minutos","intent":"pomodoro","source":"manual","split":"train"}
+{"text":"anotar a data da prova","intent":"agenda","source":"manual","split":"train"}
+{"text":"lembrete de trabalho","intent":"agenda","source":"manual","split":"eval"}
+{"text":"calendario de entregas","intent":"agenda","source":"manual","split":"eval"}
+{"text":"como leio um qr aqui","intent":"qr-leer","source":"manual","split":"train"}
+{"text":"onde fica o leitor de qr","intent":"qr-leer","source":"manual","split":"train"}
+{"text":"escanear qr no site","intent":"qr-leer","source":"manual","split":"train"}
+{"text":"so algumas pessoas lerem meu qr","intent":"qr-protegido","source":"manual","split":"train"}
+{"text":"proteger um qr code","intent":"qr-protegido","source":"manual","split":"train"}
+{"text":"onde estao os qr que fiz","intent":"qr-historial","source":"manual","split":"train"}
+{"text":"ver qr anteriores","intent":"qr-historial","source":"manual","split":"train"}
+{"text":"meus qr salvos","intent":"qr-historial","source":"manual","split":"train"}
+{"text":"o pdf pede senha","intent":"pdf-protegido","source":"manual","split":"train"}
+{"text":"o pdf esta bloqueado e nao abre","intent":"pdf-protegido","source":"manual","split":"train"}
+{"text":"diz que o arquivo tem senha","intent":"pdf-protegido","source":"manual","split":"train"}
+{"text":"diz que o pdf esta danificado","intent":"pdf-danado","source":"manual","split":"train"}
+{"text":"o arquivo nao pode ser lido","intent":"pdf-danado","source":"manual","split":"train"}
+{"text":"erro ao abrir o pdf","intent":"pdf-danado","source":"manual","split":"train"}
+{"text":"onde foi parar o arquivo","intent":"descarga","source":"manual","split":"eval"}
+{"text":"nao baixa nada","intent":"descarga","source":"manual","split":"train"}
+{"text":"nao acho o pdf que converti","intent":"descarga","source":"manual","split":"eval"}
+{"text":"mandar o resultado pelo whatsapp","intent":"compartir","source":"manual","split":"train"}
+{"text":"enviar o arquivo por email","intent":"compartir","source":"manual","split":"train"}
+{"text":"compartilhar o pdf com alguem","intent":"compartir","source":"manual","split":"train"}
+{"text":"tem programa pro computador","intent":"desktop","source":"manual","split":"train"}
+{"text":"instalar docusmart no windows","intent":"desktop","source":"manual","split":"train"}
+{"text":"versao desktop","intent":"desktop","source":"manual","split":"train"}
+{"text":"colocar o icone na area de trabalho","intent":"desktop-icono","source":"manual","split":"train"}
+{"text":"criar atalho","intent":"desktop-icono","source":"manual","split":"train"}
+{"text":"fixar docusmart na barra de tarefas","intent":"desktop-icono","source":"manual","split":"train"}
+{"text":"como atualizo o programa","intent":"desktop-actualizar","source":"manual","split":"eval"}
+{"text":"a versao desktop se atualiza","intent":"desktop-actualizar","source":"manual","split":"train"}
+{"text":"tenho a ultima versao","intent":"desktop-actualizar","source":"manual","split":"train"}
+{"text":"onde estao os tutoriais","intent":"guias","source":"manual","split":"eval"}
+{"text":"passo a passo pra usar","intent":"guias","source":"manual","split":"train"}
+{"text":"mandar o resultado pro drive","intent":"guardar-nube","source":"manual","split":"train"}
+{"text":"salvar no meu google drive","intent":"guardar-nube","source":"manual","split":"train"}
+{"text":"enviar pro dropbox","intent":"guardar-nube","source":"manual","split":"train"}
+{"text":"o que o docusmart ve no meu drive","intent":"nube-permisos","source":"manual","split":"train"}
+{"text":"tirar as permissoes do docusmart","intent":"nube-permisos","source":"manual","split":"eval"}
+{"text":"desconectar o dropbox","intent":"nube-permisos","source":"manual","split":"train"}
+{"text":"dar outro nome ao arquivo baixado","intent":"renombrar","source":"manual","split":"eval"}
+{"text":"como mudo o nome do resultado","intent":"renombrar","source":"manual","split":"train"}
+{"text":"o arquivo sai com um nome estranho","intent":"renombrar","source":"manual","split":"train"}
+{"text":"o link abre o aplicativo","intent":"abrir-en-app","source":"manual","split":"train"}
+{"text":"quero abrir no navegador e nao no app","intent":"abrir-en-app","source":"manual","split":"train"}
+{"text":"evitar que o app abra","intent":"abrir-en-app","source":"manual","split":"train"}
+{"text":"por que tem anuncio","intent":"publicidad","source":"manual","split":"train"}
+{"text":"tirar a propaganda","intent":"publicidad","source":"manual","split":"train"}
+{"text":"tem publicidade","intent":"publicidad","source":"manual","split":"train"}
+{"text":"como falo com voces","intent":"contacto","source":"manual","split":"train"}
+{"text":"email do suporte","intent":"contacto","source":"manual","split":"train"}
+{"text":"quero falar com uma pessoa","intent":"contacto","source":"manual","split":"train"}

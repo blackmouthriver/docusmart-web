@@ -1,0 +1,166 @@
+{
+ "version": 1,
+ "ratio": 2.0,
+ "expected": {
+  "ca": {
+   "n": 30,
+   "top1": 28,
+   "wrong": 1
+  },
+  "variantes-ca": {
+   "n": 43,
+   "top1": 30,
+   "wrong": 6
+  },
+  "control-de": {
+   "n": 10,
+   "top1": 10,
+   "wrong": 0
+  },
+  "de": {
+   "n": 30,
+   "top1": 28,
+   "wrong": 2
+  },
+  "variantes-de": {
+   "n": 52,
+   "top1": 27,
+   "wrong": 12
+  },
+  "control-en": {
+   "n": 15,
+   "top1": 10,
+   "wrong": 2
+  },
+  "control-errores-en": {
+   "n": 8,
+   "top1": 7,
+   "wrong": 0
+  },
+  "en": {
+   "n": 66,
+   "top1": 62,
+   "wrong": 3
+  },
+  "variantes-en": {
+   "n": 66,
+   "top1": 41,
+   "wrong": 10
+  },
+  "control-errores-es": {
+   "n": 8,
+   "top1": 8,
+   "wrong": 0
+  },
+  "control-es": {
+   "n": 20,
+   "top1": 15,
+   "wrong": 1
+  },
+  "es": {
+   "n": 90,
+   "top1": 84,
+   "wrong": 4
+  },
+  "variantes-es": {
+   "n": 63,
+   "top1": 31,
+   "wrong": 12
+  },
+  "eu": {
+   "n": 30,
+   "top1": 27,
+   "wrong": 1
+  },
+  "variantes-eu": {
+   "n": 54,
+   "top1": 31,
+   "wrong": 13
+  },
+  "fr": {
+   "n": 30,
+   "top1": 28,
+   "wrong": 1
+  },
+  "variantes-fr": {
+   "n": 52,
+   "top1": 32,
+   "wrong": 7
+  },
+  "it": {
+   "n": 30,
+   "top1": 27,
+   "wrong": 1
+  },
+  "variantes-it": {
+   "n": 48,
+   "top1": 28,
+   "wrong": 10
+  },
+  "ja": {
+   "n": 30,
+   "top1": 27,
+   "wrong": 0
+  },
+  "variantes-ja": {
+   "n": 48,
+   "top1": 26,
+   "wrong": 4
+  },
+  "ko": {
+   "n": 30,
+   "top1": 26,
+   "wrong": 1
+  },
+  "variantes-ko": {
+   "n": 57,
+   "top1": 27,
+   "wrong": 15
+  },
+  "control-pt": {
+   "n": 10,
+   "top1": 10,
+   "wrong": 0
+  },
+  "pt": {
+   "n": 30,
+   "top1": 25,
+   "wrong": 2
+  },
+  "variantes-pt": {
+   "n": 55,
+   "top1": 33,
+   "wrong": 10
+  },
+  "control-ru": {
+   "n": 10,
+   "top1": 10,
+   "wrong": 0
+  },
+  "ru": {
+   "n": 30,
+   "top1": 25,
+   "wrong": 1
+  },
+  "variantes-ru": {
+   "n": 54,
+   "top1": 31,
+   "wrong": 14
+  },
+  "control-zh": {
+   "n": 10,
+   "top1": 7,
+   "wrong": 0
+  },
+  "variantes-zh": {
+   "n": 54,
+   "top1": 26,
+   "wrong": 9
+  },
+  "zh": {
+   "n": 30,
+   "top1": 23,
+   "wrong": 1
+  }
+ }
+}

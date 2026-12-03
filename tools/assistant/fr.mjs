@@ -1,13 +1,14 @@
 // Base de l'assistant (W-70e), français. Mêmes ids que tools/assistant/es.mjs.
 export default {
-  labels: { openTool: 'Ouvrir {tool}', privacy: 'Voir la politique de confidentialité', tools: 'Voir tous les outils', app: 'Ouvrir DocuSmart Web', home: "Aller à l'accueil", study: 'Ouvrir le mode Étude', qr: 'Ouvrir les codes QR', viewer: 'Ouvrir un document', convert: 'Ouvrir le convertisseur', play: 'Télécharger sur Google Play', mail: 'Écrire au support', guides: 'Voir les guides', facebook: 'Facebook', instagram: 'Instagram' },
+  labels: { openTool: 'Ouvrir {tool}', privacy: 'Voir la politique de confidentialité', tools: 'Voir tous les outils', app: 'Ouvrir DocuSmart Web', home: "Aller à l'accueil", study: 'Ouvrir le mode Étude', cards: "Ouvrir Fiches", cite: "Ouvrir Citations", qr: 'Ouvrir les codes QR', viewer: 'Ouvrir un document', convert: 'Ouvrir le convertisseur', play: 'Télécharger sur Google Play', mail: 'Écrire au support', guides: 'Voir les guides', facebook: 'Facebook', instagram: 'Instagram' },
   ui: {
-    title: 'Assistant DocuSmart', greeting: "Bonjour ! Je suis l'assistant DocuSmart. Demande-moi comment utiliser un outil ou tout ce que tu veux savoir sur l'appli et le site.", placeholder: 'Écris ta question…', send: 'Envoyer', open: "Ouvrir l'assistant", close: "Fermer l'assistant", clear: 'Effacer la conversation', suggestions: 'Questions suggérées', related: 'Ceci peut aussi t’aider',
-    fallback: "Je n'ai pas de réponse à cela. Essaie de reformuler ou choisis une de ces suggestions ; si tu préfères, écris-nous et nous t'aiderons.", helpful: 'Cela t’a aidé ?', yes: 'Oui', no: 'Non', thanks: 'Merci de nous le dire !', privacyNote: "Tout se passe dans ton navigateur : ce que tu écris n'est envoyé nulle part.",
+    title: "Smarthy, l’assistant DocuSmart", greeting: "Bonjour ! Je suis Smarthy. Demande-moi comment utiliser un outil ou tout ce que tu veux savoir sur DocuSmart.", typing: "Smarthy écrit…", placeholder: 'Écris ta question…', send: 'Envoyer', open: "Parler à Smarthy", close: "Fermer l'assistant", clear: 'Effacer la conversation', suggestions: 'Questions suggérées', related: 'Ceci peut aussi t’aider',
+    clarify: "Je ne sais pas si je t’ai bien compris.", clarifyOptions: "Tu voulais dire l'une de ces options ?",
+    fallback: "Ça, je ne le sais pas encore. Essaie de reformuler ou choisis une de ces suggestions ; si tu préfères, écris-nous et nous t’aiderons.", helpful: 'Cela t’a aidé ?', yes: 'Oui', no: 'Non', thanks: 'Merci de nous le dire !', privacyNote: "Tout se passe dans ton navigateur : ce que tu écris n'est envoyé nulle part.",
     aiBadge: "✨ Rédigée par l’IA de ton navigateur à partir de notre base",
     sendQuestion: "Envoyer cette question",
-    sendSubject: "Question pour l’assistant DocuSmart",
-    sendIntro: "Bonjour, l’assistant n’a pas su répondre à cette question :",
+    sendSubject: "Question pour Smarthy (DocuSmart)",
+    sendIntro: "Bonjour, Smarthy n’a pas su répondre à cette question :",
     sendNote: "Ton application de messagerie s’ouvre avec la question écrite ; c’est toi qui décides de l’envoyer.",
     // Tarjeta «Hacer / Cambiar» (W-151.5).
     planIntro: 'Je peux tout préparer :',
@@ -25,13 +26,13 @@ export default {
     screenError: 'J’ai vu ce message : « {error} ». Voici la solution :',
     screenErrorGeneric: 'J’ai vu ce message : « {error} ». Si ça se reproduit, écris-nous :',
     // Siguiente paso (W-151.7).
-    nextTitle: 'Ce qui vient souvent ensuite :',
+    nextTitle: "C’est fait ! Ce qui vient souvent ensuite :",
     // Varios pasos (W-151.8).
     planSteps: 'Je peux le faire en {n} étapes :',
     chainStopped: 'Le plan s’est arrêté à cette étape.',
     // De dónde salió la respuesta (W-151.16).
     sourceKb: 'Réponse de la base DocuSmart',
-    sourcePlan: 'J’ai compris ta demande : vérifie avant de toucher « Faire »',
+    sourcePlan: 'J’ai compris ta demande : vérifie avant de toucher « Faire »', aiPlanBadge: "✨ Comprise par l’IA de ton navigateur : vérifie avant de toucher « Faire »",
     sourceScreen: 'D’après ce qui s’est passé sur cet écran',
     optQuality: 'Qualité',
     optFormat: 'Format',
@@ -148,8 +149,14 @@ export default {
     'imagen-a-webp': ["enregistrer des photos en webp", "images plus légères pour un site web"],
   },
   entries: [
-    { id: 'hola', q: ['bonjour', 'salut', 'bonsoir', 'coucou'], a: "Bonjour ! Comment puis-je t'aider ? Je peux t'expliquer comment fusionner, convertir, signer ou compresser un PDF, créer un QR code, utiliser le mode Étude ou comment nous protégeons tes fichiers.", related: ['ayuda', 'que-es', 'privacidad'] },
-    { id: 'gracias', q: ['merci', 'merci beaucoup', 'parfait', 'super'], a: "Avec plaisir ! Si tu as besoin d'autre chose, je suis là." },
+    { id: 'hola', q: ['bonjour', 'salut', 'bonsoir', 'coucou'], a: "Bonjour ! Comment puis-je t'aider aujourd'hui ? Je peux t'expliquer comment fusionner, convertir, signer ou compresser un PDF, créer un QR code, utiliser le mode Étude ou comment nous protégeons tes fichiers.", related: ['ayuda', 'que-es', 'privacidad'] },
+    { id: 'gracias', q: ['merci', 'merci beaucoup', 'parfait', 'super'], a: "Avec plaisir ! Je suis là si tu as besoin d’autre chose." },
+    { id: 'quien-eres', q: ["qui es-tu","tu es qui","comment tu t’appelles","quel est ton nom","qui est smarthy","c’est quoi smarthy"], a: "Je suis Smarthy, l’assistant DocuSmart. Je t’aide à trouver l’outil qu’il te faut et à l’utiliser, et je réponds à tes questions sur l’appli et le site.", related: ['ayuda', 'que-es', 'privacidad'] },
+    { id: 'eres-ia', q: ["es-tu une ia","tu es un robot","es-tu un bot","es-tu une personne","je parle à un humain","tu es humain","es-tu chatgpt"], a: "Je suis un assistant automatique : je réponds avec les informations de DocuSmart et un petit modèle qui fonctionne dans ton navigateur. Je ne suis pas une personne ; si tu veux parler à quelqu’un de l’équipe, écris-nous.", actions: [['mail']], related: ['contacto', 'privacidad'] },
+    { id: 'quien-te-creo', q: ["qui t’a créé","qui t’a fait","qui t’a programmé","qui t’a développé"], a: "Je viens de l’équipe DocuSmart.", related: ['que-es', 'contacto'] },
+    { id: 'me-recuerdas', q: ["tu te souviens de moi","tu te rappelles de moi","tu gardes ce que j’écris","tu enregistres la conversation"], a: "Je ne garde rien de nos conversations : quand tu fermes la page, j’oublie tout. Ainsi, ce que tu écris reste avec toi.", related: ['privacidad', 'datos-guardados'] },
+    { id: 'adios', q: ["au revoir","à bientôt","à plus tard","bonne journée","bye"], a: "Bon courage avec tes documents ! Je suis là quand tu as besoin de moi." },
+    { id: 'fuera-de-tema', q: ["qui a gagné le match hier soir","donne-moi une recette de poulet","raconte-moi une blague","quelles sont les nouvelles du jour","j’ai mal à la tête que prendre","ce contrat est-il légal","dans quelles actions investir","écris-moi un poème"], a: "Ce n’est pas mon domaine : je t’aide seulement avec DocuSmart et tes documents, et je ne donne pas de conseils juridiques, médicaux ou financiers. Demande-moi par exemple comment fusionner, convertir ou signer un PDF.", related: ['ayuda', 'que-es'] },
     { id: 'ayuda', q: ['que peux-tu faire', 'aide', 'comment peux-tu m’aider'], a: "Je t'aide à trouver le bon outil et à l'utiliser : PDF (fusionner, diviser, signer, compresser, protéger…), conversions (Word, Excel, image, texte), images, fichiers ZIP ou RAR, codes QR et mode Étude. Je réponds aussi aux questions sur la confidentialité, les prix et l'appli Android.", actions: [['page', 'tools']], related: ['que-es', 'privacidad', 'precio'] },
     { id: 'que-es', q: ["qu'est-ce que DocuSmart", 'que fait DocuSmart', 'à quoi sert DocuSmart'], a: "DocuSmart réunit les outils pour tes documents : afficher, convertir, fusionner, signer, numériser et protéger des PDF, travailler les images, créer des codes QR et étudier avec la lecture à voix haute. Il y a DocuSmart Web, qui fonctionne dans le navigateur, et l'appli Android.", actions: [['page', 'tools'], ['play']], related: ['web-vs-app', 'privacidad', 'precio'] },
     { id: 'web-vs-app', q: ["différence entre le site et l'appli", 'site ou appli', "pourquoi installer l'appli"], a: "DocuSmart Web fonctionne dans n'importe quel navigateur, sans rien installer. L'appli Android ajoute un scanner avec détection des bords, un dossier sécurisé par code PIN, Word, Excel et PowerPoint, l'OCR, et elle fonctionne hors ligne.", actions: [['play'], ['page', 'app']], related: ['app-android', 'iphone', 'carpeta-segura'] },
@@ -178,6 +185,8 @@ export default {
     { id: 'lectura', q: ['lire à voix haute', 'écouter un document', 'me lire le pdf'], a: "Dans mode Étude → Lecture, charge un PDF ou un texte et touche « Lire » : il le lit à voix haute en surlignant le paragraphe. Tu choisis la voix et la vitesse, surlignes des passages et reprends là où tu t'étais arrêté.", actions: [['page', 'study']], related: ['voz-no-funciona', 'estudio'] },
     { id: 'voz-no-funciona', q: ["je n'entends pas la voix", 'ne lit pas à voix haute', 'pas de son', 'la voix ne marche pas', 'aucune voix disponible', 'la lecture est muette', "j'entends rien"], a: "La lecture utilise les voix de ton navigateur ou de ton système. Monte le volume, essaie une autre voix ou un autre navigateur (Chrome et Edge en ont plus). Certaines voix « en ligne » ont besoin d'internet.", related: ['lectura', 'navegador'] },
     { id: 'notas', q: ['prendre des notes', 'notes'], a: "Dans mode Étude → Notes, écris tes notes et ajoute des images. Elles restent uniquement dans ton navigateur.", actions: [['page', 'study']], related: ['estudio', 'datos-guardados'] },
+    { id: 'tarjetas', q: ["fiches de révision", "flashcards", "faire un quiz", "réviser un examen", "questions pour réviser", "répétition espacée"], a: "Dans le mode Étude → Fiches, crée des paquets à la main ou laisse-le te proposer des fiches à partir de tes notes, d’un PDF ou d’une note. Révise avec « Encore », « Bien » ou « Facile » (chaque fiche revient au bon moment) ou fais un quiz à choix multiples. Tout est enregistré uniquement dans ton navigateur.", actions: [['page', 'cards']], related: ['notas', 'citas', 'estudio'] },
+    { id: 'citas', q: ["citer en apa", "citation apa", "références bibliographiques", "normes apa", "citation ieee", "bibliographie", "comment citer un livre", "comment citer un site web"], a: "Dans le mode Étude → Citations, saisis les informations d’un livre, d’un article ou d’une page web et obtiens la référence en APA 7 et en IEEE, prête à copier avec l’italique. Tu peux en réunir plusieurs dans une liste triée et la télécharger en TXT. Elles ne sont pas enregistrées.", actions: [['page', 'cite']], related: ['tarjetas', 'notas', 'estudio'] },
     { id: 'pomodoro', q: ['pomodoro', 'minuteur', 'me concentrer'], a: "Dans mode Étude → Pomodoro, tu étudies par blocs de 25 minutes avec des pauses ; il te prévient à la fin de chaque bloc et affiche tes statistiques.", actions: [['page', 'study']], related: ['estudio'] },
     { id: 'qr-leer', q: ['lire un qr code', 'scanner un code qr', 'lecteur qr'], a: "Dans Codes QR → Lire, utilise la caméra ou choisis une image du code. S'il s'agit d'un QR protégé DocuSmart, il demande le mot de passe.", actions: [['tool', 'leer-codigo-qr']], related: ['qr-protegido', 'qr-historial'] },
     { id: 'qr-protegido', q: ['qr avec mot de passe', 'qr protégé', 'qr privé'], a: "En créant un QR, choisis « Protégé » et définis un mot de passe : le contenu est chiffré et ne se lit qu'avec DocuSmart (site ou appli) en connaissant le mot de passe.", actions: [['tool', 'crear-codigo-qr']], related: ['qr-leer'] },

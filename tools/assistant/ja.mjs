@@ -1,13 +1,14 @@
 // アシスタントのナレッジベース（W-70e）、日本語。tools/assistant/es.mjs と同じ id。
 export default {
-  labels: { openTool: '{tool}を開く', privacy: 'プライバシーポリシーを見る', tools: 'すべてのツールを見る', app: 'DocuSmart Web を開く', home: 'ホームへ', study: '学習モードを開く', qr: 'QR コードを開く', viewer: '文書を開く', convert: '変換ツールを開く', play: 'Google Play で入手', mail: 'サポートにメール', guides: 'ガイドを見る', facebook: 'Facebook', instagram: 'Instagram' },
+  labels: { openTool: '{tool}を開く', privacy: 'プライバシーポリシーを見る', tools: 'すべてのツールを見る', app: 'DocuSmart Web を開く', home: 'ホームへ', study: '学習モードを開く', cards: "単語カードを開く", cite: "参考文献を開く", qr: 'QR コードを開く', viewer: '文書を開く', convert: '変換ツールを開く', play: 'Google Play で入手', mail: 'サポートにメール', guides: 'ガイドを見る', facebook: 'Facebook', instagram: 'Instagram' },
   ui: {
-    title: 'DocuSmart アシスタント', greeting: 'こんにちは！DocuSmart のアシスタントです。ツールの使い方や、アプリとサイトについて知りたいことを何でも聞いてください。', placeholder: '質問を入力…', send: '送信', open: 'アシスタントを開く', close: 'アシスタントを閉じる', clear: '会話を消去', suggestions: 'おすすめの質問', related: 'こちらも参考に',
-    fallback: 'その質問にはお答えできません。言い方を変えるか、下の候補から選んでください。サポートに連絡していただければお手伝いします。', helpful: '役に立ちましたか？', yes: 'はい', no: 'いいえ', thanks: 'ご意見ありがとうございます！', privacyNote: 'すべてブラウザ内で動作します。入力した内容はどこにも送信されません。',
+    title: "Smarthy（DocuSmart アシスタント）", greeting: "こんにちは！Smarthy です。ツールの使い方や、DocuSmart について知りたいことを何でも聞いてください。", typing: "Smarthy が入力中…", placeholder: '質問を入力…', send: '送信', open: "Smarthy と話す", close: 'アシスタントを閉じる', clear: '会話を消去', suggestions: 'おすすめの質問', related: 'こちらも参考に',
+    clarify: "正しく理解できたかわかりません。", clarifyOptions: "こちらのどれかですか？",
+    fallback: "それはまだわかりません。言い方を変えるか、下の候補から選んでください。ご連絡いただければお手伝いします。", helpful: '役に立ちましたか？', yes: 'はい', no: 'いいえ', thanks: 'ご意見ありがとうございます！', privacyNote: 'すべてブラウザ内で動作します。入力した内容はどこにも送信されません。',
     aiBadge: "✨ ブラウザ内蔵の AI が当社のナレッジベースをもとに作成",
     sendQuestion: "この質問を送る",
-    sendSubject: "DocuSmart アシスタントへの質問",
-    sendIntro: "こんにちは。アシスタントが次の質問に答えられませんでした：",
+    sendSubject: "Smarthy への質問（DocuSmart）",
+    sendIntro: "こんにちは。Smarthy が次の質問に答えられませんでした：",
     sendNote: "質問が入力された状態でメールアプリが開きます。送信するかどうかはあなたが決めます。",
     // Tarjeta «Hacer / Cambiar» (W-151.5).
     planIntro: 'この設定で準備できます：',
@@ -25,13 +26,13 @@ export default {
     screenError: '「{error}」というメッセージが出ていました。こちらで解決できます：',
     screenErrorGeneric: '「{error}」というメッセージが出ていました。また起きる場合はご連絡ください：',
     // Siguiente paso (W-151.7).
-    nextTitle: '次によく使われるもの：',
+    nextTitle: "完了しました！次によく使われるもの：",
     // Varios pasos (W-151.8).
     planSteps: '{n} ステップでできます：',
     chainStopped: 'このステップでプランが止まりました。',
     // De dónde salió la respuesta (W-151.16).
     sourceKb: 'DocuSmart のナレッジベースからの回答',
-    sourcePlan: 'ご依頼を理解しました。「実行」を押す前に確認してください',
+    sourcePlan: 'ご依頼を理解しました。「実行」を押す前に確認してください', aiPlanBadge: "✨ ブラウザの AI が理解しました。「実行」を押す前に確認してください",
     sourceScreen: 'この画面で起きたことにもとづく回答',
     optQuality: '画質',
     optFormat: '形式',
@@ -151,8 +152,14 @@ export default {
     'imagen-a-webp': ['写真をWebPにしたい', 'ブログ用にWebPで保存したい'],
   },
   entries: [
-    { id: 'hola', q: ['こんにちは', 'こんばんは', 'おはよう', 'はじめまして'], a: 'こんにちは！何をお手伝いしましょう？PDF の結合・変換・署名・圧縮、QR コードの作成、学習モードの使い方、ファイルの保護についてご案内できます。', related: ['ayuda', 'que-es', 'privacidad'] },
-    { id: 'gracias', q: ['ありがとう', 'ありがとうございます', '助かりました', '完璧'], a: 'どういたしまして！ほかにも何かあれば、いつでもどうぞ。' },
+    { id: 'hola', q: ['こんにちは', 'こんばんは', 'おはよう', 'はじめまして'], a: "こんにちは！今日は何をお手伝いしましょう？PDF の結合・変換・署名・圧縮、QR コードの作成、学習モードの使い方、ファイルの保護についてご案内できます。", related: ['ayuda', 'que-es', 'privacidad'] },
+    { id: 'gracias', q: ['ありがとう', 'ありがとうございます', '助かりました', '完璧'], a: "どういたしまして！ほかにも何かあれば、いつでもどうぞ。" },
+    { id: 'quien-eres', q: ["あなたは誰","あなたはだれですか","名前は何","お名前は","smarthyとは","smarthyって誰"], a: "Smarthy です。DocuSmart のアシスタントとして、必要なツールを見つけて使えるようにお手伝いし、アプリとサイトについての質問にお答えします。", related: ['ayuda', 'que-es', 'privacidad'] },
+    { id: 'eres-ia', q: ["あなたはaiですか","ロボットですか","ボットですか","人間ですか","人と話していますか","chatgptですか"], a: "自動のアシスタントです。DocuSmart の情報と、ブラウザの中で動く小さなモデルを使ってお答えしています。人間ではありません。チームの誰かと話したい場合は、ご連絡ください。", actions: [['mail']], related: ['contacto', 'privacidad'] },
+    { id: 'quien-te-creo', q: ["誰が作ったの","だれが作りましたか","開発者は誰","作ったのは誰"], a: "DocuSmart のチームが作りました。", related: ['que-es', 'contacto'] },
+    { id: 'me-recuerdas', q: ["私のことを覚えていますか","覚えてる","書いたことを保存していますか","会話は保存されますか"], a: "会話の内容は何も保存しません。ページを閉じると忘れてしまいます。書いた内容はあなたの手元だけに残ります。", related: ['privacidad', 'datos-guardados'] },
+    { id: 'adios', q: ["さようなら","またね","バイバイ","じゃあね","また今度"], a: "書類作業がうまくいきますように！必要なときはいつでもどうぞ。" },
+    { id: 'fuera-de-tema', q: ["昨日の試合は誰が勝った","鶏肉のレシピを教えて","冗談を言って","今日のニュースは","頭が痛いけど何を飲めばいい","この契約は合法ですか","どの株に投資すべき","詩を書いて"], a: "それは私の専門外です。DocuSmart と書類についてのみお手伝いでき、法律・医療・金融のアドバイスはしていません。たとえば、PDF の結合・変換・署名の方法を聞いてください。", related: ['ayuda', 'que-es'] },
     { id: 'ayuda', q: ['何ができますか', 'ヘルプ', 'どう手伝ってくれますか'], a: '最適なツールを見つけて使えるようお手伝いします：PDF（結合、分割、署名、圧縮、保護など）、変換（Word、Excel、画像、テキスト）、画像、ZIP・RAR ファイル、QR コード、学習モード。プライバシー、料金、Android アプリについての質問にもお答えします。', actions: [['page', 'tools']], related: ['que-es', 'privacidad', 'precio'] },
     { id: 'que-es', q: ['DocuSmart とは', 'DocuSmart は何ができる', 'DocuSmart の使い道'], a: 'DocuSmart は文書のためのツールをひとつにまとめています：PDF の表示・変換・結合・署名・スキャン・保護、画像の編集、QR コードの作成、読み上げを使った学習。ブラウザで使える DocuSmart Web と Android アプリがあります。', actions: [['page', 'tools'], ['play']], related: ['web-vs-app', 'privacidad', 'precio'] },
     { id: 'web-vs-app', q: ['サイトとアプリの違い', 'サイトかアプリか', 'アプリを入れる理由'], a: 'DocuSmart Web はインストール不要で、どのブラウザでも使えます。Android アプリには、端を自動検出するスキャナー、PIN で守る安全なフォルダー、Word・Excel・PowerPoint、OCR があり、オフラインでも動作します。', actions: [['play'], ['page', 'app']], related: ['app-android', 'iphone', 'carpeta-segura'] },
@@ -181,6 +188,8 @@ export default {
     { id: 'lectura', q: ['読み上げ', '文書を聞く', 'PDF を読み上げて'], a: '学習モード → 読み上げで PDF かテキストを読み込み「読む」をタップすると、段落をハイライトしながら読み上げます。声と速さを選び、ハイライトを付け、続きから再開できます。', actions: [['page', 'study']], related: ['voz-no-funciona', 'estudio'] },
     { id: 'voz-no-funciona', q: ['声が聞こえない', '読み上げない', '音が出ない', '読み上げの音が出ない', '音声が再生されない', '声が選べない', '読み上げが無音'], a: '読み上げはブラウザまたはシステムの音声を使います。音量を上げる、別の声や別のブラウザ（Chrome や Edge は声が多い）を試してください。「オンライン」の声にはインターネットが必要です。', related: ['lectura', 'navegador'] },
     { id: 'notas', q: ['メモを取る', 'メモ', 'ノート'], a: '学習モード → メモでメモを書き、画像も追加できます。メモはブラウザ内にだけ保存されます。', actions: [['page', 'study']], related: ['estudio', 'datos-guardados'] },
+    { id: 'tarjetas', q: ["単語カード", "フラッシュカード", "暗記カード", "クイズを作る", "試験勉強", "復習問題"], a: "学習モード → 単語カードで、デッキを手で作るか、メモ・PDF・ノートからカードを提案させることができます。「もう一度」「できた」「かんたん」で復習すると、それぞれ適切な時期にまた出てきます。4 択のクイズも作れます。すべてこのブラウザーにのみ保存されます。", actions: [['page', 'cards']], related: ['notas', 'citas', 'estudio'] },
+    { id: 'citas', q: ["apa の引用", "参考文献の書き方", "apa スタイル", "ieee の引用", "文献リスト", "本の引用方法", "ウェブサイトの引用方法"], a: "学習モード → 参考文献で、書籍・論文・ウェブページの情報を入力すると、APA 7 と IEEE の参考文献が斜体付きでコピーできる形で作成されます。複数をまとめて並べ替えたリストにし、TXT でダウンロードできます。保存はされません。", actions: [['page', 'cite']], related: ['tarjetas', 'notas', 'estudio'] },
     { id: 'pomodoro', q: ['ポモドーロ', 'タイマー', '集中したい'], a: '学習モード → ポモドーロでは、25 分のブロックと休憩で勉強します。各ブロックの終わりに通知され、統計も確認できます。', actions: [['page', 'study']], related: ['estudio'] },
     { id: 'qr-leer', q: ['QR を読む', 'QR コードをスキャン', 'QR リーダー'], a: 'QR コード → 読み取りで、カメラを使うかコードの画像を選んでください。DocuSmart の保護された QR なら、パスワードを求められます。', actions: [['tool', 'leer-codigo-qr']], related: ['qr-protegido', 'qr-historial'] },
     { id: 'qr-protegido', q: ['パスワード付き QR', '保護された QR', '非公開の QR'], a: 'QR を作るときに「保護」を選んでパスワードを設定すると、内容が暗号化され、パスワードを知っている人だけが DocuSmart（サイトまたはアプリ）で読めます。', actions: [['tool', 'crear-codigo-qr']], related: ['qr-leer'] },

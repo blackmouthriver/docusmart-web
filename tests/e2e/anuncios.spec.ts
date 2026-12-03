@@ -3,16 +3,33 @@
 import type { Page } from '@playwright/test'
 import { expect, test } from './helpers'
 
-test.use({ presetConsent: 'none' })
+// Sin service worker: cuando controla la página, Playwright en WebKit deja de interceptar los pedidos y se
+// cargaba el AdSense real (con el ID de editor real) en vez del simulado. Eso rompía la prueba de las
+// guías en la Mac del CI (rechazo de promesa del script de Google al cambiar de página) y generaba
+// pedidos de anuncios reales desde el CI.
+test.use({ presetConsent: 'none', serviceWorkers: 'block' })
+
+const GOOGLE_ADS = /googlesyndication|doubleclick|adtrafficquality|fundingchoices/
+/** Pedidos a Google que salieron a la red sin pasar por la simulación (debe quedar vacío). */
+const leaks = new WeakMap<Page, string[]>()
 
 async function fakeAdSense(page: Page) {
   const requested: string[] = []
-  await page.route(/googlesyndication|doubleclick|adtrafficquality|fundingchoices/, (route) => {
+  const leaked: string[] = []
+  leaks.set(page, leaked)
+  await page.route(GOOGLE_ADS, (route) => {
     requested.push(route.request().url())
     return route.fulfill({ contentType: 'text/javascript', body: 'window.__fakeAds = (window.__fakeAds || 0) + 1' })
   })
+  page.on('requestfinished', (r) => {
+    if (GOOGLE_ADS.test(r.url()) && !requested.includes(r.url())) leaked.push(r.url())
+  })
   return requested
 }
+
+test.afterEach(async ({ page }) => {
+  expect(leaks.get(page) ?? [], 'pedidos a Google sin simular').toEqual([])
+})
 const decide = (page: Page, value: 'granted' | 'denied') =>
   page.addInitScript((v) => {
     localStorage.setItem('ds-consent', v)
@@ -43,7 +60,7 @@ test('al aceptar, el anuncio va antes de las preguntas y se pide al acercarse', 
   expect(await slot.evaluate((el) => !!el.nextElementSibling?.querySelector('.tp-faq'))).toBe(true)
   await expect(slot.locator('ins.adsbygoogle')).toHaveAttribute('data-ad-slot', '2392088871')
   await slot.scrollIntoViewIfNeeded()
-  // El script de AdSense o, en WebKit (donde la simulación no siempre lo intercepta), el pedido del anuncio.
+  // El script de AdSense (simulado) o el pedido del anuncio.
   await expect.poll(() => requested.some((u) => u.includes('adsbygoogle.js') || u.includes('/pagead/ads?'))).toBe(true)
 })
 

@@ -145,8 +145,14 @@ export function ConvertJob({ conv, embedded = false }: { conv: Conv; embedded?: 
   const [ocrDone, setOcrDone] = useState(0)
   const [heicFormat, setHeicFormat] = useState<HeicTarget>('jpg')
   const [heicQuality, setHeicQuality] = useState(90)
+  /** Calidad del WebP (W-151.5); antes era fija en 92 %. */
+  const [webpQuality, setWebpQuality] = useState(90)
   // Desde el asistente (W-151.5): «pasa el pdf a png a 300 ppp», «fotos heic a jpg calidad 90».
-  useAssistantOptions(conv.id === 'pdf-img' ? 'pdf-a-jpg' : conv.id === 'heic-jpg' ? 'heic-a-jpg' : '', (o) => {
+  useAssistantOptions(conv.id === 'pdf-img' ? 'pdf-a-jpg' : conv.id === 'heic-jpg' ? 'heic-a-jpg' : conv.id === 'img-webp' ? 'imagen-a-webp' : '', (o) => {
+    if (conv.id === 'img-webp') {
+      if (typeof o.quality === 'number') setWebpQuality(Math.min(100, Math.max(50, Math.round(o.quality / 5) * 5)))
+      return
+    }
     if (conv.id === 'pdf-img') {
       if (typeof o.pages === 'string') setPdfPages(o.pages)
       if (typeof o.dpi === 'number') {
@@ -177,7 +183,7 @@ export function ConvertJob({ conv, embedded = false }: { conv: Conv; embedded?: 
   }))
   /** El resultado, para verlo y guardarlo (ya no se descarga solo). */
   const [out, setOut] = useState<{ result: File | null; results?: File[]; saveAs?: File | null } | null>(null)
-  useEffect(() => setOut(null), [files, pdfImgFormat, sheetMode, heicFormat, heicQuality, delimiter, pdfLayout, pdfDpi, jpgQuality, pdfPages, ocrOn, ocrLang])
+  useEffect(() => setOut(null), [files, pdfImgFormat, sheetMode, heicFormat, heicQuality, delimiter, pdfLayout, pdfDpi, jpgQuality, pdfPages, ocrOn, ocrLang, webpQuality])
 
   const run = async () => {
     setBusy(true)
@@ -213,7 +219,7 @@ export function ConvertJob({ conv, embedded = false }: { conv: Conv; embedded?: 
         const converted: File[] = []
         for (let i = 0; i < files.length; i++) {
           // Un TIFF de varias páginas da una imagen por página.
-          const pages = await convertImagePages(files[i], target)
+          const pages = await convertImagePages(files[i], target, target === 'webp' ? webpQuality / 100 : undefined)
           pages.forEach((data, p) => converted.push(resultFile(data, pages.length > 1 ? `${baseName(files[i].name)}-${tr('file.page')}-${p + 1}.${target}` : `${baseName(files[i].name)}.${target}`, data.type)))
           setProgress((i + 1) / files.length)
         }
@@ -478,6 +484,12 @@ export function ConvertJob({ conv, embedded = false }: { conv: Conv; embedded?: 
             )}
             <small className="faint">{tr('conv.heicNote')}</small>
           </>
+        )}
+        {conv.id === 'img-webp' && (
+          <label className="field">
+            <span>{tr('conv.webpQuality', { n: webpQuality })}</span>
+            <input type="range" min={50} max={100} step={5} value={webpQuality} onChange={(e) => setWebpQuality(Number(e.target.value))} />
+          </label>
         )}
         {conv.to === 'AVIF' && <small className="faint">{tr('conv.avifNote')}</small>}
         {conv.to === 'GIF' && <small className="faint">{tr('conv.gifNote')}</small>}

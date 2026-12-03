@@ -726,6 +726,37 @@ audio.media-player { background: transparent; max-height: none; }
 .bill-words { justify-self: end; text-align: right; }
 .bill-sign img { max-height: 56px; max-width: 200px; border-radius: 8px; background: #fff; box-shadow: 0 0 0 1px var(--line); }
 @media (max-width: 600px) { .bill-item { grid-template-columns: 1fr 1fr; } .bill-desc { grid-column: 1 / -1; } .bill-line { grid-column: 1 / 2; text-align: left; } }
+/* Citas APA e IEEE (W-134) */
+.cite-grid { display: grid; gap: 10px; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); }
+.cite-out { display: grid; gap: 10px; }
+.cite-row { display: grid; gap: 6px; padding: 12px; border-radius: 14px; background: var(--paper); box-shadow: 0 0 0 1px var(--line) inset; }
+.cite-row p { margin: 0; overflow-wrap: anywhere; }
+.cite-row .btn { justify-self: start; }
+.cite-list { display: grid; gap: 10px; }
+.cite-list ol { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; }
+.cite-list li { padding-left: 2em; text-indent: -2em; overflow-wrap: anywhere; }
+.cite-list ol.cite-ieee li { padding-left: 0; text-indent: 0; }
+/* Tarjetas de repaso y cuestionarios (W-134) */
+.cards-decks { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); }
+.cards-decks .tool-card { width: 100%; text-align: left; display: grid; gap: 4px; }
+.cards-edit, .cards-list { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; }
+.cards-edit li { display: grid; grid-template-columns: auto 1fr 1fr; gap: 8px; align-items: center; }
+.cards-edit li.is-off { opacity: .5; }
+.cards-add { display: grid; grid-template-columns: 1fr 1fr auto; gap: 8px; }
+.cards-list li { display: flex; justify-content: space-between; align-items: center; gap: 8px; padding: 10px 12px; border-radius: 12px; background: var(--paper); box-shadow: 0 0 0 1px var(--line) inset; }
+.cards-list li > span { display: grid; gap: 2px; min-width: 0; overflow-wrap: anywhere; }
+.flashcard { display: grid; gap: 12px; padding: 24px 20px; border-radius: 18px; background: var(--paper); box-shadow: 0 0 0 1px var(--line) inset; text-align: center; min-height: 140px; align-content: center; }
+.flashcard-front { font-size: 1.15rem; font-weight: 600; margin: 0; overflow-wrap: anywhere; }
+.flashcard-back { margin: 0; padding-top: 12px; border-top: 1px dashed var(--line); overflow-wrap: anywhere; }
+.quiz-options { display: grid; gap: 8px; }
+.quiz-option { justify-content: flex-start; text-align: left; white-space: normal; }
+.quiz-option.is-right { box-shadow: 0 0 0 2px var(--success) inset; color: var(--success); }
+.quiz-option.is-wrong { box-shadow: 0 0 0 2px var(--danger) inset; color: var(--danger); }
+@media (max-width: 560px) {
+  .cards-edit li { grid-template-columns: auto 1fr; }
+  .cards-edit li input:last-child { grid-column: 2; }
+  .cards-add { grid-template-columns: 1fr; }
+}
 .notes-bar { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; margin-top: 4px; }
 .note-export { display: grid; gap: 10px; padding: 12px; border-radius: 16px; background: var(--blue-soft); animation: page-in 220ms var(--ease-out); }
 .note-export b { display: inline-flex; align-items: center; gap: 8px; overflow: hidden; text-overflow: ellipsis; }

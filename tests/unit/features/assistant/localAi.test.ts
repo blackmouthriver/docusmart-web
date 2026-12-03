@@ -5,12 +5,25 @@ describe('IA del navegador: idiomas e instrucciones', () => {
   it('solo los idiomas que la Prompt API redacta', () => {
     expect(aiLangSupported('es')).toBe(true)
     expect(aiLangSupported('ja')).toBe(true)
-    expect(aiLangSupported('de')).toBe(false)
+    expect(aiLangSupported('de')).toBe(true)
+    expect(aiLangSupported('fr')).toBe(true)
+    expect(aiLangSupported('pt')).toBe(false)
   })
   it('las instrucciones fijan el idioma y prohíben inventar', () => {
     expect(aiSystemPrompt('es')).toContain('español')
     expect(aiSystemPrompt('xx')).toContain('English')
     expect(aiSystemPrompt('en')).toMatch(/ONLY facts from the reference/)
+  })
+  it('habla como Smarthy, con el trato de cada idioma y sin emojis (W-160.5)', () => {
+    expect(aiSystemPrompt('en')).toMatch(/^You are Smarthy, the DocuSmart assistant/)
+    expect(aiSystemPrompt('es')).toContain('"tú"')
+    expect(aiSystemPrompt('de')).toContain('"du"')
+    expect(aiSystemPrompt('ja')).toContain('です・ます')
+    expect(aiSystemPrompt('en')).not.toMatch(/Address the user/)
+    for (const l of ['en', 'es', 'ja', 'de', 'fr']) {
+      expect(aiSystemPrompt(l)).toMatch(/no emojis/)
+      expect(aiSystemPrompt(l)).toMatch(/Never ask for personal data or passwords/)
+    }
   })
   it('el mensaje lleva la pregunta (recortada) y la referencia', () => {
     const p = aiUserPrompt('  ¿cómo uno dos pdf?  ', 'Combina varios PDF en uno.')

@@ -8,6 +8,7 @@ import { readFileSync, writeFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { afterAll, describe, expect, it } from 'vitest'
 import { buildIndex, search, type Kb } from '../../../../../src/features/assistant/core/engine'
+import { OFF_TOPIC } from '../../../../../src/features/assistant/core/classifier'
 import { CONTROL_EN, CONTROL_ERRORES, CONTROL_ES, CONTROL_OTHER, EVAL_EN, EVAL_ES, type Category, type EvalCase } from './cases'
 import { EVAL_OTHER } from './cases-otros'
 
@@ -35,8 +36,8 @@ function measure(lang: string, cases: EvalCase[]): Result {
     const add = (k: keyof Metrics) => ((all[k] += 1), (c[k] += 1))
     add('n')
     if (!accepted.length) {
-      // Fuera de tema: acierta si no responde con confianza.
-      if (out.confident) (add('wrong'), misses.push(`[${cat}] ${q} → ${ids[0]} (no debía responder)`))
+      // Fuera de tema: acierta si no responde con confianza o si dice que no es su tema.
+      if (out.confident && ids[0] !== OFF_TOPIC) (add('wrong'), misses.push(`[${cat}] ${q} → ${ids[0]} (no debía responder)`))
       else (add('top1'), add('top3'))
       continue
     }

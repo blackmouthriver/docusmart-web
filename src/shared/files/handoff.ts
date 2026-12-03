@@ -94,3 +94,23 @@ export const peekOpenedFiles = (): File[] => opened
 export function clearOpenedFiles(): void {
   opened = []
 }
+
+/*
+ * «Este archivo» del asistente (W-151.5): los archivos que la persona eligió en la pantalla actual, solo en la
+ * memoria de la pestaña (nunca se guardan ni se envían). Si el asistente abre otra herramienta «con este
+ * archivo», se le pasan por el traspaso encadenado. Valen solo mientras no se cambie de pantalla.
+ */
+let picked: { where: string; files: File[] } = { where: '', files: [] }
+const screenHere = () => (typeof location === 'undefined' ? '' : location.pathname + location.hash)
+
+export function rememberScreenFiles(files: File[]): void {
+  picked = { where: screenHere(), files }
+}
+
+/** Los archivos elegidos en esta pantalla (vacío si se cambió de pantalla). */
+export const screenFiles = (): File[] => (picked.where === screenHere() ? picked.files : [])
+
+/** Solo para pruebas. */
+export function forgetScreenFiles(): void {
+  picked = { where: '', files: [] }
+}

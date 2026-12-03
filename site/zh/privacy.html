@@ -32,7 +32,7 @@
     <a class="pv-back" href="/zh/"><svg class="pv-svg pv-back-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg> 返回 DocuSmart</a>
     <div class="pv-brand"><img src="/img/icon.svg" alt="" width="44" height="44"> DocuSmart</div>
     <h1 class="pv-title">DocuSmart 隐私政策</h1>
-    <p class="pv-updated">最后更新：2026年11月30日</p>
+    <p class="pv-updated">最后更新：2026年12月2日</p>
     <p class="pv-lead">你的文档始终留在你手中。这里清楚说明我们使用哪些数据以及用途。</p>
   </div>
 </header>
@@ -192,6 +192,7 @@
         <li><code>ds-notes</code>（本地存储）：你的学习模式笔记。你添加到笔记中的图片保存在浏览器数据库 <code>docusmart-study</code>（IndexedDB）中。</li>
         <li><code>ds-study-history</code>（本地存储）和 <code>docusmart-study</code> 数据库（IndexedDB）：你在学习模式中最近阅读的 10 个文档的列表及你读到的页码，以及最近 5 个文档的副本（每个不超过 30 MB），让你无需重新选择文件即可继续阅读。</li>
         <li><code>ds-study-highlights</code>、<code>ds-study-stats</code> 和 <code>ds-study-voice</code>（本地存储）：你高亮的片段、你的学习统计（收听时间和完成的番茄钟），以及你选择的朗读语音。</li>
+        <li><code>ds-study-cards</code>（本地存储）：你在学习模式中的复习抽认卡卡组，包括你在每张卡片上写的内容以及何时需要复习。</li>
         <li><code>ds-qr-history</code>（本地存储）：你最近创建或读取的 50 个二维码及其内容，方便你再次使用。</li>
         <li><code>ds-agenda</code> 和 <code>ds-agenda-fired</code>（本地存储）：你的日程中的事件，以及其中哪些已经提醒过你。</li>
         <li><code>ds-cv-autosave-v1</code> 和 <code>ds-cv-autosave-off</code>（本地存储）：你的简历草稿，不含照片。它会在你输入时自动保存；如果你关闭自动保存，草稿会被删除。</li>
@@ -211,7 +212,7 @@
     <li><strong>麦克风：</strong>音频转文字仅在你选择录音时请求权限。录音在你的浏览器中转写，不会发送到任何地方。</li>
     <li><strong>朗读：</strong>学习模式使用你的浏览器或系统自带的语音朗读。标有<em>需要联网</em>的语音由浏览器厂商（例如 Google 或 Microsoft）提供，所朗读的文字可能会发送给该提供商以生成音频，并适用其自身的隐私政策。如果你选择没有该标记的语音，朗读会在你的设备上进行。</li>
     <li><strong>通知：</strong>番茄钟和日程可能会向你的浏览器请求权限，以便在一个时段结束或事件到时间时提醒你。通知由你自己的浏览器生成；我们不会从服务器发送通知。</li>
-    <li><strong>聊天助手：</strong>助手根据一个问答库作答，该问答库在你打开助手时下载到你的浏览器；搜索在你的设备上进行，因此你输入的内容不会发送给我们或第三方，关闭页面后也不会保留。如果助手不知道答案，你可以点按<em>发送这个问题</em>：你的邮件应用会打开，并已填好你的问题和你当时所在的页面，只有当你发送邮件时我们才会收到。如果你接受了分析，只会记录显示了哪个回答以及它是否对你有帮助（👍/👎），绝不会记录你输入的文字。如果你的浏览器自带内置且已下载的人工智能（例如 Chrome 中的 Gemini Nano），助手可以用它根据我们的问答库把回答写得更自然；该 AI 在你的设备上运行，因此你输入的内容同样不会离开设备。以这种方式撰写的回答带有“✨”标记。</li>
+    <li><strong>聊天助手：</strong>助手根据一个问答库和一个由我们自己训练的小模型作答，它们在你打开助手时下载到你的浏览器；搜索和模型都在你的设备上运行，因此你输入的内容不会发送给我们或第三方，关闭页面后也不会保留。如果助手不知道答案，你可以点按<em>发送这个问题</em>：你的邮件应用会打开，并已填好你的问题和你当时所在的页面，只有当你发送邮件时我们才会收到。如果你接受了分析，只会记录标识符：显示了哪个回答以及它来自哪里（问答库、模型或你们刚刚的对话）、它是否对你有帮助（👍/👎）、助手是否让你在两个选项中选择以及你选了哪个，以及当助手为你准备好某个工具时，是哪个工具、是否顺利完成或以哪类错误结束。绝不会记录你输入的文字或你的文件。如果你的浏览器自带内置且已下载的人工智能（例如 Chrome 中的 Gemini Nano），助手可以用它根据我们的问答库把回答写得更自然；该 AI 在你的设备上运行，因此你输入的内容同样不会离开设备。以这种方式撰写的回答带有“✨”标记。</li>
     <li><strong>托管：</strong>网站托管在 Firebase Hosting（Google）上。与任何网络服务器一样，它会处理每次访问的技术数据（IP 地址、浏览器、请求的页面），以提供页面并保护服务。这些访问会在 Google Cloud 技术日志中保留一段有限的时间（默认 30 天），我们用它们来维护网站并发现滥用行为。</li>
   </ul>
     </section>
