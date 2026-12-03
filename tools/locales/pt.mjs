@@ -381,7 +381,7 @@ export default {
       faq: [
         ['Quanto o tamanho diminui?', 'Depende da foto: com o nível recomendado, uma foto de celular costuma cair entre 60% e 90%. Se uma imagem já estava otimizada e não dá para reduzir, o DocuSmart devolve a original.'],
         ['Dá para notar a diferença?', 'Com os níveis baixa e recomendada, a olho nu quase não. O nível máximo também reduz o tamanho para 1600 px de lado, ideal para mensagens e e-mail.'],
-        ['E as imagens com fundo transparente?', 'São salvas como WebP, que mantém a transparência e pesa muito menos que PNG.'],
+        ['E as imagens com fundo transparente?', "Mantêm a transparência. Com o formato «Igual ao original», um PNG continua PNG, e o WebP também a mantém. Só se você escolher JPG, que não aceita transparência, as áreas transparentes ficam brancas."],
         ['Minhas fotos são enviadas à internet?', 'Não. A compressão é feita dentro do seu navegador. Além disso, os dados ocultos da foto (EXIF), como a localização GPS, são removidos.'],
       ],
     },
