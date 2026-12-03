@@ -38,8 +38,8 @@ test('una guía en inglés enlaza a las herramientas en inglés y ofrece las otr
   await expect(page.locator('.gd-article a[href="/unir-pdf"]')).toHaveCount(0)
   await expect(page.locator('link[rel="alternate"][hreflang="pt"]')).toHaveAttribute('href', 'https://docusmart.online/pt/guias/juntar-pdf-no-celular')
   await page.goto('/pt/guias')
-  // Las 6 de W-19 y las 24 por herramienta (W-101), ya traducidas.
-  await expect(page.locator('.gd-cards > li')).toHaveCount(39)
+  // Las 6 de W-19 y las 41 por herramienta (W-101, lotes 1 a 5), ya traducidas.
+  await expect(page.locator('.gd-cards > li')).toHaveCount(47)
 })
 
 test('las guías muestran capturas de la herramienta, en su idioma y sin mover la página (W-100) @movil', async ({ page }) => {
@@ -123,6 +123,11 @@ test('una guía del lote 2 en ruso: captura en ruso y enlaces en ruso (W-101)', 
   await expect(page.locator('h1')).toHaveText('How to reduce the file size of a photo')
   await expect(page.locator('.gd-shot img').first()).toHaveAttribute('src', '/img/guides/en/comprimir-imagen/opciones-1280.webp')
   await expect(page.locator('.gd-article a[href="/en/compress-image"]').first()).toBeVisible()
+  // Y en japonés, con su captura y la muestra en japonés (lote 5 en los 12 idiomas).
+  await page.goto('/ja/guides/fill-in-pdf-form')
+  await expect(page.locator('html')).toHaveAttribute('lang', 'ja')
+  await expect(page.locator('h1')).toHaveText('PDFフォームに印刷せずに入力する方法')
+  await expect(page.locator('.gd-shot img').first()).toHaveAttribute('src', '/img/guides/ja/llenar-formulario-pdf/campos-1280.webp')
 })
 
 

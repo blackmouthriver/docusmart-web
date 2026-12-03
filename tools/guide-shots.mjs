@@ -806,12 +806,12 @@ export const SHOTS = [
     steps: [
       {
         id: 'campos',
-        run: async ({ host, files, lang }) => {
+        run: async ({ host, files }) => {
           await upload(host, [pdf('inscripcion.pdf', files.form)])
           const inputs = host.locator('.form-group input.input')
           await inputs.nth(2).waitFor({ timeout: 30_000 })
           // Datos inventados, con un nombre del idioma de la guía.
-          await inputs.nth(0).fill(lang === 'en' ? 'Jane Example' : 'Ana María Ejemplo')
+          await inputs.nth(0).fill(files.formName)
           await inputs.nth(1).fill('1023456789')
           await host.locator('.form-group select').first().selectOption({ index: 1 })
           await host.locator('.form-preview canvas, .form-preview img').first().waitFor()
