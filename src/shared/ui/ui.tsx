@@ -1,7 +1,8 @@
 import { useContext, useEffect, useRef, useState, type ReactNode } from 'react'
 import { checkFile, expectFromAccept, problemMessage } from '../files/sniff'
 import { Icon, type IconName } from './Icon'
-import { formatBytes, kindOf } from '../files/files'
+import { formatBytes, isOwnBlobUrl, kindOf } from '../files/files'
+import { fileThumb, thumbKind } from '../files/fileThumb'
 import { AppContext } from '../../app/state'
 import { useT } from '../i18n/I18n'
 import { tr } from '../i18n/translate'
@@ -160,9 +161,9 @@ export function FileRow({ file, extra, actions, lead, rowProps }: { file: File; 
   return (
     <li className="file-item" {...rowProps}>
       {lead}
-      <span className={'ico ' + k.cls}>
+      <RowThumb file={file} cls={k.cls}>
         <Icon name={k.icon} />
-      </span>
+      </RowThumb>
       <div className="file-meta">
         <b title={file.name}>{file.name}</b>
         <small>
@@ -172,6 +173,53 @@ export function FileRow({ file, extra, actions, lead, rowProps }: { file: File; 
       </div>
       {actions}
     </li>
+  )
+}
+
+/**
+ * Ícono de la fila o, en cuanto está lista, la miniatura del archivo (W-163.1). Se pide solo cuando la fila
+ * se ve, y ocupa el mismo cuadro que el ícono, así la fila no salta al aparecer.
+ */
+function RowThumb({ file, cls, children }: { file: File; cls: string; children: ReactNode }) {
+  const box = useRef<HTMLSpanElement>(null)
+  const [url, setUrl] = useState<string | null>(null)
+  useEffect(() => {
+    setUrl(null)
+    const el = box.current
+    if (!el || !thumbKind(file)) return
+    let alive = true
+    const load = () => void fileThumb(file).then((u) => alive && setUrl(u && isOwnBlobUrl(u) ? u : null))
+    if (typeof IntersectionObserver === 'undefined') load()
+    else {
+      const io = new IntersectionObserver((entries) => {
+        if (entries.some((e) => e.isIntersecting)) {
+          io.disconnect()
+          load()
+        }
+      }, { rootMargin: '200px' })
+      io.observe(el)
+      return () => {
+        alive = false
+        io.disconnect()
+      }
+    }
+    return () => {
+      alive = false
+    }
+  }, [file])
+  return (
+    <span ref={box} className={'ico ' + (url ? 'file-thumb' : cls)}>
+      {url ? <img src={url} alt="" /> : children}
+    </span>
+  )
+}
+
+/** «Ver N más» / «Ver menos» bajo una lista recortada (W-163.2). El botón no se mueve, así el foco no se pierde. */
+export function MoreToggle({ hidden, open, onToggle, controls }: { hidden: number; open: boolean; onToggle: () => void; controls?: string }) {
+  return (
+    <button type="button" className="btn btn-ghost btn-sm more-toggle" aria-expanded={open} aria-controls={controls} onClick={onToggle}>
+      {open ? tr('list.showLess') : tr('list.showMore', { n: hidden })}
+    </button>
   )
 }
 

@@ -17,6 +17,7 @@
     "pages": "node scripts/generate-tool-pages.mjs",
     "pages:check": "node scripts/generate-tool-pages.mjs --check",
     "ml:data": "node ml/assistant/build-data.mjs",
+    "ml:inbox": "node ml/assistant/inbox.mjs",
     "test:e2e": "playwright test"
   },
   "dependencies": {
