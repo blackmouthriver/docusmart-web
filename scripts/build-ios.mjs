@@ -4,7 +4,7 @@
 // recursos (wasm, fuentes, pdf.js, datos del OCR, modelos). Deja fuera la portada, las páginas SEO de cada
 // herramienta, las guías y sus imágenes, los otros idiomas del sitio y lo que solo sirve en la web (service
 // worker, manifest, robots, sitemap, ads.txt, verificaciones de buscadores).
-import { cpSync, existsSync, readdirSync, rmSync, statSync } from 'node:fs'
+import { cpSync, existsSync, readFileSync, readdirSync, rmSync, statSync, writeFileSync } from 'node:fs'
 import { join, relative, sep } from 'node:path'
 import { fileURLToPath } from 'node:url'
 
@@ -23,6 +23,57 @@ export function shipsInApp(rel) {
   return !WEB_ONLY_DIRS.some((d) => rel === d || rel.startsWith(d + '/'))
 }
 
+/**
+ * CSP de la app (W-149.9). Las cabeceras de firebase.json no existen dentro de la app, así que la misma política
+ * va en un <meta> del HTML empaquetado, con tres diferencias:
+ *  - Solo el propio origen (capacitor://localhost): sin Google Tag Manager, Analytics web, AdSense, Drive ni
+ *    Dropbox. Todo lo que la app usa va empaquetado. Los anuncios en la app serían de AdMob (W-149.16).
+ *  - Sin las directivas que un <meta> no admite (frame-ancestors, report-uri, sandbox) ni
+ *    upgrade-insecure-requests (la app no se sirve por http).
+ *  - Sin iframes de terceros: frame-src 'none'.
+ * Trusted Types sigue igual que en la web (require-trusted-types-for 'script' y las mismas políticas).
+ */
+const META_FORBIDDEN = new Set(['frame-ancestors', 'report-uri', 'report-to', 'sandbox', 'upgrade-insecure-requests'])
+const KEEP_TOKENS = /^('[^']*'|data:|blob:|\*)$/
+
+export function appCsp(webCsp) {
+  const out = []
+  for (const part of webCsp.split(';')) {
+    const [name, ...values] = part.trim().split(/\s+/)
+    if (!name || META_FORBIDDEN.has(name)) continue
+    if (name === 'trusted-types' || name === 'require-trusted-types-for') {
+      out.push([name, ...values].join(' '))
+      continue
+    }
+    if (name === 'frame-src') {
+      out.push("frame-src 'none'")
+      continue
+    }
+    const kept = values.filter((v) => KEEP_TOKENS.test(v))
+    out.push([name, ...(kept.length ? kept : ["'none'"])].join(' '))
+  }
+  return out.join('; ')
+}
+
+/** La CSP de todo el sitio, tal como la sirve Firebase Hosting. */
+export function webCspFrom(firebaseJson) {
+  for (const h of firebaseJson.hosting.headers) {
+    if (h.source !== '**') continue
+    const csp = h.headers.find((x) => x.key === 'Content-Security-Policy')
+    if (csp) return csp.value
+  }
+  throw new Error('firebase.json no tiene Content-Security-Policy para **')
+}
+
+/** El HTML de la app con su CSP como primer elemento del <head> y sin enlaces que solo sirven en la web. */
+export function appIndexHtml(html, csp) {
+  const meta = `<meta http-equiv="Content-Security-Policy" content="${csp.replace(/"/g, '&quot;')}">`
+  if (!/<meta charset="utf-8">/i.test(html)) throw new Error('El HTML de la app no tiene <meta charset="utf-8">')
+  return html
+    .replace(/<meta charset="utf-8">/i, (m) => `${m}\n${meta}`)
+    .replace(/<link rel="(manifest|canonical)"[^>]*>\n?/g, '')
+}
+
 export function buildIos(root) {
   const dist = join(root, 'dist')
   const out = join(root, 'dist-ios')
@@ -36,7 +87,8 @@ export function buildIos(root) {
     },
   })
   // La app abre directo en su Inicio: /app/index.html pasa a ser la página raíz (sus rutas ya son absolutas).
-  cpSync(join(dist, 'app', 'index.html'), join(out, 'index.html'))
+  const csp = appCsp(webCspFrom(JSON.parse(readFileSync(join(root, 'firebase.json'), 'utf8'))))
+  writeFileSync(join(out, 'index.html'), appIndexHtml(readFileSync(join(dist, 'app', 'index.html'), 'utf8'), csp))
   return out
 }
 
