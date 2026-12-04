@@ -1,8 +1,8 @@
 // Vista previa de documentos: antes y después lado a lado, opciones para guardar el
 // resultado e invitación a recomendar DocuSmart.
-import { useEffect, useMemo, useRef, useState, type ReactNode } from 'react'
+import { useEffect, useId, useMemo, useRef, useState, type ReactNode } from 'react'
 import { Icon } from './Icon'
-import { Notice } from './ui'
+import { MoreToggle, Notice } from './ui'
 import { baseName, distinctLabels, download, extensionOf, formatBytes, isOwnBlobUrl, renamed, safeMimeType } from '../files/files'
 import { PLAY_URL, appShareLinks, toolShareUrl, canShareFile, docSummary, feedbackMailto, shareFile } from '../files/share'
 import { tr } from '../i18n/translate'
@@ -357,7 +357,10 @@ export function ShareApp({ toolName }: { toolName: string }) {
 /** Miniaturas de varios archivos (los PDF de Unir, las páginas separadas, las imágenes extraídas). */
 function FileTiles({ files, label, max = 12 }: { files: File[]; label: string; max?: number }) {
   const total = files.reduce((n, f) => n + f.size, 0)
-  const labels = distinctLabels(files.slice(0, max).map((f) => f.name))
+  const [open, setOpen] = useState(false)
+  const shown = open ? files : files.slice(0, max)
+  const labels = distinctLabels(shown.map((f) => f.name))
+  const listId = useId()
   return (
     <figure className="doc-preview">
       <figcaption className="doc-preview-meta">
@@ -367,8 +370,8 @@ function FileTiles({ files, label, max = 12 }: { files: File[]; label: string; m
         </span>
       </figcaption>
       <div className="doc-preview-stage file-tiles-stage">
-        <ul className="file-tiles">
-          {files.slice(0, max).map((f, i) => (
+        <ul className="file-tiles" id={listId}>
+          {shown.map((f, i) => (
             <li key={`${f.name}-${i}`}>
               <FileThumb file={f} />
               {/* Lo que diferencia a cada uno (el nombre entero queda en el título). */}
@@ -376,7 +379,7 @@ function FileTiles({ files, label, max = 12 }: { files: File[]; label: string; m
             </li>
           ))}
         </ul>
-        {files.length > max && <small className="faint">{tr('dp.more', { n: files.length - max })}</small>}
+        {files.length > max && <MoreToggle hidden={files.length - max} open={open} onToggle={() => setOpen((o) => !o)} controls={listId} />}
       </div>
     </figure>
   )

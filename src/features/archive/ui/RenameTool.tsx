@@ -2,7 +2,7 @@
 import { useMemo, useState } from 'react'
 import { useApp } from '../../../app/state'
 import { Icon } from '../../../shared/ui/Icon'
-import { BusyButton, DropZone, FileRow, Notice, Segmented } from '../../../shared/ui/ui'
+import { BusyButton, DropZone, FileRow, MoreToggle, Notice, Segmented } from '../../../shared/ui/ui'
 import { SaveOptions } from '../../../shared/ui/DocPreview'
 import { bundleFiles } from '../../../shared/files/share'
 import { track } from '../../../shared/platform/analytics'
@@ -27,6 +27,7 @@ export function RenameTool() {
   const [busy, setBusy] = useState(false)
   const [zip, setZip] = useState<File | null>(null)
   const [error, setError] = useState<string | null>(null)
+  const [showAll, setShowAll] = useState(false)
 
   const names = useMemo(() => files.map((f) => f.name), [files])
   const planned = useMemo(() => renameAll(names, o, tr('file.files')), [names, o])
@@ -117,8 +118,8 @@ export function RenameTool() {
           </div>
           <section className="rename-preview" aria-label={tr('ren.preview')}>
             <h3>{tr('ren.preview')}</h3>
-            <ul>
-              {planned.slice(0, PREVIEW_ROWS).map((n, i) => (
+            <ul id="rename-preview-list">
+              {(showAll ? planned : planned.slice(0, PREVIEW_ROWS)).map((n, i) => (
                 <li key={n + i}>
                   <span className="faint">{names[i]}</span>
                   <span aria-hidden="true">→</span>
@@ -126,7 +127,9 @@ export function RenameTool() {
                 </li>
               ))}
             </ul>
-            {planned.length > PREVIEW_ROWS && <small className="faint">{tr('ren.more', { n: planned.length - PREVIEW_ROWS })}</small>}
+            {planned.length > PREVIEW_ROWS && (
+              <MoreToggle hidden={planned.length - PREVIEW_ROWS} open={showAll} onToggle={() => setShowAll((v) => !v)} controls="rename-preview-list" />
+            )}
           </section>
           {!changed && <Notice kind="info">{tr('ren.same')}</Notice>}
           {error && <Notice kind="error">{error}</Notice>}
