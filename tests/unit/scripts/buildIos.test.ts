@@ -10,7 +10,7 @@ describe('qué va dentro de la app de iPhone (W-149.5)', () => {
   })
 
   it('deja fuera las páginas del sitio, las guías y lo que solo sirve en la web', () => {
-    for (const rel of ['index.html', 'unir-pdf.html', 'app', 'app/index.html', 'en', 'en/merge-pdf.html', 'zh', 'guias', 'guias/unir-pdf.html', 'img/guides/es/x.webp', 'img/og/es.jpg', 'sw.js', 'manifest.webmanifest', 'robots.txt', 'sitemap.xml', 'ads.txt', 'app-ads.txt', 'BingSiteAuth.xml', 'bdb87f2903b3f95cc8b65ab8ae63933a.txt'])
+    for (const rel of ['index.html', 'unir-pdf.html', 'app', 'app/index.html', 'en', 'en/merge-pdf.html', 'zh', 'guias', 'guias/unir-pdf.html', 'img/guides/es/x.webp', 'img/og/es.jpg', 'sw.js', 'manifest.webmanifest', 'robots.txt', 'sitemap.xml', 'ads.txt', 'app-ads.txt', 'BingSiteAuth.xml', 'aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.txt'])
       expect(shipsInApp(rel), rel).toBe(false)
   })
 })
