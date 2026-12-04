@@ -134,6 +134,37 @@ que **cada arreglo deja una pregunta de prueba**, así una mejora nunca rompe ot
 5. **Más adelante (W-70f):** con la IA local del navegador, las respuestas se redactan con más naturalidad, pero
    siempre a partir de esta misma base: mejorarla sigue siendo el camino.
 
+### Revisión mensual (W-151.13)
+
+Una vez al mes, con las preguntas que llegaron por «Enviar esta pregunta». **El repositorio es público: las
+preguntas de los usuarios nunca se suben**, ni tal cual ni en los datos de entrenamiento.
+
+1. **Exportar los correos** del buzón de soporte: en Gmail, cada correo con «Descargar mensaje» (`.eml`), o
+   todos juntos con Google Takeout (un `.mbox`). Guardarlos fuera del repositorio o en `ml/assistant/inbox/`,
+   que git ignora.
+2. **Armar la hoja de revisión:** `npm run ml:inbox -- <correos.mbox | carpeta | archivos .eml>`. Lee la
+   pregunta y la página de cada correo, quita correos, enlaces y números largos (teléfonos, cédulas), junta
+   las repetidas por idioma y anota qué responde hoy Smarthy (buscador, modelo, «¿Te refieres a…?» o «no
+   supo»). Escribe `ml/assistant/inbox/revision-AAAA-MM.md`, también ignorada por git.
+3. **Revisar a mano** cada pregunta: anotar la intención correcta y descartar las que digan quién las escribió
+   (nombres, empresas, datos de un documento). Arreglar cada una donde dice la tabla de arriba; para el
+   clasificador, escribir una variante **con tus palabras** en `ml/assistant/variants/<idioma>.mjs` (no la
+   pregunta copiada).
+4. **Reentrenar y anotar la versión:** `npm run ml:data` y
+   `ml/assistant/.venv/Scripts/python ml/assistant/train.py --export --log "<qué cambió>"`, que publica el
+   modelo y agrega una fila al registro de abajo. Después `npm test` (el CI vuelve a comprobar que el modelo
+   publicado sale de los datos, W-151.11).
+5. **Borrar los correos exportados y la hoja** cuando termine la revisión.
+
+### Registro de versiones del modelo (W-151.13)
+
+Acierto / equivocada de las dos capas juntas (las que usa el panel). «W-151.1» es la evaluación del asistente;
+«Variantes» son las variantes apartadas que el modelo nunca vio. Lo escribe `train.py --log`.
+
+| Fecha | Idiomas | Frases de entrenamiento | Intenciones | W-151.1 | Variantes | Qué cambió |
+|---|---|---|---|---|---|---|
+| 2026-12-03 | 12 idiomas | 14555 | 128 | 93.2 % / 2.0 % | 63.6 % / 17.5 % | Versión publicada al crear el registro: Smarthy (identidad y fuera de tema, W-160) |
+
 ## Medición del asistente (W-151.1)
 
 Línea base contra la que se comparan las capas nuevas (W-151). Sale de `tests/unit/features/assistant/eval`:

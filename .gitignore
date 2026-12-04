@@ -22,3 +22,6 @@ public/avif/
 # Entorno de Python del clasificador del asistente (W-151.10)
 ml/assistant/.venv/
 __pycache__/
+
+# Correos y hojas de la revisión mensual del asistente (W-151.13): datos de usuarios, nunca al repositorio
+ml/assistant/inbox/
