@@ -1,0 +1,8 @@
+{
+  "appId": "online.docusmart.app",
+  "appName": "DocuSmart",
+  "webDir": "dist-ios",
+  "ios": {
+    "contentInset": "never"
+  }
+}

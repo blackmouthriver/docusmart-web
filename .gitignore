@@ -22,3 +22,6 @@ public/avif/
 # Entorno de Python del clasificador del asistente (W-151.10)
 ml/assistant/.venv/
 __pycache__/
+
+# App de iPhone (W-149.5): la web empaquetada se genera con npm run build:ios
+dist-ios/
