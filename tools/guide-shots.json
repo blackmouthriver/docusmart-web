@@ -31,6 +31,14 @@
   612,
   1520
  ],
+ "ca/comprimir-imagen/opciones-1280": [
+  940,
+  810
+ ],
+ "ca/comprimir-imagen/opciones-390": [
+  700,
+  2152
+ ],
  "ca/comprimir-pdf/resultado-1280": [
   896,
   660
@@ -103,6 +111,14 @@
   700,
   1520
  ],
+ "ca/descomprimir-archivos/contenido-1280": [
+  940,
+  525
+ ],
+ "ca/descomprimir-archivos/contenido-390": [
+  700,
+  1048
+ ],
  "ca/dividir-pdf/elegir-1280": [
   940,
   572
@@ -134,6 +150,14 @@
  "ca/escanear-documento/bordes-390": [
   700,
   1628
+ ],
+ "ca/excel-a-pdf/resultado-1280": [
+  896,
+  600
+ ],
+ "ca/excel-a-pdf/resultado-390": [
+  612,
+  1520
  ],
  "ca/extraer-imagenes-pdf/imagenes-1280": [
   940,
@@ -198,6 +222,22 @@
  "ca/imagen-a-webp/resultado-390": [
   612,
   1520
+ ],
+ "ca/leer-codigo-qr/resultado-1280": [
+  940,
+  470
+ ],
+ "ca/leer-codigo-qr/resultado-390": [
+  700,
+  1042
+ ],
+ "ca/llenar-formulario-pdf/campos-1280": [
+  940,
+  751
+ ],
+ "ca/llenar-formulario-pdf/campos-390": [
+  700,
+  2200
  ],
  "ca/marca-de-agua-pdf/resultado-1280": [
   896,
@@ -311,6 +351,14 @@
   700,
   1564
  ],
+ "ca/recortar-imagen/recuadro-1280": [
+  940,
+  974
+ ],
+ "ca/recortar-imagen/recuadro-390": [
+  700,
+  1594
+ ],
  "ca/recortar-pdf/recorte-1280": [
   940,
   900
@@ -375,6 +423,14 @@
   700,
   982
  ],
+ "ca/word-a-pdf/resultado-1280": [
+  896,
+  600
+ ],
+ "ca/word-a-pdf/resultado-390": [
+  612,
+  1520
+ ],
  "de/audio-a-texto/texto-1280": [
   940,
   450
@@ -406,6 +462,14 @@
  "de/comprimir-archivos/resultado-390": [
   612,
   1520
+ ],
+ "de/comprimir-imagen/opciones-1280": [
+  940,
+  810
+ ],
+ "de/comprimir-imagen/opciones-390": [
+  700,
+  2152
  ],
  "de/comprimir-pdf/resultado-1280": [
   896,
@@ -479,6 +543,14 @@
   700,
   1520
  ],
+ "de/descomprimir-archivos/contenido-1280": [
+  940,
+  525
+ ],
+ "de/descomprimir-archivos/contenido-390": [
+  700,
+  1048
+ ],
  "de/dividir-pdf/elegir-1280": [
   940,
   572
@@ -510,6 +582,14 @@
  "de/escanear-documento/bordes-390": [
   700,
   1628
+ ],
+ "de/excel-a-pdf/resultado-1280": [
+  896,
+  600
+ ],
+ "de/excel-a-pdf/resultado-390": [
+  612,
+  1520
  ],
  "de/extraer-imagenes-pdf/imagenes-1280": [
   940,
@@ -574,6 +654,22 @@
  "de/imagen-a-webp/resultado-390": [
   612,
   1520
+ ],
+ "de/leer-codigo-qr/resultado-1280": [
+  940,
+  470
+ ],
+ "de/leer-codigo-qr/resultado-390": [
+  700,
+  996
+ ],
+ "de/llenar-formulario-pdf/campos-1280": [
+  940,
+  760
+ ],
+ "de/llenar-formulario-pdf/campos-390": [
+  700,
+  2200
  ],
  "de/marca-de-agua-pdf/resultado-1280": [
   896,
@@ -687,6 +783,14 @@
   700,
   1606
  ],
+ "de/recortar-imagen/recuadro-1280": [
+  940,
+  974
+ ],
+ "de/recortar-imagen/recuadro-390": [
+  700,
+  1594
+ ],
  "de/recortar-pdf/recorte-1280": [
   940,
   900
@@ -751,6 +855,14 @@
   700,
   982
  ],
+ "de/word-a-pdf/resultado-1280": [
+  896,
+  600
+ ],
+ "de/word-a-pdf/resultado-390": [
+  612,
+  1520
+ ],
  "en/audio-a-texto/texto-1280": [
   940,
   449
@@ -782,6 +894,14 @@
  "en/comprimir-archivos/resultado-390": [
   612,
   1520
+ ],
+ "en/comprimir-imagen/opciones-1280": [
+  940,
+  810
+ ],
+ "en/comprimir-imagen/opciones-390": [
+  700,
+  2110
  ],
  "en/comprimir-pdf/resultado-1280": [
   896,
@@ -855,6 +975,14 @@
   700,
   1520
  ],
+ "en/descomprimir-archivos/contenido-1280": [
+  940,
+  524
+ ],
+ "en/descomprimir-archivos/contenido-390": [
+  700,
+  1048
+ ],
  "en/dividir-pdf/elegir-1280": [
   940,
   572
@@ -886,6 +1014,14 @@
  "en/escanear-documento/bordes-390": [
   700,
   1628
+ ],
+ "en/excel-a-pdf/resultado-1280": [
+  896,
+  600
+ ],
+ "en/excel-a-pdf/resultado-390": [
+  612,
+  1520
  ],
  "en/extraer-imagenes-pdf/imagenes-1280": [
   940,
@@ -950,6 +1086,22 @@
  "en/imagen-a-webp/resultado-390": [
   612,
   1520
+ ],
+ "en/leer-codigo-qr/resultado-1280": [
+  940,
+  470
+ ],
+ "en/leer-codigo-qr/resultado-390": [
+  700,
+  996
+ ],
+ "en/llenar-formulario-pdf/campos-1280": [
+  940,
+  751
+ ],
+ "en/llenar-formulario-pdf/campos-390": [
+  700,
+  2200
  ],
  "en/marca-de-agua-pdf/resultado-1280": [
   896,
@@ -1063,6 +1215,14 @@
   700,
   1564
  ],
+ "en/recortar-imagen/recuadro-1280": [
+  940,
+  974
+ ],
+ "en/recortar-imagen/recuadro-390": [
+  700,
+  1594
+ ],
  "en/recortar-pdf/recorte-1280": [
   940,
   900
@@ -1127,6 +1287,14 @@
   700,
   982
  ],
+ "en/word-a-pdf/resultado-1280": [
+  896,
+  600
+ ],
+ "en/word-a-pdf/resultado-390": [
+  612,
+  1520
+ ],
  "es/audio-a-texto/texto-1280": [
   940,
   450
@@ -1158,6 +1326,14 @@
  "es/comprimir-archivos/resultado-390": [
   612,
   1520
+ ],
+ "es/comprimir-imagen/opciones-1280": [
+  940,
+  810
+ ],
+ "es/comprimir-imagen/opciones-390": [
+  700,
+  2150
  ],
  "es/comprimir-pdf/resultado-1280": [
   896,
@@ -1231,6 +1407,14 @@
   700,
   1520
  ],
+ "es/descomprimir-archivos/contenido-1280": [
+  940,
+  525
+ ],
+ "es/descomprimir-archivos/contenido-390": [
+  700,
+  1048
+ ],
  "es/dividir-pdf/elegir-1280": [
   940,
   572
@@ -1262,6 +1446,14 @@
  "es/escanear-documento/bordes-390": [
   700,
   1628
+ ],
+ "es/excel-a-pdf/resultado-1280": [
+  896,
+  600
+ ],
+ "es/excel-a-pdf/resultado-390": [
+  612,
+  1520
  ],
  "es/extraer-imagenes-pdf/imagenes-1280": [
   940,
@@ -1326,6 +1518,22 @@
  "es/imagen-a-webp/resultado-390": [
   612,
   1520
+ ],
+ "es/leer-codigo-qr/resultado-1280": [
+  940,
+  470
+ ],
+ "es/leer-codigo-qr/resultado-390": [
+  700,
+  996
+ ],
+ "es/llenar-formulario-pdf/campos-1280": [
+  940,
+  752
+ ],
+ "es/llenar-formulario-pdf/campos-390": [
+  700,
+  2200
  ],
  "es/marca-de-agua-pdf/resultado-1280": [
   896,
@@ -1439,6 +1647,14 @@
   700,
   1566
  ],
+ "es/recortar-imagen/recuadro-1280": [
+  940,
+  974
+ ],
+ "es/recortar-imagen/recuadro-390": [
+  700,
+  1594
+ ],
  "es/recortar-pdf/recorte-1280": [
   940,
   900
@@ -1503,6 +1719,14 @@
   700,
   982
  ],
+ "es/word-a-pdf/resultado-1280": [
+  896,
+  600
+ ],
+ "es/word-a-pdf/resultado-390": [
+  612,
+  1520
+ ],
  "eu/audio-a-texto/texto-1280": [
   940,
   450
@@ -1534,6 +1758,14 @@
  "eu/comprimir-archivos/resultado-390": [
   612,
   1520
+ ],
+ "eu/comprimir-imagen/opciones-1280": [
+  940,
+  810
+ ],
+ "eu/comprimir-imagen/opciones-390": [
+  700,
+  2200
  ],
  "eu/comprimir-pdf/resultado-1280": [
   896,
@@ -1607,6 +1839,14 @@
   700,
   1520
  ],
+ "eu/descomprimir-archivos/contenido-1280": [
+  940,
+  525
+ ],
+ "eu/descomprimir-archivos/contenido-390": [
+  700,
+  1048
+ ],
  "eu/dividir-pdf/elegir-1280": [
   940,
   572
@@ -1638,6 +1878,14 @@
  "eu/escanear-documento/bordes-390": [
   700,
   1708
+ ],
+ "eu/excel-a-pdf/resultado-1280": [
+  896,
+  600
+ ],
+ "eu/excel-a-pdf/resultado-390": [
+  612,
+  1520
  ],
  "eu/extraer-imagenes-pdf/imagenes-1280": [
   940,
@@ -1702,6 +1950,22 @@
  "eu/imagen-a-webp/resultado-390": [
   612,
   1520
+ ],
+ "eu/leer-codigo-qr/resultado-1280": [
+  940,
+  470
+ ],
+ "eu/leer-codigo-qr/resultado-390": [
+  700,
+  1044
+ ],
+ "eu/llenar-formulario-pdf/campos-1280": [
+  940,
+  760
+ ],
+ "eu/llenar-formulario-pdf/campos-390": [
+  700,
+  2200
  ],
  "eu/marca-de-agua-pdf/resultado-1280": [
   896,
@@ -1815,6 +2079,14 @@
   700,
   1566
  ],
+ "eu/recortar-imagen/recuadro-1280": [
+  940,
+  974
+ ],
+ "eu/recortar-imagen/recuadro-390": [
+  700,
+  1594
+ ],
  "eu/recortar-pdf/recorte-1280": [
   940,
   900
@@ -1879,6 +2151,14 @@
   700,
   1022
  ],
+ "eu/word-a-pdf/resultado-1280": [
+  896,
+  600
+ ],
+ "eu/word-a-pdf/resultado-390": [
+  612,
+  1520
+ ],
  "fr/audio-a-texto/texto-1280": [
   940,
   450
@@ -1910,6 +2190,14 @@
  "fr/comprimir-archivos/resultado-390": [
   612,
   1520
+ ],
+ "fr/comprimir-imagen/opciones-1280": [
+  940,
+  810
+ ],
+ "fr/comprimir-imagen/opciones-390": [
+  700,
+  2150
  ],
  "fr/comprimir-pdf/resultado-1280": [
   896,
@@ -1983,6 +2271,14 @@
   700,
   1520
  ],
+ "fr/descomprimir-archivos/contenido-1280": [
+  940,
+  525
+ ],
+ "fr/descomprimir-archivos/contenido-390": [
+  700,
+  1048
+ ],
  "fr/dividir-pdf/elegir-1280": [
   940,
   572
@@ -2014,6 +2310,14 @@
  "fr/escanear-documento/bordes-390": [
   700,
   1748
+ ],
+ "fr/excel-a-pdf/resultado-1280": [
+  896,
+  600
+ ],
+ "fr/excel-a-pdf/resultado-390": [
+  612,
+  1520
  ],
  "fr/extraer-imagenes-pdf/imagenes-1280": [
   940,
@@ -2078,6 +2382,22 @@
  "fr/imagen-a-webp/resultado-390": [
   612,
   1520
+ ],
+ "fr/leer-codigo-qr/resultado-1280": [
+  940,
+  470
+ ],
+ "fr/leer-codigo-qr/resultado-390": [
+  700,
+  998
+ ],
+ "fr/llenar-formulario-pdf/campos-1280": [
+  940,
+  760
+ ],
+ "fr/llenar-formulario-pdf/campos-390": [
+  700,
+  2200
  ],
  "fr/marca-de-agua-pdf/resultado-1280": [
   896,
@@ -2191,6 +2511,14 @@
   700,
   1606
  ],
+ "fr/recortar-imagen/recuadro-1280": [
+  940,
+  974
+ ],
+ "fr/recortar-imagen/recuadro-390": [
+  700,
+  1594
+ ],
  "fr/recortar-pdf/recorte-1280": [
   940,
   900
@@ -2255,6 +2583,14 @@
   700,
   1022
  ],
+ "fr/word-a-pdf/resultado-1280": [
+  896,
+  600
+ ],
+ "fr/word-a-pdf/resultado-390": [
+  612,
+  1520
+ ],
  "it/audio-a-texto/texto-1280": [
   940,
   450
@@ -2286,6 +2622,14 @@
  "it/comprimir-archivos/resultado-390": [
   612,
   1520
+ ],
+ "it/comprimir-imagen/opciones-1280": [
+  940,
+  810
+ ],
+ "it/comprimir-imagen/opciones-390": [
+  700,
+  2150
  ],
  "it/comprimir-pdf/resultado-1280": [
   896,
@@ -2359,6 +2703,14 @@
   700,
   1520
  ],
+ "it/descomprimir-archivos/contenido-1280": [
+  940,
+  525
+ ],
+ "it/descomprimir-archivos/contenido-390": [
+  700,
+  1048
+ ],
  "it/dividir-pdf/elegir-1280": [
   940,
   572
@@ -2390,6 +2742,14 @@
  "it/escanear-documento/bordes-390": [
   700,
   1708
+ ],
+ "it/excel-a-pdf/resultado-1280": [
+  896,
+  600
+ ],
+ "it/excel-a-pdf/resultado-390": [
+  612,
+  1520
  ],
  "it/extraer-imagenes-pdf/imagenes-1280": [
   940,
@@ -2454,6 +2814,22 @@
  "it/imagen-a-webp/resultado-390": [
   612,
   1520
+ ],
+ "it/leer-codigo-qr/resultado-1280": [
+  940,
+  470
+ ],
+ "it/leer-codigo-qr/resultado-390": [
+  700,
+  996
+ ],
+ "it/llenar-formulario-pdf/campos-1280": [
+  940,
+  760
+ ],
+ "it/llenar-formulario-pdf/campos-390": [
+  700,
+  2200
  ],
  "it/marca-de-agua-pdf/resultado-1280": [
   896,
@@ -2567,6 +2943,14 @@
   700,
   1564
  ],
+ "it/recortar-imagen/recuadro-1280": [
+  940,
+  974
+ ],
+ "it/recortar-imagen/recuadro-390": [
+  700,
+  1594
+ ],
  "it/recortar-pdf/recorte-1280": [
   940,
   900
@@ -2631,6 +3015,14 @@
   700,
   982
  ],
+ "it/word-a-pdf/resultado-1280": [
+  896,
+  600
+ ],
+ "it/word-a-pdf/resultado-390": [
+  612,
+  1520
+ ],
  "ja/audio-a-texto/texto-1280": [
   940,
   449
@@ -2662,6 +3054,14 @@
  "ja/comprimir-archivos/resultado-390": [
   612,
   1520
+ ],
+ "ja/comprimir-imagen/opciones-1280": [
+  940,
+  810
+ ],
+ "ja/comprimir-imagen/opciones-390": [
+  700,
+  2014
  ],
  "ja/comprimir-pdf/resultado-1280": [
   896,
@@ -2735,6 +3135,14 @@
   700,
   1520
  ],
+ "ja/descomprimir-archivos/contenido-1280": [
+  940,
+  524
+ ],
+ "ja/descomprimir-archivos/contenido-390": [
+  700,
+  1048
+ ],
  "ja/dividir-pdf/elegir-1280": [
   940,
   572
@@ -2766,6 +3174,14 @@
  "ja/escanear-documento/bordes-390": [
   700,
   1628
+ ],
+ "ja/excel-a-pdf/resultado-1280": [
+  896,
+  600
+ ],
+ "ja/excel-a-pdf/resultado-390": [
+  612,
+  1520
  ],
  "ja/extraer-imagenes-pdf/imagenes-1280": [
   940,
@@ -2830,6 +3246,22 @@
  "ja/imagen-a-webp/resultado-390": [
   612,
   1520
+ ],
+ "ja/leer-codigo-qr/resultado-1280": [
+  940,
+  470
+ ],
+ "ja/leer-codigo-qr/resultado-390": [
+  700,
+  996
+ ],
+ "ja/llenar-formulario-pdf/campos-1280": [
+  940,
+  751
+ ],
+ "ja/llenar-formulario-pdf/campos-390": [
+  700,
+  2200
  ],
  "ja/marca-de-agua-pdf/resultado-1280": [
   896,
@@ -2943,6 +3375,14 @@
   700,
   1604
  ],
+ "ja/recortar-imagen/recuadro-1280": [
+  940,
+  974
+ ],
+ "ja/recortar-imagen/recuadro-390": [
+  700,
+  1594
+ ],
  "ja/recortar-pdf/recorte-1280": [
   940,
   900
@@ -3007,6 +3447,14 @@
   700,
   984
  ],
+ "ja/word-a-pdf/resultado-1280": [
+  896,
+  600
+ ],
+ "ja/word-a-pdf/resultado-390": [
+  612,
+  1520
+ ],
  "ko/audio-a-texto/texto-1280": [
   940,
   449
@@ -3038,6 +3486,14 @@
  "ko/comprimir-archivos/resultado-390": [
   612,
   1520
+ ],
+ "ko/comprimir-imagen/opciones-1280": [
+  940,
+  810
+ ],
+ "ko/comprimir-imagen/opciones-390": [
+  700,
+  1924
  ],
  "ko/comprimir-pdf/resultado-1280": [
   896,
@@ -3111,6 +3567,14 @@
   700,
   1520
  ],
+ "ko/descomprimir-archivos/contenido-1280": [
+  940,
+  524
+ ],
+ "ko/descomprimir-archivos/contenido-390": [
+  700,
+  1048
+ ],
  "ko/dividir-pdf/elegir-1280": [
   940,
   572
@@ -3142,6 +3606,14 @@
  "ko/escanear-documento/bordes-390": [
   700,
   1628
+ ],
+ "ko/excel-a-pdf/resultado-1280": [
+  896,
+  600
+ ],
+ "ko/excel-a-pdf/resultado-390": [
+  612,
+  1520
  ],
  "ko/extraer-imagenes-pdf/imagenes-1280": [
   940,
@@ -3206,6 +3678,22 @@
  "ko/imagen-a-webp/resultado-390": [
   612,
   1520
+ ],
+ "ko/leer-codigo-qr/resultado-1280": [
+  940,
+  470
+ ],
+ "ko/leer-codigo-qr/resultado-390": [
+  700,
+  996
+ ],
+ "ko/llenar-formulario-pdf/campos-1280": [
+  940,
+  751
+ ],
+ "ko/llenar-formulario-pdf/campos-390": [
+  700,
+  2200
  ],
  "ko/marca-de-agua-pdf/resultado-1280": [
   896,
@@ -3319,6 +3807,14 @@
   700,
   1564
  ],
+ "ko/recortar-imagen/recuadro-1280": [
+  940,
+  974
+ ],
+ "ko/recortar-imagen/recuadro-390": [
+  700,
+  1594
+ ],
  "ko/recortar-pdf/recorte-1280": [
   940,
   900
@@ -3383,6 +3879,14 @@
   700,
   982
  ],
+ "ko/word-a-pdf/resultado-1280": [
+  896,
+  600
+ ],
+ "ko/word-a-pdf/resultado-390": [
+  612,
+  1520
+ ],
  "pt/audio-a-texto/texto-1280": [
   940,
   450
@@ -3414,6 +3918,14 @@
  "pt/comprimir-archivos/resultado-390": [
   612,
   1520
+ ],
+ "pt/comprimir-imagen/opciones-1280": [
+  940,
+  810
+ ],
+ "pt/comprimir-imagen/opciones-390": [
+  700,
+  2152
  ],
  "pt/comprimir-pdf/resultado-1280": [
   896,
@@ -3487,6 +3999,14 @@
   700,
   1520
  ],
+ "pt/descomprimir-archivos/contenido-1280": [
+  940,
+  525
+ ],
+ "pt/descomprimir-archivos/contenido-390": [
+  700,
+  1048
+ ],
  "pt/dividir-pdf/elegir-1280": [
   940,
   572
@@ -3518,6 +4038,14 @@
  "pt/escanear-documento/bordes-390": [
   700,
   1630
+ ],
+ "pt/excel-a-pdf/resultado-1280": [
+  896,
+  600
+ ],
+ "pt/excel-a-pdf/resultado-390": [
+  612,
+  1520
  ],
  "pt/extraer-imagenes-pdf/imagenes-1280": [
   940,
@@ -3582,6 +4110,22 @@
  "pt/imagen-a-webp/resultado-390": [
   612,
   1520
+ ],
+ "pt/leer-codigo-qr/resultado-1280": [
+  940,
+  470
+ ],
+ "pt/leer-codigo-qr/resultado-390": [
+  700,
+  996
+ ],
+ "pt/llenar-formulario-pdf/campos-1280": [
+  940,
+  760
+ ],
+ "pt/llenar-formulario-pdf/campos-390": [
+  700,
+  2200
  ],
  "pt/marca-de-agua-pdf/resultado-1280": [
   896,
@@ -3695,6 +4239,14 @@
   700,
   1566
  ],
+ "pt/recortar-imagen/recuadro-1280": [
+  940,
+  974
+ ],
+ "pt/recortar-imagen/recuadro-390": [
+  700,
+  1594
+ ],
  "pt/recortar-pdf/recorte-1280": [
   940,
   900
@@ -3759,6 +4311,14 @@
   700,
   1024
  ],
+ "pt/word-a-pdf/resultado-1280": [
+  896,
+  600
+ ],
+ "pt/word-a-pdf/resultado-390": [
+  612,
+  1520
+ ],
  "ru/audio-a-texto/texto-1280": [
   940,
   449
@@ -3790,6 +4350,14 @@
  "ru/comprimir-archivos/resultado-390": [
   612,
   1520
+ ],
+ "ru/comprimir-imagen/opciones-1280": [
+  940,
+  810
+ ],
+ "ru/comprimir-imagen/opciones-390": [
+  700,
+  2152
  ],
  "ru/comprimir-pdf/resultado-1280": [
   896,
@@ -3863,6 +4431,14 @@
   700,
   1520
  ],
+ "ru/descomprimir-archivos/contenido-1280": [
+  940,
+  525
+ ],
+ "ru/descomprimir-archivos/contenido-390": [
+  700,
+  1048
+ ],
  "ru/dividir-pdf/elegir-1280": [
   940,
   612
@@ -3894,6 +4470,14 @@
  "ru/escanear-documento/bordes-390": [
   700,
   1628
+ ],
+ "ru/excel-a-pdf/resultado-1280": [
+  896,
+  600
+ ],
+ "ru/excel-a-pdf/resultado-390": [
+  612,
+  1520
  ],
  "ru/extraer-imagenes-pdf/imagenes-1280": [
   940,
@@ -3958,6 +4542,22 @@
  "ru/imagen-a-webp/resultado-390": [
   612,
   1520
+ ],
+ "ru/leer-codigo-qr/resultado-1280": [
+  940,
+  470
+ ],
+ "ru/leer-codigo-qr/resultado-390": [
+  700,
+  1088
+ ],
+ "ru/llenar-formulario-pdf/campos-1280": [
+  940,
+  760
+ ],
+ "ru/llenar-formulario-pdf/campos-390": [
+  700,
+  2200
  ],
  "ru/marca-de-agua-pdf/resultado-1280": [
   896,
@@ -4071,6 +4671,14 @@
   700,
   1566
  ],
+ "ru/recortar-imagen/recuadro-1280": [
+  940,
+  974
+ ],
+ "ru/recortar-imagen/recuadro-390": [
+  700,
+  1596
+ ],
  "ru/recortar-pdf/recorte-1280": [
   940,
   900
@@ -4135,6 +4743,14 @@
   700,
   1022
  ],
+ "ru/word-a-pdf/resultado-1280": [
+  896,
+  600
+ ],
+ "ru/word-a-pdf/resultado-390": [
+  612,
+  1520
+ ],
  "zh/audio-a-texto/texto-1280": [
   940,
   449
@@ -4166,6 +4782,14 @@
  "zh/comprimir-archivos/resultado-390": [
   612,
   1520
+ ],
+ "zh/comprimir-imagen/opciones-1280": [
+  940,
+  789
+ ],
+ "zh/comprimir-imagen/opciones-390": [
+  700,
+  1846
  ],
  "zh/comprimir-pdf/resultado-1280": [
   896,
@@ -4239,6 +4863,14 @@
   700,
   1520
  ],
+ "zh/descomprimir-archivos/contenido-1280": [
+  940,
+  524
+ ],
+ "zh/descomprimir-archivos/contenido-390": [
+  700,
+  1048
+ ],
  "zh/dividir-pdf/elegir-1280": [
   940,
   572
@@ -4270,6 +4902,14 @@
  "zh/escanear-documento/bordes-390": [
   700,
   1588
+ ],
+ "zh/excel-a-pdf/resultado-1280": [
+  896,
+  600
+ ],
+ "zh/excel-a-pdf/resultado-390": [
+  612,
+  1520
  ],
  "zh/extraer-imagenes-pdf/imagenes-1280": [
   940,
@@ -4334,6 +4974,22 @@
  "zh/imagen-a-webp/resultado-390": [
   612,
   1520
+ ],
+ "zh/leer-codigo-qr/resultado-1280": [
+  940,
+  470
+ ],
+ "zh/leer-codigo-qr/resultado-390": [
+  700,
+  956
+ ],
+ "zh/llenar-formulario-pdf/campos-1280": [
+  940,
+  751
+ ],
+ "zh/llenar-formulario-pdf/campos-390": [
+  700,
+  2200
  ],
  "zh/marca-de-agua-pdf/resultado-1280": [
   896,
@@ -4447,6 +5103,14 @@
   700,
   1566
  ],
+ "zh/recortar-imagen/recuadro-1280": [
+  940,
+  974
+ ],
+ "zh/recortar-imagen/recuadro-390": [
+  700,
+  1596
+ ],
  "zh/recortar-pdf/recorte-1280": [
   940,
   900
@@ -4510,5 +5174,13 @@
  "zh/video-a-mp3/resultado-390": [
   700,
   982
+ ],
+ "zh/word-a-pdf/resultado-1280": [
+  896,
+  600
+ ],
+ "zh/word-a-pdf/resultado-390": [
+  612,
+  1520
  ]
 }

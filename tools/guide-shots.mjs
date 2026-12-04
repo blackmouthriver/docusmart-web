@@ -739,6 +739,119 @@ export const SHOTS = [
       },
     ],
   },
+  // Lote 5 (W-101): imágenes, Word y Excel a PDF, formulario, QR y descomprimir.
+  {
+    tool: 'comprimir-imagen',
+    steps: [
+      {
+        id: 'opciones',
+        run: async ({ host, files }) => {
+          await upload(host, [jpg('foto-1.jpg', files.photos[0]), jpg('foto-2.jpg', files.photos[1])])
+          await host.locator('.file-item').nth(1).waitFor()
+          // Tamaño máximo (el tercer selector): 200 KB, el cuarto botón.
+          await host.locator('.segmented').nth(2).locator('button').nth(3).click()
+          await host.page().waitForTimeout(300)
+        },
+        target: (host) => host.locator('.file-item').first().locator('xpath=ancestor::*[contains(@class,"card")][1]'),
+        maxHeight: { escritorio: 820, movil: 1100 },
+      },
+    ],
+  },
+  {
+    tool: 'recortar-imagen',
+    steps: [
+      {
+        id: 'recuadro',
+        run: async ({ host, files }) => {
+          await upload(host, [jpg('foto.jpg', files.photos[0])])
+          await host.locator('.aspect-chips button').nth(1).click()
+          await host.page().waitForTimeout(600)
+        },
+        maxHeight: { escritorio: 980, movil: 1100 },
+      },
+    ],
+  },
+  {
+    tool: 'word-a-pdf',
+    steps: [
+      {
+        id: 'resultado',
+        run: async ({ host, files }) => {
+          await upload(host, [{ name: 'informe.docx', mimeType: 'application/vnd.openxmlformats-officedocument.wordprocessingml.document', buffer: files.docx }])
+          await host.page().waitForTimeout(800)
+          await runAndWait(host)
+        },
+        target: panel,
+        maxHeight: { escritorio: 600, movil: 760 },
+      },
+    ],
+  },
+  {
+    tool: 'excel-a-pdf',
+    steps: [
+      {
+        id: 'resultado',
+        run: async ({ host, files }) => {
+          await upload(host, [{ name: 'cotizacion.xlsx', mimeType: 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet', buffer: files.xlsx }])
+          await host.page().waitForTimeout(800)
+          await runAndWait(host)
+        },
+        target: panel,
+        maxHeight: { escritorio: 600, movil: 760 },
+      },
+    ],
+  },
+  {
+    tool: 'llenar-formulario-pdf',
+    steps: [
+      {
+        id: 'campos',
+        run: async ({ host, files }) => {
+          await upload(host, [pdf('inscripcion.pdf', files.form)])
+          const inputs = host.locator('.form-group input.input')
+          await inputs.nth(2).waitFor({ timeout: 30_000 })
+          // Datos inventados, con un nombre del idioma de la guía.
+          await inputs.nth(0).fill(files.formName)
+          await inputs.nth(1).fill('1023456789')
+          await host.locator('.form-group select').first().selectOption({ index: 1 })
+          await host.locator('.form-preview canvas, .form-preview img').first().waitFor()
+          await host.page().waitForTimeout(800)
+        },
+        target: (host) => host.locator('.form-layout'),
+        maxHeight: { escritorio: 760, movil: 1100 },
+      },
+    ],
+  },
+  {
+    tool: 'leer-codigo-qr',
+    steps: [
+      {
+        id: 'resultado',
+        run: async ({ host, files }) => {
+          // «Desde imagen» (el segundo origen) y la imagen del QR.
+          await host.locator('.segmented button').nth(1).click()
+          await upload(host, [{ name: 'qr.png', mimeType: 'image/png', buffer: files.qr }])
+          await host.locator('.qr-result').first().waitFor({ timeout: 30_000 })
+          await host.page().waitForTimeout(400)
+        },
+        maxHeight: { escritorio: 700, movil: 900 },
+      },
+    ],
+  },
+  {
+    tool: 'descomprimir-archivos',
+    steps: [
+      {
+        id: 'contenido',
+        run: async ({ host, files }) => {
+          await upload(host, [{ name: 'documentos.zip', mimeType: 'application/zip', buffer: files.zip }])
+          await host.locator('.file-item input[type=checkbox]').nth(4).waitFor({ timeout: 60_000 })
+          await host.page().waitForTimeout(400)
+        },
+        maxHeight: { escritorio: 760, movil: 900 },
+      },
+    ],
+  },
 ]
 
 /** Elige el video de muestra y espera a que se vea (ya leyó su duración). */

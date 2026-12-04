@@ -97,6 +97,21 @@ test('contexto de la pantalla (W-151.6): tras un PDF dañado, el asistente expli
   await expect(page.locator('.assistant-screen-error')).toHaveCount(2)
 })
 
+test('contexto de la pantalla (W-151.6): con un PDF elegido, las sugerencias incluyen herramientas para ese PDF', async ({ page }) => {
+  await page.goto('/app/#/pdf/dividir')
+  await toolReady(page, 'Dividir PDF')
+  await upload(page, [{ name: 'informe.pdf', mimeType: 'application/pdf', buffer: makePdf(2) }])
+  await expect(page.locator('main')).toContainText('informe.pdf')
+  await page.getByRole('button', { name: 'Smarthy, el asistente de DocuSmart' }).click()
+  const chips = page.locator('.assistant-chips').first()
+  await expect(chips.getByRole('button')).toHaveCount(4)
+  await expect(chips.getByRole('button', { name: 'Comprimir PDF', exact: true })).toBeVisible()
+  await expect(chips.getByRole('button', { name: 'Firmar PDF', exact: true })).toBeVisible()
+  // Elegir una lleva a su respuesta, con el botón para abrir la herramienta.
+  await chips.getByRole('button', { name: 'Comprimir PDF', exact: true }).click()
+  await expect(page.getByRole('link', { name: /Comprimir PDF/ }).first()).toBeVisible()
+})
+
 test('siguiente paso (W-151.7): tras unir, el asistente sugiere el siguiente y lleva el resultado; se apaga en Ajustes', async ({ page }) => {
   const pdf = (name: string) => ({ name, mimeType: 'application/pdf', buffer: makePdf(1) })
   await page.goto('/app/#/pdf/unir')

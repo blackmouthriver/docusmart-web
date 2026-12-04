@@ -1,17 +1,17 @@
 // Guías (W-19): índice, una guía y sus enlaces a las herramientas.
 import { expect, makePdf, test } from './helpers'
 
-test('el índice de guías muestra las 39 guías en español (6 + 33 por herramienta) @movil', async ({ page }) => {
+test('el índice de guías muestra las 47 guías en español (6 + 41 por herramienta) @movil', async ({ page }) => {
   await page.goto('/guias')
   await expect(page.getByRole('heading', { level: 1 })).toHaveText('Guías paso a paso')
-  await expect(page.locator('.gd-cards > li')).toHaveCount(39)
+  await expect(page.locator('.gd-cards > li')).toHaveCount(47)
 })
 
 test('una guía lleva a su herramienta y a otras guías', async ({ page }) => {
   await page.goto('/guias/unir-pdf-en-el-celular')
   await expect(page.getByRole('heading', { level: 1 })).toHaveText('Cómo unir PDF en el celular sin subir tus archivos')
   expect(await page.locator('script[type="application/ld+json"]').textContent()).toContain('"@type": "HowTo"')
-  await expect(page.locator('.tp-related a[href^="/guias/"]')).toHaveCount(38)
+  await expect(page.locator('.tp-related a[href^="/guias/"]')).toHaveCount(46)
   const toTool = page.locator('.gd-article').getByRole('link', { name: 'Unir PDF', exact: true }).first()
   await expect(toTool).toHaveAttribute('href', '/unir-pdf')
   await page.goto('/unir-pdf')
@@ -38,8 +38,8 @@ test('una guía en inglés enlaza a las herramientas en inglés y ofrece las otr
   await expect(page.locator('.gd-article a[href="/unir-pdf"]')).toHaveCount(0)
   await expect(page.locator('link[rel="alternate"][hreflang="pt"]')).toHaveAttribute('href', 'https://docusmart.online/pt/guias/juntar-pdf-no-celular')
   await page.goto('/pt/guias')
-  // Las 6 de W-19 y las 24 por herramienta (W-101), ya traducidas.
-  await expect(page.locator('.gd-cards > li')).toHaveCount(39)
+  // Las 6 de W-19 y las 41 por herramienta (W-101, lotes 1 a 5), ya traducidas.
+  await expect(page.locator('.gd-cards > li')).toHaveCount(47)
 })
 
 test('las guías muestran capturas de la herramienta, en su idioma y sin mover la página (W-100) @movil', async ({ page }) => {
@@ -116,7 +116,18 @@ test('una guía del lote 2 en ruso: captura en ruso y enlaces en ruso (W-101)', 
   await expect(page.locator('.gd-shot img').first()).toHaveAttribute('src', '/img/guides/ru/reparar-pdf/resultado-1280.webp')
   await expect(page.locator('.gd-article a[href="/reparar-pdf"]')).toHaveCount(0)
   await page.goto('/en/guides')
-  await expect(page.locator('.gd-cards > li')).toHaveCount(39)
+  // En inglés también el lote 5 (W-101): 39 + 8.
+  await expect(page.locator('.gd-cards > li')).toHaveCount(47)
+  await page.goto('/en/guides/reduce-the-size-of-a-photo')
+  await expect(page.locator('html')).toHaveAttribute('lang', 'en')
+  await expect(page.locator('h1')).toHaveText('How to reduce the file size of a photo')
+  await expect(page.locator('.gd-shot img').first()).toHaveAttribute('src', '/img/guides/en/comprimir-imagen/opciones-1280.webp')
+  await expect(page.locator('.gd-article a[href="/en/compress-image"]').first()).toBeVisible()
+  // Y en japonés, con su captura y la muestra en japonés (lote 5 en los 12 idiomas).
+  await page.goto('/ja/guides/fill-in-pdf-form')
+  await expect(page.locator('html')).toHaveAttribute('lang', 'ja')
+  await expect(page.locator('h1')).toHaveText('PDFフォームに印刷せずに入力する方法')
+  await expect(page.locator('.gd-shot img').first()).toHaveAttribute('src', '/img/guides/ja/llenar-formulario-pdf/campos-1280.webp')
 })
 
 

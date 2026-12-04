@@ -381,7 +381,7 @@ export default {
       faq: [
         ['How much smaller do they get?', "It depends on the photo: with the recommended level, a phone photo usually shrinks by 60% to 90%. If an image was already optimized and can't be reduced, DocuSmart gives you back the original."],
         ['Is the difference noticeable?', 'With the low and recommended levels, hardly at a glance. The maximum level also scales the image down to 1600 px per side, ideal for messaging and email.'],
-        ['What about images with a transparent background?', "They're saved as WebP, which keeps the transparency and is much smaller than PNG."],
+        ['What about images with a transparent background?', "They keep their transparency. With the \"Same as original\" format, a PNG stays a PNG, and WebP keeps it too. Only if you choose JPG, which doesn't support transparency, do the transparent areas turn white."],
         ['Are my photos uploaded to the internet?', "No. Compression happens inside your browser. The photo's hidden data (EXIF), such as GPS location, is also removed."],
       ],
     },

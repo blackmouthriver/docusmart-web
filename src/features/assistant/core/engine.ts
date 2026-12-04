@@ -147,9 +147,12 @@ export function search(index: Index, query: string, opts: { context?: string; li
   }
 }
 
-/** Sugerencias para una página: las de su herramienta (si hay) y luego generales. */
-export function suggestionsFor(index: Index, context: string | undefined, count = 4): KbEntry[] {
+/** Sugerencias para una página: las de su herramienta (si hay), las del archivo elegido y luego generales. */
+export function suggestionsFor(index: Index, context: string | undefined, count = 4, fileTools: readonly string[] = []): KbEntry[] {
   const general = ['que-es', 'privacidad', 'precio', 'formatos', 'app-android', 'estudio'].map((id) => index.byId.get(id)).filter((e): e is KbEntry => !!e)
   const own = context ? index.docs.map((d) => d.entry).filter((e) => e.tool === context && e.id !== `tool:${context}`) : []
-  return [...own, ...general].slice(0, count)
+  // W-151.6: con un archivo elegido, hasta la mitad son herramientas para ese archivo (ver fileTools.ts).
+  const forFile = fileTools.map((t) => index.byId.get(`tool:${t}`)).filter((e): e is KbEntry => !!e && e.tool !== context)
+  const keep = count - Math.min(Math.ceil(count / 2), forFile.length)
+  return [...own.slice(0, keep), ...forFile, ...general].slice(0, count)
 }

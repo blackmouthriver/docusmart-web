@@ -4,6 +4,7 @@
 // (no "imagen de…") en los 12 idiomas.
 
 import { LOTE_4 } from './guides/lote4/index.mjs'
+import { LOTE_5 } from './guides/lote5/index.mjs'
 
 export const GUIDE_IMAGES = {
   'unir-pdf-en-el-celular': [
@@ -847,11 +848,93 @@ export const GUIDE_IMAGES = {
       },
     },
   ],
+  // Lote 5 (W-101), por ahora solo en español.
+  'reducir-el-peso-de-una-foto': [
+    {
+      section: 1,
+      after: 1,
+      shot: 'comprimir-imagen/opciones',
+      alt: {
+        es: 'Comprimir imagen con dos fotos en la lista, el nivel Recomendada, el formato Igual que la original, el tamaño máximo de 200 KB elegido y el botón Comprimir 2 imágenes.',
+      },
+    },
+  ],
+  'recortar-una-foto': [
+    {
+      section: 1,
+      after: 1,
+      shot: 'recortar-imagen/recuadro',
+      alt: {
+        es: 'Recortar imagen con la proporción 1:1 elegida, el recuadro cuadrado sobre la foto de un documento, el resultado de 1200 × 1200 px, el botón Restablecer y el botón Recortar imagen.',
+      },
+    },
+  ],
+  'convertir-un-word-a-pdf': [
+    {
+      section: 1,
+      after: 1,
+      shot: 'word-a-pdf/resultado',
+      alt: {
+        es: 'Word a PDF: el informe de avance antes y después, con su título, sus viñetas, una tabla con encabezado azul y el número de página al pie, ya convertido en un PDF de 1 página.',
+      },
+    },
+  ],
+  'convertir-un-excel-a-pdf': [
+    {
+      section: 1,
+      after: 1,
+      shot: 'excel-a-pdf/resultado',
+      alt: {
+        es: 'Excel a PDF: una cotización con las columnas Producto, Cantidad, Precio unitario y Total, convertida en una tabla de un PDF de 1 página con los números alineados a la derecha.',
+      },
+    },
+  ],
+  'llenar-un-formulario-pdf': [
+    {
+      section: 1,
+      after: 1,
+      shot: 'llenar-formulario-pdf/campos',
+      alt: {
+        es: 'Llenar formulario PDF: la página con los campos marcados y, al lado, el nombre, el documento y la ciudad ya escritos, el aviso de que falta el correo, la opción Aplanar y el botón Llenar formulario.',
+      },
+    },
+  ],
+  'sacar-las-imagenes-de-un-pdf': [
+    {
+      section: 1,
+      after: 1,
+      shot: 'extraer-imagenes-pdf/imagenes',
+      alt: {
+        es: 'Extraer imágenes con la foto encontrada en la página 1, de 1200×1600 en JPG, marcada para descargar.',
+      },
+    },
+  ],
+  'leer-un-codigo-qr': [
+    {
+      section: 1,
+      after: 1,
+      shot: 'leer-codigo-qr/resultado',
+      alt: {
+        es: 'Leer QR desde imagen: el código leído es una URL, https://docusmart.online, con el aviso Este enlace lleva a: docusmart.online y los botones Abrir enlace y Copiar.',
+      },
+    },
+  ],
+  'abrir-un-archivo-rar-o-zip': [
+    {
+      section: 1,
+      after: 1,
+      shot: 'descomprimir-archivos/contenido',
+      alt: {
+        es: 'Descomprimir archivos con documentos.zip abierto: 5 de 5 archivos elegidos, entre ellos una carpeta de fotos y dos PDF, los botones Todos y Ninguno, y el botón Extraer archivos.',
+      },
+    },
+  ],
 }
 
-// Textos alternativos del lote 4 en los demás idiomas (en el orden de las capturas).
-for (const [lang, { alts }] of Object.entries(LOTE_4))
-  for (const [slug, list] of Object.entries(alts)) GUIDE_IMAGES[slug].forEach((img, i) => (img.alt[lang] = list[i]))
+// Textos alternativos de los lotes 4 y 5 en los demás idiomas (en el orden de las capturas).
+for (const lote of [LOTE_4, LOTE_5])
+  for (const [lang, { alts }] of Object.entries(lote))
+    for (const [slug, list] of Object.entries(alts)) GUIDE_IMAGES[slug].forEach((img, i) => (img.alt[lang] = list[i]))
 
 /**
  * La captura que representa la guía al compartirla (og:image, W-102): la marcada con `og`; si no hay,

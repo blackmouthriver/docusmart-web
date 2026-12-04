@@ -381,7 +381,7 @@ export default {
       faq: [
         ['De combien le poids baisse-t-il ?', 'Ça dépend de la photo : avec le niveau recommandé, une photo de téléphone baisse en général de 60 % à 90 %. Si une image était déjà optimisée, DocuSmart vous rend l’originale.'],
         ['La différence se voit-elle ?', 'Avec les niveaux faible et recommandée, presque pas à l’œil nu. Le niveau maximal réduit aussi la taille à 1600 px de côté, idéal pour la messagerie et l’e-mail.'],
-        ['Et les images à fond transparent ?', 'Elles sont enregistrées en WebP, qui garde la transparence et pèse bien moins que le PNG.'],
+        ['Et les images à fond transparent ?', "Elles gardent leur transparence. Avec le format « Comme l'original », un PNG reste un PNG, et le WebP la garde aussi. Seulement si vous choisissez JPG, qui ne gère pas la transparence, les zones transparentes deviennent blanches."],
         ['Mes photos sont-elles envoyées sur Internet ?', 'Non. La compression se fait dans votre navigateur. Les données cachées de la photo (EXIF), comme la position GPS, sont en plus supprimées.'],
       ],
     },
