@@ -6,6 +6,8 @@
  * (escáner con bordes, OCR, carpeta segura) y funciona sin conexión.
  */
 
+import { isNative } from './native/platform'
+
 /** Evento `beforeinstallprompt` (Chrome, Edge): todavía no está en los tipos del DOM. */
 export type InstallPromptEvent = Event & {
   prompt: () => Promise<void>
@@ -129,6 +131,8 @@ export function handleLaunches(win: Window = window, onFiles?: (files: File[]) =
  * al abrirla, al instalarla y cuando se activa una versión nueva (que empieza sin ese código).
  */
 export function registerServiceWorker(win: Window = window, prod = import.meta.env.PROD): void {
+  // Dentro de la app (W-149.8) todo va empaquetado y WKWebView no admite service worker en Capacitor.
+  if (isNative(win as unknown as Parameters<typeof isNative>[0])) return
   const nav = win.navigator
   if (!canRegisterServiceWorker({ prod, secure: win.isSecureContext, supported: 'serviceWorker' in nav })) return
   const sw = nav.serviceWorker

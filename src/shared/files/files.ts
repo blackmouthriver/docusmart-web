@@ -1,4 +1,6 @@
 import { zipSync } from 'fflate'
+import { isNative } from '../platform/native/platform'
+import { saveNative } from '../platform/native/nativeSave'
 
 export type Kind = 'pdf' | 'image' | 'text' | 'other'
 
@@ -97,6 +99,17 @@ export function download(data: Blob | Uint8Array, filename: string, type = 'appl
   const source = data instanceof Blob ? data : new Blob([data as BlobPart], { type })
   // El contenido puede venir de archivos o textos del usuario: se re-empaqueta con un tipo seguro.
   const blob = new Blob([source], { type: safeMimeType(source.type || type) })
+  // Dentro de la app (W-149.7), <a download> no hace nada: hoja de compartir del sistema.
+  if (isNative()) {
+    void saveNative(blob, safeFilename(filename))
+      .then((r) => r ?? anchorDownload(blob, filename))
+      .catch(() => undefined)
+    return
+  }
+  anchorDownload(blob, filename)
+}
+
+function anchorDownload(blob: Blob, filename: string) {
   const url = URL.createObjectURL(blob)
   if (!isOwnBlobUrl(url)) throw new Error('URL de descarga inesperada')
   const a = document.createElement('a')
