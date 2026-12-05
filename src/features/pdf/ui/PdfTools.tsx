@@ -2,6 +2,7 @@ import { useCallback, useEffect, useRef, useState, type CSSProperties, type Comp
 import { go, useApp } from '../../../app/state'
 import { Icon, type IconName } from '../../../shared/ui/Icon'
 import { BackButton, BusyButton, DropZone, FileRow, HeroCard, Notice, Segmented, errorMessage } from '../../../shared/ui/ui'
+import { pageLocale } from '../../../shared/i18n/formatLocale'
 import { baseName, chunkPages, formatPageRanges, moveItem, parsePageRanges, parseRangeGroups } from '../../../shared/files/files'
 import { closePdf, openPdf, renderPage } from '../../../shared/pdf/pdf'
 import { bookmarkGroups, composePages, extractPages, fileSafe, mergePdfs, numberPages, pageCount, rotate, splitBySize, splitEach, splitGroups, topBookmarks, watermarkPdf, NUMBER_POSITIONS, DEFAULT_NUMBER_OPTIONS, type BookmarkGroup, type NumberPosition, type Sheet } from '../core/pdfTools'
@@ -650,7 +651,7 @@ export function SingleFileTool({ toolId }: { toolId: string }) {
             <label className="field" style={{ maxWidth: 260 }}>
               <span>{tr('single.maxSize')}</span>
               <input className="input" type="number" inputMode="decimal" min={0.1} step={0.5} value={maxMb} onChange={(e) => setMaxMb(Math.max(0, Number(e.target.value) || 0))} />
-              <small className="faint">{sizeProgress ?? tr('single.maxSizeHint', { size: file ? (file.size / 1024 / 1024).toFixed(1) : '0' })}</small>
+              <small className="faint">{sizeProgress ?? tr('single.maxSizeHint', { size: file ? new Intl.NumberFormat(pageLocale(), { minimumFractionDigits: 1, maximumFractionDigits: 1 }).format(file.size / 1024 / 1024) : '0' })}</small>
             </label>
           )}
         </>

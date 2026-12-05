@@ -65,7 +65,7 @@ test('marca de agua en el PDF: el texto y la posición quedan puestos', async ({
   await expect(page.locator('.assistant-plan')).toContainText('Posición: Abajo a la derecha')
   await page.getByRole('button', { name: 'Hacer' }).click()
   await expect(page).toHaveURL(/#\/pdf\/marca$/)
-  await toolReady(page, 'Marca de agua')
+  await toolReady(page, 'Marca de agua en PDF')
   await upload(page, [{ name: 'informe.pdf', mimeType: 'application/pdf', buffer: makePdf(2) }])
   await expect(page.getByRole('textbox', { name: 'Texto' })).toHaveValue('Borrador')
   await expect(page.getByRole('radio', { name: 'Abajo a la derecha' })).toHaveAttribute('aria-checked', 'true')

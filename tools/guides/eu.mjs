@@ -259,7 +259,7 @@ export default {
         {
           h2: "Zure sinadura ez da inon gordetzen",
           body: [
-            "Sinadura eta dokumentua nabigatzailearen barruan prozesatzen dira. Ez dira zerbitzari batera igotzen eta ez dira gordetzen: orria ixtean, sinadura ezabatu egiten da. Dokumentua bide ez oso fidagarri batetik bidali behar baduzu, pasahitza jar diezaiokezu [Babestu PDFa](/proteger-pdf) tresnarekin.",
+            "Sinadura eta dokumentua nabigatzailearen barruan prozesatzen dira eta ez dira zerbitzari batera igotzen. «Gogoratu nire sinadura gailu honetan» markatzen baduzu, sinadura nabigatzaile honetan bakarrik gordetzen da; bestela, orria ixtean ezabatu egiten da. Dokumentua bide ez oso fidagarri batetik bidali behar baduzu, pasahitza jar diezaiokezu [Babestu PDFa](/proteger-pdf) tresnarekin.",
           ],
         },
       ],

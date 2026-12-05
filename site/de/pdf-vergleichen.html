@@ -70,7 +70,7 @@
         "name": "Welche Änderungen werden erkannt?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Änderungen am Text: hinzugefügte, entfernte oder geänderte Wörter, Zahlen oder Absätze. Ändern sich nur Zeilenumbrüche oder Abstände, zählt das nicht. Änderungen an Bildern oder am Layout werden nicht erkannt."
+          "text": "Im Modus „Text“ Änderungen an Wörtern, Zahlen und Absätzen; ändern sich nur Zeilenumbrüche oder Abstände, zählt das nicht. Im Modus „Visuell (Seite für Seite)“ auch Bilder, Farben, Unterschriften und Layout."
         }
       },
       {
@@ -78,7 +78,7 @@
         "name": "Funktioniert es mit gescannten Dokumenten?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Ein Scan ist ein Bild ohne vergleichbaren Text. Lass jede Version zuerst durch das OCR-Werkzeug laufen und vergleiche die durchsuchbaren PDFs."
+          "text": "Ja, mit dem Modus „Visuell“, der vergleicht, wie jede Seite aussieht. Der Modus „Text“ braucht ein PDF mit Text: Ist es ein Scan, lass es zuerst durch das OCR-Werkzeug laufen."
         }
       },
       {
@@ -181,7 +181,7 @@
     <h2>Zwei PDFs in 3 Schritten vergleichen</h2>
     <ol class="tp-steps" data-stagger="120">
       <li class="reveal"><span class="tp-step-ico"><svg class="tp-step-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 16V4M7 9l5-5 5 5M4 16v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3"/></svg></span><span>Wähle das Original-PDF und die neue Version.</span></li>
-      <li class="reveal"><span class="tp-step-ico"><svg class="tp-step-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4H5v16h4M15 4h4v16h-4M12 2v20"/></svg></span><span>Tippe auf „Vergleichen“.</span></li>
+      <li class="reveal"><span class="tp-step-ico"><svg class="tp-step-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4H5v16h4M15 4h4v16h-4M12 2v20"/></svg></span><span>Wähle, wie verglichen wird (Text oder Visuell), und tippe auf „Vergleichen“.</span></li>
       <li class="reveal"><span class="tp-step-ico"><svg class="tp-step-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v12M7 11l5 5 5-5M4 20h16"/></svg></span><span>Prüfe jede Änderung: Hinzugefügtes in Grün, Entferntes rot durchgestrichen. Lade bei Bedarf den Bericht herunter.</span></li>
     </ol>
   </section>
@@ -196,11 +196,11 @@
     <div class="tp-faq">
       <details>
         <summary>Welche Änderungen werden erkannt?</summary>
-        <p>Änderungen am Text: hinzugefügte, entfernte oder geänderte Wörter, Zahlen oder Absätze. Ändern sich nur Zeilenumbrüche oder Abstände, zählt das nicht. Änderungen an Bildern oder am Layout werden nicht erkannt.</p>
+        <p>Im Modus „Text“ Änderungen an Wörtern, Zahlen und Absätzen; ändern sich nur Zeilenumbrüche oder Abstände, zählt das nicht. Im Modus „Visuell (Seite für Seite)“ auch Bilder, Farben, Unterschriften und Layout.</p>
       </details>
       <details>
         <summary>Funktioniert es mit gescannten Dokumenten?</summary>
-        <p>Ein Scan ist ein Bild ohne vergleichbaren Text. Lass jede Version zuerst durch das OCR-Werkzeug laufen und vergleiche die durchsuchbaren PDFs.</p>
+        <p>Ja, mit dem Modus „Visuell“, der vergleicht, wie jede Seite aussieht. Der Modus „Text“ braucht ein PDF mit Text: Ist es ein Scan, lass es zuerst durch das OCR-Werkzeug laufen.</p>
       </details>
       <details>
         <summary>Ist es wichtig, wenn die Seiten nicht übereinstimmen?</summary>
@@ -278,7 +278,7 @@
       <li><a href="/de/qr-code-generator"><b>QR-Codes erstellen und lesen</b><span>QR-Codes erstellen und scannen</span></a></li>
       <li><a href="/de/pdf-seiten-sortieren"><b>PDF-Seiten sortieren</b><span>Ändere die Seitenreihenfolge</span></a></li>
       <li><a href="/de/pdf-seitenzahlen-einfuegen"><b>PDF-Seiten nummerieren</b><span>Füge Seitenzahlen hinzu</span></a></li>
-      <li><a href="/de/pdf-wasserzeichen"><b>PDF-Wasserzeichen</b><span>Setze einen Text auf jede Seite</span></a></li>
+      <li><a href="/de/pdf-wasserzeichen"><b>PDF-Wasserzeichen</b><span>Setze einen Text oder ein Logo auf jede Seite</span></a></li>
       <li><a href="/de/jpg-in-png"><b>JPG in PNG</b><span>Wandle Bilder in PNG um</span></a></li>
       <li><a href="/de/heic-in-jpg"><b>HEIC in JPG</b><span>iPhone-Fotos in JPG</span></a></li>
       <li><a href="/de/bild-in-gif"><b>Bild in GIF</b><span>Bilder in GIF umwandeln</span></a></li>
@@ -301,7 +301,7 @@
     <div class="tp-cta">
       <div>
         <h2>DocuSmart auf dem Handy</h2>
-        <p>Die Android-App bietet zusätzlich einen Scanner mit Kantenerkennung, einen PIN-geschützten sicheren Ordner, Word, Excel und PowerPoint sowie OCR. Sie funktioniert offline.</p>
+        <p>Die Android-App bietet zusätzlich einen PIN-geschützten sicheren Ordner, eine Bibliothek mit Papierkorb für deine Dokumente und den Scanner mit Live-Kantenerkennung. Sie funktioniert offline.</p>
       </div>
       <a class="btn btn-primary ds-press" href="https://play.google.com/store/apps/details?id=com.docsmart" target="_blank" rel="noopener" data-track="play_store_tool_cta">Bei Google Play laden</a>
     </div>

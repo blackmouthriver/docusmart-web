@@ -259,7 +259,7 @@ export default {
         {
           h2: 'Deine Unterschrift wird nirgends gespeichert',
           body: [
-            'Unterschrift und Dokument werden im Browser verarbeitet. Sie werden weder auf einen Server hochgeladen noch gespeichert: Wenn du die Seite schließt, ist die Unterschrift gelöscht. Wenn du das Dokument über einen wenig vertrauenswürdigen Kanal verschickst, kannst du es mit [PDF schützen](/proteger-pdf) mit einem Passwort versehen.',
+            'Unterschrift und Dokument werden im Browser verarbeitet und nicht auf einen Server hochgeladen. Wenn du „Meine Unterschrift auf diesem Gerät merken“ aktivierst, bleibt die Unterschrift nur in diesem Browser gespeichert; sonst ist sie gelöscht, wenn du die Seite schließt. Wenn du das Dokument über einen wenig vertrauenswürdigen Kanal verschickst, kannst du es mit [PDF schützen](/proteger-pdf) mit einem Passwort versehen.',
           ],
         },
       ],

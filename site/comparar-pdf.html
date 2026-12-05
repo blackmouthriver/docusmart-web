@@ -70,7 +70,7 @@
         "name": "¿Qué tipo de cambios detecta?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Cambios en el texto: palabras, números o párrafos agregados, quitados o modificados. Si solo cambió el salto de línea o el espaciado, no lo cuenta como cambio. Los cambios en imágenes o en el diseño no se detectan."
+          "text": "En modo Texto, los cambios de palabras, números y párrafos; si solo cambió el salto de línea o el espaciado, no cuenta como cambio. En modo Visual (página por página), también imágenes, colores, firmas y diseño."
         }
       },
       {
@@ -78,7 +78,7 @@
         "name": "¿Funciona con documentos escaneados?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Un escaneo es una imagen y no tiene texto para comparar. Pasa primero cada versión por la herramienta OCR y compara los PDF buscables que genera."
+          "text": "Sí, con el modo Visual, que compara cómo se ve cada página. El modo Texto necesita que el PDF tenga texto: si es un escaneo, pásalo antes por la herramienta OCR."
         }
       },
       {
@@ -181,7 +181,7 @@
     <h2>Cómo comparar dos PDF en 3 pasos</h2>
     <ol class="tp-steps" data-stagger="120">
       <li class="reveal"><span class="tp-step-ico"><svg class="tp-step-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 16V4M7 9l5-5 5 5M4 16v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3"/></svg></span><span>Elige el PDF original y la nueva versión.</span></li>
-      <li class="reveal"><span class="tp-step-ico"><svg class="tp-step-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4H5v16h4M15 4h4v16h-4M12 2v20"/></svg></span><span>Pulsa &quot;Comparar&quot;.</span></li>
+      <li class="reveal"><span class="tp-step-ico"><svg class="tp-step-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4H5v16h4M15 4h4v16h-4M12 2v20"/></svg></span><span>Elige cómo comparar (Texto o Visual) y pulsa &quot;Comparar&quot;.</span></li>
       <li class="reveal"><span class="tp-step-ico"><svg class="tp-step-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v12M7 11l5 5 5-5M4 20h16"/></svg></span><span>Revisa cada cambio: en verde lo agregado y tachado en rojo lo quitado. Descarga el informe si lo necesitas.</span></li>
     </ol>
   </section>
@@ -196,11 +196,11 @@
     <div class="tp-faq">
       <details>
         <summary>¿Qué tipo de cambios detecta?</summary>
-        <p>Cambios en el texto: palabras, números o párrafos agregados, quitados o modificados. Si solo cambió el salto de línea o el espaciado, no lo cuenta como cambio. Los cambios en imágenes o en el diseño no se detectan.</p>
+        <p>En modo Texto, los cambios de palabras, números y párrafos; si solo cambió el salto de línea o el espaciado, no cuenta como cambio. En modo Visual (página por página), también imágenes, colores, firmas y diseño.</p>
       </details>
       <details>
         <summary>¿Funciona con documentos escaneados?</summary>
-        <p>Un escaneo es una imagen y no tiene texto para comparar. Pasa primero cada versión por la herramienta OCR y compara los PDF buscables que genera.</p>
+        <p>Sí, con el modo Visual, que compara cómo se ve cada página. El modo Texto necesita que el PDF tenga texto: si es un escaneo, pásalo antes por la herramienta OCR.</p>
       </details>
       <details>
         <summary>¿Importa que las páginas no coincidan?</summary>
@@ -279,7 +279,7 @@
       <li><a href="/crear-codigo-qr"><b>Crear y leer códigos QR</b><span>Genera y escanea QR</span></a></li>
       <li><a href="/ordenar-paginas-pdf"><b>Ordenar páginas PDF</b><span>Cambia el orden de las páginas</span></a></li>
       <li><a href="/numerar-paginas-pdf"><b>Numerar páginas PDF</b><span>Agrega números de página</span></a></li>
-      <li><a href="/marca-de-agua-pdf"><b>Marca de agua en PDF</b><span>Pon un texto en cada página</span></a></li>
+      <li><a href="/marca-de-agua-pdf"><b>Marca de agua en PDF</b><span>Pon un texto o logo en cada página</span></a></li>
       <li><a href="/jpg-a-png"><b>JPG a PNG</b><span>Convierte imágenes a PNG</span></a></li>
       <li><a href="/heic-a-jpg"><b>HEIC a JPG</b><span>Fotos de iPhone a JPG</span></a></li>
       <li><a href="/imagen-a-gif"><b>Imagen a GIF</b><span>Convierte imágenes a GIF</span></a></li>
@@ -302,7 +302,7 @@
     <div class="tp-cta">
       <div>
         <h2>Lleva DocuSmart en tu celular</h2>
-        <p>La app para Android suma escáner con detección de bordes, carpeta segura con PIN, Word, Excel y PowerPoint, y OCR. Funciona sin conexión.</p>
+        <p>La app para Android suma la carpeta segura con PIN, una biblioteca con papelera para tus documentos y el escáner con detección de bordes en vivo. Funciona sin conexión.</p>
       </div>
       <a class="btn btn-primary ds-press" href="https://play.google.com/store/apps/details?id=com.docsmart" target="_blank" rel="noopener" data-track="play_store_tool_cta">Descargar en Google Play</a>
     </div>

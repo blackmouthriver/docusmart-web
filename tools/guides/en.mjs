@@ -259,7 +259,7 @@ export default {
         {
           h2: 'Your signature isn\'t stored anywhere',
           body: [
-            'The signature and the document are processed inside your browser. They aren\'t uploaded to a server or saved: when you close the page, the signature is gone. If you\'re going to send the document through a channel you don\'t fully trust, you can add a password with [Protect PDF with a password](/proteger-pdf).',
+            'The signature and the document are processed inside your browser and aren\'t uploaded to a server. If you tick "Remember my signature on this device", the signature is saved only in this browser; otherwise, it\'s gone when you close the page. If you\'re going to send the document through a channel you don\'t fully trust, you can add a password with [Protect PDF with a password](/proteger-pdf).',
           ],
         },
       ],
