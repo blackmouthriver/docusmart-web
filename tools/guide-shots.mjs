@@ -852,7 +852,165 @@ export const SHOTS = [
       },
     ],
   },
+  // Lote 6 (W-101): desbloquear, foto documento, resumir, marca de agua, PDF a PowerPoint, unir videos,
+  // video a GIF y comparar textos.
+  {
+    tool: 'desbloquear-pdf',
+    steps: [
+      {
+        id: 'resultado',
+        run: async ({ page, host, files }) => {
+          const locked = await lockedPdf(page, files.contract[0])
+          await upload(host, [pdf('extracto-ejemplo.pdf', locked)])
+          await host.locator('input[type=password]').first().fill(SAMPLE_PASSWORD)
+          await runAndWait(host)
+        },
+        target: panel,
+        maxHeight: { escritorio: 860, movil: 1100 },
+      },
+    ],
+  },
+  {
+    tool: 'foto-tamano-documento',
+    steps: [
+      {
+        id: 'encuadre',
+        run: async ({ host, files }) => {
+          await upload(host, [jpg('retrato.jpg', files.portrait)])
+          // «Resultado» (el último selector): Hoja 10 × 15 cm.
+          await host.locator('.segmented').last().locator('button').nth(1).waitFor({ timeout: 30_000 })
+          await host.locator('.segmented').last().locator('button').nth(1).click()
+          await host.page().waitForTimeout(800)
+        },
+        maxHeight: { escritorio: 1500, movil: 1900 },
+      },
+    ],
+  },
+  {
+    tool: 'resumir-pdf',
+    steps: [
+      {
+        id: 'resumen',
+        run: async ({ host, files }) => {
+          await host.locator('textarea').first().fill(files.report)
+          await primary(host).click()
+          // La tarjeta del resumen es la que tiene las palabras clave.
+          await host.locator('.chip').first().waitFor({ timeout: 30_000 })
+          await host.page().waitForTimeout(500)
+        },
+        target: (host) => host.locator('.chip').first().locator('xpath=ancestor::*[contains(@class,"card")][1]'),
+        maxHeight: { escritorio: 900, movil: 1100 },
+      },
+    ],
+  },
+  {
+    tool: 'marca-de-agua-imagen',
+    steps: [
+      {
+        id: 'opciones',
+        run: async ({ host, files }) => {
+          await upload(host, [jpg('foto-1.jpg', files.photos[0]), jpg('foto-2.jpg', files.photos[1])])
+          await host.locator('.file-item').nth(1).waitFor()
+          await host.locator('input[type=text][maxlength="80"]').fill('© Tu nombre')
+          await host.locator('select.input').first().selectOption('tile')
+          await host.page().waitForTimeout(800)
+        },
+        maxHeight: { escritorio: 1500, movil: 1900 },
+      },
+    ],
+  },
+  {
+    tool: 'pdf-a-powerpoint',
+    steps: [
+      {
+        id: 'resultado',
+        run: async ({ host, files }) => {
+          await upload(host, [pdf('informe.pdf', files.pdfs[0])])
+          await host.page().waitForTimeout(800)
+          await primary(host).click()
+          await host.locator('.doc-placeholder').waitFor({ state: 'detached', timeout: 60_000 })
+          await host.page().waitForTimeout(800)
+        },
+        target: panel,
+        maxHeight: { escritorio: 860, movil: 1100 },
+      },
+    ],
+  },
+  {
+    tool: 'unir-videos',
+    steps: [
+      {
+        id: 'lista',
+        run: async ({ host, files }) => {
+          const v = files.video
+          await upload(host, ['llegada', 'playa', 'cena'].map((n) => ({ name: `${n}.${v.ext}`, mimeType: v.type, buffer: v.buffer })))
+          await host.locator('.file-item').nth(2).waitFor({ timeout: 30_000 })
+          await host.page().waitForTimeout(800)
+        },
+        maxHeight: { escritorio: 900, movil: 1100 },
+      },
+    ],
+  },
+  {
+    tool: 'video-a-gif',
+    steps: [
+      {
+        id: 'opciones',
+        run: async ({ host, files }) => {
+          await pickVideo(host, files)
+          const times = host.locator('.media-trim input')
+          await times.nth(0).fill('0:02')
+          await times.nth(1).fill('0:05')
+          await host.page().waitForTimeout(300)
+        },
+        maxHeight: { escritorio: 1100, movil: 1300 },
+      },
+    ],
+  },
+  {
+    tool: 'comparar-textos',
+    steps: [
+      {
+        id: 'diferencias',
+        run: async ({ host, files }) => {
+          const areas = host.locator('textarea')
+          await areas.nth(0).fill(files.clause[0])
+          await areas.nth(1).fill(files.clause[1])
+          await primary(host).click()
+          await host.locator('.compare-legend').waitFor()
+          await host.page().waitForTimeout(400)
+        },
+        target: (host) => host.locator('.compare-legend').locator('xpath=ancestor::*[contains(@class,"card")][1]'),
+        maxHeight: { escritorio: 700, movil: 900 },
+      },
+    ],
+  },
 ]
+
+/** Contraseña del PDF de muestra de Desbloquear PDF (inventada). */
+const SAMPLE_PASSWORD = 'ejemplo1234'
+
+/** Un PDF con contraseña, protegido con la propia herramienta Proteger PDF en otra pestaña. */
+async function lockedPdf(page, buffer) {
+  const tab = await page.context().newPage()
+  try {
+    await tab.goto(new URL(page.url()).origin + '/app/#/pdf/proteger')
+    const tool = tab.locator('main')
+    await tool.locator('input[type=file]').first().setInputFiles([pdf('extracto-ejemplo.pdf', buffer)])
+    const passwords = tool.locator('input[type=password]')
+    await passwords.nth(1).waitFor({ timeout: 30_000 })
+    await passwords.nth(0).fill(SAMPLE_PASSWORD)
+    await passwords.nth(1).fill(SAMPLE_PASSWORD)
+    await primary(tool).click()
+    await tool.locator('.doc-placeholder').waitFor({ state: 'detached', timeout: 60_000 })
+    const wait = tab.waitForEvent('download')
+    await tool.locator('.btn-primary:not([disabled])').last().click()
+    const { readFile } = await import('node:fs/promises')
+    return await readFile(await (await wait).path())
+  } finally {
+    await tab.close()
+  }
+}
 
 /** Elige el video de muestra y espera a que se vea (ya leyó su duración). */
 async function pickVideo(host, files) {
