@@ -86,6 +86,13 @@ describe('service worker', () => {
     expect(b.register).toHaveBeenCalledTimes(1)
   })
 
+  it('dentro de la app nativa (W-149.8) no registra el service worker', () => {
+    const a = fakeWindow()
+    Object.assign(a.win, { Capacitor: { isNativePlatform: () => true, getPlatform: () => 'ios' } })
+    registerServiceWorker(a.win, true)
+    expect(a.register).not.toHaveBeenCalled()
+  })
+
   it('al quedar activo le pasa lo ya descargado del propio sitio', async () => {
     const a = fakeWindow()
     registerServiceWorker(a.win, true)

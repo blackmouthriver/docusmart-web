@@ -14,6 +14,7 @@ import { SettingsPanel } from '../shared/ui/SettingsPanel'
 import { DesktopHelp } from '../shared/ui/DesktopHelp'
 import { loadCollapsed, saveCollapsed } from './sidebarPref'
 import { isStandalone, onOfflineReady, onUpdateReady, promptInstall, watchInstallPrompt } from '../shared/platform/pwa'
+import { platformFeatures } from '../shared/platform/native/platform'
 import { AnimatedBackground } from '../shared/ui/AnimatedBackground'
 import { mountAssistantLauncher } from '../features/assistant/ui/launcher'
 import { Home } from '../features/home/ui/Home'
@@ -136,6 +137,8 @@ export function App() {
   const [canInstall, setCanInstall] = useState(false)
   useEffect(() => watchInstallPrompt(setCanInstall), [])
   const [deskOpen, setDeskOpen] = useState(false)
+  // Dentro de la app de iPhone/Android (W-149.8) no hay PWA que instalar ni DocuSmart Desktop que explicar.
+  const features = platformFeatures()
   const installed = isStandalone(window)
   const deskLabel = t(installed ? 'desk.sideInstalled' : 'pwa.install')
   const install = () => {
@@ -170,7 +173,7 @@ export function App() {
     const nav = NAV.find((n) => n.section === route.section)
     // Instalada en la computadora se llama DocuSmart Desktop (W-16); en el navegador, DocuSmart Web.
     const standalone = isStandalone(window)
-    const brand = standalone ? 'DocuSmart Desktop' : 'DocuSmart Web'
+    const brand = !platformFeatures().desktopHelp ? 'DocuSmart' : standalone ? 'DocuSmart Desktop' : 'DocuSmart Web'
     // La vista de una categoría (#/herramientas/seguridad) lleva su nombre en la pestaña.
     const category = route.section === 'herramientas' && CATEGORIES.some((c) => c.id === route.sub) ? (`cat.${route.sub}` as MessageKey) : route.section === 'abrir' ? 'open.title' : null
     if (route.section !== '') document.title = `${t(category ?? nav?.label ?? 'nav.viewer')} · ${brand}`
@@ -280,10 +283,11 @@ export function App() {
       <div className={'shell' + (collapsed ? ' is-collapsed' : '') + (sideAnim ? ` ${sideAnim}` : '')}>
         <aside className="sidebar">
           <div className="side-top">
-            <a className="side-brand" href="/" aria-label="DocuSmart Web">
+            {/* En la app nativa no va la portada del sitio (W-149.5): la marca lleva al Inicio de la app. */}
+            <a className="side-brand" href={features.desktopHelp ? '/' : '#/'} aria-label={features.desktopHelp ? 'DocuSmart Web' : 'DocuSmart'}>
               <img src="/img/icon.svg" alt="" />
               <span className="side-brand-text">
-                DocuSmart <small>Web</small>
+                DocuSmart {features.desktopHelp && <small>Web</small>}
               </span>
             </a>
           </div>
@@ -302,10 +306,12 @@ export function App() {
             </button>
             {/* DocuSmart Desktop (W-16): cómo instalarla o, ya instalada, sus atajos (ícono del
                 escritorio, barra de tareas, sin conexión, actualizaciones). */}
-            <button type="button" className="side-settings side-install" data-tip={deskLabel} aria-label={collapsed ? deskLabel : undefined} onClick={() => setDeskOpen(true)}>
-              <Icon name={installed ? 'info' : 'download'} />
-              <span>{deskLabel}</span>
-            </button>
+            {features.desktopHelp && (
+              <button type="button" className="side-settings side-install" data-tip={deskLabel} aria-label={collapsed ? deskLabel : undefined} onClick={() => setDeskOpen(true)}>
+                <Icon name={installed ? 'info' : 'download'} />
+                <span>{deskLabel}</span>
+              </button>
+            )}
             <div className="privacy-note" data-tip={t('side.privacy')}>
               <Icon name="shield" />
               <span>{t('side.privacy')}</span>

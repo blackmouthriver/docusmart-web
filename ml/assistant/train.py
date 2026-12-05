@@ -176,7 +176,10 @@ def main() -> int:
     ap.add_argument("--misses", action="store_true", help="muestra las preguntas falladas por las capas juntas")
     ap.add_argument("--export", action="store_true", help=f"publica los modelos en {MODEL_DIR.relative_to(ROOT).as_posix()}/")
     ap.add_argument("--check", action="store_true", help="falla si el modelo publicado no sale de los datos actuales (CI, W-151.11)")
+    ap.add_argument("--log", metavar="NOTA", help=f"con --export o --check: anota la versión y su acierto en {CHATBOT.relative_to(ROOT).as_posix()} (W-151.13)")
     args = ap.parse_args()
+    if args.log is not None and not (args.export or args.check):
+        ap.error("--log va con --export (modelo nuevo) o --check (el publicado)")
 
     intents = set(json.loads((DATA / "intents.json").read_text(encoding="utf8"))["intents"])
     langs = [x for x in args.langs.split(",") if x] or sorted(p.stem for p in DATA.glob("*.jsonl"))
@@ -223,8 +226,40 @@ def main() -> int:
     for g, ms in totals.items():
         print(f"{'Total ' + g:<22}{ms['1']['n']:>5}" + "".join(f"{pct(ms[k], 'top1'):>8}/{pct(ms[k], 'wrong'):>4}" for k in ("1", "3", "13")))
     if args.check:
-        return check_published(expected, langs)
+        failed = check_published(expected, langs)
+        if failed:
+            return failed
+    if args.log is not None:
+        rows = sum(1 for lang in langs for r in load(lang) if r["split"] == "train")
+        log_version(args.log, totals, rows, len(intents), langs)
     return 0
+
+
+CHATBOT = ROOT / "docs" / "CHATBOT.md"
+LOG_TITLE = "### Registro de versiones del modelo (W-151.13)"
+
+
+def log_version(note: str, totals: dict, rows: int, n_intents: int, langs: list[str]) -> None:
+    """Agrega una fila a la tabla del registro en docs/CHATBOT.md: fecha, datos y acierto de las capas
+    juntas (las que usa el panel) en la evaluación de W-151.1 y en las variantes apartadas."""
+    from datetime import date
+
+    text = CHATBOT.read_text(encoding="utf8")
+    if LOG_TITLE not in text:
+        raise SystemExit(f"Falta la sección «{LOG_TITLE}» en {CHATBOT.name}")
+    both = lambda g: f"{pct(totals[g]['13'], 'top1')} % / {pct(totals[g]['13'], 'wrong')} %"  # noqa: E731
+    scope = "12 idiomas" if len(langs) == 12 else ", ".join(langs)
+    row = f"| {date.today().isoformat()} | {scope} | {rows} | {n_intents} | {both('W-151.1')} | {both('variantes')} | {note.replace('|', '/')} |"
+    head, rest = text.split(LOG_TITLE, 1)
+    lines = rest.split("\n")
+    # La tabla es lo primero que hay después del título: la fila nueva va al final de la tabla.
+    first = next(i for i, l in enumerate(lines) if l.startswith("|"))
+    last = first
+    while last + 1 < len(lines) and lines[last + 1].startswith("|"):
+        last += 1
+    lines.insert(last + 1, row)
+    CHATBOT.write_text(head + LOG_TITLE + "\n".join(lines), encoding="utf8", newline="\n")
+    print(f"\nAnotado en {CHATBOT.relative_to(ROOT).as_posix()}: {row}")
 
 
 def check_published(expected: dict, langs: list[str]) -> int:
