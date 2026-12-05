@@ -23,5 +23,7 @@ public/avif/
 ml/assistant/.venv/
 __pycache__/
 
+# App de iPhone (W-149.5): la web empaquetada se genera con npm run build:ios
+dist-ios/
 # Correos y hojas de la revisión mensual del asistente (W-151.13): datos de usuarios, nunca al repositorio
 ml/assistant/inbox/
