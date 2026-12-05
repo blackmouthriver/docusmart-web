@@ -9,6 +9,11 @@ export type ThumbKind = 'pdf' | 'image' | 'video'
 /** Ancho en pixeles de la miniatura: el doble de los 38 px de la fila, para pantallas nítidas. */
 export const THUMB_PX = 76
 const VIDEO_TIMEOUT_MS = 5000
+/**
+ * Safari sigue leyendo el video por partes un momento después de soltarlo; si el enlace se revoca enseguida,
+ * deja en la consola «WebKitBlobResource error 1». Se revoca un poco después.
+ */
+const REVOKE_DELAY_MS = 3000
 
 /** URL (blob:) de la miniatura del archivo, o null si no se pudo. */
 export async function drawThumb(file: File, kind: ThumbKind): Promise<string | null> {
@@ -63,7 +68,7 @@ function videoFrame(file: File): Promise<HTMLCanvasElement | null> {
       clearTimeout(timer)
       video.removeAttribute('src')
       video.load()
-      URL.revokeObjectURL(url)
+      setTimeout(() => URL.revokeObjectURL(url), REVOKE_DELAY_MS)
       resolve(canvas)
     }
     const timer = setTimeout(() => finish(null), VIDEO_TIMEOUT_MS)

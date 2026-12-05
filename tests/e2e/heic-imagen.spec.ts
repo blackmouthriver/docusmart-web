@@ -37,8 +37,9 @@ test('recortar una foto HEIC: se ve en el editor y sale en JPG', async ({ page }
   await upload(page, [PHOTO])
   const tool = page.locator('#tool')
   await expect(tool.getByText('64×48 px')).toBeVisible()
-  // La vista del editor es una copia en JPG que el navegador sí puede mostrar.
-  const preview = tool.locator('img').first()
+  // La vista del editor es una copia en JPG que el navegador sí puede mostrar. (Safari, que abre HEIC, también
+  // dibuja la miniatura de la fila del archivo: esa no cuenta.)
+  const preview = tool.locator(':not(.file-thumb) > img').first()
   await expect.poll(() => preview.evaluate((i: HTMLImageElement) => i.complete && i.naturalWidth)).toBe(64)
   await tool.getByRole('button', { name: 'Recortar imagen' }).click()
   const r = await download(page)
