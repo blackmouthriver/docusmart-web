@@ -70,7 +70,7 @@
         "name": "能检测哪些改动？",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "文字改动：新增、删除或修改的词语、数字或段落。仅换行或间距变化不算改动。图片或排版的变化不会被检测到。"
+          "text": "“文字”模式检测词语、数字和段落的改动；仅换行或间距变化不算改动。“视觉（逐页）”模式还能检测图片、颜色、签名和排版的变化。"
         }
       },
       {
@@ -78,7 +78,7 @@
         "name": "扫描的文档可以比较吗？",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "扫描件是图片，没有可比较的文字。请先用 OCR 工具处理每个版本，再比较生成的可搜索 PDF。"
+          "text": "可以，使用“视觉（逐页）”模式，它比较的是每页的外观。“文字”模式需要 PDF 含有文字：如果是扫描件，请先用 OCR 工具处理。"
         }
       },
       {
@@ -181,7 +181,7 @@
     <h2>比较两个 PDF 的 3 个步骤</h2>
     <ol class="tp-steps" data-stagger="120">
       <li class="reveal"><span class="tp-step-ico"><svg class="tp-step-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 16V4M7 9l5-5 5 5M4 16v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3"/></svg></span><span>选择原始 PDF 和新版本。</span></li>
-      <li class="reveal"><span class="tp-step-ico"><svg class="tp-step-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4H5v16h4M15 4h4v16h-4M12 2v20"/></svg></span><span>点按“比较”。</span></li>
+      <li class="reveal"><span class="tp-step-ico"><svg class="tp-step-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4H5v16h4M15 4h4v16h-4M12 2v20"/></svg></span><span>选择比较方式（“文字”或“视觉（逐页）”），然后点按“比较”。</span></li>
       <li class="reveal"><span class="tp-step-ico"><svg class="tp-step-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v12M7 11l5 5 5-5M4 20h16"/></svg></span><span>逐一查看改动：新增的显示为绿色，删除的显示为红色删除线。需要时可下载报告。</span></li>
     </ol>
   </section>
@@ -196,11 +196,11 @@
     <div class="tp-faq">
       <details>
         <summary>能检测哪些改动？</summary>
-        <p>文字改动：新增、删除或修改的词语、数字或段落。仅换行或间距变化不算改动。图片或排版的变化不会被检测到。</p>
+        <p>“文字”模式检测词语、数字和段落的改动；仅换行或间距变化不算改动。“视觉（逐页）”模式还能检测图片、颜色、签名和排版的变化。</p>
       </details>
       <details>
         <summary>扫描的文档可以比较吗？</summary>
-        <p>扫描件是图片，没有可比较的文字。请先用 OCR 工具处理每个版本，再比较生成的可搜索 PDF。</p>
+        <p>可以，使用“视觉（逐页）”模式，它比较的是每页的外观。“文字”模式需要 PDF 含有文字：如果是扫描件，请先用 OCR 工具处理。</p>
       </details>
       <details>
         <summary>页面对不上有关系吗？</summary>
@@ -278,7 +278,7 @@
       <li><a href="/zh/qr-code-generator"><b>生成和读取二维码</b><span>生成和扫描二维码</span></a></li>
       <li><a href="/zh/reorder-pdf-pages"><b>调整 PDF 页面顺序</b><span>调整页面顺序</span></a></li>
       <li><a href="/zh/add-page-numbers-to-pdf"><b>为 PDF 添加页码</b><span>添加页码</span></a></li>
-      <li><a href="/zh/add-watermark-to-pdf"><b>PDF 添加水印</b><span>在每页加上文字</span></a></li>
+      <li><a href="/zh/add-watermark-to-pdf"><b>PDF 添加水印</b><span>在每页加上文字或标志</span></a></li>
       <li><a href="/zh/jpg-to-png"><b>JPG 转 PNG</b><span>将图片转为 PNG</span></a></li>
       <li><a href="/zh/heic-to-jpg"><b>HEIC 转 JPG</b><span>iPhone 照片转为 JPG</span></a></li>
       <li><a href="/zh/image-to-gif"><b>图片转 GIF</b><span>把图片转换为 GIF</span></a></li>
@@ -301,7 +301,7 @@
     <div class="tp-cta">
       <div>
         <h2>把 DocuSmart 装进手机</h2>
-        <p>Android 应用还提供边缘检测扫描、PIN 保护的安全文件夹、Word、Excel 和 PowerPoint，以及 OCR。可离线使用。</p>
+        <p>Android 应用还提供 PIN 保护的安全文件夹、带回收站的文档库，以及实时边缘检测扫描。可离线使用。</p>
       </div>
       <a class="btn btn-primary ds-press" href="https://play.google.com/store/apps/details?id=com.docsmart" target="_blank" rel="noopener" data-track="play_store_tool_cta">在 Google Play 下载</a>
     </div>

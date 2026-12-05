@@ -849,7 +849,7 @@
 {"text":"QR-Codes erstellen und lesen","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
 {"text":"QR-Codes erstellen und scannen","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
 {"text":"Einen QR-Code in 3 Schritten erstellen","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
-{"text":"Erstelle QR-Codes für Links oder Text, schütze sie mit Passwort und lies sie mit der Kamera oder aus einem Bild. Kostenlos und ohne Anmeldung.","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
+{"text":"Erstelle QR-Codes für Links, Text, WLAN, Kontakte, WhatsApp, Termine und mehr, schütze sie mit Passwort und lies sie mit der Kamera oder aus einem Bild. Kostenlos und ohne Anmeldung.","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
 {"text":"qr Code für meinen Laden machen","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
 {"text":"qr Code für einen Link oder eine Speisekarte","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
 {"text":"qr Code mit dem WLAN-Passwort","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
@@ -862,13 +862,13 @@
 {"text":"PDF-Seiten nummerieren","intent":"tool:numerar-paginas-pdf","source":"base","split":"train"}
 {"text":"Füge Seitenzahlen hinzu","intent":"tool:numerar-paginas-pdf","source":"base","split":"train"}
 {"text":"So nummerierst du PDF-Seiten in 3 Schritten","intent":"tool:numerar-paginas-pdf","source":"base","split":"train"}
-{"text":"Füge einem PDF Seitenzahlen hinzu, unten mittig oder rechts, als „1, 2, 3“ oder „1 / 10“. Kostenlos, ohne Anmeldung und ohne Upload.","intent":"tool:numerar-paginas-pdf","source":"base","split":"train"}
+{"text":"Füge einem PDF Seitenzahlen hinzu: oben oder unten, seitlich oder mittig, als „1“, „1 / 10“ oder „Seite 1 von 10“. Kostenlos, ohne Anmeldung und ohne Upload.","intent":"tool:numerar-paginas-pdf","source":"base","split":"train"}
 {"text":"Seitenzahlen ins pdf einfügen","intent":"tool:numerar-paginas-pdf","source":"base","split":"train"}
 {"text":"Dokument durchnummerieren","intent":"tool:numerar-paginas-pdf","source":"base","split":"train"}
 {"text":"PDF-Wasserzeichen","intent":"tool:marca-de-agua-pdf","source":"base","split":"train"}
-{"text":"Setze einen Text auf jede Seite","intent":"tool:marca-de-agua-pdf","source":"base","split":"train"}
+{"text":"Setze einen Text oder ein Logo auf jede Seite","intent":"tool:marca-de-agua-pdf","source":"base","split":"train"}
 {"text":"So fügst du einem PDF ein Wasserzeichen hinzu – in 3 Schritten","intent":"tool:marca-de-agua-pdf","source":"base","split":"train"}
-{"text":"Setze einen Text als Wasserzeichen auf alle Seiten eines PDFs, zum Beispiel „VERTRAULICH“ oder „KOPIE“. Kostenlos, ohne Anmeldung und ohne Upload.","intent":"tool:marca-de-agua-pdf","source":"base","split":"train"}
+{"text":"Setze einen Text oder dein Logo als Wasserzeichen in ein PDF, zum Beispiel „VERTRAULICH“ oder „KOPIE“, an einer Position oder gekachelt. Kostenlos, ohne Anmeldung und ohne Upload.","intent":"tool:marca-de-agua-pdf","source":"base","split":"train"}
 {"text":"Entwurf oder Kopie quer über das pdf schreiben","intent":"tool:marca-de-agua-pdf","source":"base","split":"train"}
 {"text":"Stempel vertraulich auf ein pdf","intent":"tool:marca-de-agua-pdf","source":"base","split":"train"}
 {"text":"JPG in PNG","intent":"tool:jpg-a-png","source":"base","split":"train"}

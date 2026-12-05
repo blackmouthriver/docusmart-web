@@ -5,7 +5,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>PDFにページ番号を付ける（無料）| DocuSmart</title>
-<meta name="description" content="PDFにページ番号を追加できます。位置は下中央または右下、形式は「1, 2, 3」または「1 / 10」。無料・登録不要・アップロード不要。">
+<meta name="description" content="PDFにページ番号を追加できます。位置は上または下の左・中央・右、形式は「1」「1 / 10」「1 / 10 ページ」など。無料・登録不要・アップロード不要。">
 <meta name="theme-color" content="#0B1020">
 <link rel="canonical" href="https://docusmart.online/ja/add-page-numbers-to-pdf">
 <link rel="alternate" hreflang="es" href="https://docusmart.online/numerar-paginas-pdf">
@@ -26,7 +26,7 @@
 <meta property="og:site_name" content="DocuSmart">
 <meta property="og:locale" content="ja_JP">
 <meta property="og:title" content="PDFにページ番号を付ける（無料）| DocuSmart">
-<meta property="og:description" content="PDFにページ番号を追加できます。位置は下中央または右下、形式は「1, 2, 3」または「1 / 10」。無料・登録不要・アップロード不要。">
+<meta property="og:description" content="PDFにページ番号を追加できます。位置は上または下の左・中央・右、形式は「1」「1 / 10」「1 / 10 ページ」など。無料・登録不要・アップロード不要。">
 <meta property="og:url" content="https://docusmart.online/ja/add-page-numbers-to-pdf">
 <meta property="og:image" content="https://docusmart.online/img/og/ja.jpg">
 <meta property="og:image:type" content="image/jpeg">
@@ -40,7 +40,7 @@
     "@type": "WebApplication",
     "name": "PDFにページ番号を付ける · DocuSmart",
     "url": "https://docusmart.online/ja/add-page-numbers-to-pdf",
-    "description": "PDFにページ番号を追加できます。位置は下中央または右下、形式は「1, 2, 3」または「1 / 10」。無料・登録不要・アップロード不要。",
+    "description": "PDFにページ番号を追加できます。位置は上または下の左・中央・右、形式は「1」「1 / 10」「1 / 10 ページ」など。無料・登録不要・アップロード不要。",
     "applicationCategory": "UtilitiesApplication",
     "operatingSystem": "Windows, macOS, Linux, ChromeOS, Android, iOS",
     "isAccessibleForFree": true,
@@ -70,7 +70,7 @@
         "name": "番号はどこに入りますか？",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "各ページの下部、中央または右側に、内容を隠さない控えめなサイズで入ります。"
+          "text": "各ページの上部または下部の、左・中央・右のいずれかに入ります。サイズと色も選べます。"
         }
       },
       {
@@ -78,7 +78,7 @@
         "name": "総ページ数も表示できますか？",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "はい。「1 / 10」形式なら、各ページに番号と総ページ数が表示されます。"
+          "text": "はい。「1 / 10」または「1 / 10 ページ」なら、各ページに番号と総ページ数が表示されます。"
         }
       },
       {
@@ -86,7 +86,7 @@
         "name": "すべてのページに番号が付きますか？",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "はい、1から順にすべてのページに付きます。一部だけに付けたい場合は、先にPDFを分割してからその部分に番号を付けてください。"
+          "text": "初期設定では、1から順にすべてのページに付きます。「最初のページに番号を付けない」で表紙を飛ばし、「開始番号」で最初の番号を選べます。"
         }
       },
       {
@@ -181,7 +181,7 @@
     <h2>PDFにページ番号を付ける3つの手順</h2>
     <ol class="tp-steps" data-stagger="120">
       <li class="reveal"><span class="tp-step-ico"><svg class="tp-step-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 16V4M7 9l5-5 5 5M4 16v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3"/></svg></span><span>PDFを選ぶか、ドラッグします。</span></li>
-      <li class="reveal"><span class="tp-step-ico"><svg class="tp-step-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 9h14M5 15h14M10 3 8 21M16 3l-2 18"/></svg></span><span>位置（下中央または右下）と形式（「1, 2, 3」または「1 / 10」）を選びます。</span></li>
+      <li class="reveal"><span class="tp-step-ico"><svg class="tp-step-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 9h14M5 15h14M10 3 8 21M16 3l-2 18"/></svg></span><span>位置、形式（「1」「1 / 10」「1 / 10 ページ」または自由なテキスト）、サイズ、色を選びます。</span></li>
       <li class="reveal"><span class="tp-step-ico"><svg class="tp-step-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v12M7 11l5 5 5-5M4 20h16"/></svg></span><span>「ページ番号を付ける」を押して、PDFをダウンロードします。</span></li>
     </ol>
   </section>
@@ -196,15 +196,15 @@
     <div class="tp-faq">
       <details>
         <summary>番号はどこに入りますか？</summary>
-        <p>各ページの下部、中央または右側に、内容を隠さない控えめなサイズで入ります。</p>
+        <p>各ページの上部または下部の、左・中央・右のいずれかに入ります。サイズと色も選べます。</p>
       </details>
       <details>
         <summary>総ページ数も表示できますか？</summary>
-        <p>はい。「1 / 10」形式なら、各ページに番号と総ページ数が表示されます。</p>
+        <p>はい。「1 / 10」または「1 / 10 ページ」なら、各ページに番号と総ページ数が表示されます。</p>
       </details>
       <details>
         <summary>すべてのページに番号が付きますか？</summary>
-        <p>はい、1から順にすべてのページに付きます。一部だけに付けたい場合は、先にPDFを分割してからその部分に番号を付けてください。</p>
+        <p>初期設定では、1から順にすべてのページに付きます。「最初のページに番号を付けない」で表紙を飛ばし、「開始番号」で最初の番号を選べます。</p>
       </details>
       <details>
         <summary>PDFはインターネットにアップロードされますか？</summary>
@@ -279,7 +279,7 @@
       <li><a href="/ja/pdf-to-text"><b>PDFをテキストに</b><span>PDFから文字を取り出す</span></a></li>
       <li><a href="/ja/qr-code-generator"><b>QRコードの作成と読み取り</b><span>QRの作成とスキャン</span></a></li>
       <li><a href="/ja/reorder-pdf-pages"><b>PDFのページを並べ替え</b><span>ページの順番を変える</span></a></li>
-      <li><a href="/ja/add-watermark-to-pdf"><b>PDFに透かしを入れる</b><span>全ページにテキストを入れる</span></a></li>
+      <li><a href="/ja/add-watermark-to-pdf"><b>PDFに透かしを入れる</b><span>各ページにテキストやロゴを入れる</span></a></li>
       <li><a href="/ja/jpg-to-png"><b>JPGをPNGに</b><span>画像をPNGに変換</span></a></li>
       <li><a href="/ja/heic-to-jpg"><b>HEICをJPGに</b><span>iPhoneの写真をJPGに</span></a></li>
       <li><a href="/ja/image-to-gif"><b>画像をGIFに</b><span>画像をGIFに変換</span></a></li>
@@ -302,7 +302,7 @@
     <div class="tp-cta">
       <div>
         <h2>DocuSmartをスマホでも</h2>
-        <p>Androidアプリなら、端の自動検出つきスキャナー、PINで守る安全なフォルダー、Word・Excel・PowerPoint、OCRも使えます。オフラインで動作します。</p>
+        <p>Androidアプリなら、PINで守る安全なフォルダー、書類用のゴミ箱つきライブラリ、端をリアルタイムで検出するスキャナーも使えます。オフラインで動作します。</p>
       </div>
       <a class="btn btn-primary ds-press" href="https://play.google.com/store/apps/details?id=com.docsmart" target="_blank" rel="noopener" data-track="play_store_tool_cta">Google Playで入手</a>
     </div>

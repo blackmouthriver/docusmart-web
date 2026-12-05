@@ -855,7 +855,7 @@
 {"text":"QRコードの作成と読み取り","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
 {"text":"QRの作成とスキャン","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
 {"text":"QRコードを作成する3ステップ","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
-{"text":"リンクやテキストのQRコードを作り、パスワードで保護し、カメラや画像から読み取れます。無料・登録不要。","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
+{"text":"リンク、テキスト、Wi-Fi、連絡先、WhatsApp、予定などのQRコードを作り、パスワードで保護し、カメラや画像から読み取れます。無料・登録不要。","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
 {"text":"お店用のQRを作りたい","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
 {"text":"URLやメニューのQRコード","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
 {"text":"Wi-Fi接続用のQRを作りたい","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
@@ -868,13 +868,13 @@
 {"text":"PDFにページ番号を付ける","intent":"tool:numerar-paginas-pdf","source":"base","split":"train"}
 {"text":"ページ番号を追加","intent":"tool:numerar-paginas-pdf","source":"base","split":"train"}
 {"text":"PDFにページ番号を付ける3つの手順","intent":"tool:numerar-paginas-pdf","source":"base","split":"train"}
-{"text":"PDFにページ番号を追加できます。位置は下中央または右下、形式は「1, 2, 3」または「1 / 10」。無料・登録不要・アップロード不要。","intent":"tool:numerar-paginas-pdf","source":"base","split":"train"}
+{"text":"PDFにページ番号を追加できます。位置は上または下の左・中央・右、形式は「1」「1 / 10」「1 / 10 ページ」など。無料・登録不要・アップロード不要。","intent":"tool:numerar-paginas-pdf","source":"base","split":"train"}
 {"text":"PDFにページ番号を入れたい","intent":"tool:numerar-paginas-pdf","source":"base","split":"train"}
 {"text":"書類のページに通し番号をふりたい","intent":"tool:numerar-paginas-pdf","source":"base","split":"train"}
 {"text":"PDFに透かしを入れる","intent":"tool:marca-de-agua-pdf","source":"base","split":"train"}
-{"text":"全ページにテキストを入れる","intent":"tool:marca-de-agua-pdf","source":"base","split":"train"}
+{"text":"各ページにテキストやロゴを入れる","intent":"tool:marca-de-agua-pdf","source":"base","split":"train"}
 {"text":"PDFに透かしを入れる3つの手順","intent":"tool:marca-de-agua-pdf","source":"base","split":"train"}
-{"text":"「CONFIDENTIAL」「COPY」などのテキストを、PDFの全ページに透かしとして入れられます。無料・登録不要・アップロード不要。","intent":"tool:marca-de-agua-pdf","source":"base","split":"train"}
+{"text":"「CONFIDENTIAL」「COPY」などのテキストやロゴを、PDFに透かしとして入れられます。位置を1つ選ぶか、タイル状に並べられます。無料・登録不要・アップロード不要。","intent":"tool:marca-de-agua-pdf","source":"base","split":"train"}
 {"text":"PDFに「社外秘」や「コピー」と入れたい","intent":"tool:marca-de-agua-pdf","source":"base","split":"train"}
 {"text":"PDFの書類に透かしを入れたい","intent":"tool:marca-de-agua-pdf","source":"base","split":"train"}
 {"text":"JPGをPNGに","intent":"tool:jpg-a-png","source":"base","split":"train"}

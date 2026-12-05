@@ -70,7 +70,7 @@
         "name": "Quin tipus de canvis detecta?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Canvis en el text: paraules, números o paràgrafs afegits, trets o modificats. Si només ha canviat el salt de línia o l’espaiat, no compta com a canvi. Els canvis en imatges o en el disseny no es detecten."
+          "text": "En mode Text, els canvis de paraules, números i paràgrafs; si només ha canviat el salt de línia o l’espaiat, no compta com a canvi. En mode Visual (pàgina per pàgina), també imatges, colors, signatures i disseny."
         }
       },
       {
@@ -78,7 +78,7 @@
         "name": "Funciona amb documents escanejats?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Un escaneig és una imatge i no té text per comparar. Passa primer cada versió per l’eina d’OCR i compara els PDF cercables que genera."
+          "text": "Sí, amb el mode Visual, que compara com es veu cada pàgina. El mode Text necessita que el PDF tingui text: si és un escaneig, passa’l abans per l’eina d’OCR."
         }
       },
       {
@@ -181,7 +181,7 @@
     <h2>Com comparar dos PDF en 3 passos</h2>
     <ol class="tp-steps" data-stagger="120">
       <li class="reveal"><span class="tp-step-ico"><svg class="tp-step-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 16V4M7 9l5-5 5 5M4 16v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3"/></svg></span><span>Tria el PDF original i la versió nova.</span></li>
-      <li class="reveal"><span class="tp-step-ico"><svg class="tp-step-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4H5v16h4M15 4h4v16h-4M12 2v20"/></svg></span><span>Prem &quot;Comparar&quot;.</span></li>
+      <li class="reveal"><span class="tp-step-ico"><svg class="tp-step-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4H5v16h4M15 4h4v16h-4M12 2v20"/></svg></span><span>Tria com comparar (Text o Visual) i prem &quot;Comparar&quot;.</span></li>
       <li class="reveal"><span class="tp-step-ico"><svg class="tp-step-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v12M7 11l5 5 5-5M4 20h16"/></svg></span><span>Revisa cada canvi: en verd el que s’ha afegit i ratllat en vermell el que s’ha tret. Baixa l’informe si el necessites.</span></li>
     </ol>
   </section>
@@ -196,11 +196,11 @@
     <div class="tp-faq">
       <details>
         <summary>Quin tipus de canvis detecta?</summary>
-        <p>Canvis en el text: paraules, números o paràgrafs afegits, trets o modificats. Si només ha canviat el salt de línia o l’espaiat, no compta com a canvi. Els canvis en imatges o en el disseny no es detecten.</p>
+        <p>En mode Text, els canvis de paraules, números i paràgrafs; si només ha canviat el salt de línia o l’espaiat, no compta com a canvi. En mode Visual (pàgina per pàgina), també imatges, colors, signatures i disseny.</p>
       </details>
       <details>
         <summary>Funciona amb documents escanejats?</summary>
-        <p>Un escaneig és una imatge i no té text per comparar. Passa primer cada versió per l’eina d’OCR i compara els PDF cercables que genera.</p>
+        <p>Sí, amb el mode Visual, que compara com es veu cada pàgina. El mode Text necessita que el PDF tingui text: si és un escaneig, passa’l abans per l’eina d’OCR.</p>
       </details>
       <details>
         <summary>Importa que les pàgines no coincideixin?</summary>
@@ -278,7 +278,7 @@
       <li><a href="/ca/crear-codi-qr"><b>Crear i llegir codis QR</b><span>Genera i escaneja QR</span></a></li>
       <li><a href="/ca/ordenar-pagines-pdf"><b>Ordenar pàgines PDF</b><span>Canvia l’ordre de les pàgines</span></a></li>
       <li><a href="/ca/numerar-pagines-pdf"><b>Numerar pàgines PDF</b><span>Afegeix números de pàgina</span></a></li>
-      <li><a href="/ca/marca-aigua-pdf"><b>Marca d’aigua en PDF</b><span>Posa un text a cada pàgina</span></a></li>
+      <li><a href="/ca/marca-aigua-pdf"><b>Marca d’aigua en PDF</b><span>Posa un text o un logotip a cada pàgina</span></a></li>
       <li><a href="/ca/jpg-a-png"><b>JPG a PNG</b><span>Converteix imatges a PNG</span></a></li>
       <li><a href="/ca/heic-a-jpg"><b>HEIC a JPG</b><span>Fotos d'iPhone a JPG</span></a></li>
       <li><a href="/ca/imatge-a-gif"><b>Imatge a GIF</b><span>Converteix imatges a GIF</span></a></li>
@@ -301,7 +301,7 @@
     <div class="tp-cta">
       <div>
         <h2>Porta DocuSmart al mòbil</h2>
-        <p>L'app per a Android afegeix escàner amb detecció de vores, carpeta segura amb PIN, Word, Excel i PowerPoint, i OCR. Funciona sense connexió.</p>
+        <p>L'app per a Android afegeix la carpeta segura amb PIN, una biblioteca amb paperera per als teus documents i l'escàner amb detecció de vores en directe. Funciona sense connexió.</p>
       </div>
       <a class="btn btn-primary ds-press" href="https://play.google.com/store/apps/details?id=com.docsmart" target="_blank" rel="noopener" data-track="play_store_tool_cta">Baixa-la a Google Play</a>
     </div>

@@ -259,7 +259,7 @@ export default {
         {
           h2: "Votre signature n'est enregistrée nulle part",
           body: [
-            "La signature et le document sont traités dans le navigateur. Ils ne sont ni envoyés sur un serveur ni conservés : quand vous fermez la page, la signature est effacée. Si vous devez envoyer le document par un canal peu sûr, vous pouvez y ajouter un mot de passe avec [Protéger un PDF](/proteger-pdf).",
+            "La signature et le document sont traités dans le navigateur et ne sont pas envoyés sur un serveur. Si vous cochez « Mémoriser ma signature sur cet appareil », la signature est enregistrée uniquement dans ce navigateur ; sinon, elle est effacée quand vous fermez la page. Si vous devez envoyer le document par un canal peu sûr, vous pouvez y ajouter un mot de passe avec [Protéger un PDF](/proteger-pdf).",
           ],
         },
       ],

@@ -841,7 +841,7 @@
 {"text":"Создать и считать QR-код","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
 {"text":"Создание и сканирование QR","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
 {"text":"Как создать QR-код за 3 шага","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
-{"text":"Создавайте QR-коды для ссылок и текста, защищайте их паролем и считывайте камерой или с изображения. Бесплатно и без регистрации.","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
+{"text":"Создавайте QR-коды для ссылок, текста, Wi-Fi, контактов, WhatsApp, событий и не только; защищайте их паролем и считывайте камерой или с изображения. Бесплатно и без регистрации.","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
 {"text":"сделать qr для своего магазина","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
 {"text":"qr-код на ссылку или меню","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
 {"text":"qr для подключения к wi-fi","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
@@ -854,13 +854,13 @@
 {"text":"Нумерация страниц PDF","intent":"tool:numerar-paginas-pdf","source":"base","split":"train"}
 {"text":"Добавьте номера страниц","intent":"tool:numerar-paginas-pdf","source":"base","split":"train"}
 {"text":"Как пронумеровать страницы PDF за 3 шага","intent":"tool:numerar-paginas-pdf","source":"base","split":"train"}
-{"text":"Добавьте номера страниц в PDF — внизу по центру или справа, в формате «1, 2, 3» или «1 / 10». Бесплатно, без регистрации и без загрузки файла.","intent":"tool:numerar-paginas-pdf","source":"base","split":"train"}
+{"text":"Добавьте номера страниц в PDF — сверху или снизу, сбоку или по центру, в формате «1», «1 / 10» или «Страница 1 из 10». Бесплатно, без регистрации и без загрузки файла.","intent":"tool:numerar-paginas-pdf","source":"base","split":"train"}
 {"text":"проставить номера страниц в pdf","intent":"tool:numerar-paginas-pdf","source":"base","split":"train"}
 {"text":"пронумеровать листы документа","intent":"tool:numerar-paginas-pdf","source":"base","split":"train"}
 {"text":"Водяной знак в PDF","intent":"tool:marca-de-agua-pdf","source":"base","split":"train"}
-{"text":"Добавьте текст на каждую страницу","intent":"tool:marca-de-agua-pdf","source":"base","split":"train"}
+{"text":"Добавьте текст или логотип на каждую страницу","intent":"tool:marca-de-agua-pdf","source":"base","split":"train"}
 {"text":"Как добавить водяной знак в PDF за 3 шага","intent":"tool:marca-de-agua-pdf","source":"base","split":"train"}
-{"text":"Добавьте текстовый водяной знак на все страницы PDF, например «CONFIDENTIAL» или «COPY». Бесплатно, без регистрации и без загрузки документа.","intent":"tool:marca-de-agua-pdf","source":"base","split":"train"}
+{"text":"Добавьте в PDF текст или логотип как водяной знак, например «CONFIDENTIAL» или «COPY», в одной позиции или мозаикой. Бесплатно, без регистрации и без загрузки документа.","intent":"tool:marca-de-agua-pdf","source":"base","split":"train"}
 {"text":"поставить надпись «черновик» или «копия» на pdf","intent":"tool:marca-de-agua-pdf","source":"base","split":"train"}
 {"text":"водяной знак на pdf-документе","intent":"tool:marca-de-agua-pdf","source":"base","split":"train"}
 {"text":"JPG в PNG","intent":"tool:jpg-a-png","source":"base","split":"train"}

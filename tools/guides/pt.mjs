@@ -259,7 +259,7 @@ export default {
         {
           h2: 'Sua assinatura não fica salva em lugar nenhum',
           body: [
-            'A assinatura e o documento são processados dentro do navegador. Eles não são enviados a um servidor nem ficam salvos: ao fechar a página, a assinatura é apagada. Se você for enviar o documento por um canal pouco confiável, pode colocar uma senha com o [Proteger PDF com senha](/proteger-pdf).',
+            'A assinatura e o documento são processados dentro do navegador e não são enviados a um servidor. Se você marcar "Lembrar minha assinatura neste dispositivo", a assinatura fica salva só neste navegador; se não, é apagada ao fechar a página. Se você for enviar o documento por um canal pouco confiável, pode colocar uma senha com o [Proteger PDF com senha](/proteger-pdf).',
           ],
         },
       ],

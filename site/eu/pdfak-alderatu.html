@@ -70,7 +70,7 @@
         "name": "Zer aldaketa mota detektatzen ditu?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Testuko aldaketak: gehitutako, kendutako edo aldatutako hitzak, zenbakiak edo paragrafoak. Lerro-jauzia edo tartea bakarrik aldatu bada, ez da aldaketatzat hartzen. Irudietako edo diseinuko aldaketak ez dira detektatzen."
+          "text": "Testua moduan, hitzen, zenbakien eta paragrafoen aldaketak; lerro-jauzia edo tartea bakarrik aldatu bada, ez da aldaketatzat hartzen. Bisuala (orriz orri) moduan, irudiak, koloreak, sinadurak eta diseinua ere bai."
         }
       },
       {
@@ -78,7 +78,7 @@
         "name": "Dokumentu eskaneatuekin dabil?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Eskaneatu bat irudi bat da eta ez du alderatzeko testurik. Pasa bertsio bakoitza lehenik OCR tresnatik eta alderatu sortzen dituen PDF bilagarriak."
+          "text": "Bai, Bisuala moduarekin, orri bakoitzaren itxura alderatzen baitu. Testua moduak PDFak testua izatea behar du: eskaneatu bat bada, pasa lehenik OCR tresnatik."
         }
       },
       {
@@ -181,7 +181,7 @@
     <h2>Nola alderatu bi PDF 3 urratsetan</h2>
     <ol class="tp-steps" data-stagger="120">
       <li class="reveal"><span class="tp-step-ico"><svg class="tp-step-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 16V4M7 9l5-5 5 5M4 16v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3"/></svg></span><span>Aukeratu jatorrizko PDFa eta bertsio berria.</span></li>
-      <li class="reveal"><span class="tp-step-ico"><svg class="tp-step-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4H5v16h4M15 4h4v16h-4M12 2v20"/></svg></span><span>Sakatu «Alderatu».</span></li>
+      <li class="reveal"><span class="tp-step-ico"><svg class="tp-step-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4H5v16h4M15 4h4v16h-4M12 2v20"/></svg></span><span>Aukeratu nola alderatu (Testua edo Bisuala) eta sakatu «Alderatu».</span></li>
       <li class="reveal"><span class="tp-step-ico"><svg class="tp-step-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v12M7 11l5 5 5-5M4 20h16"/></svg></span><span>Berrikusi aldaketa bakoitza: gehitutakoa berdez eta kendutakoa gorriz marratuta. Deskargatu txostena behar baduzu.</span></li>
     </ol>
   </section>
@@ -196,11 +196,11 @@
     <div class="tp-faq">
       <details>
         <summary>Zer aldaketa mota detektatzen ditu?</summary>
-        <p>Testuko aldaketak: gehitutako, kendutako edo aldatutako hitzak, zenbakiak edo paragrafoak. Lerro-jauzia edo tartea bakarrik aldatu bada, ez da aldaketatzat hartzen. Irudietako edo diseinuko aldaketak ez dira detektatzen.</p>
+        <p>Testua moduan, hitzen, zenbakien eta paragrafoen aldaketak; lerro-jauzia edo tartea bakarrik aldatu bada, ez da aldaketatzat hartzen. Bisuala (orriz orri) moduan, irudiak, koloreak, sinadurak eta diseinua ere bai.</p>
       </details>
       <details>
         <summary>Dokumentu eskaneatuekin dabil?</summary>
-        <p>Eskaneatu bat irudi bat da eta ez du alderatzeko testurik. Pasa bertsio bakoitza lehenik OCR tresnatik eta alderatu sortzen dituen PDF bilagarriak.</p>
+        <p>Bai, Bisuala moduarekin, orri bakoitzaren itxura alderatzen baitu. Testua moduak PDFak testua izatea behar du: eskaneatu bat bada, pasa lehenik OCR tresnatik.</p>
       </details>
       <details>
         <summary>Garrantzirik du orriak bat ez etortzeak?</summary>
@@ -278,7 +278,7 @@
       <li><a href="/eu/qr-kodea-sortu"><b>Sortu eta irakurri QR kodeak</b><span>Sortu eta eskaneatu QRak</span></a></li>
       <li><a href="/eu/pdf-orriak-ordenatu"><b>Ordenatu PDF orriak</b><span>Aldatu orrien ordena</span></a></li>
       <li><a href="/eu/pdf-orriak-zenbakitu"><b>Zenbakitu PDF orriak</b><span>Gehitu orri-zenbakiak</span></a></li>
-      <li><a href="/eu/pdf-ur-marka"><b>Ur-marka PDFan</b><span>Jarri testu bat orri bakoitzean</span></a></li>
+      <li><a href="/eu/pdf-ur-marka"><b>Ur-marka PDFan</b><span>Jarri testu bat edo logo bat orri bakoitzean</span></a></li>
       <li><a href="/eu/jpgtik-pngra"><b>JPGtik PNGra</b><span>Bihurtu irudiak PNG</span></a></li>
       <li><a href="/eu/heictik-jpgra"><b>HEICtik JPGra</b><span>iPhoneko argazkiak JPG formatura</span></a></li>
       <li><a href="/eu/iruditik-gifera"><b>Iruditik GIFera</b><span>Bihurtu irudiak GIF</span></a></li>
@@ -301,7 +301,7 @@
     <div class="tp-cta">
       <div>
         <h2>Eraman DocuSmart mugikorrean</h2>
-        <p>Androiderako aplikazioak ertzak detektatzen dituen eskanerra, PINarekin babestutako karpeta segurua, Word, Excel eta PowerPoint, eta OCR ditu. Konexiorik gabe dabil.</p>
+        <p>Androiderako aplikazioak PINarekin babestutako karpeta segurua, zure dokumentuetarako zakarrontzidun liburutegia eta ertzak zuzenean detektatzen dituen eskanerra gehitzen ditu. Konexiorik gabe dabil.</p>
       </div>
       <a class="btn btn-primary ds-press" href="https://play.google.com/store/apps/details?id=com.docsmart" target="_blank" rel="noopener" data-track="play_store_tool_cta">Deskargatu Google Playn</a>
     </div>

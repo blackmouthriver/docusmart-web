@@ -259,7 +259,7 @@ export default {
         {
           h2: "La teva signatura no es desa enlloc",
           body: [
-            "La signatura i el document es processen dins del navegador. No es pugen a cap servidor ni queden desats: quan tanques la pàgina, la signatura s'esborra. Si has d'enviar el document per un canal poc fiable, li pots posar contrasenya amb [Protegir PDF](/proteger-pdf).",
+            "La signatura i el document es processen dins del navegador i no es pugen a cap servidor. Si marques «Recorda la meva signatura en aquest equip», la signatura queda desada només en aquest navegador; si no, s'esborra quan tanques la pàgina. Si has d'enviar el document per un canal poc fiable, li pots posar contrasenya amb [Protegir PDF](/proteger-pdf).",
           ],
         },
       ],

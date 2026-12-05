@@ -853,7 +853,7 @@
 {"text":"QR 코드 생성 및 읽기","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
 {"text":"QR 생성 및 스캔","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
 {"text":"QR 코드를 만드는 3단계","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
-{"text":"링크나 텍스트용 QR 코드를 만들고, 비밀번호로 보호하고, 카메라나 이미지로 읽으세요. 무료, 가입 없이.","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
+{"text":"링크, 텍스트, Wi-Fi, 연락처, 왓츠앱, 일정 등의 QR 코드를 만들고, 비밀번호로 보호하고, 카메라나 이미지로 읽으세요. 무료, 가입 없이.","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
 {"text":"가게용 QR 만들기","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
 {"text":"링크나 메뉴판 QR코드","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
 {"text":"와이파이 접속용 QR","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
@@ -866,13 +866,13 @@
 {"text":"PDF 페이지 번호 매기기","intent":"tool:numerar-paginas-pdf","source":"base","split":"train"}
 {"text":"페이지 번호 넣기","intent":"tool:numerar-paginas-pdf","source":"base","split":"train"}
 {"text":"PDF에 페이지 번호를 넣는 3단계","intent":"tool:numerar-paginas-pdf","source":"base","split":"train"}
-{"text":"PDF에 페이지 번호를 하단 가운데 또는 오른쪽에 \"1, 2, 3\" 또는 \"1 / 10\" 형식으로 넣으세요. 무료, 가입 불필요, 파일 업로드 없음.","intent":"tool:numerar-paginas-pdf","source":"base","split":"train"}
+{"text":"PDF에 페이지 번호를 위나 아래, 왼쪽·가운데·오른쪽에 \"1\", \"1 / 10\", \"10페이지 중 1페이지\" 같은 형식으로 넣으세요. 무료, 가입 불필요, 파일 업로드 없음.","intent":"tool:numerar-paginas-pdf","source":"base","split":"train"}
 {"text":"PDF에 쪽번호 넣기","intent":"tool:numerar-paginas-pdf","source":"base","split":"train"}
 {"text":"문서 페이지에 번호 매기기","intent":"tool:numerar-paginas-pdf","source":"base","split":"train"}
 {"text":"PDF 워터마크","intent":"tool:marca-de-agua-pdf","source":"base","split":"train"}
-{"text":"모든 페이지에 텍스트 넣기","intent":"tool:marca-de-agua-pdf","source":"base","split":"train"}
+{"text":"모든 페이지에 텍스트나 로고 넣기","intent":"tool:marca-de-agua-pdf","source":"base","split":"train"}
 {"text":"PDF에 워터마크를 넣는 3단계","intent":"tool:marca-de-agua-pdf","source":"base","split":"train"}
-{"text":"\"CONFIDENTIAL\", \"COPY\" 같은 텍스트를 PDF의 모든 페이지에 워터마크로 넣으세요. 무료, 가입 불필요, 문서 업로드 없음.","intent":"tool:marca-de-agua-pdf","source":"base","split":"train"}
+{"text":"\"CONFIDENTIAL\", \"COPY\" 같은 텍스트나 로고를 PDF에 워터마크로 넣으세요. 한 위치에 넣거나 바둑판식으로 채울 수 있습니다. 무료, 가입 불필요, 문서 업로드 없음.","intent":"tool:marca-de-agua-pdf","source":"base","split":"train"}
 {"text":"PDF에 대외비나 사본 표시 넣기","intent":"tool:marca-de-agua-pdf","source":"base","split":"train"}
 {"text":"PDF 문서에 워터마크","intent":"tool:marca-de-agua-pdf","source":"base","split":"train"}
 {"text":"JPG를 PNG로","intent":"tool:jpg-a-png","source":"base","split":"train"}
