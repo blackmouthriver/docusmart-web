@@ -1,6 +1,6 @@
 # Pendientes tuyos (para revisar juntos)
 
-Cosas que solo puedes hacer tú (cuentas, consolas, decisiones). Cuando quieras las revisamos una por una: yo te guío paso a paso y hago la parte de código. Actualizado: 17 de noviembre de 2026.
+Cosas que solo puedes hacer tú (cuentas, consolas, decisiones). Cuando quieras las revisamos una por una: yo te guío paso a paso y hago la parte de código. Actualizado: 17 de noviembre de 2026 (desactualizado: el estado vigente está en `docs/BACKLOG.md`; Google Drive y Dropbox ya están activados desde el 2026-11-20).
 
 Leyenda: 🔑 = requiere entrar a una cuenta tuya · 🤔 = decisión · ⏱️ = minutos que toma, aproximado.
 
@@ -33,4 +33,3 @@ Leyenda: 🔑 = requiere entrar a una cuenta tuya · 🤔 = decisión · ⏱️ 
 ## 4. Ideas en pausa (cuando quieras retomarlas)
 
 - **QR por Wi-Fi** en la app (abrir una imagen o documento en otro celular): se prototipó y se revirtió a tu pedido.
-- **PowerPoint a PDF en la web**: no es viable conservar el diseño en el navegador; sigue solo en la app.
