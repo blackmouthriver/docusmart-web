@@ -17,7 +17,10 @@ test('Unir PDF muestra la miniatura de cada archivo y deja ver los que no caben'
   await expect(tiles).toHaveCount(13)
   const less = page.getByRole('button', { name: 'Ver menos' })
   await expect(less).toHaveAttribute('aria-expanded', 'true')
-  await less.click()
+  // Con el teclado: Safari en Mac no le da el foco a un botón al hacerle clic, y lo que se comprueba es que quien
+  // navega con teclado no lo pierde al cambiar el botón.
+  await less.focus()
+  await page.keyboard.press('Enter')
   await expect(tiles).toHaveCount(12)
   await expect(page.getByRole('button', { name: 'Ver 1 más' })).toBeFocused()
 })
