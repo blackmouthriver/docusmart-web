@@ -30,7 +30,8 @@ import { suggestNextSteps, type ResultKind } from '../../tools/core/nextSteps'
 import type { CatalogTool } from '../../tools/core/catalog'
 import { nextStepsEnabled } from '../core/prefs'
 import { tr } from '../../../shared/i18n/translate'
-import { FLASH_MS, TALK_STEP_MS, panelPose, smarthySrc, talkDuration } from '../core/smarthy'
+import { FLASH_MS, TALK_STEP_MS, panelPose, smarthySrc, talkDuration, type Pose } from '../core/smarthy'
+import { gestureNow, replyGesture } from '../core/smarthyGesture'
 
 /** Primera letra en mayúscula (las preguntas de la base se escriben como las escribe la gente). */
 const capitalize = (s: string) => s.charAt(0).toLocaleUpperCase() + s.slice(1)
@@ -372,16 +373,19 @@ function botLength(m: Msg): number {
 function useSmarthyPose(msgs: Msg[], opts: { thinking: boolean; streaming: boolean; listening: boolean }) {
   const [now, setNow] = useState(() => Date.now())
   const [greetUntil] = useState(() => Date.now() + FLASH_MS.wave)
-  const [talk, setTalk] = useState<{ from: number; until: number } | null>(null)
+  const [talk, setTalk] = useState<{ from: number; until: number; gesture: Pose | null } | null>(null)
   const seen = useRef(msgs.length)
-  // Respuesta nueva: habla un rato según su largo.
+  // Respuesta nueva: habla un rato según su largo, empezando con el gesto propio de la respuesta (W-160.8).
   useEffect(() => {
     if (msgs.length <= seen.current) return void (seen.current = msgs.length)
     seen.current = msgs.length
     const last = msgs[msgs.length - 1]
     if (last.role !== 'bot' || prefersReducedMotion()) return
     const t = Date.now()
-    setTalk({ from: t, until: t + talkDuration(botLength(last)) })
+    // La hora del panel se pone al día ya: si no, el gesto esperaría al siguiente paso de los gestos de hablar.
+    setNow(t)
+    const entryId = last.reply.kind === 'answer' ? last.reply.entry.id : undefined
+    setTalk({ from: t, until: t + talkDuration(botLength(last)), gesture: replyGesture({ entryId, plan: !!last.plan }) })
   }, [msgs])
   const talking = opts.streaming || (talk !== null && now < talk.until)
   // Mientras saluda o habla, se vuelve a calcular la pose a cada paso del gesto.
@@ -391,6 +395,8 @@ function useSmarthyPose(msgs: Msg[], opts: { thinking: boolean; streaming: boole
     return () => window.clearInterval(id)
   }, [talking, now, greetUntil])
   const from = talk?.from ?? now
+  const gesture = talking && talk ? gestureNow(talk.gesture, talk.from, now) : null
+  if (gesture) return gesture
   return panelPose({
     now,
     talk: talking ? { from, until: opts.streaming ? now + 1 : talk!.until } : null,
