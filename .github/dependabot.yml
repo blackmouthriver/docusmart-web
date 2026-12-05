@@ -8,6 +8,9 @@ updates:
       dependencias:
         patterns: ["*"]
     open-pull-requests-limit: 5
+    # W-170: no proponer versiones con menos de 3 días publicadas (paquetes comprometidos suelen retirarse antes).
+    cooldown:
+      default-days: 3
     ignore:
       # Audio a texto yerra algo más y pesa más con la 1.30 y la 1.31 (W-29 en docs/BACKLOG.md): se vuelve a
       # probar con la 1.32 o posterior, que Dependabot sí propondrá.
@@ -17,3 +20,5 @@ updates:
     directory: /
     schedule:
       interval: monthly
+    cooldown:
+      default-days: 3
