@@ -5,6 +5,7 @@ import { TOOL_GUIDES_2 } from './guides-herramientas-2.mjs'
 import { TOOL_GUIDES_3 } from './guides-herramientas-3.mjs'
 import { TOOL_GUIDES_4 } from './guides-herramientas-4.mjs'
 import { TOOL_GUIDES_5 } from './guides-herramientas-5.mjs'
+import { TOOL_GUIDES_6 } from './guides-herramientas-6.mjs'
 
 const UPDATED = '2026-11-25'
 
@@ -533,3 +534,4 @@ TOOL_GUIDES.push(...TOOL_GUIDES_3)
 // Lote 4 (tools/guides-herramientas-4.mjs).
 TOOL_GUIDES.push(...TOOL_GUIDES_4)
 TOOL_GUIDES.push(...TOOL_GUIDES_5)
+TOOL_GUIDES.push(...TOOL_GUIDES_6)

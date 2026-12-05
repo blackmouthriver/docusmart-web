@@ -344,6 +344,95 @@ const SAMPLE_TEXT = [
   'Si cada familia ahorra un poco de agua cada día, al final del año el ahorro es enorme. El agua que no gastamos hoy es el agua que tendremos mañana.',
 ].join('\n\n')
 
+/* ───────────── Lote 6: retrato ilustrado, informe y cláusula (inventados) ───────────── */
+
+/** Retrato dibujado (una ilustración, no la foto de una persona real) sobre una pared, como para una foto de documento. */
+async function portraitPhoto(page) {
+  const b64 = await page.evaluate(() => {
+    const c = document.createElement('canvas')
+    c.width = 900
+    c.height = 1200
+    const g = c.getContext('2d')
+    const wall = g.createLinearGradient(0, 0, 900, 1200)
+    wall.addColorStop(0, '#c9ccc4')
+    wall.addColorStop(1, '#a9ada3')
+    g.fillStyle = wall
+    g.fillRect(0, 0, 900, 1200)
+    // Hombros y camisa
+    g.fillStyle = '#2f4f7f'
+    g.beginPath()
+    g.moveTo(120, 1200)
+    g.quadraticCurveTo(140, 860, 450, 840)
+    g.quadraticCurveTo(760, 860, 780, 1200)
+    g.closePath()
+    g.fill()
+    g.fillStyle = '#f4f1ea'
+    g.beginPath()
+    g.moveTo(380, 850)
+    g.lineTo(450, 960)
+    g.lineTo(520, 850)
+    g.closePath()
+    g.fill()
+    // Cuello y cara
+    g.fillStyle = '#d9a07c'
+    g.fillRect(395, 700, 110, 160)
+    g.beginPath()
+    g.ellipse(450, 560, 165, 205, 0, 0, Math.PI * 2)
+    g.fill()
+    // Orejas
+    g.beginPath()
+    g.ellipse(287, 575, 26, 45, 0, 0, Math.PI * 2)
+    g.ellipse(613, 575, 26, 45, 0, 0, Math.PI * 2)
+    g.fill()
+    // Pelo
+    g.fillStyle = '#3b2a20'
+    g.beginPath()
+    g.ellipse(450, 420, 180, 120, 0, Math.PI, Math.PI * 2)
+    g.ellipse(450, 440, 175, 70, 0, 0, Math.PI * 2)
+    g.fill()
+    // Cejas, ojos, nariz y boca
+    g.strokeStyle = '#3b2a20'
+    g.lineWidth = 10
+    g.lineCap = 'round'
+    g.beginPath()
+    g.moveTo(360, 505); g.lineTo(415, 498)
+    g.moveTo(485, 498); g.lineTo(540, 505)
+    g.stroke()
+    g.fillStyle = '#2b2b2b'
+    g.beginPath()
+    g.ellipse(390, 545, 13, 16, 0, 0, Math.PI * 2)
+    g.ellipse(510, 545, 13, 16, 0, 0, Math.PI * 2)
+    g.fill()
+    g.strokeStyle = '#b77d5c'
+    g.lineWidth = 7
+    g.beginPath()
+    g.moveTo(450, 560); g.lineTo(438, 625); g.lineTo(458, 630)
+    g.stroke()
+    g.strokeStyle = '#8f4f45'
+    g.lineWidth = 8
+    g.beginPath()
+    g.moveTo(400, 680); g.quadraticCurveTo(450, 705, 500, 680)
+    g.stroke()
+    return c.toDataURL('image/jpeg', 0.92).split(',')[1]
+  })
+  return Buffer.from(b64, 'base64')
+}
+
+/** Informe de ejemplo para Resumir PDF (inventado). */
+const SAMPLE_REPORT = [
+  'Informe de gestión del primer semestre. Durante el primer semestre, la biblioteca municipal atendió a 18.400 visitantes, un 22 % más que en el mismo periodo del año anterior. El crecimiento se concentró en los fines de semana y en las actividades para niños.',
+  'El programa de lectura en familia fue la actividad con más asistencia. Se realizaron 48 sesiones, con un promedio de 35 participantes por sesión. Los padres valoraron sobre todo los horarios de los sábados en la mañana.',
+  'La sala de computadores se usó principalmente para tareas escolares y búsqueda de empleo. Los usuarios pidieron más equipos y una conexión a internet más rápida. Por eso, el informe recomienda ampliar la sala con diez equipos nuevos durante el segundo semestre.',
+  'El préstamo de libros aumentó un 15 %. Los libros más pedidos fueron las novelas juveniles y los textos de apoyo para el colegio. En cambio, el préstamo de revistas siguió bajando, por lo que se propone reemplazar parte de las suscripciones por libros digitales.',
+  'En cuanto al presupuesto, se ejecutó el 47 % de lo asignado para el año. Los mayores gastos fueron la compra de libros nuevos y el mantenimiento del edificio. El informe concluye que la biblioteca va por buen camino y que la prioridad del segundo semestre debe ser la sala de computadores.',
+].join('\n\n')
+
+/** Dos versiones de una cláusula de arriendo (inventadas) para Comparar textos. */
+const SAMPLE_CLAUSE = [
+  'Cláusula quinta. El arrendatario pagará el canon mensual dentro de los treinta días siguientes a la entrega de la factura. Si el pago se retrasa, se cobrará un interés de mora del 1 % mensual.',
+  'Cláusula quinta. El arrendatario pagará el canon mensual dentro de los sesenta días siguientes a la entrega de la factura electrónica. Si el pago se retrasa, se cobrará un interés de mora del 1,5 % mensual.',
+]
+
 /* ───────────── Lote 5: Word, Excel, formulario, QR y ZIP de muestra (datos inventados) ───────────── */
 
 const W_NS = 'xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships"'
@@ -702,6 +791,10 @@ try {
   for (const loc of langs) office[loc.lang] = { docx: sampleDocx(loc.lang), xlsx: sampleXlsx(loc.lang), form: await sampleFormPdf(loc.lang) }
   files.qr = await QRCode.toBuffer('https://docusmart.online', { width: 400, margin: 2 })
   files.zip = sampleZip(files)
+  // Lote 6: retrato ilustrado (no es una persona real), informe y cláusula inventados.
+  files.portrait = await portraitPhoto(helper)
+  files.report = SAMPLE_REPORT
+  files.clause = SAMPLE_CLAUSE
   for (const [w, width] of Object.entries(SHOT_WIDTHS)) {
     const context = await browser.newContext({
       viewport: { width, height: w === 'movil' ? 844 : 900 },

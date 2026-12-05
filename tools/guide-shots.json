@@ -1319,6 +1319,14 @@
   700,
   1596
  ],
+ "es/comparar-textos/diferencias-1280": [
+  940,
+  267
+ ],
+ "es/comparar-textos/diferencias-390": [
+  700,
+  860
+ ],
  "es/comprimir-archivos/resultado-1280": [
   896,
   640
@@ -1407,6 +1415,14 @@
   700,
   1520
  ],
+ "es/desbloquear-pdf/resultado-1280": [
+  896,
+  860
+ ],
+ "es/desbloquear-pdf/resultado-390": [
+  612,
+  2200
+ ],
  "es/descomprimir-archivos/contenido-1280": [
   940,
   525
@@ -1479,6 +1495,14 @@
   700,
   1070
  ],
+ "es/foto-tamano-documento/encuadre-1280": [
+  940,
+  1349
+ ],
+ "es/foto-tamano-documento/encuadre-390": [
+  700,
+  2680
+ ],
  "es/generador-de-contrasenas/contrasena-1280": [
   940,
   512
@@ -1535,6 +1559,14 @@
   700,
   2200
  ],
+ "es/marca-de-agua-imagen/opciones-1280": [
+  940,
+  1500
+ ],
+ "es/marca-de-agua-imagen/opciones-390": [
+  700,
+  3378
+ ],
  "es/marca-de-agua-pdf/resultado-1280": [
   896,
   660
@@ -1590,6 +1622,14 @@
  "es/pdf-a-pdfa/resultado-390": [
   612,
   1400
+ ],
+ "es/pdf-a-powerpoint/resultado-1280": [
+  896,
+  860
+ ],
+ "es/pdf-a-powerpoint/resultado-390": [
+  612,
+  2118
  ],
  "es/pdf-a-texto/texto-1280": [
   940,
@@ -1679,6 +1719,14 @@
   612,
   1520
  ],
+ "es/resumir-pdf/resumen-1280": [
+  940,
+  559
+ ],
+ "es/resumir-pdf/resumen-390": [
+  700,
+  1760
+ ],
  "es/rotar-pdf/paginas-1280": [
   940,
   515
@@ -1702,6 +1750,22 @@
  "es/unir-pdf/resultado-390": [
   612,
   1080
+ ],
+ "es/unir-videos/lista-1280": [
+  940,
+  544
+ ],
+ "es/unir-videos/lista-390": [
+  700,
+  1168
+ ],
+ "es/video-a-gif/opciones-1280": [
+  940,
+  907
+ ],
+ "es/video-a-gif/opciones-390": [
+  700,
+  1934
  ],
  "es/video-a-mp3/opciones-1280": [
   940,

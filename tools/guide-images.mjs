@@ -929,6 +929,87 @@ export const GUIDE_IMAGES = {
       },
     },
   ],
+  // Lote 6 (W-101), por ahora solo en español.
+  'quitar-la-contrasena-de-un-pdf': [
+    {
+      section: 1,
+      after: 1,
+      shot: 'desbloquear-pdf/resultado',
+      alt: {
+        es: 'Desbloquear PDF terminado: el PDF protegido y la copia sin contraseña lado a lado, con el aviso de que ya abre sin contraseña ni restricciones y el botón Descargar.',
+      },
+    },
+  ],
+  'hacer-una-foto-tamano-documento': [
+    {
+      section: 1,
+      after: 1,
+      shot: 'foto-tamano-documento/encuadre',
+      alt: {
+        es: 'Foto tamaño documento con la medida 3,5 × 4,5 cm, el recuadro sobre la cara, el tamaño de impresión de 413 × 531 px a 300 ppp, el fondo Blanco y la hoja de 10 × 15 cm con 8 copias.',
+      },
+    },
+  ],
+  'resumir-un-pdf': [
+    {
+      section: 1,
+      after: 1,
+      shot: 'resumir-pdf/resumen',
+      alt: {
+        es: 'Resumir PDF con el resumen de un informe: cuántas palabras tenía y cuántas quedaron, las palabras clave, el resumen en viñetas y los botones Copiar, .txt y Word.',
+      },
+    },
+  ],
+  'poner-marca-de-agua-a-una-foto': [
+    {
+      section: 1,
+      after: 1,
+      shot: 'marca-de-agua-imagen/opciones',
+      alt: {
+        es: 'Marca de agua en imágenes con dos fotos en la lista, el texto © Tu nombre en mosaico, las barras de tamaño y opacidad, la vista previa y el botón Aplicar a 2 imágenes.',
+      },
+    },
+  ],
+  'convertir-un-pdf-a-powerpoint': [
+    {
+      section: 1,
+      after: 1,
+      shot: 'pdf-a-powerpoint/resultado',
+      alt: {
+        es: 'PDF a PowerPoint: a la izquierda el PDF original de 3 páginas y a la derecha la presentación PPTX con su peso, bajo el título Así quedó tu presentación de PowerPoint, con el nombre del archivo y el botón Descargar.',
+      },
+    },
+  ],
+  'unir-varios-videos-en-uno': [
+    {
+      section: 1,
+      after: 1,
+      shot: 'unir-videos/lista',
+      alt: {
+        es: 'Unir videos con tres videos en la lista (llegada, playa y cena), flechas para subir y bajar cada uno, la zona para agregar más archivos y el botón Unir videos.',
+      },
+    },
+  ],
+  'convertir-un-video-en-gif': [
+    {
+      section: 1,
+      after: 1,
+      shot: 'video-a-gif/opciones',
+      alt: {
+        es: 'Video a GIF con un video cargado, el ancho de 480 px y la fluidez de 10 cuadros/s elegidos, el tramo de 0:02 a 0:05 con su duración y el botón Crear GIF.',
+      },
+    },
+  ],
+  'comparar-dos-textos': [
+    {
+      section: 1,
+      after: 2,
+      shot: 'comparar-textos/diferencias',
+      alt: {
+        es: 'Comparar textos: dos versiones de una cláusula de arriendo y, en Diferencias, treinta tachado en rojo y sesenta en verde, con el resumen de palabras agregadas y borradas, el porcentaje de parecido y el botón Copiar diferencias.',
+      },
+    },
+  ],
 }
 
 // Textos alternativos de los lotes 4 y 5 en los demás idiomas (en el orden de las capturas).

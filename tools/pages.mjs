@@ -353,7 +353,7 @@ export const pages = [
     short: 'Quita la contraseña de un PDF',
     steps: [
       'Elige el PDF protegido.',
-      'Escribe su contraseña. Si abre sin contraseña pero no deja imprimir o copiar, déjala vacía.',
+      'Si el PDF pide contraseña, escríbela. Si solo tiene restricciones de imprimir o copiar, no hace falta.',
       'Pulsa "Desbloquear PDF" y se descarga una copia sin contraseña.',
     ],
     faq: [
@@ -822,11 +822,11 @@ export const pages = [
     howTo: "Cómo comparar dos textos en 3 pasos",
     lead: "Encuentra qué cambió entre dos versiones de un contrato, un trabajo o un correo, con lo agregado y lo borrado marcado en su lugar, sin que tus textos salgan de tu equipo.",
     short: "Lo agregado y lo borrado, marcado",
-    steps: ["Pega el texto original a la izquierda y el modificado a la derecha (o abre dos archivos .txt).", "Elige comparar por palabras o por líneas y, si quieres, ignorar mayúsculas o espacios.", "Pulsa \"Comparar textos\": lo borrado aparece tachado en rojo y lo agregado, en verde."],
+    steps: ["Pega el texto original a la izquierda y el modificado a la derecha (o abre los archivos: .txt, Word o PDF con texto).", "Elige comparar por palabras o por líneas y, si quieres, ignorar mayúsculas o espacios.", "Pulsa \"Comparar textos\": lo borrado aparece tachado en rojo y lo agregado, en verde."],
     faq: [
       ["¿Por palabras o por líneas?", "Por palabras muestra exactamente qué palabras cambiaron dentro de una frase; es lo mejor para textos y documentos. Por líneas sirve para listas, datos o código."],
       ["¿Qué significa el porcentaje de parecido?", "Es la proporción de palabras que los dos textos tienen en común. 100 % es idéntico; cuanto más bajo, más cambios hay."],
-      ["¿Puedo comparar PDF o Word?", "Para PDF usa Comparar PDF, que lee el texto de los dos archivos. Desde Word puedes copiar el texto y pegarlo aquí."],
+      ["¿Puedo comparar PDF o Word?", "Sí: con Abrir archivo cargas un Word (.docx) o un PDF con texto en cada lado. Para PDF también tienes Comparar PDF, que te dice en qué página está cada cambio."],
       ["¿Puedo guardar las diferencias?", "Sí. \"Copiar diferencias\" copia el resultado con lo borrado entre [- -] y lo agregado entre {+ +}, para pegarlo en un correo o un documento."],
       ["¿Mis textos se envían a algún servidor?", "No. La comparación se hace en tu navegador: los textos nunca salen de tu dispositivo."],
     ],
@@ -1115,8 +1115,8 @@ export const pages = [
     steps: ["Elige el PDF.", "Pulsa \"Convertir\".", "Descarga el .pptx: cada página es una diapositiva que puedes presentar, reordenar o completar en PowerPoint."],
     faq: [
       ["¿Puedo editar el texto en PowerPoint?", "No directamente: cada página se pone como imagen para que se vea idéntica al PDF. Puedes agregar cuadros de texto, notas o diapositivas nuevas encima."],
-      ["¿Funciona en Google Slides y Keynote?", "Sí. El archivo .pptx se abre en PowerPoint, Google Slides, Keynote y LibreOffice Impress."],
-      ["¿De qué tamaño son las diapositivas?", "Del mismo formato que la primera página del PDF: horizontal si el PDF es horizontal, vertical si es vertical."],
+      ["¿Funciona en Google Slides?", "Sí. El archivo .pptx se abre en PowerPoint, Google Slides y LibreOffice Impress."],
+      ["¿De qué tamaño son las diapositivas?", "Con la forma de las páginas del PDF: horizontal si el PDF es horizontal y vertical si es vertical. Si hay páginas de distintas formas, manda la que más se repite y las demás quedan centradas, sin deformarse."],
       ["¿Mis archivos se suben a internet?", "No. La conversión se hace dentro de tu navegador."],
     ],
   },
