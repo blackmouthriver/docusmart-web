@@ -5,7 +5,7 @@ import { ScreenSkeleton } from '../shared/ui/ui'
 import { Icon, type IconName } from '../shared/ui/Icon'
 import { consentNeeded, setCurrentTool, track, trackScreen } from '../shared/platform/analytics'
 import { PLAY_URL } from '../shared/files/share'
-import { AppContext, parseHash, type Route } from './state'
+import { AppContext, isUnknownSection, parseHash, type Route } from './state'
 import { useT } from '../shared/i18n/I18n'
 import { LANGS } from '../shared/i18n/languages'
 import type { MessageKey } from '../shared/i18n/messages/es'
@@ -224,6 +224,12 @@ export function App() {
   }, [toast, t])
   // App instalada (W-16): avisa cuando ya descargó todas las herramientas para usarlas sin conexión.
   useEffect(() => onOfflineReady(() => toast(t('pwa.offlineReady'))), [toast, t])
+  // Sección que no existe (W-167): se muestra el inicio, pero avisando, y la dirección queda limpia.
+  useEffect(() => {
+    if (!isUnknownSection(route.section)) return
+    toast(t('app.unknownSection'))
+    history.replaceState(null, '', location.pathname + location.search)
+  }, [route.section, toast, t])
   // Versión nueva publicada mientras la app seguía abierta: aviso con "Actualizar" (recarga
   // cuando el usuario quiera, sin cortar lo que esté haciendo) y "Más tarde".
   const [updateReady, setUpdateReady] = useState(false)

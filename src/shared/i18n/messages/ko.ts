@@ -58,6 +58,7 @@ const ko: Messages = {
   'desk.step.firefox': "Firefox는 컴퓨터에서 사이트를 앱으로 설치하지 않습니다. DocuSmart Desktop을 설치하려면 Chrome이나 Edge에서 docusmart.online을 여세요. 그동안 모든 도구는 이 탭에서 사용할 수 있습니다.",
   'pwa.install': "DocuSmart Desktop 설치",
   'pwa.offlineReady': "준비 완료: 이제 인터넷 없이도 도구를 쓸 수 있어요",
+  'app.unknownSection': "해당 섹션이 없어요. 홈 화면을 보여 드릴게요.",
   'privacy.seal': "파일이 기기 밖으로 나가지 않습니다",
   'privacy.offlineReady': "오프라인에서도 작동합니다",
   'privacy.offlineNow': "오프라인: 모든 처리는 계속 기기에서 이루어집니다",

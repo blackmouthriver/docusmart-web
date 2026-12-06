@@ -58,6 +58,7 @@ const ca: Messages = {
   'desk.step.firefox': "Firefox no instal·la llocs web com a programa a l’ordinador. Per instal·lar DocuSmart Desktop, obre docusmart.online a Chrome o Edge; mentrestant, totes les eines funcionen en aquesta pestanya.",
   'pwa.install': "Instal·la DocuSmart Desktop",
   'pwa.offlineReady': "Fet: ja pots fer servir les eines sense connexió",
+  'app.unknownSection': "Aquesta secció no existeix. Et mostrem l’inici.",
   'privacy.seal': "El teu fitxer no surt del teu dispositiu",
   'privacy.offlineReady': "Funciona sense connexió",
   'privacy.offlineNow': "Sense connexió: tot se segueix processant al teu dispositiu",

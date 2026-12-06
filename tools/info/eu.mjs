@@ -88,6 +88,14 @@ export default {
       ]],
     ],
   },
+  notFound: {
+    title: "Ez da orria aurkitu | DocuSmart",
+    h1: "Ez dugu orri hau aurkitu",
+    lead: "Agian esteka gaizki idatzita dago, edo orriak helbidea aldatu du.",
+    home: "Joan hasierara",
+    tools: "Ikusi tresna guztiak",
+    popular: "Erabilienak",
+  },
   contact: {
     slug: 'kontaktua',
     title: 'Kontaktua — DocuSmart',

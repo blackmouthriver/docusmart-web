@@ -90,6 +90,15 @@ export default {
       ]],
     ],
   },
+  // Página 404 (W-167): una sola para todo el sitio; el idioma se elige al abrirla.
+  notFound: {
+    title: "Página no encontrada | DocuSmart",
+    h1: "No encontramos esta página",
+    lead: "Puede que el enlace esté mal escrito o que la página haya cambiado de dirección.",
+    home: "Ir al inicio",
+    tools: "Ver todas las herramientas",
+    popular: "Lo más usado",
+  },
   contact: {
     slug: "contacto",
     title: "Contacto — DocuSmart",

@@ -58,6 +58,7 @@ const ru: Messages = {
   'desk.step.firefox': "Firefox не устанавливает сайты как приложения на компьютере. Чтобы установить DocuSmart Desktop, откройте docusmart.online в Chrome или Edge; а пока все инструменты работают в этой вкладке.",
   'pwa.install': "Установить DocuSmart Desktop",
   'pwa.offlineReady': "Готово: теперь инструменты работают без интернета",
+  'app.unknownSection': "Такого раздела нет. Показываем главную.",
   'privacy.seal': "Ваш файл не покидает ваше устройство",
   'privacy.offlineReady': "Работает без интернета",
   'privacy.offlineNow': "Нет сети: всё по-прежнему обрабатывается на вашем устройстве",

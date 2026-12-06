@@ -88,6 +88,14 @@ export default {
       ]],
     ],
   },
+  notFound: {
+    title: "Seite nicht gefunden | DocuSmart",
+    h1: "Diese Seite haben wir nicht gefunden",
+    lead: "Vielleicht ist der Link falsch geschrieben oder die Seite hat eine neue Adresse.",
+    home: "Zur Startseite",
+    tools: "Alle Werkzeuge ansehen",
+    popular: "Am häufigsten genutzt",
+  },
   contact: {
     slug: 'kontakt',
     title: 'Kontakt — DocuSmart',

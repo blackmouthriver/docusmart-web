@@ -88,6 +88,14 @@ export default {
       ]],
     ],
   },
+  notFound: {
+    title: "페이지를 찾을 수 없어요 | DocuSmart",
+    h1: "이 페이지를 찾을 수 없어요",
+    lead: "링크가 잘못 입력되었거나 페이지 주소가 바뀌었을 수 있어요.",
+    home: "홈으로 가기",
+    tools: "모든 도구 보기",
+    popular: "많이 쓰는 도구",
+  },
   contact: {
     slug: 'contact',
     title: '문의 — DocuSmart',

@@ -58,6 +58,7 @@ const it: Messages = {
   'desk.step.firefox': "Firefox non installa i siti come programmi sul computer. Per installare DocuSmart Desktop apri docusmart.online in Chrome o Edge; nel frattempo tutti gli strumenti funzionano in questa scheda.",
   'pwa.install': "Installa DocuSmart Desktop",
   'pwa.offlineReady': "Fatto: ora puoi usare gli strumenti offline",
+  'app.unknownSection': "Questa sezione non esiste. Ecco la schermata iniziale.",
   'privacy.seal': "Il tuo file non lascia il tuo dispositivo",
   'privacy.offlineReady': "Funziona offline",
   'privacy.offlineNow': "Offline: tutto viene ancora elaborato sul tuo dispositivo",
