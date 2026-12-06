@@ -1066,6 +1066,68 @@ emit('src/shared/files/infoPaths.json', `${JSON.stringify(Object.fromEntries(['t
 emit('src/shared/files/privacyPaths.json', `${JSON.stringify(Object.fromEntries(LANGS.map((l) => [l.lang, privacyPath(l.lang)])), null, 2)}\n`)
 for (const id of INFO_PAGES) for (const loc of LANGS) emit(`${SITE_DIR}/${infoFile(id, loc.lang)}`, renderInfo(id, loc))
 
+// ── Página 404 (W-167) ─────────────────────────────────────────────
+// Firebase sirve un solo /404.html para cualquier ruta que no existe. Lleva un bloque por idioma y
+// src/entries/notfound.ts muestra el de la ruta (/en/…), o el del navegador, o el español.
+const NOT_FOUND_TOOLS = ['unir-pdf', 'comprimir-pdf', 'pdf-a-word', 'firmar-pdf', 'imagen-a-pdf', 'ocr-pdf']
+function render404() {
+  const langs = LANGS.filter((loc) => infoIn(loc.lang).notFound)
+  const block1 = (loc) => {
+    const nf = infoIn(loc.lang).notFound
+    const tools = NOT_FOUND_TOOLS.map((slug) => {
+      const page = pages.find((x) => x.slug === slug)
+      if (!page) throw new Error(`404: herramienta desconocida ${slug}`)
+      return `        <li><a class="nf-tool" href="${pagePath(page, loc)}">${esc(localized(page, loc).h1)}</a></li>`
+    }).join('\n')
+    const guides = hasGuides(loc.lang) ? `\n      <a class="nf-btn" href="${guidesIndexPath(loc.lang)}">${esc(guideUi(loc.lang).guides)}</a>` : ''
+    return `<div class="nf-lang" lang="${loc.lang}" data-title="${esc(nf.title)}"${loc.lang === 'es' ? '' : ' hidden'}>
+<header class="pv-hero">
+  <div class="pv-hero-inner nf-hero">
+    <div class="nf-hero-text">
+      <div class="pv-brand"><img src="/img/icon.svg" alt="" width="44" height="44"> DocuSmart</div>
+      <h1 class="pv-title">${esc(nf.h1)}</h1>
+      <p class="pv-lead">${esc(nf.lead)}</p>
+    </div>
+    <img class="nf-smarthy" src="/smarthy/error-hd.webp" alt="" width="560" height="560">
+  </div>
+</header>
+<main class="pv-main pv-solo">
+  <section class="pv-card" aria-labelledby="nf-${loc.lang}">
+    <div class="nf-actions">
+      <a class="nf-btn nf-primary" href="${homePath(loc)}">${esc(nf.home)}</a>
+      <a class="nf-btn" href="${hubPath(loc)}">${esc(nf.tools)}</a>${guides}
+    </div>
+    <h2 id="nf-${loc.lang}">${esc(nf.popular)}</h2>
+    <ul class="nf-tools">
+${tools}
+    </ul>
+  </section>
+</main>
+${siteFoot(loc)}
+</div>`
+  }
+  return `<!DOCTYPE html>
+<!-- Generado por scripts/generate-tool-pages.mjs desde tools/info/ (notFound). No editar a mano. -->
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>${esc(infoIn('es').notFound.title)}</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="/img/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../src/shared/ui/motion.css">
+<link rel="stylesheet" href="../src/entries/privacy.css">
+<link rel="stylesheet" href="../src/entries/notfound.css">
+</head>
+<body>
+${langs.map(block1).join('\n')}
+<script type="module" src="../src/entries/notfound.ts"></script>
+</body>
+</html>
+`
+}
+emit(`${SITE_DIR}/404.html`, render404())
+
 const landingEs = landingBlocks(readFileSync(join(root, SITE_DIR, 'index.html'), 'utf-8'), ES, `${SITE_DIR}/index.html`)
 emit(`${SITE_DIR}/index.html`, landingEs)
 

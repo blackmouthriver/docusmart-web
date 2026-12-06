@@ -58,6 +58,7 @@ const eu: Messages = {
   'desk.step.firefox': "Firefoxek ez ditu webguneak programa gisa instalatzen ordenagailuan. DocuSmart Desktop instalatzeko, ireki docusmart.online Chromen edo Edgen; bitartean, tresna guztiek fitxa honetan funtzionatzen dute.",
   'pwa.install': "Instalatu DocuSmart Desktop",
   'pwa.offlineReady': "Prest: orain tresnak konexiorik gabe erabil ditzakezu",
+  'app.unknownSection': "Atal hori ez dago. Hona hemen hasiera.",
   'privacy.seal': "Zure fitxategia ez da zure gailutik irteten",
   'privacy.offlineReady': "Konexiorik gabe ere badabil",
   'privacy.offlineNow': "Konexiorik gabe: dena zure gailuan prozesatzen da oraindik",

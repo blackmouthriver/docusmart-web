@@ -88,6 +88,14 @@ export default {
       ]],
     ],
   },
+  notFound: {
+    title: "Страница не найдена | DocuSmart",
+    h1: "Мы не нашли эту страницу",
+    lead: "Возможно, в ссылке опечатка или у страницы теперь другой адрес.",
+    home: "На главную",
+    tools: "Все инструменты",
+    popular: "Чаще всего",
+  },
   contact: {
     slug: 'contact',
     title: 'Контакты — DocuSmart',

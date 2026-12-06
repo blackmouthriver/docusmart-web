@@ -58,6 +58,7 @@ const zh: Messages = {
   'desk.step.firefox': "Firefox 不能在电脑上把网站安装为应用。要安装 DocuSmart Desktop，请在 Chrome 或 Edge 中打开 docusmart.online；在此之前，所有工具都可以在这个标签页中使用。",
   'pwa.install': "安装 DocuSmart Desktop",
   'pwa.offlineReady': "已就绪：现在可以离线使用这些工具",
+  'app.unknownSection': "该栏目不存在，已为你显示首页。",
   'privacy.seal': "你的文件不会离开你的设备",
   'privacy.offlineReady': "可离线使用",
   'privacy.offlineNow': "已离线：所有处理仍在你的设备上进行",

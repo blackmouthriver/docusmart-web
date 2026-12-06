@@ -88,6 +88,14 @@ export default {
       ]],
     ],
   },
+  notFound: {
+    title: "ページが見つかりません | DocuSmart",
+    h1: "このページは見つかりませんでした",
+    lead: "リンクの入力ミスか、ページのアドレスが変わった可能性があります。",
+    home: "ホームへ",
+    tools: "すべてのツールを見る",
+    popular: "よく使われるツール",
+  },
   contact: {
     slug: 'contact',
     title: 'お問い合わせ — DocuSmart',

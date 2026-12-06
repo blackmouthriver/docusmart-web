@@ -88,6 +88,14 @@ export default {
       ]],
     ],
   },
+  notFound: {
+    title: "找不到页面 | DocuSmart",
+    h1: "找不到这个页面",
+    lead: "可能是链接输错了，或者页面已经换了地址。",
+    home: "返回首页",
+    tools: "查看全部工具",
+    popular: "常用工具",
+  },
   contact: {
     slug: 'contact',
     title: '联系我们 — DocuSmart',
