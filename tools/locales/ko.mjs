@@ -9,6 +9,7 @@ export default {
   ogLocale: 'ko_KR',
   ui: {
     navMain: '메인',
+    skip: '본문으로 건너뛰기',
     navTools: '도구',
     navWebApp: '웹 앱',
     navDownload: '앱 받기',

@@ -135,3 +135,12 @@
   .tp-scan { display: none; }
   .js .tp-steps::before { transform: none; transition: none; }
 }
+/* Táctil: cabecera, idioma y su menú con 44 px de alto (W-168). */
+@media (pointer: coarse) {
+  .tp-nav nav a, .tp-lang summary { min-height: 44px; display: inline-flex; align-items: center; }
+  .tp-nav .tp-lang a { min-height: 44px; display: flex; align-items: center; }
+}
+/* Enlace "Saltar al contenido": invisible hasta recibir el foco con el teclado (W-168). */
+.skip-link { position: fixed; z-index: 200; top: 8px; left: 8px; padding: 10px 16px; border-radius: 999px; background: var(--blue); color: #fff; font-weight: 700; text-decoration: none; transform: translateY(-160%); transition: transform 150ms ease; }
+.skip-link:focus { transform: none; }
+main:focus { outline: none; }

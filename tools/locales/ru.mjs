@@ -9,6 +9,7 @@ export default {
   ogLocale: 'ru_RU',
   ui: {
     navMain: 'Главное меню',
+    skip: 'Перейти к содержимому',
     navTools: 'Инструменты',
     navWebApp: 'Веб-версия',
     navDownload: 'Скачать приложение',

@@ -179,7 +179,8 @@ function useBatch(toolName: string) {
  * el resultado al lado (en grande si es una, en miniaturas si son varias). Debajo,
  * el detalle de cada imagen y los errores.
  */
-function Results({ files, results, zipName, showSavings, toolName, title, busy }: { files: File[]; results: Result[] | null; zipName: string; showSavings?: boolean; toolName: string; title: string; busy: boolean }) {
+/** `strongerHint`: si no se redujo nada, sugiere un nivel más fuerte u otro formato (W-168). */
+function Results({ files, results, zipName, showSavings, strongerHint, toolName, title, busy }: { files: File[]; results: Result[] | null; zipName: string; showSavings?: boolean; strongerHint?: boolean; toolName: string; title: string; busy: boolean }) {
   const ok = (results ?? []).filter((r): r is Extract<Result, { blob: Blob }> => !r.error)
   const outFiles = useMemo(
     () => (results ?? []).flatMap((r) => (r.error === undefined ? [resultFile(r.blob, r.name, r.blob.type)] : [])),
@@ -210,7 +211,12 @@ function Results({ files, results, zipName, showSavings, toolName, title, busy }
         previewTitle={many ? tr('imgt.yourImages') : tr('imgt.previewImage')}
         placeholder={busy ? tr('common.processing') : tr('common.chooseApply')}
         summary={
-          showSavings && ok.length > 0 ? (
+          showSavings && ok.length > 0 && totalAfter >= totalBefore ? (
+            // Como en Comprimir PDF: un 0 % no es un éxito, es un aviso (W-168).
+            <Notice kind="info">
+              {tr(ok.length > 1 ? 'imgt.alreadyMany' : 'imgt.already')}{strongerHint ? ` ${tr('imgt.tryOther')}` : ''}
+            </Notice>
+          ) : showSavings && ok.length > 0 ? (
             <Notice kind="success">
               {tr(ok.length > 1 ? 'imgt.savingsZip' : 'imgt.savings', { before: formatBytes(totalBefore), after: formatBytes(totalAfter), pct: savedPercent(totalBefore, totalAfter) })}
             </Notice>
@@ -393,7 +399,7 @@ function CompressImageTool() {
           </BusyButton>
         </div>
       </Panel>
-      {b.files.length > 0 && <Results files={b.files} results={b.results} busy={b.busy} zipName={`${tr('file.zipCompressedImages')}.zip`} showSavings toolName="compress_image" title={b.files.length > 1 ? tr('imgt.title.compressMany') : tr('imgt.title.compressOne')} />}
+      {b.files.length > 0 && <Results files={b.files} results={b.results} busy={b.busy} zipName={`${tr('file.zipCompressedImages')}.zip`} showSavings strongerHint={level !== 'alta'} toolName="compress_image" title={b.files.length > 1 ? tr('imgt.title.compressMany') : tr('imgt.title.compressOne')} />}
     </div>
   )
 }

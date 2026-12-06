@@ -1,5 +1,5 @@
 /** Lectura y render de PDFs con pdf.js, todo en el navegador. */
-import { GlobalWorkerOptions, getDocument, type PDFDocumentProxy } from 'pdfjs-dist'
+import { GlobalWorkerOptions, VerbosityLevel, getDocument, type PDFDocumentProxy } from 'pdfjs-dist'
 import workerUrl from 'pdfjs-dist/build/pdf.worker.min.mjs?url'
 import { linesToText, type TextLine } from './textLayout'
 
@@ -22,6 +22,8 @@ export async function openPdf(data: ArrayBuffer | Uint8Array, password?: string,
     iccUrl: '/pdfjs/iccs/',
     wasmUrl: '/pdfjs/wasm/',
     fontExtraProperties: opts.fontExtraProperties ?? false,
+    // Sin las advertencias de PDF dañados ("Indexing all PDF objects"): solo errores (W-168).
+    verbosity: VerbosityLevel.ERRORS,
   })
   const doc = await task.promise
   tasks.set(doc, task)

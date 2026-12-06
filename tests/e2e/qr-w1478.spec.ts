@@ -45,7 +45,7 @@ test('QR con color libre y fondo de color: se ve con esos colores, se lee y sale
   const pdf = await save(page, () => page.getByRole('button', { name: 'PDF (10 cm)' }).click())
   expect(pdf.name).toBe('docusmart-qr.pdf')
   expect((await PDFDocument.load(pdf.bytes)).getPage(0).getWidth()).toBeCloseTo(283.46, 1)
-  const png = await save(page, () => page.getByRole('button', { name: 'Descargar', exact: true }).first().click())
+  const png = await save(page, () => page.getByRole('button', { name: 'Descargar PNG', exact: true }).click())
   await readBack(page, png.bytes)
   await expect(page.getByText('https://docusmart.online/qr', { exact: true }).first()).toBeVisible({ timeout: 30_000 })
 })

@@ -23,6 +23,7 @@ import zh from './zh.mjs'
 /** Textos fijos de la plantilla de herramienta, en español. */
 export const ES_UI = {
   navMain: 'Principal',
+  skip: 'Saltar al contenido',
   navTools: 'Herramientas',
   navWebApp: 'App web',
   navDownload: 'Descargar app',

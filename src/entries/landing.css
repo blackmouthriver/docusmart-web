@@ -156,6 +156,8 @@ p { margin: 0; }
   .nav .nav-cta { padding: 8px 14px; font-size: 14px; white-space: nowrap; }
 }
 @media (max-width: 420px) { .nav { gap: 8px; } .nav .nav-cta { padding: 8px 10px; font-size: 13px; } }
+/* W-168: a 390 px el logo quedaba pegado al idioma; logo un poco menor y menos relleno en el idioma. */
+@media (max-width: 420px) { .brand { gap: 8px; font-size: 17px; margin-right: auto; } .brand img { width: 28px; height: 28px; } .lang-menu summary { padding: 0 10px; } }
 @media (max-width: 359px) { .nav .nav-cta { display: none; } }
 
 /* ── Hero ────────────────────────────────────────── */
@@ -237,8 +239,11 @@ html:not(.fonts-ready) .hero h1 { visibility: hidden; animation: show-late 0s 2s
 .float-chip {
   position: absolute; z-index: 5; display: flex; align-items: center; gap: 10px;
   padding: 10px 14px 10px 10px; border-radius: 16px; font-size: 13px; font-weight: 600; color: var(--ink);
-  background: rgba(255,255,255,.92); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
-  box-shadow: 0 20px 40px -16px rgba(0,0,0,.55);
+  background: rgba(255,255,255,.92);
+  /* Sigue al tema: en modo oscuro la tarjeta es oscura y el texto claro se lee (W-168). */
+  background: color-mix(in srgb, var(--card) 92%, transparent);
+  backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
+  box-shadow: 0 0 0 1px var(--line), 0 20px 40px -16px rgba(0,0,0,.55);
   animation: bob 6s ease-in-out infinite;
 }
 .float-chip small { display: block; font-weight: 500; color: var(--ink-faint); font-size: 11px; line-height: 1.2; }

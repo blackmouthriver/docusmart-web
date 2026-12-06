@@ -9,6 +9,7 @@ export default {
   ogLocale: 'ja_JP',
   ui: {
     navMain: 'メイン',
+    skip: '本文へスキップ',
     navTools: 'ツール',
     navWebApp: 'Webアプリ',
     navDownload: 'アプリを入手',

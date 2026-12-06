@@ -261,6 +261,7 @@ ${jsonLd(structured)}
 </script>
 </head>
 <body class="tool-page">
+<a class="skip-link" href="#tool">${esc(ui.skip)}</a>
 <header class="tp-nav">
   <div class="tp-wrap tp-nav-inner">
     <a class="tp-brand" href="${home}"><img src="/img/icon.svg" alt="" width="30" height="30">DocuSmart</a>
@@ -416,6 +417,7 @@ ${jsonLd(structured)}
 </script>
 </head>
 <body class="tool-page tools-hub">
+<a class="skip-link" href="#main">${esc(ui.skip)}</a>
 <header class="tp-nav">
   <div class="tp-wrap tp-nav-inner">
     <a class="tp-brand" href="${home}"><img src="/img/icon.svg" alt="" width="30" height="30">DocuSmart</a>
@@ -427,7 +429,7 @@ ${langMenu(loc, hubPath, 'tp-lang', '      ')}
   </div>
 </header>
 
-<main>
+<main id="main" tabindex="-1">
   <section class="tp-hero th-hero">
     <div class="tp-wrap">
       <div class="tp-hero-text">
@@ -624,7 +626,8 @@ ${jsonLd(structured)}
 function guideNav(lang, pathFor, langs = GUIDE_LANGS) {
   const loc = LOC_BY_LANG[lang]
   const ui = loc.ui
-  return `<header class="tp-nav">
+  return `<a class="skip-link" href="#main">${esc(ui.skip)}</a>
+<header class="tp-nav">
   <div class="tp-wrap tp-nav-inner">
     <a class="tp-brand" href="${homePath(loc)}"><img src="/img/icon.svg" alt="" width="30" height="30">DocuSmart</a>
     <nav aria-label="${esc(ui.navMain)}">
@@ -724,7 +727,7 @@ function renderGuide(guide, lang) {
 <body class="tool-page guide-page">
 ${guideNav(lang, (l) => guidePath(guide, l), guideLangs(guide))}
 
-<main>
+<main id="main" tabindex="-1">
   <section class="tp-hero gd-hero">
     <div class="tp-wrap tp-hero-grid">
       <div class="tp-hero-text">
@@ -812,7 +815,7 @@ function renderGuidesIndex(lang) {
 <body class="tool-page guide-page">
 ${guideNav(lang, guidesIndexPath)}
 
-<main>
+<main id="main" tabindex="-1">
   <section class="tp-hero gd-hero">
     <div class="tp-wrap">
       <div class="tp-hero-text">
