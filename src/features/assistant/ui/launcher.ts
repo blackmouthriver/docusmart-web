@@ -94,10 +94,14 @@ export function mountAssistantLauncher(opts: LauncherOptions): () => void {
     teaser.classList.add('is-leaving')
     timers.push(window.setTimeout(() => (teaser.hidden = true), 250))
   }
+  // Con un resultado en pantalla la burbuja taparía los botones de "¿Y ahora?" en celular (W-168):
+  // no aparece y, si ya estaba, se va. Sin marcarla como vista, sale en otra visita.
+  const resultShown = () => !!document.querySelector('[data-result]')
+  window.addEventListener('docusmart:result', hideTeaser)
   if (attention.teaser) {
     timers.push(
       window.setTimeout(() => {
-        if (open || root.hidden) return
+        if (open || root.hidden || resultShown()) return
         teaser.hidden = false
         markSeen(session(), 'teased')
         timers.push(window.setTimeout(hideTeaser, TEASER_VISIBLE_MS))
@@ -159,6 +163,7 @@ export function mountAssistantLauncher(opts: LauncherOptions): () => void {
     clearTimeout(idle)
     removeEventListener('scroll', onScroll)
     removeEventListener('hashchange', sync)
+    removeEventListener('docusmart:result', hideTeaser)
     unmountPanel?.()
     root.remove()
   }

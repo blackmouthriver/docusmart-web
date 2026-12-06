@@ -5,6 +5,7 @@ export default {
   ogLocale: 'fr_FR',
   ui: {
     navMain: 'Principal',
+    skip: 'Aller au contenu',
     navTools: 'Outils',
     navWebApp: 'App web',
     navDownload: "Télécharger l'app",

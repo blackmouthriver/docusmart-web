@@ -9,6 +9,7 @@ export default {
   ogLocale: 'zh_CN',
   ui: {
     navMain: '主菜单',
+    skip: '跳到主要内容',
     navTools: '工具',
     navWebApp: '网页版',
     navDownload: '下载应用',

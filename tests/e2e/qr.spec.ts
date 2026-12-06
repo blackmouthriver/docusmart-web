@@ -84,7 +84,7 @@ test('crear un QR de WhatsApp con mensaje y volver a leerlo @movil', async ({ pa
   await expect(page.getByText('Con el indicativo del país', { exact: false })).toBeVisible()
   await page.getByRole('button', { name: 'Generar QR' }).click()
   const wait = page.waitForEvent('download')
-  await page.getByRole('button', { name: 'Descargar', exact: true }).first().click()
+  await page.getByRole('button', { name: 'Descargar PNG', exact: true }).click()
   const png = await readFile((await (await wait).path())!)
   await readFromFile(page, { name: 'qr.png', mimeType: 'image/png', buffer: png })
   await expect(page.getByText('https://wa.me/573001234567?text=Hola%2C%20quiero%20una%20cita')).toBeVisible({ timeout: 30_000 })

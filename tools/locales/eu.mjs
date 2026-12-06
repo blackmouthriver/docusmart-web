@@ -5,6 +5,7 @@ export default {
   ogLocale: 'eu_ES',
   ui: {
     navMain: 'Nagusia',
+    skip: 'Joan edukira',
     navTools: 'Tresnak',
     navWebApp: 'Web aplikazioa',
     navDownload: 'Deskargatu aplikazioa',
