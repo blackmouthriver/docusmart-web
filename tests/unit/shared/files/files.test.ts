@@ -38,7 +38,9 @@ describe('files', () => {
   it('formatea tamaños y quita la extensión', () => {
     expect(formatBytes(512)).toBe('512 B')
     expect(formatBytes(2048)).toBe('2 KB')
-    expect(formatBytes(5 * 1024 * 1024)).toBe('5.0 MB')
+    expect(formatBytes(5 * 1024 * 1024)).toBe('5,0 MB')
+    expect(formatBytes(90_701_414, 'es-CO')).toBe('86,5 MB')
+    expect(formatBytes(90_701_414, 'en')).toBe('86.5 MB')
     expect(baseName('informe.final.pdf')).toBe('informe.final')
   })
 })

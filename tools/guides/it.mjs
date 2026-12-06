@@ -259,7 +259,7 @@ export default {
         {
           h2: 'La tua firma non viene salvata da nessuna parte',
           body: [
-            "La firma e il documento vengono elaborati nel browser. Non vengono caricati su un server né salvati: quando chiudi la pagina, la firma si cancella. Se devi inviare il documento attraverso un canale poco affidabile, puoi aggiungere una password con [Proteggere PDF](/proteger-pdf).",
+            "La firma e il documento vengono elaborati nel browser e non vengono caricati su un server. Se selezioni «Ricorda la mia firma su questo dispositivo», la firma resta salvata solo in questo browser; altrimenti si cancella quando chiudi la pagina. Se devi inviare il documento attraverso un canale poco affidabile, puoi aggiungere una password con [Proteggere PDF](/proteger-pdf).",
           ],
         },
       ],

@@ -70,7 +70,7 @@
         "name": "What kind of changes does it detect?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Changes in the text: words, numbers or paragraphs added, removed or modified. If only the line breaks or spacing changed, it doesn't count as a change. Changes in images or layout are not detected."
+          "text": "In Text mode, changes to words, numbers and paragraphs; if only the line breaks or spacing changed, it doesn't count as a change. In Visual mode (page by page), also images, colors, signatures and layout."
         }
       },
       {
@@ -78,7 +78,7 @@
         "name": "Does it work with scanned documents?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "A scan is an image and has no text to compare. Run each version through the OCR tool first and compare the searchable PDFs it creates."
+          "text": "Yes, with Visual mode, which compares how each page looks. Text mode needs the PDF to have text: if it's a scan, run it through the OCR tool first."
         }
       },
       {
@@ -181,7 +181,7 @@
     <h2>How to compare two PDFs in 3 steps</h2>
     <ol class="tp-steps" data-stagger="120">
       <li class="reveal"><span class="tp-step-ico"><svg class="tp-step-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 16V4M7 9l5-5 5 5M4 16v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3"/></svg></span><span>Choose the original PDF and the new version.</span></li>
-      <li class="reveal"><span class="tp-step-ico"><svg class="tp-step-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4H5v16h4M15 4h4v16h-4M12 2v20"/></svg></span><span>Press &quot;Compare&quot;.</span></li>
+      <li class="reveal"><span class="tp-step-ico"><svg class="tp-step-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4H5v16h4M15 4h4v16h-4M12 2v20"/></svg></span><span>Choose how to compare (Text or Visual) and press &quot;Compare&quot;.</span></li>
       <li class="reveal"><span class="tp-step-ico"><svg class="tp-step-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v12M7 11l5 5 5-5M4 20h16"/></svg></span><span>Review each change: additions in green and removals struck through in red. Download the report if you need it.</span></li>
     </ol>
   </section>
@@ -196,11 +196,11 @@
     <div class="tp-faq">
       <details>
         <summary>What kind of changes does it detect?</summary>
-        <p>Changes in the text: words, numbers or paragraphs added, removed or modified. If only the line breaks or spacing changed, it doesn't count as a change. Changes in images or layout are not detected.</p>
+        <p>In Text mode, changes to words, numbers and paragraphs; if only the line breaks or spacing changed, it doesn't count as a change. In Visual mode (page by page), also images, colors, signatures and layout.</p>
       </details>
       <details>
         <summary>Does it work with scanned documents?</summary>
-        <p>A scan is an image and has no text to compare. Run each version through the OCR tool first and compare the searchable PDFs it creates.</p>
+        <p>Yes, with Visual mode, which compares how each page looks. Text mode needs the PDF to have text: if it's a scan, run it through the OCR tool first.</p>
       </details>
       <details>
         <summary>Does it matter if the pages don't match?</summary>
@@ -278,7 +278,7 @@
       <li><a href="/en/qr-code-generator"><b>Create and read QR codes</b><span>Generate and scan QR codes</span></a></li>
       <li><a href="/en/reorder-pdf-pages"><b>Reorder PDF pages</b><span>Change the order of the pages</span></a></li>
       <li><a href="/en/add-page-numbers-to-pdf"><b>Add page numbers to PDF</b><span>Add page numbers</span></a></li>
-      <li><a href="/en/add-watermark-to-pdf"><b>Watermark PDF</b><span>Put a text on every page</span></a></li>
+      <li><a href="/en/add-watermark-to-pdf"><b>Watermark PDF</b><span>Put a text or logo on every page</span></a></li>
       <li><a href="/en/jpg-to-png"><b>JPG to PNG</b><span>Convert images to PNG</span></a></li>
       <li><a href="/en/heic-to-jpg"><b>HEIC to JPG</b><span>iPhone photos to JPG</span></a></li>
       <li><a href="/en/image-to-gif"><b>Image to GIF</b><span>Convert images to GIF</span></a></li>
@@ -301,7 +301,7 @@
     <div class="tp-cta">
       <div>
         <h2>Take DocuSmart on your phone</h2>
-        <p>The Android app adds a scanner with edge detection, a PIN-protected secure folder, Word, Excel and PowerPoint, and OCR. It works offline.</p>
+        <p>The Android app adds the PIN-protected secure folder, a library with a trash bin for your documents and the scanner with live edge detection. It works offline.</p>
       </div>
       <a class="btn btn-primary ds-press" href="https://play.google.com/store/apps/details?id=com.docsmart" target="_blank" rel="noopener" data-track="play_store_tool_cta">Get it on Google Play</a>
     </div>

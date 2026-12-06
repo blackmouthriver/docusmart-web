@@ -1,6 +1,7 @@
 import { zipSync } from 'fflate'
 import { isNative } from '../platform/native/platform'
 import { saveNative } from '../platform/native/nativeSave'
+import { pageLocale } from '../i18n/formatLocale'
 
 export type Kind = 'pdf' | 'image' | 'text' | 'other'
 
@@ -12,10 +13,12 @@ export function kindOf(file: File): Kind {
   return 'other'
 }
 
-export function formatBytes(n: number) {
+/** «512 B», «2 KB», «86,5 MB»: con el separador decimal del idioma de la página (antes salía «86.5» en todos). */
+export function formatBytes(n: number, locale: string = pageLocale()) {
   if (n < 1024) return `${n} B`
-  if (n < 1024 * 1024) return `${(n / 1024).toFixed(0)} KB`
-  return `${(n / 1024 / 1024).toFixed(1)} MB`
+  const fmt = (v: number, digits: number) => new Intl.NumberFormat(locale, { minimumFractionDigits: digits, maximumFractionDigits: digits }).format(v)
+  if (n < 1024 * 1024) return `${fmt(n / 1024, 0)} KB`
+  return `${fmt(n / 1024 / 1024, 1)} MB`
 }
 
 export function baseName(name: string) {

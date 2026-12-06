@@ -270,7 +270,7 @@ const W19_GUIDES = [
       {
         h2: 'Tu firma no se guarda en ningún lado',
         body: [
-          'La firma y el documento se procesan dentro del navegador. No se suben a un servidor ni quedan guardados: al cerrar la página, la firma se borra. Si vas a enviar el documento por un canal poco confiable, puedes ponerle contraseña con [Proteger PDF](/proteger-pdf).',
+          'La firma y el documento se procesan dentro del navegador y no se suben a un servidor. Si marcas "Recordar mi firma en este equipo", la firma queda guardada solo en este navegador; si no, se borra al cerrar la página. Si vas a enviar el documento por un canal poco confiable, puedes ponerle contraseña con [Proteger PDF](/proteger-pdf).',
         ],
       },
     ],

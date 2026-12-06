@@ -47,7 +47,7 @@ describe('compartir', () => {
 describe('textos', () => {
   it('resumen y cambio de peso', () => {
     expect(docSummary(1, 2048, formatBytes)).toBe('1 página · 2 KB')
-    expect(docSummary(12, 3 * 1024 * 1024, formatBytes)).toBe('12 páginas · 3.0 MB')
+    expect(docSummary(12, 3 * 1024 * 1024, formatBytes)).toBe('12 páginas · 3,0 MB')
     expect(docSummary(0, 500, formatBytes)).toBe('500 B')
     expect(sizeChange(1000, 380)).toBe('62% menos')
     expect(sizeChange(1000, 1080)).toBe('8% más')

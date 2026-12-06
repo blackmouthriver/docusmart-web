@@ -877,7 +877,7 @@
 {"text":"Crear y leer códigos QR","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
 {"text":"Genera y escanea QR","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
 {"text":"Cómo crear y leer códigos QR en 3 pasos","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
-{"text":"Genera códigos QR para enlaces o texto, protégelos con contraseña y léelos con la cámara o desde una imagen. Gratis y sin registro.","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
+{"text":"Genera códigos QR para enlaces, texto, Wi-Fi, contactos, WhatsApp, eventos y más; protégelos con contraseña y léelos con la cámara o desde una imagen. Gratis y sin registro.","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
 {"text":"hacer un qr para mi negocio","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
 {"text":"código qr para un enlace o un menú","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
 {"text":"qr con la clave del wifi","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
@@ -890,13 +890,13 @@
 {"text":"Numerar páginas PDF","intent":"tool:numerar-paginas-pdf","source":"base","split":"train"}
 {"text":"Agrega números de página","intent":"tool:numerar-paginas-pdf","source":"base","split":"train"}
 {"text":"Cómo numerar las páginas de un PDF en 3 pasos","intent":"tool:numerar-paginas-pdf","source":"base","split":"train"}
-{"text":"Agrega números de página a un PDF, abajo al centro o a la derecha, como \"1, 2, 3\" o \"1 / 10\". Gratis, sin registro y sin subir el archivo.","intent":"tool:numerar-paginas-pdf","source":"base","split":"train"}
+{"text":"Agrega números de página a un PDF: arriba o abajo, a un lado o al centro, como \"1\", \"1 / 10\" o \"Página 1 de 10\". Gratis, sin registro y sin subir el archivo.","intent":"tool:numerar-paginas-pdf","source":"base","split":"train"}
 {"text":"poner número de página a un pdf","intent":"tool:numerar-paginas-pdf","source":"base","split":"train"}
 {"text":"enumerar las hojas de un documento","intent":"tool:numerar-paginas-pdf","source":"base","split":"train"}
 {"text":"Marca de agua en PDF","intent":"tool:marca-de-agua-pdf","source":"base","split":"train"}
-{"text":"Pon un texto en cada página","intent":"tool:marca-de-agua-pdf","source":"base","split":"train"}
+{"text":"Pon un texto o logo en cada página","intent":"tool:marca-de-agua-pdf","source":"base","split":"train"}
 {"text":"Cómo poner una marca de agua en un PDF en 3 pasos","intent":"tool:marca-de-agua-pdf","source":"base","split":"train"}
-{"text":"Pon un texto como marca de agua en todas las páginas de un PDF, por ejemplo \"CONFIDENCIAL\" o \"COPIA\". Gratis, sin registro y sin subir el documento.","intent":"tool:marca-de-agua-pdf","source":"base","split":"train"}
+{"text":"Pon un texto o tu logo como marca de agua en un PDF, por ejemplo \"CONFIDENCIAL\" o \"COPIA\", en una posición o en mosaico. Gratis, sin registro y sin subir el documento.","intent":"tool:marca-de-agua-pdf","source":"base","split":"train"}
 {"text":"poner borrador o copia sobre un pdf","intent":"tool:marca-de-agua-pdf","source":"base","split":"train"}
 {"text":"marca de agua en un documento pdf","intent":"tool:marca-de-agua-pdf","source":"base","split":"train"}
 {"text":"JPG a PNG","intent":"tool:jpg-a-png","source":"base","split":"train"}
