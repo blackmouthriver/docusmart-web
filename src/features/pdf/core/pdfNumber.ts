@@ -10,24 +10,8 @@ import { drawPieces, fontsForText, piecesWidth } from '../../../shared/pdf/pdfFo
 import { hexToRgb } from './pdfEdit'
 import { loadPdf } from '../../security/core/openPdf'
 
-export type NumberPosition = 'top-left' | 'top-center' | 'top-right' | 'bottom-left' | 'bottom-center' | 'bottom-right'
-export const NUMBER_POSITIONS: readonly NumberPosition[] = ['top-left', 'top-center', 'top-right', 'bottom-left', 'bottom-center', 'bottom-right']
-
-export type NumberOptions = {
-  position: NumberPosition
-  /** Texto de cada página: {n} es el número y {total} el último número. */
-  template: string
-  /** Número de la primera página numerada. */
-  start: number
-  /** Cuántas páginas del inicio quedan sin número (por ejemplo, la portada). */
-  skip: number
-  /** Tamaño de la letra en puntos. */
-  size: number
-  /** Color del número, en hexadecimal (#RRGGBB). */
-  color: string
-}
-
-export const DEFAULT_NUMBER_OPTIONS: NumberOptions = { position: 'bottom-center', template: '{n}', start: 1, skip: 0, size: 10, color: '#555555' }
+import { DEFAULT_NUMBER_OPTIONS, type NumberOptions } from './pdfOptions'
+export { DEFAULT_NUMBER_OPTIONS, NUMBER_POSITIONS, type NumberOptions, type NumberPosition } from './pdfOptions'
 
 const EDGE = 24
 const SIDE = 36

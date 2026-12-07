@@ -6,10 +6,8 @@
  * Las posiciones se expresan como fracción (0 a 1) de la página tal como se ve,
  * con el origen arriba a la izquierda y su rotación aplicada.
  */
-import { LineCapStyle, PDFDocument, degrees } from 'pdf-lib'
-import { drawPieces, fontsForText, piecesWidth } from '../../../shared/pdf/pdfFonts'
+import type { Degrees, PDFDocument } from 'pdf-lib'
 import type { Pixels } from './pdfCrop'
-import { hexToRgb } from './pdfEdit'
 import { loadPdf } from '../../security/core/openPdf'
 
 /**
@@ -48,7 +46,7 @@ export function placementToPdf(p: Placement, box: Box, rotation: number) {
   const viewW = turns % 2 ? box.height : box.width
   const viewH = turns % 2 ? box.width : box.height
   const anchor = viewToPdf(p.x, p.y + p.h, box, rotation)
-  return { x: anchor.x, y: anchor.y, width: p.w * viewW, height: p.h * viewH, rotate: degrees(turns * 90) }
+  return { x: anchor.x, y: anchor.y, width: p.w * viewW, height: p.h * viewH, rotate: { type: 'degrees', angle: turns * 90 } as unknown as Degrees } // = degrees(): sin cargar pdf-lib
 }
 
 /** Posición inicial: ancho del 30 % de la página, abajo a la derecha. */
@@ -78,6 +76,12 @@ const CHECK: Array<[number, number]> = [
  * la firma o, con iniciales, `{ signature, initials }`. `ink` es el color de la fecha, los textos y ✓.
  */
 export async function signPdf(bytes: ArrayBuffer | Uint8Array, images: Uint8Array | SignImages, placements: Placement[], ink = '#1C1B1A'): Promise<Uint8Array> {
+  // pdf-lib, las fuentes y el editor se piden al firmar: la pantalla de Firmar abre sin ellos (W-169).
+  const [{ LineCapStyle, degrees }, { drawPieces, fontsForText, piecesWidth }, { hexToRgb }] = await Promise.all([
+    import('pdf-lib'),
+    import('../../../shared/pdf/pdfFonts'),
+    import('./pdfEdit'),
+  ])
   if (!placements.length) throw new Error('Coloca la firma en al menos una página.')
   const doc = await loadPdf(bytes)
   const pngs: SignImages = images instanceof Uint8Array ? { signature: images } : images

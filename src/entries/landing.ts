@@ -89,14 +89,6 @@ if (matchMedia('(hover: hover) and (pointer: fine)').matches && !prefersReducedM
   )
 }
 
-// Altura real del recorrido de la línea de escaneo del teléfono
-const phoneScreen = document.querySelector<HTMLElement>('#hero-phone .phone-screen')
-if (phoneScreen) {
-  const setScan = () => phoneScreen.style.setProperty('--scan-h', phoneScreen.clientHeight + 'px')
-  setScan()
-  addEventListener('resize', setScan)
-}
-
 // QR decorativo (determinista, con los tres marcadores de esquina)
 const qr = document.getElementById('qr')
 if (qr) {
