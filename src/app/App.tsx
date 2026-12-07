@@ -11,6 +11,7 @@ import { LANGS } from '../shared/i18n/languages'
 import type { MessageKey } from '../shared/i18n/messages/es'
 import { CATEGORIES, toolKeyForRoute } from '../features/tools/core/catalog'
 import { SettingsPanel } from '../shared/ui/SettingsPanel'
+import { wasJustWiped } from '../shared/platform/wipe'
 import { DesktopHelp } from '../shared/ui/DesktopHelp'
 import { loadCollapsed, saveCollapsed } from './sidebarPref'
 import { isStandalone, onOfflineReady, onUpdateReady, promptInstall, watchInstallPrompt } from '../shared/platform/pwa'
@@ -97,7 +98,9 @@ export function App() {
   const [route, setRoute] = useState<Route>(parseHash)
   const [openFile, setOpenFile] = useState<File | null>(null)
   const [toasts, setToasts] = useState<Array<{ id: number; msg: string }>>([])
-  const [settingsOpen, setSettingsOpen] = useState(false)
+  // Tras «Borrar todos mis datos» (W-174) la página se recarga: Ajustes se abre otra vez con el «Listo».
+  const [wiped] = useState(wasJustWiped)
+  const [settingsOpen, setSettingsOpen] = useState(wiped)
   const openSettings = useCallback(() => setSettingsOpen(true), [])
   const closeSettings = useCallback(() => setSettingsOpen(false), [])
   const { t, lang } = useT()
@@ -369,7 +372,7 @@ export function App() {
           ))}
         </nav>
 
-        {settingsOpen && <SettingsPanel onClose={closeSettings} />}
+        {settingsOpen && <SettingsPanel onClose={closeSettings} wiped={wiped} />}
         {deskOpen && <DesktopHelp onClose={() => setDeskOpen(false)} canInstall={canInstall} onInstall={install} />}
 
         <div className="toast-wrap" aria-live="polite">
