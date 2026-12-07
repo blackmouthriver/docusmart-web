@@ -6,6 +6,7 @@ import { registerServiceWorker } from '../shared/platform/pwa'
 import { StrictMode, lazy, Suspense, useCallback, useRef, useState, type ReactNode } from 'react'
 import { createRoot } from 'react-dom/client'
 import { AppContext } from '../app/state'
+import { OfflineTest } from '../shared/ui/OfflineTest'
 import { I18nProvider } from '../shared/i18n/I18n'
 import { DEFAULT_LANG, isLang } from '../shared/i18n/languages'
 import { loadMessages, tr } from '../shared/i18n/translate'
@@ -155,6 +156,20 @@ if (host) {
       </StrictMode>,
     ),
   )
+  // «Probar sin conexión» (W-175) en el recuadro de privacidad: la persona comprueba que nada se sube.
+  const privacy = document.querySelector('.tp-privacy')
+  if (privacy) {
+    const slot = privacy.appendChild(document.createElement('div'))
+    void loadMessages(lang).then((dict) =>
+      createRoot(slot).render(
+        <StrictMode>
+          <I18nProvider initialLang={lang} initialDict={dict}>
+            <OfflineTest />
+          </I18nProvider>
+        </StrictMode>,
+      ),
+    )
+  }
 }
 
 document.addEventListener('click', (e) => {

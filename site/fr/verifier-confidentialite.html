@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<!-- Generado por scripts/generate-tool-pages.mjs desde tools/info/. No editar a mano. -->
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Comment vérifier que vos fichiers ne sont pas envoyés — DocuSmart</title>
+<meta name="description" content="Vérifiez vous-même que DocuSmart n’envoie pas vos fichiers : testez hors connexion ou regardez l’onglet Réseau du navigateur. Et ce qui se connecte à Internet.">
+<link rel="canonical" href="https://docusmart.online/fr/verifier-confidentialite">
+<link rel="alternate" hreflang="es" href="https://docusmart.online/comprobar-privacidad">
+<link rel="alternate" hreflang="en" href="https://docusmart.online/en/verify-privacy">
+<link rel="alternate" hreflang="pt" href="https://docusmart.online/pt/verificar-privacidade">
+<link rel="alternate" hreflang="fr" href="https://docusmart.online/fr/verifier-confidentialite">
+<link rel="alternate" hreflang="it" href="https://docusmart.online/it/verificare-privacy">
+<link rel="alternate" hreflang="de" href="https://docusmart.online/de/datenschutz-pruefen">
+<link rel="alternate" hreflang="ca" href="https://docusmart.online/ca/comprovar-privadesa">
+<link rel="alternate" hreflang="eu" href="https://docusmart.online/eu/pribatutasuna-egiaztatu">
+<link rel="alternate" hreflang="ru" href="https://docusmart.online/ru/verify-privacy">
+<link rel="alternate" hreflang="ja" href="https://docusmart.online/ja/verify-privacy">
+<link rel="alternate" hreflang="ko" href="https://docusmart.online/ko/verify-privacy">
+<link rel="alternate" hreflang="zh" href="https://docusmart.online/zh/verify-privacy">
+<link rel="alternate" hreflang="x-default" href="https://docusmart.online/comprobar-privacidad">
+<link rel="icon" href="/img/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../src/shared/ui/motion.css">
+<link rel="stylesheet" href="../../src/entries/privacy.css">
+</head>
+<body>
+<header class="pv-hero">
+  <div class="pv-hero-inner">
+    <a class="pv-back" href="/fr/"><svg class="pv-svg pv-back-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg> Retour à DocuSmart</a>
+    <div class="pv-brand"><img src="/img/icon.svg" alt="" width="44" height="44"> DocuSmart</div>
+    <h1 class="pv-title">Vérifiez vous-même que vos fichiers ne sont pas envoyés</h1>
+    <p class="pv-lead">Inutile de nous croire sur parole : en deux minutes, vous pouvez le constater dans votre propre navigateur.</p>
+  </div>
+</header>
+
+<main class="pv-main pv-solo">
+  <section class="pv-card reveal" aria-labelledby="i1">
+    <div class="pv-card-head"><h2 id="i1">Pourquoi c’est vérifiable</h2></div>
+    <p>DocuSmart traite les fichiers dans votre navigateur, avec du code téléchargé à l’ouverture de la page. Une fois téléchargé, l’outil n’a pas besoin d’Internet pour fonctionner. Il existe donc deux façons simples de le vérifier : couper la connexion ou regarder ce qu’envoie le navigateur.</p>
+  </section>
+
+  <section class="pv-card reveal" aria-labelledby="i2">
+    <div class="pv-card-head"><h2 id="i2">Test 1 : hors connexion (le plus simple)</h2></div>
+    <ul>
+      <li>Ouvrez l’outil et appuyez sur « Tester hors connexion », en bas de la page. Les outils sont téléchargés pour fonctionner sans Internet (environ 5 Mo, une seule fois).</li>
+      <li>Quand il indique qu’il est prêt, activez le mode avion ou déconnectez le Wi‑Fi et le câble réseau.</li>
+      <li>Choisissez votre fichier et utilisez l’outil comme d’habitude. Si vous obtenez le résultat hors connexion, votre fichier n’a pas pu quitter votre appareil.</li>
+      <li>Une fois terminé, reconnectez-vous.</li>
+    </ul>
+    <p>Certains outils téléchargent un composant volumineux la première fois (reconnaissance de texte, suppression de l’arrière-plan, transcription audio). Utilisez-les une fois en ligne avant de faire le test.</p>
+  </section>
+
+  <section class="pv-card reveal" aria-labelledby="i3">
+    <div class="pv-card-head"><h2 id="i3">Test 2 : l’onglet Réseau du navigateur (sur ordinateur)</h2></div>
+    <ul>
+      <li>Dans Chrome ou Edge, appuyez sur F12 (ou Ctrl + Maj + I ; sur Mac, Cmd + Option + I). Dans Firefox, Ctrl + Maj + E.</li>
+      <li>Ouvrez l’onglet « Réseau » (Network) et laissez-le ouvert.</li>
+      <li>Utilisez l’outil avec votre fichier.</li>
+      <li>Parcourez la liste : vous ne verrez que des téléchargements (code, polices, images) et, si vous les avez acceptées, des publicités et des statistiques. Pour voir ce qui est envoyé, tapez <code>method:POST</code> dans le filtre : aucune de ces requêtes ne contient votre document.</li>
+    </ul>
+  </section>
+
+  <section class="pv-card reveal" aria-labelledby="i4">
+    <div class="pv-card-head"><h2 id="i4">Ce qui se connecte à Internet</h2></div>
+    <ul>
+      <li>Le téléchargement du site et des outils, comme pour n’importe quelle page web.</li>
+      <li>Les publicités et les statistiques d’utilisation, seulement si vous les acceptez dans le bandeau des cookies. Elles ne reçoivent ni vos fichiers ni leur contenu.</li>
+      <li>Google Drive ou Dropbox, seulement si vous choisissez d’y enregistrer le résultat : le fichier va alors de votre navigateur à votre propre compte.</li>
+      <li>Les composants volumineux de certains outils (reconnaissance de texte, suppression de l’arrière-plan, transcription), téléchargés sur votre appareil ; vos fichiers ne voyagent pas avec eux.</li>
+    </ul>
+    <p>Plus de détails dans la <a href="/fr/confidentialite">politique de confidentialité</a>.</p>
+  </section>
+
+  <nav class="pv-langs" aria-label="Langue">
+    <ul>
+      <li><a href="/comprobar-privacidad" hreflang="es" lang="es" data-set-lang="es">Español</a></li>
+      <li><a href="/en/verify-privacy" hreflang="en" lang="en" data-set-lang="en">English</a></li>
+      <li><a href="/pt/verificar-privacidade" hreflang="pt" lang="pt" data-set-lang="pt">Português</a></li>
+      <li><a href="/fr/verifier-confidentialite" hreflang="fr" lang="fr" data-set-lang="fr" aria-current="page">Français</a></li>
+      <li><a href="/it/verificare-privacy" hreflang="it" lang="it" data-set-lang="it">Italiano</a></li>
+      <li><a href="/de/datenschutz-pruefen" hreflang="de" lang="de" data-set-lang="de">Deutsch</a></li>
+      <li><a href="/ca/comprovar-privadesa" hreflang="ca" lang="ca" data-set-lang="ca">Català</a></li>
+      <li><a href="/eu/pribatutasuna-egiaztatu" hreflang="eu" lang="eu" data-set-lang="eu">Euskara</a></li>
+      <li><a href="/ru/verify-privacy" hreflang="ru" lang="ru" data-set-lang="ru">Русский</a></li>
+      <li><a href="/ja/verify-privacy" hreflang="ja" lang="ja" data-set-lang="ja">日本語</a></li>
+      <li><a href="/ko/verify-privacy" hreflang="ko" lang="ko" data-set-lang="ko">한국어</a></li>
+      <li><a href="/zh/verify-privacy" hreflang="zh" lang="zh" data-set-lang="zh">中文</a></li>
+    </ul>
+  </nav>
+</main>
+
+<!-- footer:start -->
+<footer class="site-foot">
+  <div class="sf-inner">
+    <div class="sf-brand">
+      <a class="sf-logo" href="/fr/"><img src="/img/icon.svg" alt="" width="32" height="32">DocuSmart</a>
+      <p>Des outils pour vos documents qui fonctionnent dans votre navigateur, sans envoyer vos fichiers.</p>
+      <p class="sf-social">
+        <a href="https://www.facebook.com/profile.php?id=61596626852763" target="_blank" rel="noopener" data-track="facebook_footer">Facebook</a>
+        <a href="https://www.instagram.com/supportdocusmart/" target="_blank" rel="noopener" data-track="instagram_footer">Instagram</a>
+        <a href="https://www.tiktok.com/@docusmartsupport" target="_blank" rel="noopener" data-track="tiktok_footer">TikTok</a>
+      </p>
+    </div>
+    <nav class="sf-col" aria-label="Outils">
+      <h2 class="sf-title">Outils</h2>
+      <ul>
+        <li><a href="/fr/fusionner-pdf">Fusionner des PDF</a></li>
+        <li><a href="/fr/compresser-pdf">Compresser un PDF</a></li>
+        <li><a href="/fr/pdf-en-word">PDF en Word</a></li>
+        <li><a href="/fr/image-en-pdf">Image en PDF</a></li>
+        <li><a href="/fr/signer-pdf">Signer un PDF</a></li>
+        <li><a href="/fr/outils">Tous les outils</a></li>
+      </ul>
+    </nav>
+    <nav class="sf-col" aria-label="Ressources">
+      <h2 class="sf-title">Ressources</h2>
+      <ul>
+        <li><a href="/fr/guides" data-track="guides_footer">Guides</a></li>
+        <li><a href="/app/" data-track="web_app_footer">DocuSmart Web</a></li>
+        <li><a href="https://play.google.com/store/apps/details?id=com.docsmart" target="_blank" rel="noopener" data-track="play_store_footer">Appli Android</a></li>
+        <li><a href="/fr/a-propos">À propos de DocuSmart</a></li>
+      </ul>
+    </nav>
+    <nav class="sf-col" aria-label="Mentions et contact">
+      <h2 class="sf-title">Mentions et contact</h2>
+      <ul>
+        <li><a href="/fr/confidentialite">Politique de confidentialité</a></li>
+        <li><a href="/fr/conditions">Conditions d'utilisation</a></li>
+        <li><a href="/fr/contact">Contact</a></li>
+        <li><a href="mailto:supportdocusmart@docusmart.online">supportdocusmart@docusmart.online</a></li>
+        <li><button type="button" class="sf-link" data-consent-open hidden>Préférences de cookies</button></li>
+      </ul>
+    </nav>
+  </div>
+  <p class="sf-bottom">© DocuSmart · docusmart.online</p>
+</footer>
+<!-- footer:end -->
+<script type="module" src="../../src/entries/privacy.ts"></script>
+</body>
+</html>

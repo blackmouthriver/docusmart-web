@@ -124,4 +124,54 @@ export default {
       ]],
     ],
   },
+  verify: {
+    slug: "verificare-privacy",
+    title: "Come verificare che i tuoi file non vengano caricati — DocuSmart",
+    description: "Verifica da solo che DocuSmart non carica i tuoi file: provalo offline o guarda la scheda Rete del browser. E cosa si collega a internet.",
+    h1: "Verifica da solo che i tuoi file non vengano caricati",
+    lead: "Non devi fidarti sulla parola: in due minuti puoi vederlo nel tuo browser.",
+    sections: [
+      [
+        "Perché si può verificare",
+        [
+          "DocuSmart elabora i file nel tuo browser, con codice che viene scaricato quando apri la pagina. Una volta scaricato, lo strumento non ha bisogno di internet per funzionare. Per questo ci sono due modi semplici per verificarlo: togliere la connessione o guardare cosa invia il browser.",
+        ],
+      ],
+      [
+        "Prova 1: offline (la più facile)",
+        [
+          [
+            "Apri lo strumento e tocca «Prova offline», in fondo alla pagina. Gli strumenti vengono scaricati per funzionare senza internet (circa 5 MB, una sola volta).",
+            "Quando dice che è pronto, attiva la modalità aereo o scollega il Wi‑Fi e il cavo di rete.",
+            "Scegli il tuo file e usa lo strumento come sempre. Se ottieni il risultato offline, il tuo file non può essere uscito dal tuo dispositivo.",
+            "Alla fine, riconnettiti.",
+          ],
+          "Alcuni strumenti scaricano un componente grande la prima volta che si usano (riconoscimento del testo, rimozione dello sfondo, trascrizione audio). Usali una volta con la connessione prima di fare la prova.",
+        ],
+      ],
+      [
+        "Prova 2: la scheda Rete del browser (sul computer)",
+        [
+          [
+            "In Chrome o Edge, premi F12 (oppure Ctrl + Maiusc + I; su Mac, Cmd + Opzione + I). In Firefox, Ctrl + Maiusc + E.",
+            "Apri la scheda «Rete» (Network) e lasciala aperta.",
+            "Usa lo strumento con il tuo file.",
+            "Controlla l’elenco: vedrai solo download (codice, caratteri, immagini) e, se li hai accettati, annunci e statistiche. Per vedere cosa viene inviato, scrivi <code>method:POST</code> nel filtro: nessuna di queste richieste contiene il tuo documento.",
+          ],
+        ],
+      ],
+      [
+        "Cosa si collega a internet",
+        [
+          [
+            "Il download del sito e degli strumenti, come per qualsiasi pagina web.",
+            "Gli annunci e le statistiche di utilizzo, solo se li accetti nell’avviso sui cookie. Non ricevono i tuoi file né il loro contenuto.",
+            "Google Drive o Dropbox, solo se scegli di salvarvi il risultato: in quel caso il file va dal tuo browser al tuo account.",
+            "I componenti grandi di alcuni strumenti (riconoscimento del testo, rimozione dello sfondo, trascrizione), che vengono scaricati sul tuo dispositivo; i tuoi file non viaggiano con loro.",
+          ],
+          "Maggiori dettagli nell’<a href=\"{privacy}\">informativa sulla privacy</a>.",
+        ],
+      ],
+    ],
+  },
 }

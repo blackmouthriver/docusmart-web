@@ -9,6 +9,7 @@ import { GRADIENT_ACCENTS, SIDEBAR_STYLES, SOLID_ACCENTS, accentSwatch, applyApp
 import { track } from '../platform/analytics'
 import { nextStepsEnabled, setNextStepsEnabled } from '../../features/assistant/core/prefs'
 import { wipeAndReload } from '../platform/wipe'
+import { infoHref } from '../platform/privacyPath'
 import { prefersReducedMotion } from '../platform/motion'
 
 export function SettingsPanel({ onClose: close, wiped = false }: { onClose: () => void; wiped?: boolean }) {
@@ -174,6 +175,8 @@ export function SettingsPanel({ onClose: close, wiped = false }: { onClose: () =
         <section ref={dataSection} className="stack" style={{ gap: 10 }} data-testid="settings-data">
           <h3>{t('settings.data')}</h3>
           <small className="faint" style={{ display: 'block' }}>{t('settings.data.sub')}</small>
+          {/* W-175: cómo comprobar que nada se sube. */}
+          <a href={infoHref('verify', lang)} style={{ alignSelf: 'flex-start' }}>{t('offline.how')}</a>
           <small className="faint" style={{ display: 'block' }}>{t('settings.data.shared')}</small>
           {wiped && <Notice kind="success">{t('settings.wipe.done')}</Notice>}
           {confirmWipe ? (

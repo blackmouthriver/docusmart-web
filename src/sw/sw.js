@@ -61,6 +61,7 @@ async function store(urls) {
 //  - "cache": lo que la página ya descargó (en la primera visita llegó antes de que este
 //    service worker la controlara).
 //  - "precache-tools": la app instalada pide todas las herramientas; al terminar se le avisa.
+//    Con `reply`, el botón «Probar sin conexión» (W-175) recibe siempre "precache-done" con los fallidos.
 self.addEventListener('message', (event) => {
   // Solo páginas del propio sitio pueden pedirlo.
   if (event.origin !== self.location.origin) return
@@ -70,6 +71,7 @@ self.addEventListener('message', (event) => {
     event.waitUntil(
       store(TOOLS).then(({ added, failed }) => {
         if (added > 0 && failed === 0) event.source?.postMessage({ type: 'offline-ready' })
+        if (data.reply) event.source?.postMessage({ type: 'precache-done', failed })
       }),
     )
 })
