@@ -332,7 +332,7 @@ export default {
         {
           h2: 'Passo passo',
           body: [
-            "Apri [Unire video](/unir-videos) e tocca **Scegli i video** per selezionarne due o più: MP4, MOV o WebM. Ognuno compare nell'elenco con il nome e il peso. Per aggiungerne altri, usa **Aggiungi altri file**.",
+            "Apri [Unire video](/unir-videos) e tocca **Scegli o trascina i video** per selezionarne due o più: MP4, MOV o WebM. Ognuno compare nell'elenco con il nome e il peso. Per aggiungerne altri, usa **Aggiungi altri file**.",
             "Mettili in ordine con le frecce su e giù, come nell'immagine: il primo dell'elenco è l'inizio del video. Con la X ne togli uno dall'elenco.",
             'Premi **Unisci video**. Alla fine vedrai **Fatto**, con un lettore per controllare il risultato prima di scaricarlo con **Scarica**.',
           ],

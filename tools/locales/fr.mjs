@@ -69,7 +69,7 @@ export default {
       steps: [
         'Choisissez ou faites glisser les PDF à fusionner.',
         'Classez-les avec les flèches : le premier de la liste sera le début du document.',
-        'Appuyez sur « Fusionner » et un seul PDF contenant toutes les pages est téléchargé.',
+        'Appuyez sur le bouton « Fusionner » et un seul PDF contenant toutes les pages est téléchargé.',
       ],
       faq: [
         ['Mes PDF sont-ils envoyés sur un serveur ?', "Non. La fusion se fait dans votre navigateur, avec une technologie qui tourne sur votre propre appareil. Personne d'autre ne reçoit vos fichiers."],
@@ -243,7 +243,7 @@ export default {
       faq: [
         ['A-t-elle une valeur légale ?', 'Cela dépend de la façon dont vous signez. L\'image de votre signature est une signature électronique simple, valable pour la plupart des démarches courantes. Si vous cochez aussi « Signer aussi avec mon certificat numérique (.p12 ou .pfx) », le PDF porte une signature numérique avec votre certificat, qu\'Adobe Acrobat et d\'autres lecteurs vérifient ; sa valeur juridique dépend de l\'autorité qui a émis le certificat.'],
         ['Ma signature est-elle enregistrée quelque part ?', 'Elle n’est envoyée sur aucun serveur : la signature et le PDF sont traités dans votre navigateur. Si vous cochez « Mémoriser ma signature sur cet appareil », elle est enregistrée uniquement dans ce navigateur pour la prochaine fois ; sinon, elle est effacée quand vous fermez la page.'],
-        ['Puis-je signer plusieurs pages ?', 'Oui. Ajoutez la signature sur chaque page voulue, ou utilisez « Répéter sur toutes les pages » pour parapher tout le document.'],
+        ['Puis-je signer plusieurs pages ?', 'Oui. Ajoutez la signature sur chaque page voulue, ou utilisez « Répéter sur toutes les pages » pour la placer sur toutes ; vous pouvez aussi ajouter vos initiales avec « Ajouter les initiales ».'],
         ['Comment bien photographier ma signature ?', 'Signez à l’encre foncée sur papier blanc et prenez la photo avec une bonne lumière, sans ombre. DocuSmart retire le fond blanc automatiquement.'],
       ],
     },
@@ -258,7 +258,7 @@ export default {
       steps: ['Choisissez le PDF.', 'Faites glisser les bords du cadre sur l’aperçu, ou appuyez sur « Supprimer les marges blanches ».', 'Choisissez de rogner toutes les pages ou seulement la page actuelle et appuyez sur « Rogner le PDF ».'],
       faq: [
         ['Perd-on en qualité en rognant ?', 'Non. Le rognage change seulement la zone visible de chaque page : texte et images restent identiques et le texte reste sélectionnable.'],
-        ['Ce que je rogne est-il supprimé du fichier ?', 'Non : c’est caché, mais toujours dans le PDF. Pour supprimer des informations sensibles, rogner ne suffit pas ; utilisez un outil de caviardage.'],
+        ['Ce que je rogne est-il supprimé du fichier ?', 'Non : c’est caché, mais toujours dans le PDF. Pour supprimer des informations sensibles, rogner ne suffit pas ; utilisez « Caviarder un PDF ».'],
         ['Puis-je rogner une seule page ?', 'Oui. Allez à la page, ajustez le cadre et choisissez « Seulement la page » avant de télécharger.'],
         ['Mes fichiers sont-ils envoyés sur Internet ?', 'Non. Tout se fait dans votre navigateur, sans inscription.'],
       ],
@@ -273,11 +273,11 @@ export default {
       short: "Réduit le poids d'un PDF",
       steps: [
         'Choisissez ou faites glisser le PDF.',
-        'Choisissez le niveau : « Sans perte » garde tout ; « Moyenne » et « Haute » réduisent beaucoup plus les scans et photos.',
+        'Choisissez le niveau : « Sans perte » garde tout ; « Recommandée » compresse les photos et laisse le texte intact ; « Forte » et « Maximale » réduisent beaucoup plus les scans et photos.',
         'Appuyez sur « Compresser le PDF » : vous verrez le gain et le fichier se télécharge.',
       ],
       faq: [
-        ['Quel niveau de compression choisir ?', '« Sans perte » optimise le fichier sans toucher à la qualité et le texte reste sélectionnable. Si le PDF est un scan ou contient beaucoup de photos, « Moyenne » ou « Haute » le réduisent bien plus, mais le texte devient une image.'],
+        ['Quel niveau de compression choisir ?', '« Sans perte » optimise le fichier sans toucher à la qualité et le texte reste sélectionnable. « Recommandée » compresse les photos et laisse le texte sélectionnable. Si le PDF est un scan ou contient beaucoup de photos, « Forte » ou « Maximale » le réduisent bien plus, mais le texte devient une image.'],
         ['Mon PDF est-il envoyé sur Internet ?', 'Non. La compression se fait dans votre navigateur : le fichier ne quitte jamais votre appareil.'],
         ['Pourquoi n’est-il parfois pas réduit ?', 'Certains PDF sont déjà optimisés. Dans ce cas, DocuSmart vous prévient et ne télécharge pas un fichier identique ou plus lourd.'],
         ['Y a-t-il une limite de taille ?', 'Pas de limite fixe ; tout dépend de la mémoire de votre appareil. Les très gros PDF peuvent prendre un peu plus de temps.'],
@@ -376,7 +376,7 @@ export default {
       short: 'Photos plus légères',
       steps: [
         'Choisissez une ou plusieurs images (JPG, PNG, WebP, GIF ou BMP).',
-        'Choisissez le niveau : faible, recommandée ou maximale.',
+        'Choisissez le niveau : légère, recommandée ou maximale.',
         'Appuyez sur « Compresser » et téléchargez chaque image ou toutes dans un ZIP ; vous verrez la place gagnée.',
       ],
       faq: [
@@ -577,7 +577,7 @@ export default {
       steps: ["Choisissez la vidéo ou le fichier audio à couper.", "Saisissez le début et la fin, ou lisez le fichier et utilisez «Définir le début ici» et «Définir la fin ici».", "Appuyez sur «Couper» puis téléchargez le fichier coupé."],
       faq: [
         ["Dans quel format est le résultat ?", "Dans le même format que l'original quand c'est possible (un MP4 reste en MP4, un MP3 en MP3) : il est copié sans réencodage et ne perd aucune qualité."],
-        ["Quelle est la précision de la coupe ?", "Vous pouvez saisir les temps au dixième de seconde, par exemple 1:23.5. La coupe respecte exactement ces temps."],
+        ["Quelle est la précision de la coupe ?", "Vous pouvez saisir les temps au dixième de seconde, par exemple 1:23,5. La coupe respecte exactement ces temps."],
         ["Puis-je couper des messages vocaux ?", "Oui. Ça fonctionne avec les messages vocaux et les fichiers audio en MP3, M4A, OGG ou WAV, ainsi qu'avec les vidéos."],
         ["Mes fichiers sont-ils envoyés sur Internet ?", "Non. La coupe se fait dans votre navigateur : vos vidéos et fichiers audio ne quittent jamais votre appareil."],
       ],
@@ -590,10 +590,10 @@ export default {
       howTo: "Comment compresser une vidéo en 3 étapes",
       lead: "Allégez une vidéo pour l'envoyer sur WhatsApp ou par e-mail, ou pour la déposer sur un formulaire à taille limitée, sans qu'elle quitte votre appareil.",
       short: "Des vidéos plus légères, en MP4",
-      steps: ["Choisissez la vidéo à compresser.", "Choisissez la compression (légère, recommandée ou forte) et la taille maximale.", "Appuyez sur «Compresser la vidéo» puis téléchargez le MP4 allégé."],
+      steps: ["Choisissez la vidéo à compresser.", "Choisissez la compression (légère, recommandée ou maximale) et la taille maximale.", "Appuyez sur « Compresser la vidéo » puis téléchargez le MP4 allégé."],
       faq: [
         ["De combien est-elle réduite ?", "Cela dépend de la vidéo. Une vidéo de téléphone en 1080p perd en général de 50 % à 90 % de son poids avec la compression recommandée en 720p. Vous voyez le poids avant et après."],
-        ["Quelle taille choisir ?", "Le 720p rend bien sur un téléphone et pèse bien moins que le 1080p. Le 480p sert à obtenir le fichier le plus léger. Si vous choisissez Identique à l'original, seule la qualité est ajustée."],
+        ["Quelle taille choisir ?", "Le 720p rend bien sur un téléphone et pèse bien moins que le 1080p. Le 480p sert à obtenir le fichier le plus léger. Si vous choisissez « Identique à l'original », seule la qualité est ajustée."],
         ["Et si la vidéo était déjà compressée ?", "Si la nouvelle version n'est pas plus légère, nous gardons l'original : vous ne vous retrouvez jamais avec un fichier plus lourd."],
         ["Mes vidéos sont-elles envoyées sur Internet ?", "Non. La compression se fait dans votre navigateur, avec l'accélération matérielle de votre appareil quand elle est disponible : la vidéo ne quitte jamais votre appareil."],
       ],
@@ -678,7 +678,7 @@ export default {
       faq: [
         ["Par mots ou par lignes ?", "Par mots montre exactement quels mots ont changé dans une phrase ; c'est l'idéal pour les textes et documents. Par lignes convient aux listes, aux données ou au code."],
         ["Que signifie le pourcentage de similarité ?", "C'est la proportion de mots que les deux textes ont en commun. 100 % signifie identique ; plus il est bas, plus il y a de modifications."],
-        ["Puis-je comparer des PDF ou des fichiers Word ?", "Oui : avec Ouvrir un fichier, vous chargez un Word (.docx) ou un PDF contenant du texte de chaque côté. Pour les PDF, il y a aussi Comparer des PDF, qui indique à quelle page se trouve chaque modification."],
+        ["Puis-je comparer des PDF ou des fichiers Word ?", "Oui : avec « Ouvrir un fichier », vous chargez un Word (.docx) ou un PDF avec du texte de chaque côté. Pour les PDF, vous avez aussi Comparer des PDF, qui indique à quelle page se trouve chaque changement."],
         ["Puis-je enregistrer les différences ?", "Oui. «Copier les différences» copie le résultat avec les suppressions entre [- -] et les ajouts entre {+ +}, à coller dans un e-mail ou un document."],
         ["Mes textes sont-ils envoyés à un serveur ?", "Non. La comparaison se fait dans votre navigateur : vos textes ne quittent jamais votre appareil."],
       ],
@@ -807,7 +807,7 @@ export default {
       howTo: 'Comment compresser des fichiers en ZIP ou 7Z en 3 étapes',
       lead: 'Regroupez fichiers et dossiers dans un seul ZIP ou 7Z pour les envoyer ou les archiver, et protégez-les par mot de passe si vous voulez.',
       short: 'Crée un ZIP ou un 7Z',
-      steps: ['Ajoutez les fichiers ou un dossier entier.', 'Choisissez le format (ZIP ou 7Z), le niveau de compression et, si vous voulez, un mot de passe.', 'Appuyez sur « Créer » et l’archive se télécharge.'],
+      steps: ['Ajoutez les fichiers ou un dossier entier.', 'Choisissez le format (ZIP ou 7Z), le niveau de compression et, si vous voulez, un mot de passe.', 'Appuyez sur « Créer le ZIP » ou « Créer le 7Z » et l’archive se télécharge.'],
       faq: [
         ['ZIP ou 7Z ?', 'Le ZIP s’ouvre sur n’importe quel appareil sans rien installer. Le 7Z compresse davantage et, avec un mot de passe, masque aussi les noms des fichiers ; il s’ouvre avec 7-Zip, WinRAR ou DocuSmart.'],
         ['Puis-je créer un fichier RAR ?', 'Non. RAR est un format propriétaire dont la licence interdit la création par d’autres logiciels. Le 7Z est l’alternative libre et compresse en général aussi bien ou mieux.'],
@@ -868,7 +868,7 @@ export default {
         ['Quels formats d’image sont acceptés ?', 'JPG, PNG, WebP, BMP et GIF. Vous pouvez les mélanger dans le même PDF.'],
         ['Puis-je réunir plusieurs photos dans un seul PDF ?', 'Oui. Ajoutez toutes les images, classez-les et un seul PDF est créé avec une page par photo.'],
         ['Mes photos sont-elles envoyées sur Internet ?', 'Non. La conversion se fait dans votre navigateur ; vos photos ne quittent pas votre appareil.'],
-        ['Et si je veux scanner avec l’appareil photo ?', 'L’app DocuSmart pour Android scanne avec détection des bords et crée le PDF directement.'],
+        ['Et si je veux scanner avec l’appareil photo ?', 'Utilisez l’outil « Numériser un document » : prenez la photo avec le téléphone et il la transforme en un scan droit et net, prêt à envoyer en PDF.'],
       ],
     },
     'pdf-a-jpg': {
@@ -971,13 +971,13 @@ export default {
     'crear-codigo-qr': {
       slug: 'generateur-code-qr',
       title: 'Créer et lire des codes QR gratuitement, aussi avec mot de passe | DocuSmart',
-      description: "Générez des codes QR pour des liens, du texte, le Wi-Fi, des contacts, WhatsApp, des événements et plus ; protégez-les par mot de passe et lisez-les avec la caméra ou depuis une image. Gratuit et sans inscription.",
+      description: "Créez des codes QR pour des liens, du texte, le Wi-Fi, des contacts, WhatsApp, des événements et plus ; protégez-les par mot de passe et lisez-les avec la caméra ou depuis une image. Gratuit et sans inscription.",
       h1: 'Créer et lire des codes QR',
       howTo: 'Comment créer un code QR en 3 étapes',
-      lead: 'Générez un QR pour un lien ou un texte, protégez-le par mot de passe si vous voulez, ou lisez-en un avec la caméra.',
-      short: 'Génère et scanne des QR',
+      lead: 'Créez un QR pour un lien ou un texte, protégez-le par mot de passe si vous voulez, ou lisez-en un avec la caméra.',
+      short: 'Crée et scanne des QR',
       steps: [
-        'Saisissez le lien ou le texte et appuyez sur « Générer le QR ».',
+        'Saisissez le lien ou le texte et appuyez sur « Créer le QR ».',
         'S’il est privé, choisissez « Protégé » et définissez un mot de passe : le contenu est chiffré.',
         'Téléchargez le PNG, ou utilisez « Lire un QR » avec la caméra ou une image.',
       ],

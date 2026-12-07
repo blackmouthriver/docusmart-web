@@ -33,7 +33,8 @@ describe('textos citados en las páginas de herramientas', () => {
           for (const m of text.matchAll(QUOTES)) {
             const quote = m.slice(1).find(Boolean) as string
             const n = clean(quote)
-            if (hay.includes(n) || hay.includes(n.replace(/\d+/g, 'n')) || /^[\d\s,./-]+$/.test(n)) continue
+            // «Crear ZIP» = «Crear {fmt}»: el formato también cuenta como marcador.
+            if (hay.includes(n) || hay.includes(n.replace(/\d+/g, 'n')) || hay.includes(n.replace(/(zip|7z)/g, 'n')) || /^[\d\s,./-]+$/.test(n)) continue
             missing.push(`${page.slug}: ${quote}`)
           }
       }

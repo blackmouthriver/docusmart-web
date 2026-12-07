@@ -54,7 +54,7 @@ export default {
         {
           h2: 'If the final PDF is too large',
           body: [
-            'Many government portals, application forms and email services limit attachment size (2 MB, 5 MB and 10 MB are common limits). If your file is over the limit, use [Compress PDF](/comprimir-pdf): the "Lossless" level doesn\'t touch the quality, and "Medium" shrinks PDFs made from scans or photos much further.',
+            'Many government portals, application forms and email services limit attachment size (2 MB, 5 MB and 10 MB are common limits). If your file is over the limit, use [Compress PDF](/comprimir-pdf): the "Lossless" level doesn\'t touch the quality, and "Recommended" or "Strong" shrink PDFs made from scans or photos much further.',
           ],
         },
         {
@@ -115,7 +115,7 @@ export default {
         {
           h2: 'Keeping the file size down',
           body: [
-            'A photo from a modern phone can weigh 3 or 4 MB, so ten photos already make a PDF that is heavy for an email. If the result is large, run it through [Compress PDF](/comprimir-pdf) at the "Medium" level, which greatly reduces pages that are photos. You can also compress the photos beforehand with [Compress image](/comprimir-imagen).',
+            'A photo from a modern phone can weigh 3 or 4 MB, so ten photos already make a PDF that is heavy for an email. If the result is large, run it through [Compress PDF](/comprimir-pdf) at the "Recommended" level, which compresses the photos and leaves the text intact. You can also compress the photos beforehand with [Compress image](/comprimir-imagen).',
           ],
         },
         {
@@ -164,10 +164,11 @@ export default {
           body: [
             { ul: [
               '**Lossless:** optimizes the structure of the file without touching the quality. The text stays selectable. It\'s the safe choice for contracts, invoices and digital documents.',
-              '**Medium:** recommended for scans and photos. It cuts the size a lot and stays easy to read.',
-              '**High:** for when the limit is very strict. Keep in mind that at the Medium and High levels the text becomes an image, so it can no longer be selected.',
+              '**Recommended:** compresses only the photos and keeps the text as text, so it can be selected and searched. It suits most documents with images.',
+              '**Strong:** for scans and photos. It cuts the size a lot and stays easy to read.',
+              '**Maximum:** for when the limit is very strict. Keep in mind that at the Strong and Maximum levels the text becomes an image, so it can no longer be selected.',
             ] },
-            { tip: 'Start with "Lossless". If that doesn\'t get you to the size you need, try "Medium". DocuSmart shows you how much it shrank before you send it.' },
+            { tip: 'Start with "Lossless". If that doesn\'t get you to the size you need, try "Recommended" and then "Strong". DocuSmart shows you how much it shrank before you send it.' },
           ],
         },
         {
@@ -197,11 +198,11 @@ export default {
       steps: [
         { name: 'Open Compress PDF', text: 'Go to the Compress PDF tool on docusmart.online.' },
         { name: 'Choose the file', text: 'Select the PDF that is too large.' },
-        { name: 'Pick the level', text: '"Lossless" for digital documents; "Medium" or "High" for scans and photos.' },
+        { name: 'Pick the level', text: '"Lossless" or "Recommended" for digital documents; "Strong" or "Maximum" for scans and photos.' },
         { name: 'Compress', text: 'Tap "Compress PDF", check how much it shrank and download the result.' },
       ],
       faq: [
-        ['Does compressing damage the document?', 'With "Lossless", no: the content stays identical. With "Medium" and "High" the pages are turned into lighter images, which read well but lose selectable text.'],
+        ['Does compressing damage the document?', 'With "Lossless", no: the content stays identical. With "Recommended" only the photos are compressed. With "Strong" and "Maximum" the pages are turned into lighter images, which read well but lose selectable text.'],
         ['Is my PDF uploaded to the internet?', 'No. Compression happens inside your browser: the file never leaves your device.'],
         ['Why did my PDF barely shrink?', 'It\'s most likely a text PDF or one that was already optimized. In those cases the size is already small and there is little to remove.'],
       ],
@@ -1488,7 +1489,7 @@ export default {
           h2: 'Step by step',
           body: [
             'Open [Create and read QR codes](/crear-codigo-qr) and choose what it will store: **URL**, **Text**, **Email**, **Phone**, **WhatsApp**, **SMS**, **Location**, **Wi-Fi**, **Contact** or **Event**. Enter the details (for a link, the full address with https://).',
-            'Press **Generate QR**. The code appears right away and you can download it as PNG, as **SVG** (vector, prints sharp at any size), as **PDF (10 cm)**, copy it as an image or print it.',
+            'Press **Create QR**. The code appears right away and you can download it as PNG, as **SVG** (vector, prints sharp at any size), as **PDF (10 cm)**, copy it as an image or print it.',
             { tip: 'Before printing a hundred flyers, scan the QR code with your phone to check that it opens what you expect.' },
           ],
         },
@@ -1527,7 +1528,7 @@ export default {
       steps: [
         { name: 'Choose the type', text: 'Go to docusmart.online/en/qr-code-generator and choose URL, WhatsApp, Wi-Fi or another type.' },
         { name: 'Enter the details', text: 'Add the link, the number or the network details.' },
-        { name: 'Generate the QR code', text: 'Press Generate QR and, if you want, change the color or add your logo.' },
+        { name: 'Create the QR code', text: 'Press Create QR and, if you want, change the color or add your logo.' },
         { name: 'Download it', text: 'Download it as PNG, SVG or PDF, or print it.' },
       ],
       faq: [

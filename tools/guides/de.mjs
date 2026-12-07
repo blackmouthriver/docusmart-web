@@ -54,7 +54,7 @@ export default {
         {
           h2: 'Wenn das fertige PDF zu groß ist',
           body: [
-            'Viele Behördenportale und E-Mail-Dienste begrenzen die Größe von Anhängen (2 MB, 5 MB oder 10 MB sind übliche Grenzen). Liegst du darüber, nutze [PDF komprimieren](/comprimir-pdf): Die Stufe „Verlustfrei“ lässt die Qualität unverändert, und „Mittel“ verkleinert PDFs aus Scans oder Fotos deutlich stärker.',
+            'Viele Behördenportale und E-Mail-Dienste begrenzen die Größe von Anhängen (2 MB, 5 MB oder 10 MB sind übliche Grenzen). Liegst du darüber, nutze [PDF komprimieren](/comprimir-pdf): Die Stufe „Verlustfrei“ lässt die Qualität unverändert, und „Empfohlen“ oder „Stark“ verkleinern PDFs aus Scans oder Fotos deutlich stärker.',
           ],
         },
         {
@@ -115,7 +115,7 @@ export default {
         {
           h2: 'Damit die Datei nicht zu groß wird',
           body: [
-            'Ein Foto von einem modernen Handy kann 3 oder 4 MB groß sein; zehn Fotos ergeben schon ein PDF, das für eine E-Mail zu schwer ist. Ist das Ergebnis groß, schick es durch [PDF komprimieren](/comprimir-pdf) mit der Stufe „Mittel“, die Seiten aus Fotos stark verkleinert. Du kannst die Fotos auch vorher mit [Bild komprimieren](/comprimir-imagen) verkleinern.',
+            'Ein Foto von einem modernen Handy kann 3 oder 4 MB groß sein; zehn Fotos ergeben schon ein PDF, das für eine E-Mail zu schwer ist. Ist das Ergebnis groß, schick es durch [PDF komprimieren](/comprimir-pdf) mit der Stufe „Empfohlen“, die die Fotos komprimiert und den Text unverändert lässt. Du kannst die Fotos auch vorher mit [Bild komprimieren](/comprimir-imagen) verkleinern.',
           ],
         },
         {
@@ -164,10 +164,11 @@ export default {
           body: [
             { ul: [
               '**Verlustfrei:** optimiert die Struktur der Datei, ohne die Qualität anzutasten. Der Text bleibt markierbar. Die sichere Wahl für Verträge, Rechnungen und digitale Dokumente.',
-              '**Mittel:** empfohlen für Scans und Fotos. Verkleinert die Datei stark und bleibt gut lesbar.',
-              '**Hoch:** für sehr strenge Größengrenzen. Achtung: Bei den Stufen Mittel und Hoch wird der Text zu einem Bild und lässt sich nicht mehr markieren.',
+              '**Empfohlen:** komprimiert nur die Fotos und lässt den Text als Text, der sich markieren und durchsuchen lässt. Passt für die meisten Dokumente mit Bildern.',
+              '**Stark:** für Scans und Fotos. Verkleinert die Datei stark und bleibt gut lesbar.',
+              '**Maximal:** für sehr strenge Größengrenzen. Achtung: Bei den Stufen Stark und Maximal wird der Text zu einem Bild und lässt sich nicht mehr markieren.',
             ] },
-            { tip: 'Fang mit „Verlustfrei“ an. Reicht das für die nötige Größe nicht, probier „Mittel“. DocuSmart zeigt dir, wie stark die Datei verkleinert wurde, bevor du sie verschickst.' },
+            { tip: 'Fang mit „Verlustfrei“ an. Reicht das für die nötige Größe nicht, probier „Empfohlen“ und danach „Stark“. DocuSmart zeigt dir, wie stark die Datei verkleinert wurde, bevor du sie verschickst.' },
           ],
         },
         {
@@ -197,11 +198,11 @@ export default {
       steps: [
         { name: 'PDF komprimieren öffnen', text: 'Öffne das Werkzeug PDF komprimieren auf docusmart.online.' },
         { name: 'Datei auswählen', text: 'Wähle das PDF aus, das zu groß ist.' },
-        { name: 'Stufe wählen', text: '„Verlustfrei“ für digitale Dokumente; „Mittel“ oder „Hoch“ für Scans und Fotos.' },
+        { name: 'Stufe wählen', text: '„Verlustfrei“ oder „Empfohlen“ für digitale Dokumente; „Stark“ oder „Maximal“ für Scans und Fotos.' },
         { name: 'Komprimieren', text: 'Tippe auf „PDF komprimieren“, prüfe, wie stark es verkleinert wurde, und lade das Ergebnis herunter.' },
       ],
       faq: [
-        ['Schadet die Komprimierung dem Dokument?', 'Mit „Verlustfrei“ nicht: Der Inhalt bleibt identisch. Mit „Mittel“ und „Hoch“ werden die Seiten zu kleineren Bildern, die gut lesbar sind, aber keinen markierbaren Text mehr enthalten.'],
+        ['Schadet die Komprimierung dem Dokument?', 'Mit „Verlustfrei“ nicht: Der Inhalt bleibt identisch. Mit „Empfohlen“ werden nur die Fotos komprimiert. Mit „Stark“ und „Maximal“ werden die Seiten zu kleineren Bildern, die gut lesbar sind, aber keinen markierbaren Text mehr enthalten.'],
         ['Wird mein PDF ins Internet hochgeladen?', 'Nein. Die Komprimierung findet in deinem Browser statt: Die Datei verlässt nie dein Gerät.'],
         ['Warum ist mein PDF kaum kleiner geworden?', 'Wahrscheinlich ist es ein Text-PDF oder es war schon optimiert. Dann ist die Datei bereits klein, und es gibt wenig zu entfernen.'],
       ],
@@ -1488,7 +1489,7 @@ export default {
           h2: 'Schritt für Schritt',
           body: [
             'Öffne [QR-Codes erstellen und lesen](/crear-codigo-qr) und wähle, was er enthalten soll: **URL**, **Text**, **E-Mail**, **Telefon**, **WhatsApp**, **SMS**, **Standort**, **WLAN**, **Kontakt** oder **Termin**. Gib die Daten ein (bei einem Link die vollständige Adresse mit https://).',
-            'Tippe auf **QR erzeugen**. Der Code erscheint sofort, und du kannst ihn als PNG, als **SVG** (Vektorgrafik, wird in jeder Größe scharf gedruckt) oder als **PDF mit 10 cm** herunterladen, als Bild kopieren oder drucken.',
+            'Tippe auf **QR erstellen**. Der Code erscheint sofort, und du kannst ihn als PNG, als **SVG** (Vektorgrafik, wird in jeder Größe scharf gedruckt) oder als **PDF mit 10 cm** herunterladen, als Bild kopieren oder drucken.',
             { tip: 'Bevor du hundert Flyer druckst, scanne den QR-Code mit deinem Handy, um zu prüfen, ob er öffnet, was du erwartest.' },
           ],
         },
@@ -1527,7 +1528,7 @@ export default {
       steps: [
         { name: 'Typ wählen', text: 'Öffne docusmart.online/de/qr-code-generator und wähle URL, WhatsApp, WLAN oder einen anderen Typ.' },
         { name: 'Daten eingeben', text: 'Gib den Link, die Nummer oder die Netzwerkdaten ein.' },
-        { name: 'QR-Code erzeugen', text: 'Tippe auf QR erzeugen und ändere, wenn du willst, die Farbe oder füge dein Logo hinzu.' },
+        { name: 'QR-Code erstellen', text: 'Tippe auf QR erstellen und ändere, wenn du willst, die Farbe oder füge dein Logo hinzu.' },
         { name: 'Herunterladen', text: 'Lade ihn als PNG, SVG oder PDF herunter oder drucke ihn.' },
       ],
       faq: [

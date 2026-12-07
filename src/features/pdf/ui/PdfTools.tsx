@@ -562,7 +562,7 @@ export function SingleFileTool({ toolId }: { toolId: string }) {
   if (!file) {
     return (
       <div className="card">
-        <DropZone accept="application/pdf" title={tr('common.pickPdf')} hint={tr('common.dragHere')} onFiles={([f]) => setFile(f)} />
+        <DropZone accept="application/pdf" title={tr('common.pickPdf')} onFiles={([f]) => setFile(f)} />
       </div>
     )
   }

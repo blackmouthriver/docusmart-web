@@ -169,7 +169,7 @@ export function SignTool() {
   if (!file) {
     return (
       <div className="card">
-        <DropZone accept="application/pdf" title={tr('sign.pick')} hint={tr('common.dragHere')} onFiles={([f]) => setFile(f)} />
+        <DropZone accept="application/pdf" title={tr('sign.pick')} onFiles={([f]) => setFile(f)} />
       </div>
     )
   }

@@ -105,7 +105,7 @@ export function PdfATool() {
           <FileRow file={file} actions={<button type="button" className="btn btn-ghost btn-sm" onClick={() => pick(null)}>{tr('common.change')}</button>} />
         </ul>
       ) : (
-        <DropZone accept={PDF} title={tr('common.pickPdf')} hint={tr('common.dragHere')} onFiles={([f]) => pick(f)} />
+        <DropZone accept={PDF} title={tr('common.pickPdf')} onFiles={([f]) => pick(f)} />
       )}
       {file && (
         <div className="field">

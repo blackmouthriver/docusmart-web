@@ -69,7 +69,7 @@ export default {
       steps: [
         'Scegli o trascina i PDF che vuoi unire.',
         'Ordinali con le frecce: il primo dell’elenco sarà l’inizio del documento.',
-        'Premi "Unisci" e viene scaricato un unico PDF con tutte le pagine.',
+        'Premi il pulsante "Unisci" e viene scaricato un unico PDF con tutte le pagine.',
       ],
       faq: [
         ['I miei PDF vengono caricati su un server?', 'No. L’unione avviene nel tuo browser, con una tecnologia che gira sul tuo dispositivo. Nessun altro riceve i tuoi file.'],
@@ -243,7 +243,7 @@ export default {
       faq: [
         ['Ha valore legale?', 'Dipende da come firmi. L\'immagine della tua firma è una firma elettronica semplice, valida per la maggior parte delle pratiche quotidiane. Se selezioni anche "Firma anche con il mio certificato digitale (.p12 o .pfx)", il PDF contiene una firma digitale con il tuo certificato, che Adobe Acrobat e altri lettori verificano; il suo valore legale dipende dall\'ente che ha emesso il certificato.'],
         ['La mia firma viene salvata da qualche parte?', 'Non viene caricata su nessun server: la firma e il PDF vengono elaborati nel tuo browser. Se selezioni "Ricorda la mia firma su questo dispositivo", resta salvata solo in questo browser per la prossima volta; altrimenti viene cancellata chiudendo la pagina.'],
-        ['Posso firmare più pagine?', 'Sì. Aggiungi la firma su ogni pagina che vuoi, oppure usa "Ripeti su tutte le pagine" per siglare tutto il documento.'],
+        ['Posso firmare più pagine?', 'Sì. Aggiungi la firma su ogni pagina che vuoi, oppure usa "Ripeti su tutte le pagine" per metterla su tutte; puoi anche aggiungere le tue iniziali con "Aggiungi iniziali".'],
         ['Come faccio una buona foto della mia firma?', 'Firma con inchiostro scuro su carta bianca e scatta la foto con buona luce e senza ombre. DocuSmart toglie lo sfondo bianco da solo.'],
       ],
     },
@@ -258,7 +258,7 @@ export default {
       steps: ['Scegli il PDF.', 'Trascina i bordi del riquadro sull’anteprima, oppure premi "Rimuovi margini bianchi".', 'Scegli se ritagliare tutte le pagine o solo quella attuale e premi "Ritaglia PDF".'],
       faq: [
         ['Si perde qualità ritagliando?', 'No. Il ritaglio cambia solo la zona visibile di ogni pagina: testo e immagini restano uguali e il testo resta selezionabile.'],
-        ['Ciò che ritaglio viene cancellato dal file?', 'No: resta nascosto, ma è ancora nel PDF. Se devi eliminare informazioni sensibili, ritagliare non basta; usa uno strumento per oscurare.'],
+        ['Ciò che ritaglio viene cancellato dal file?', 'No: resta nascosto, ma è ancora nel PDF. Se devi eliminare informazioni sensibili, ritagliare non basta; usa "Oscura PDF".'],
         ['Posso ritagliare una sola pagina?', 'Sì. Vai alla pagina, regola il riquadro e scegli "Solo la pagina" prima di scaricare.'],
         ['I miei file vengono caricati su internet?', 'No. Tutto avviene nel tuo browser, senza registrazione.'],
       ],
@@ -273,11 +273,11 @@ export default {
       short: 'Riduci il peso di un PDF',
       steps: [
         'Scegli o trascina il PDF.',
-        'Scegli il livello: "Senza perdita" mantiene tutto; "Media" e "Alta" riducono molto di più il peso di scansioni e foto.',
+        'Scegli il livello: "Senza perdita" mantiene tutto; "Consigliata" comprime le foto e lascia intatto il testo; "Forte" e "Massima" riducono molto di più il peso di scansioni e foto.',
         'Premi "Comprimi PDF": vedrai quanto si è ridotto e il file viene scaricato.',
       ],
       faq: [
-        ['Che livello di compressione scelgo?', '"Senza perdita" ottimizza il file senza toccare la qualità e il testo resta selezionabile. Se il PDF è una scansione o ha molte foto, "Media" o "Alta" lo riducono molto di più, ma il testo diventa immagine.'],
+        ['Che livello di compressione scelgo?', '"Senza perdita" ottimizza il file senza toccare la qualità e il testo resta selezionabile. "Consigliata" comprime le foto e lascia il testo selezionabile. Se il PDF è una scansione o ha molte foto, "Forte" o "Massima" lo riducono molto di più, ma il testo diventa immagine.'],
         ['Il mio PDF viene caricato su internet?', 'No. La compressione avviene nel tuo browser: il file non lascia mai il tuo dispositivo.'],
         ['Perché a volte non si riduce?', 'Alcuni PDF sono già ottimizzati. In quel caso DocuSmart te lo dice e non scarica un file uguale o più pesante.'],
         ['C’è un limite di dimensione?', 'Non c’è un limite fisso; dipende dalla memoria del dispositivo. I PDF molto grandi possono richiedere un po’ più di tempo.'],
@@ -376,7 +376,7 @@ export default {
       short: 'Foto più leggere',
       steps: [
         'Scegli una o più immagini (JPG, PNG, WebP, GIF o BMP).',
-        'Scegli il livello: bassa, consigliata o massima.',
+        'Scegli il livello: leggera, consigliata o massima.',
         'Premi "Comprimi" e scarica ogni immagine o tutte in uno ZIP; vedrai quanto spazio hai risparmiato.',
       ],
       faq: [
@@ -577,7 +577,7 @@ export default {
       steps: ["Scegli il video o l'audio che vuoi tagliare.", "Scrivi l'inizio e la fine, oppure riproduci il file e usa \"Imposta inizio qui\" e \"Imposta fine qui\".", "Premi \"Taglia\" e scarica il file tagliato."],
       faq: [
         ["In che formato viene il risultato?", "Nello stesso dell'originale quando possibile (un MP4 resta MP4, un MP3 resta MP3), così viene copiato senza ricodifica e non perde qualità."],
-        ["Quanto è preciso il taglio?", "Puoi scrivere i tempi con i decimi di secondo, per esempio 1:23.5. Il taglio rispetta esattamente quei tempi."],
+        ["Quanto è preciso il taglio?", "Puoi scrivere i tempi con i decimi di secondo, per esempio 1:23,5. Il taglio rispetta esattamente quei tempi."],
         ["Posso tagliare i messaggi vocali?", "Sì. Funziona con messaggi vocali e audio in MP3, M4A, OGG o WAV, oltre che con i video."],
         ["I miei file vengono caricati online?", "No. Il taglio avviene nel tuo browser: i tuoi video e audio non lasciano mai il tuo dispositivo."],
       ],
@@ -590,10 +590,10 @@ export default {
       howTo: "Come comprimere un video in 3 passaggi",
       lead: "Alleggerisci un video per inviarlo su WhatsApp o via email, o per caricarlo in un modulo con limite di dimensione, senza che lasci il tuo dispositivo.",
       short: "Video più leggeri, in MP4",
-      steps: ["Scegli il video che vuoi comprimere.", "Scegli la compressione (leggera, consigliata o forte) e la dimensione massima.", "Premi \"Comprimi video\" e scarica l'MP4 più leggero."],
+      steps: ["Scegli il video che vuoi comprimere.", "Scegli la compressione (leggera, consigliata o massima) e la dimensione massima.", "Premi \"Comprimi video\" e scarica l'MP4 più leggero."],
       faq: [
         ["Di quanto si riduce?", "Dipende dal video. Un video registrato col telefono in 1080p di solito si riduce dal 50% al 90% con la compressione consigliata a 720p. Alla fine vedi il peso prima e dopo."],
-        ["Che dimensione scelgo?", "Il 720p si vede bene sul telefono e pesa molto meno del 1080p. Il 480p serve per il file più leggero. Se scegli Uguale all'originale, viene regolata solo la qualità."],
+        ["Che dimensione scelgo?", "Il 720p si vede bene sul telefono e pesa molto meno del 1080p. Il 480p serve per il file più leggero. Se scegli \"Uguale all'originale\", viene regolata solo la qualità."],
         ["E se il video era già compresso?", "Se la nuova versione non pesa meno, teniamo l'originale, così non ti ritrovi mai con un file più pesante."],
         ["I miei video vengono caricati online?", "No. La compressione avviene nel tuo browser, con l'accelerazione hardware del tuo dispositivo quando disponibile: il video non lascia mai il tuo dispositivo."],
       ],
@@ -678,7 +678,7 @@ export default {
       faq: [
         ["Per parole o per righe?", "Per parole mostra esattamente quali parole sono cambiate all'interno di una frase; è l'ideale per testi e documenti. Per righe è utile per elenchi, dati o codice."],
         ["Cosa significa la percentuale di somiglianza?", "È la proporzione di parole che i due testi hanno in comune. 100 % significa identici; più è bassa, più modifiche ci sono."],
-        ["Posso confrontare PDF o Word?", "Sì: con Apri file carichi un Word (.docx) o un PDF con testo su ciascun lato. Per i PDF c’è anche Confrontare PDF, che ti dice in quale pagina si trova ogni modifica."],
+        ["Posso confrontare PDF o Word?", "Sì: con \"Apri file\" carichi un Word (.docx) o un PDF con testo in ciascun lato. Per i PDF hai anche Confronta PDF, che ti dice in quale pagina si trova ogni modifica."],
         ["Posso salvare le differenze?", "Sì. \"Copia differenze\" copia il risultato con le eliminazioni tra [- -] e le aggiunte tra {+ +}, da incollare in un'email o in un documento."],
         ["I miei testi vengono inviati a un server?", "No. Il confronto avviene nel tuo browser: i testi non lasciano mai il tuo dispositivo."],
       ],
@@ -807,7 +807,7 @@ export default {
       howTo: 'Come comprimere file in ZIP o 7Z in 3 passi',
       lead: 'Raccogli file e cartelle in un unico ZIP o 7Z per inviarli o archiviarli, e proteggili con una password se vuoi.',
       short: 'Crea uno ZIP o un 7Z',
-      steps: ['Aggiungi i file o una cartella intera.', 'Scegli il formato (ZIP o 7Z), il livello di compressione e, se vuoi, una password.', 'Premi "Crea" e viene scaricato l’archivio.'],
+      steps: ['Aggiungi i file o una cartella intera.', 'Scegli il formato (ZIP o 7Z), il livello di compressione e, se vuoi, una password.', 'Premi "Crea ZIP" o "Crea 7Z" e viene scaricato l’archivio.'],
       faq: [
         ['ZIP o 7Z?', 'Lo ZIP si apre su qualsiasi dispositivo senza installare nulla. Il 7Z comprime di più e, con password, nasconde anche i nomi dei file; si apre con 7-Zip, WinRAR o DocuSmart.'],
         ['Posso creare un file RAR?', 'No. Il RAR è un formato proprietario e la sua licenza non permette ad altri programmi di crearlo. Il 7Z è l’alternativa libera e di solito comprime uguale o meglio.'],
@@ -868,7 +868,7 @@ export default {
         ['Quali formati di immagine accetta?', 'JPG, PNG, WebP, BMP e GIF. Puoi mescolarli nello stesso PDF.'],
         ['Posso unire più foto in un solo PDF?', 'Sì. Aggiungi tutte le immagini, ordinale e viene creato un unico PDF con una pagina per foto.'],
         ['Le mie foto vengono caricate su internet?', 'No. La conversione avviene nel tuo browser; le foto non lasciano il tuo dispositivo.'],
-        ['E se voglio scansionare con la fotocamera?', 'L’app DocuSmart per Android scansiona con rilevamento dei bordi e crea il PDF direttamente.'],
+        ['E se voglio scansionare con la fotocamera?', 'Usa lo strumento "Scansiona documento": scatta la foto con il telefono e la trasforma in una scansione dritta e pulita, pronta da inviare in PDF.'],
       ],
     },
     'pdf-a-jpg': {
@@ -971,13 +971,13 @@ export default {
     'crear-codigo-qr': {
       slug: 'generatore-codice-qr',
       title: 'Creare e leggere codici QR gratis, anche con password | DocuSmart',
-      description: 'Genera codici QR per link, testo, Wi-Fi, contatti, WhatsApp, eventi e altro; proteggili con password e leggili con la fotocamera o da un’immagine. Gratis e senza registrazione.',
+      description: 'Crea codici QR per link, testo, Wi-Fi, contatti, WhatsApp, eventi e altro; proteggili con password e leggili con la fotocamera o da un’immagine. Gratis e senza registrazione.',
       h1: 'Creare e leggere codici QR',
       howTo: 'Come creare un codice QR in 3 passi',
-      lead: 'Genera un QR per un link o un testo, proteggilo con una password se vuoi, o leggine uno con la fotocamera.',
-      short: 'Genera e scansiona QR',
+      lead: 'Crea un QR per un link o un testo, proteggilo con una password se vuoi, o leggine uno con la fotocamera.',
+      short: 'Crea e scansiona QR',
       steps: [
-        'Scrivi il link o il testo e premi "Genera QR".',
+        'Scrivi il link o il testo e premi "Crea QR".',
         'Se è privato, scegli "Protetto" e imposta una password: il contenuto viene criptato.',
         'Scarica il PNG, oppure usa "Leggi QR" con la fotocamera o un’immagine.',
       ],
@@ -991,7 +991,7 @@ export default {
       slug: "riordinare-pagine-pdf",
       title: "Riordinare le pagine di un PDF gratis | DocuSmart",
       description: "Cambia l’ordine delle pagine di un PDF ed elimina quelle in più, con un’anteprima di ogni pagina. Gratis, senza registrazione e senza caricare il documento.",
-      h1: "Riordinare pagine PDF",
+      h1: "Riordinare le pagine di un PDF",
       howTo: "Come riordinare le pagine di un PDF in 3 passaggi",
       lead: "Sposta ogni pagina del tuo PDF al posto giusto ed elimina quelle che non ti servono, con un’anteprima di ciascuna. Il documento non lascia il tuo dispositivo.",
       short: "Cambia l’ordine delle pagine",
@@ -1011,7 +1011,7 @@ export default {
       slug: "numerare-pagine-pdf",
       title: "Numerare le pagine di un PDF gratis | DocuSmart",
       description: "Aggiungi i numeri di pagina a un PDF: in alto o in basso, di lato o al centro, come \"1\", \"1 / 10\" o \"Pagina 1 di 10\". Gratis, senza registrazione e senza caricare il file.",
-      h1: "Numerare pagine PDF",
+      h1: "Numerare le pagine di un PDF",
       howTo: "Come numerare le pagine di un PDF in 3 passaggi",
       lead: "Numera tutto il documento in pochi secondi: scegli dove vanno i numeri e in che formato. Il tuo PDF non lascia il tuo dispositivo.",
       short: "Aggiungi i numeri di pagina",

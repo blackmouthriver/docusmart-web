@@ -278,7 +278,7 @@ export function EditTool() {
   if (!file) {
     return (
       <div className="card">
-        <DropZone accept="application/pdf" title={tr('edit.pick')} hint={tr('common.dragHere')} onFiles={([f]) => setFile(f)} />
+        <DropZone accept="application/pdf" title={tr('edit.pick')} onFiles={([f]) => setFile(f)} />
       </div>
     )
   }

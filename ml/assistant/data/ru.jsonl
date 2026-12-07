@@ -732,7 +732,7 @@
 {"text":"pdf показывает чёрный экран или ошибку","intent":"tool:reparar-pdf","source":"base","split":"train"}
 {"text":"починить битый pdf","intent":"tool:reparar-pdf","source":"base","split":"train"}
 {"text":"PDF в PDF/A","intent":"tool:pdf-a-pdfa","source":"base","split":"train"}
-{"text":"Формат для долгого хранения","intent":"tool:pdf-a-pdfa","source":"base","split":"train"}
+{"text":"Для долгого хранения документов","intent":"tool:pdf-a-pdfa","source":"base","split":"train"}
 {"text":"Как конвертировать PDF в PDF/A за 3 шага","intent":"tool:pdf-a-pdfa","source":"base","split":"train"}
 {"text":"Конвертируйте PDF в архивный формат PDF/A-2b, который требуют госорганы, суды и университеты: шрифты и цвета встроены. Бесплатно, без регистрации и без загрузки файла.","intent":"tool:pdf-a-pdfa","source":"base","split":"train"}
 {"text":"суд требует pdf/a","intent":"tool:pdf-a-pdfa","source":"base","split":"train"}

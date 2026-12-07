@@ -123,7 +123,7 @@ export function CompareTool() {
           <FileRow file={file} actions={<button type="button" className="btn btn-ghost btn-sm" disabled={busy} onClick={() => set(null)}>{tr('common.change')}</button>} />
         </ul>
       ) : (
-        <DropZone accept="application/pdf" title={label === tr('compare.original') ? tr('compare.pickOriginal') : tr('compare.pickNew')} hint={tr('common.dragHere')} onFiles={([f]) => set(f)} />
+        <DropZone accept="application/pdf" title={label === tr('compare.original') ? tr('compare.pickOriginal') : tr('compare.pickNew')} onFiles={([f]) => set(f)} />
       )}
     </div>
   )

@@ -11,7 +11,7 @@ test('el resultado ofrece Google Drive y pide solo el permiso drive.file', async
     { name: 'a.pdf', mimeType: 'application/pdf', buffer: makePdf(2) },
     { name: 'b.pdf', mimeType: 'application/pdf', buffer: makePdf(1) },
   ])
-  await page.getByRole('button', { name: 'Unir 2 PDFs' }).click()
+  await page.getByRole('button', { name: 'Unir 2 PDF' }).click()
   const drive = page.getByRole('button', { name: 'Google Drive' })
   await expect(drive).toBeVisible()
 
@@ -56,7 +56,7 @@ test('guarda dentro de la carpeta DocuSmart (la crea si no existe) y lo confirma
     { name: 'a.pdf', mimeType: 'application/pdf', buffer: makePdf(2) },
     { name: 'b.pdf', mimeType: 'application/pdf', buffer: makePdf(1) },
   ])
-  await page.getByRole('button', { name: 'Unir 2 PDFs' }).click()
+  await page.getByRole('button', { name: 'Unir 2 PDF' }).click()
   await page.getByRole('button', { name: 'Google Drive' }).click()
   await expect(page.getByText(/en la carpeta DocuSmart/)).toBeVisible()
   expect(uploadBody).toContain('"parents":["carpeta-docusmart"]')

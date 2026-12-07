@@ -54,7 +54,7 @@ export default {
         {
           h2: "Si el PDF final pesa massa",
           body: [
-            "Molts portals de tràmits i serveis de correu limiten la mida dels adjunts (2 MB, 5 MB o 10 MB són límits habituals). Si te'n passes, fes servir [Comprimir PDF](/comprimir-pdf): el nivell «Sense pèrdua» no toca la qualitat, i «Mitjana» redueix molt més els PDF que provenen d'escanejos o fotos.",
+            "Molts portals de tràmits i serveis de correu limiten la mida dels adjunts (2 MB, 5 MB o 10 MB són límits habituals). Si te'n passes, fes servir [Comprimir PDF](/comprimir-pdf): el nivell «Sense pèrdua» no toca la qualitat, i «Recomanada» o «Forta» redueixen molt més els PDF que provenen d'escanejos o fotos.",
           ],
         },
         {
@@ -115,7 +115,7 @@ export default {
         {
           h2: "Que no pesi massa",
           body: [
-            "Una foto de mòbil actual pot pesar 3 o 4 MB; deu fotos ja són un PDF pesat per a un correu. Si el resultat és gran, passa'l per [Comprimir PDF](/comprimir-pdf) amb el nivell «Mitjana», que redueix molt les pàgines que són fotos. També pots comprimir les fotos abans amb [Comprimir imatge](/comprimir-imagen).",
+            "Una foto de mòbil actual pot pesar 3 o 4 MB; deu fotos ja són un PDF pesat per a un correu. Si el resultat és gran, passa'l per [Comprimir PDF](/comprimir-pdf) amb el nivell «Recomanada», que comprimeix les fotos i deixa el text intacte. També pots comprimir les fotos abans amb [Comprimir imatge](/comprimir-imagen).",
           ],
         },
         {
@@ -164,10 +164,11 @@ export default {
           body: [
             { ul: [
               "**Sense pèrdua:** optimitza l'estructura del fitxer sense tocar la qualitat. El text continua sent seleccionable. És l'opció segura per a contractes, factures i documents digitals.",
-              "**Mitjana:** recomanat per a escanejos i fotos. Redueix molt el pes i es continua llegint bé.",
-              "**Alta:** per quan el límit és molt estricte. Compte: en els nivells Mitjana i Alta el text queda com a imatge, així que ja no es pot seleccionar.",
+              "**Recomanada:** comprimeix només les fotos i deixa el text com a text, que es pot seleccionar i cercar. Serveix per a la majoria de documents amb imatges.",
+              "**Forta:** per a escanejos i fotos. Redueix molt el pes i es continua llegint bé.",
+              "**Màxima:** per quan el límit és molt estricte. Compte: en els nivells Forta i Màxima el text queda com a imatge, així que ja no es pot seleccionar.",
             ] },
-            { tip: "Comença amb «Sense pèrdua». Si no arriba a la mida que necessites, prova «Mitjana». DocuSmart et mostra quant s'ha reduït abans que l'enviïs." },
+            { tip: "Comença amb «Sense pèrdua». Si no arriba a la mida que necessites, prova «Recomanada» i després «Forta». DocuSmart et mostra quant s'ha reduït abans que l'enviïs." },
           ],
         },
         {
@@ -197,11 +198,11 @@ export default {
       steps: [
         { name: "Obre Comprimir PDF", text: "Obre l'eina Comprimir PDF de docusmart.online." },
         { name: "Tria el fitxer", text: "Selecciona el PDF que pesa massa." },
-        { name: "Escull el nivell", text: "«Sense pèrdua» per a documents digitals; «Mitjana» o «Alta» per a escanejos i fotos." },
+        { name: "Escull el nivell", text: "«Sense pèrdua» o «Recomanada» per a documents digitals; «Forta» o «Màxima» per a escanejos i fotos." },
         { name: "Comprimeix", text: "Toca «Comprimeix PDF», revisa quant s'ha reduït i baixa el resultat." },
       ],
       faq: [
-        ["Comprimir fa malbé el document?", "Amb «Sense pèrdua», no: el contingut queda idèntic. Amb «Mitjana» i «Alta» les pàgines es converteixen en imatges més lleugeres, que es llegeixen bé però perden el text seleccionable."],
+        ["Comprimir fa malbé el document?", "Amb «Sense pèrdua», no: el contingut queda idèntic. Amb «Recomanada» només es comprimeixen les fotos. Amb «Forta» i «Màxima» les pàgines es converteixen en imatges més lleugeres, que es llegeixen bé però perden el text seleccionable."],
         ["El meu PDF es puja a internet?", "No. La compressió es fa dins del navegador: el fitxer no surt mai del teu dispositiu."],
         ["Per què el meu PDF gairebé no s'ha reduït?", "Segurament és un PDF de text o ja venia optimitzat. En aquests casos el pes ja és baix i hi ha poc a treure."],
       ],
@@ -339,7 +340,7 @@ export default {
       slug: 'protegir-pdf-amb-contrasenya',
       title: "Com posar contrasenya a un PDF (i quan convé fer-ho) | DocuSmart",
       description:
-        "Protegeix un PDF amb contrasenya i xifratge AES-256, controla si es pot imprimir o copiar i aprèn a compartir la clau de manera segura. De franc i sense pujar el fitxer.",
+        "Protegeix un PDF amb contrasenya i xifratge AES-256, controla si es pot imprimir o copiar i aprèn a compartir la contrasenya amb seguretat. De franc i sense pujar el fitxer.",
       h1: "Com posar contrasenya a un PDF",
       lead: "Un PDF amb les teves dades personals, financeres o mèdiques que viatja per correu o per xat pot acabar a qualsevol lloc. Posar-hi contrasenya costa un minut i evita que l'obri qui no l'ha d'obrir.",
       sections: [
@@ -367,9 +368,9 @@ export default {
             { ul: [
               "Fes servir com a mínim 10 caràcters; una frase curta amb números és fàcil de recordar i difícil d'endevinar.",
               "No facis servir el teu DNI ni la teva data de naixement: és el primer que algú provaria.",
-              "**No enviïs mai la contrasenya pel mateix mitjà que el PDF.** Si el fitxer va per correu, envia la clau per missatge o digues-la per telèfon.",
+              "**No enviïs mai la contrasenya pel mateix mitjà que el PDF.** Si el fitxer va per correu, envia la contrasenya per missatge o digues-la per telèfon.",
             ] },
-            { tip: "Desa la contrasenya en un lloc segur. Si l'oblides, no es pot recuperar: ni DocuSmart pot obrir el PDF, perquè la clau no surt mai del teu dispositiu." },
+            { tip: "Desa la contrasenya en un lloc segur. Si l'oblides, no es pot recuperar: ni DocuSmart pot obrir el PDF, perquè la contrasenya no surt mai del teu dispositiu." },
           ],
         },
         {
@@ -1488,7 +1489,7 @@ export default {
           h2: "Pas a pas",
           body: [
             "Obre [Crear i llegir codis QR](/crear-codigo-qr) i tria què guardarà: **URL**, **Text**, **Correu**, **Telèfon**, **WhatsApp**, **SMS**, **Ubicació**, **Wi-Fi**, **Contacte** o **Esdeveniment**. Escriu les dades (per a un enllaç, l'adreça completa amb https://).",
-            "Toca **Generar QR**. El codi apareix de seguida i el pots baixar en PNG, en **SVG** (vectorial, s'imprimeix nítid a qualsevol mida), en **PDF (10 cm)**, copiar-lo com a imatge o imprimir-lo.",
+            "Toca **Crear QR**. El codi apareix de seguida i el pots baixar en PNG, en **SVG** (vectorial, s'imprimeix nítid a qualsevol mida), en **PDF (10 cm)**, copiar-lo com a imatge o imprimir-lo.",
             { tip: "Abans d'imprimir cent fullets, escaneja el QR amb el mòbil per comprovar que obre el que esperes." },
           ],
         },
@@ -1527,7 +1528,7 @@ export default {
       steps: [
         { name: "Tria el tipus", text: "Entra a docusmart.online/ca/crear-codi-qr i tria URL, WhatsApp, Wi-Fi o un altre tipus." },
         { name: "Escriu les dades", text: "Posa l'enllaç, el número o les dades de la xarxa." },
-        { name: "Genera el QR", text: "Toca Generar QR i, si vols, canvia el color o afegeix-hi el teu logotip." },
+        { name: "Crea el QR", text: "Toca Crear QR i, si vols, canvia el color o afegeix-hi el teu logotip." },
         { name: "Baixa'l", text: "Baixa'l en PNG, SVG o PDF, o imprimeix-lo." },
       ],
       faq: [
@@ -1620,7 +1621,7 @@ export default {
           h2: "Amb contrasenya o en parts",
           body: [
             { ul: [
-              "**Protegir amb contrasenya (AES-256)**: ningú no obre el ZIP sense la clau. En ZIP la contrasenya no pot portar accents ni ñ; si els necessites, tria el format 7Z.",
+              "**Protegir amb contrasenya (AES-256)**: ningú no obre el ZIP sense la contrasenya. En ZIP la contrasenya no pot portar accents ni ñ; si els necessites, tria el format 7Z.",
               "**Dividir en parts**: si el correu no accepta un fitxer tan gran, el parteixes en diversos (.001, .002…). Per obrir-lo calen totes les parts, amb DocuSmart, 7-Zip o WinRAR.",
               "**7Z**: comprimeix més que ZIP, però en alguns equips cal instal·lar un programa per obrir-lo. ZIP s'obre a qualsevol ordinador i mòbil sense instal·lar res.",
             ] },

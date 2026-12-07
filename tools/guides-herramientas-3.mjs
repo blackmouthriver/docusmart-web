@@ -151,8 +151,8 @@ export const TOOL_GUIDES_3 = [
       {
         h2: 'Paso a paso',
         body: [
-          'Abre [Crear código QR](/crear-codigo-qr) y elige qué va a guardar: **URL**, **Texto**, **Email**, **Teléfono**, **WhatsApp**, **SMS**, **Ubicación**, **Wi-Fi**, **Contacto** o **Evento**. Escribe los datos (para un enlace, la dirección completa con https://).',
-          'Pulsa **Generar QR**. El código aparece enseguida y puedes descargarlo en PNG, en **SVG** (vectorial, se imprime nítido en cualquier tamaño), en **PDF de 10 cm**, copiarlo como imagen o imprimirlo.',
+          'Abre [Crear código QR](/crear-codigo-qr) y elige qué va a guardar: **URL**, **Texto**, **Correo**, **Teléfono**, **WhatsApp**, **SMS**, **Ubicación**, **Wi-Fi**, **Contacto** o **Evento**. Escribe los datos (para un enlace, la dirección completa con https://).',
+          'Pulsa **Crear QR**. El código aparece enseguida y puedes descargarlo en PNG, en **SVG** (vectorial, se imprime nítido en cualquier tamaño), en **PDF de 10 cm**, copiarlo como imagen o imprimirlo.',
           { tip: 'Antes de imprimir cien volantes, escanea el QR con tu celular para comprobar que abre lo que esperas.' },
         ],
       },
@@ -191,7 +191,7 @@ export const TOOL_GUIDES_3 = [
     steps: [
       { name: 'Elige el tipo', text: 'Entra a docusmart.online/crear-codigo-qr y elige URL, WhatsApp, Wi-Fi u otro tipo.' },
       { name: 'Escribe los datos', text: 'Pon el enlace, el número o los datos de la red.' },
-      { name: 'Genera el QR', text: 'Pulsa Generar QR y, si quieres, cambia el color o agrega tu logo.' },
+      { name: 'Crea el QR', text: 'Pulsa Crear QR y, si quieres, cambia el color o agrega tu logo.' },
       { name: 'Descárgalo', text: 'Descárgalo en PNG, SVG o PDF, o imprímelo.' },
     ],
     faq: [
@@ -203,11 +203,11 @@ export const TOOL_GUIDES_3 = [
   {
     slug: 'cambiar-el-tamano-de-una-foto',
     updated: UPDATED,
-    title: 'Cómo cambiar el tamaño de una foto en pixeles, % o centímetros | DocuSmart',
+    title: 'Cómo cambiar el tamaño de una foto en píxeles, % o centímetros | DocuSmart',
     description:
-      'Cambia el tamaño de una o varias fotos en pixeles, en porcentaje, en centímetros o a la medida exacta de Instagram, WhatsApp o YouTube. Gratis y sin subirlas.',
+      'Cambia el tamaño de una o varias fotos en píxeles, en porcentaje, en centímetros o a la medida exacta de Instagram, WhatsApp o YouTube. Gratis y sin subirlas.',
     h1: 'Cómo cambiar el tamaño de una foto',
-    lead: 'Una foto del celular mide miles de pixeles: demasiado para un formulario, una página web o una portada. Aquí la llevas a la medida que necesitas, sin deformarla.',
+    lead: 'Una foto del celular mide miles de píxeles: demasiado para un formulario, una página web o una portada. Aquí la llevas a la medida que necesitas, sin deformarla.',
     minutes: 4,
     icon: 'resize',
     tools: ['redimensionar-imagen', 'recortar-imagen', 'comprimir-imagen'],
@@ -218,7 +218,7 @@ export const TOOL_GUIDES_3 = [
           'Abre [Redimensionar imagen](/redimensionar-imagen) y elige una o varias fotos (JPG, PNG, WebP, HEIC, GIF o BMP). Luego escoge **cómo redimensionar**:',
           { ul: [
             '**Por porcentaje**: por ejemplo, 50 % deja la foto a la mitad de ancho y de alto.',
-            '**Por pixeles**: escribe el ancho, el alto o los dos. Con **Conservar la proporción** activo, basta un lado: el otro se calcula solo.',
+            '**Por píxeles**: escribe el ancho, el alto o los dos. Con **Conservar la proporción** activo, basta un lado: el otro se calcula solo.',
             '**Redes sociales**: medidas exactas para Instagram, historias de WhatsApp, portadas de Facebook o LinkedIn y miniaturas de YouTube.',
             '**En centímetros**: para imprimir, con la resolución que elijas.',
           ] },
@@ -236,16 +236,16 @@ export const TOOL_GUIDES_3 = [
         h2: 'Si lo que quieres es recortar o que pese menos',
         body: [
           'Cambiar el tamaño no es lo mismo que recortar. Para quitar un borde, encuadrar a una persona o dejar la foto cuadrada, usa [Recortar imagen](/recortar-imagen): recorte libre o en proporciones fijas como 1:1, 4:3 o 16:9.',
-          'Y si un formulario te pide que la foto pese menos de cierto tamaño (por ejemplo, 200 KB), [Comprimir imagen](/comprimir-imagen) baja la calidad justo lo necesario para que entre, y solo reduce los pixeles si no alcanza.',
+          'Y si un formulario te pide que la foto pese menos de cierto tamaño (por ejemplo, 200 KB), [Comprimir imagen](/comprimir-imagen) baja la calidad justo lo necesario para que entre, y solo reduce los píxeles si no alcanza.',
         ],
       },
       {
         h2: 'Medidas que se piden a menudo',
         body: [
           { ul: [
-            '**Para una página web o un blog**: entre 1200 y 1920 pixeles de ancho es más que suficiente; más grande solo hace que la página cargue lento.',
-            '**Para un formulario o un trámite**: suelen pedir un ancho máximo (por ejemplo, 800 pixeles) y un peso máximo. Primero ajusta el tamaño aquí y, si todavía pesa mucho, comprímela.',
-            '**Para imprimir**: usa En centímetros; a 300 ppp, una foto de 10 × 15 cm necesita unos 1181 × 1772 pixeles para verse nítida.',
+            '**Para una página web o un blog**: entre 1200 y 1920 píxeles de ancho es más que suficiente; más grande solo hace que la página cargue lento.',
+            '**Para un formulario o un trámite**: suelen pedir un ancho máximo (por ejemplo, 800 píxeles) y un peso máximo. Primero ajusta el tamaño aquí y, si todavía pesa mucho, comprímela.',
+            '**Para imprimir**: usa En centímetros; a 300 ppp, una foto de 10 × 15 cm necesita unos 1181 × 1772 píxeles para verse nítida.',
           ] },
         ],
       },
@@ -258,7 +258,7 @@ export const TOOL_GUIDES_3 = [
     ],
     steps: [
       { name: 'Elige las fotos', text: 'Entra a docusmart.online/redimensionar-imagen y elige una o varias fotos.' },
-      { name: 'Escoge la medida', text: 'Por porcentaje, por pixeles, una medida de redes sociales o en centímetros.' },
+      { name: 'Escoge la medida', text: 'Por porcentaje, por píxeles, una medida de redes sociales o en centímetros.' },
       { name: 'Redimensiona', text: 'Pulsa Redimensionar y compara el antes y el después.' },
       { name: 'Descarga', text: 'Descarga la foto, o el ZIP si eran varias.' },
     ],
@@ -292,7 +292,7 @@ export const TOOL_GUIDES_3 = [
         h2: 'Con contraseña o en partes',
         body: [
           { ul: [
-            '**Proteger con contraseña (AES-256)**: nadie abre el ZIP sin la clave. En ZIP la contraseña no puede llevar tildes ni ñ; si las necesitas, elige el formato 7Z.',
+            '**Proteger con contraseña (AES-256)**: nadie abre el ZIP sin la contraseña. En ZIP la contraseña no puede llevar tildes ni ñ; si las necesitas, elige el formato 7Z.',
             '**Dividir en partes**: si el correo no acepta un archivo tan grande, lo partes en varios (.001, .002…). Para abrirlo hacen falta todas las partes, con DocuSmart, 7-Zip o WinRAR.',
             '**7Z**: comprime más que ZIP, pero en algunos equipos hay que instalar un programa para abrirlo. ZIP se abre en cualquier computador y celular sin instalar nada.',
           ] },

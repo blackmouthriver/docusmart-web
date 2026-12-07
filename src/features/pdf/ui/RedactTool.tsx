@@ -82,7 +82,7 @@ export function RedactTool() {
   if (!file) {
     return (
       <div className="card">
-        <DropZone accept="application/pdf" title={tr('redact.pick')} hint={tr('common.dragHere')} onFiles={([f]) => setFile(f)} />
+        <DropZone accept="application/pdf" title={tr('redact.pick')} onFiles={([f]) => setFile(f)} />
       </div>
     )
   }

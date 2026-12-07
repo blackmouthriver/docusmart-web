@@ -36,7 +36,7 @@ export const TOOL_GUIDES_5 = [
         h2: 'Qué nivel elegir',
         body: [
           { ul: [
-            '**Baja**: casi sin diferencia visible; conserva el tamaño original de la foto.',
+            '**Ligera**: casi sin diferencia visible; conserva el tamaño original de la foto.',
             '**Recomendada**: buen equilibrio; deja la foto en hasta 2560 px de lado, ideal para enviar o publicar.',
             '**Máxima**: lo más liviano; hasta 1600 px de lado, para correo o WhatsApp.',
             '**Personalizada**: tú eliges la **Calidad** con una barra, de 10 % a 100 %.',
@@ -49,7 +49,7 @@ export const TOOL_GUIDES_5 = [
         body: [
           'En **Tamaño máximo** elige 50 KB, 100 KB, 200 KB, 500 KB o 1 MB, o **Otro** para escribir el número de KB que te piden. DocuSmart baja primero la calidad y, si no alcanza, también el tamaño de la imagen hasta que entre. Si una foto no puede llegar a ese peso sin dañarse demasiado, te avisa cuál es para que pruebes con un límite mayor.',
           'En **Formato**, **Igual que la original** mantiene cada imagen en su formato: un PNG sigue siendo PNG, así que conserva el fondo transparente. **JPG** es el que más se acepta en formularios, y **WebP** pesa todavía menos y sirve para páginas web.',
-          { tip: 'Si lo que necesitas es una medida en pixeles (por ejemplo, 1080 de ancho), usa primero [Redimensionar imagen](/redimensionar-imagen) y después comprímela.' },
+          { tip: 'Si lo que necesitas es una medida en píxeles (por ejemplo, 1080 de ancho), usa primero [Redimensionar imagen](/redimensionar-imagen) y después comprímela.' },
         ],
       },
       {
@@ -61,13 +61,13 @@ export const TOOL_GUIDES_5 = [
     ],
     steps: [
       { name: 'Elige las fotos', text: 'Entra a docusmart.online/comprimir-imagen y elige una o varias imágenes.' },
-      { name: 'Escoge el nivel', text: 'Baja, Recomendada, Máxima o Personalizada y, si te lo piden, un tamaño máximo.' },
+      { name: 'Escoge el nivel', text: 'Ligera, Recomendada, Máxima o Personalizada y, si te lo piden, un tamaño máximo.' },
       { name: 'Comprime', text: 'Pulsa Comprimir y compara el antes y el después.' },
       { name: 'Descarga', text: 'Descarga cada imagen o todas juntas en un ZIP.' },
     ],
     faq: [
       ['¿Cuánto baja el peso?', 'Depende de la foto. Con el nivel Recomendada, una foto de celular suele bajar entre 60 % y 90 %.'],
-      ['¿Se nota la diferencia?', 'Con los niveles Baja y Recomendada, a simple vista casi no. El nivel Máxima también reduce las medidas, a 1600 px de lado.'],
+      ['¿Se nota la diferencia?', 'Con los niveles Ligera y Recomendada, a simple vista casi no. El nivel Máxima también reduce las medidas, a 1600 px de lado.'],
       ['¿Puedo comprimir varias fotos a la vez?', 'Sí. Elígelas todas: se comprimen con las mismas opciones y las descargas juntas en un ZIP.'],
     ],
   },
@@ -86,14 +86,14 @@ export const TOOL_GUIDES_5 = [
       {
         h2: 'Para qué sirve',
         body: [
-          'Una foto rara vez sale con el encuadre perfecto: queda un pedazo de mesa, un dedo en la esquina o demasiado cielo. Y muchas plataformas piden una forma concreta, como la foto de perfil cuadrada o la portada alargada. Recortar te deja elegir exactamente qué parte se ve, y de paso la foto queda más liviana, porque tiene menos pixeles.',
+          'Una foto rara vez sale con el encuadre perfecto: queda un pedazo de mesa, un dedo en la esquina o demasiado cielo. Y muchas plataformas piden una forma concreta, como la foto de perfil cuadrada o la portada alargada. Recortar te deja elegir exactamente qué parte se ve, y de paso la foto queda más liviana, porque tiene menos píxeles.',
         ],
       },
       {
         h2: 'Paso a paso',
         body: [
-          'Abre [Recortar imagen](/recortar-imagen) y toca para elegir una imagen. Verás su nombre y sus medidas en pixeles, y encima de la foto, un recuadro.',
-          'Escoge una **Proporción** o deja **Libre**, y ajusta el recuadro arrastrando sus bordes, sus esquinas o el recuadro entero, como en la imagen. Debajo verás el tamaño que tendrá el resultado en pixeles. Si te equivocas, **Restablecer** vuelve a centrar el recuadro.',
+          'Abre [Recortar imagen](/recortar-imagen) y toca para elegir una imagen. Verás su nombre y sus medidas en píxeles, y encima de la foto, un recuadro.',
+          'Escoge una **Proporción** o deja **Libre**, y ajusta el recuadro arrastrando sus bordes, sus esquinas o el recuadro entero, como en la imagen. Debajo verás el tamaño que tendrá el resultado en píxeles. Si te equivocas, **Restablecer** vuelve a centrar el recuadro.',
           'Pulsa **Recortar imagen**. Compara la foto antes y después y descárgala.',
         ],
       },
@@ -413,7 +413,7 @@ export const TOOL_GUIDES_5 = [
         h2: 'Paso a paso',
         body: [
           'Abre [Leer código QR](/leer-codigo-qr). Con **Cámara**, pulsa **Abrir cámara** y apunta al código; la primera vez el navegador te pide permiso para usarla. Con **Desde imagen**, pulsa **Elegir imagen o PDF** y escoge la foto, la captura o el documento.',
-          'El código se lee solo. Verás qué tipo de dato es (**URL**, **Texto**, **Wi-Fi**, **Contacto**, **Email**, **Teléfono** y otros) y su contenido, como en la imagen.',
+          'El código se lee solo. Verás qué tipo de dato es (**URL**, **Texto**, **Wi-Fi**, **Contacto**, **Correo**, **Teléfono** y otros) y su contenido, como en la imagen.',
           'Usa el botón que corresponda: **Abrir enlace**, **Copiar**, **Copiar contraseña** de una red Wi-Fi o **Guardar contacto (.vcf)**. Para leer otro, pulsa **Leer otro QR**.',
           { tip: 'También puedes pegar una captura con un QR (Ctrl+V) sin guardarla antes como archivo.' },
         ],

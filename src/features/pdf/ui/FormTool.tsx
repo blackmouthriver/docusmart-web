@@ -112,7 +112,7 @@ export function FormTool() {
   if (!file) {
     return (
       <div className="card">
-        <DropZone accept="application/pdf" title={tr('form.pick')} hint={tr('common.dragHere')} onFiles={([f]) => setFile(f)} />
+        <DropZone accept="application/pdf" title={tr('form.pick')} onFiles={([f]) => setFile(f)} />
       </div>
     )
   }

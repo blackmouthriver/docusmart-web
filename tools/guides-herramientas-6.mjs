@@ -11,9 +11,9 @@ export const TOOL_GUIDES_6 = [
     updated: UPDATED,
     title: 'Cómo quitar la contraseña de un PDF, gratis y sin subirlo | DocuSmart',
     description:
-      'Quita la contraseña de un PDF del que conoces la clave, o las restricciones que no dejan imprimir ni copiar. Gratis, sin registro y sin subir el archivo a internet.',
+      'Quita la contraseña de un PDF del que conoces la contraseña, o las restricciones que no dejan imprimir ni copiar. Gratis, sin registro y sin subir el archivo a internet.',
     h1: 'Cómo quitar la contraseña de un PDF',
-    lead: 'Los extractos, las facturas y los certificados suelen llegar con contraseña. Si el PDF es tuyo y ya conoces la clave, aquí la quitas una vez y dejas de escribirla cada vez que lo abres.',
+    lead: 'Los extractos, las facturas y los certificados suelen llegar con contraseña. Si el PDF es tuyo y ya conoces la contraseña, aquí la quitas una vez y dejas de escribirla cada vez que lo abres.',
     minutes: 3,
     icon: 'unlock',
     tools: ['desbloquear-pdf', 'proteger-pdf', 'comprimir-pdf'],
@@ -255,7 +255,7 @@ export const TOOL_GUIDES_6 = [
         h2: 'Con tu logo y en muchas fotos',
         body: [
           'El logo puede ser PNG, WebP, JPG o SVG; uno en PNG con fondo transparente queda mejor. Con varias fotos, la vista previa muestra la primera y la misma marca se aplica a todas. Como el tamaño se calcula según el ancho de cada imagen, la marca se ve igual en fotos grandes y pequeñas, verticales u horizontales.',
-          'Cada foto conserva sus medidas en pixeles. Los JPG, PNG y WebP mantienen su formato, las HEIC del iPhone se guardan en JPG y los demás formatos, en PNG. Si después necesitas que pesen menos, usa [Comprimir imagen](/comprimir-imagen). Para marcar un documento en PDF, usa [Marca de agua en PDF](/marca-de-agua-pdf).',
+          'Cada foto conserva sus medidas en píxeles. Los JPG, PNG y WebP mantienen su formato, las HEIC del iPhone se guardan en JPG y los demás formatos, en PNG. Si después necesitas que pesen menos, usa [Comprimir imagen](/comprimir-imagen). Para marcar un documento en PDF, usa [Marca de agua en PDF](/marca-de-agua-pdf).',
         ],
       },
       {
@@ -361,7 +361,7 @@ export const TOOL_GUIDES_6 = [
       {
         h2: 'Paso a paso',
         body: [
-          'Abre [Unir videos](/unir-videos) y toca **Elige los videos** para escoger dos o más: MP4, MOV o WebM. Cada uno aparece en la lista con su nombre y su peso. Para sumar otros, usa **Agregar más archivos**.',
+          'Abre [Unir videos](/unir-videos) y toca **Elige o arrastra los videos** para escoger dos o más: MP4, MOV o WebM. Cada uno aparece en la lista con su nombre y su peso. Para sumar otros, usa **Agregar más archivos**.',
           'Ordénalos con las flechas de subir y bajar, como en la imagen: el primero de la lista es el comienzo del video. Con la X quitas uno de la lista.',
           'Pulsa **Unir videos**. Al terminar verás **Listo**, con un reproductor para revisar el resultado antes de descargarlo con **Descargar**.',
         ],
@@ -371,7 +371,7 @@ export const TOOL_GUIDES_6 = [
         body: [
           { ul: [
             '**Formato**: un solo archivo MP4.',
-            '**Tamaño de la imagen**: el del primer video de la lista, hasta 1080 pixeles de alto. Los videos que tienen otra forma se ajustan sin deformarse, con bandas negras.',
+            '**Tamaño de la imagen**: el del primer video de la lista, hasta 1080 píxeles de alto. Los videos que tienen otra forma se ajustan sin deformarse, con bandas negras.',
             '**Sonido**: cada video conserva el suyo en su lugar. Si uno no tiene sonido, ese tramo queda en silencio y lo demás sigue sincronizado.',
             '**Cantidad**: hasta 20 videos a la vez.',
           ] },
@@ -433,7 +433,7 @@ export const TOOL_GUIDES_6 = [
       {
         h2: 'Elegir el tramo',
         body: [
-          'El **Final** viene puesto en la duración total del video. Escribe los tiempos como **1:23** (un minuto y 23 segundos) o **1:23.5** si necesitas medio segundo más. Si no sabes el segundo exacto, reproduce el video, pausa en el punto y pulsa **Marcar inicio aquí** o **Marcar final aquí**.',
+          'El **Final** viene puesto en la duración total del video. Escribe los tiempos como **1:23** (un minuto y 23 segundos) o **1:23,5** si necesitas medio segundo más. Si no sabes el segundo exacto, reproduce el video, pausa en el punto y pulsa **Marcar inicio aquí** o **Marcar final aquí**.',
           'Un GIF puede durar hasta 30 segundos. Si el tramo es más largo, se usan sus primeros 30 segundos, y la herramienta te lo avisa antes de crearlo.',
         ],
       },

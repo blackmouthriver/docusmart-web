@@ -27,7 +27,7 @@ export default {
           h2: "Quin nivell triar",
           body: [
             { ul: [
-              "**Baixa**: gairebé sense diferència visible; conserva la mida original de la foto.",
+              "**Lleugera**: gairebé sense diferència visible; conserva la mida original de la foto.",
               "**Recomanada**: bon equilibri; deixa la foto en un màxim de 2560 px pel costat més llarg, ideal per enviar o publicar.",
               "**Màxima**: el més lleuger; un màxim de 1600 px pel costat més llarg, per al correu o WhatsApp.",
               "**Personalitzada**: tu tries la **Qualitat** amb una barra, del 10 % al 100 %.",
@@ -52,13 +52,13 @@ export default {
       ],
       steps: [
         { name: "Tria les fotos", text: "Entra a docusmart.online/ca/comprimir-imatge i tria una o diverses imatges." },
-        { name: "Tria el nivell", text: "Baixa, Recomanada, Màxima o Personalitzada i, si te la demanen, una mida màxima." },
+        { name: "Tria el nivell", text: "Lleugera, Recomanada, Màxima o Personalitzada i, si te la demanen, una mida màxima." },
         { name: "Comprimeix", text: "Toca Comprimir i compara l'abans i el després." },
         { name: "Baixa-les", text: "Baixa cada imatge o totes juntes en un ZIP." },
       ],
       faq: [
         ["Quant baixa el pes?", "Depèn de la foto. Amb el nivell Recomanada, una foto del mòbil sol baixar entre un 60 % i un 90 %."],
-        ["Es nota la diferència?", "Amb els nivells Baixa i Recomanada, a simple vista gairebé no. El nivell Màxima també redueix les mides, a 1600 px pel costat més llarg."],
+        ["Es nota la diferència?", "Amb els nivells Lleugera i Recomanada, a simple vista gairebé no. El nivell Màxima també redueix les mides, a 1600 px pel costat més llarg."],
         ["Puc comprimir diverses fotos alhora?", "Sí. Tria-les totes: es comprimeixen amb les mateixes opcions i les baixes juntes en un ZIP."],
       ],
     },

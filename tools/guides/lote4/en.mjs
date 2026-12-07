@@ -89,7 +89,7 @@ export default {
             { ul: [
               '**Light**: almost the same as the original, but smaller.',
               '**Recommended**: a good balance for WhatsApp, email or social media.',
-              '**Strong**: the smallest possible file; quality drops visibly.',
+              '**Maximum**: the smallest possible file; quality drops visibly.',
             ] },
             'Under **Maximum size** you can also bring the picture down to 1080p, 720p or 480p. A 720p video looks good on any phone and is much smaller than a 4K one.',
             { tip: "If the video was already well compressed and can't be reduced any further, DocuSmart leaves you the original instead of giving you a worse one of the same size." },
@@ -116,7 +116,7 @@ export default {
       ],
       faq: [
         ['How big can a video be on WhatsApp?', 'As a regular video, up to 100 MB on a fast connection and 64 MB on a slow one; as a document, up to 2 GB. The option uses 64 MB so that it works in both cases.'],
-        ['Does the video look worse?', "It depends on how much it has to be reduced. With Light or Recommended you'll hardly notice on a phone; with Strong you will."],
+        ['Does the video look worse?', "It depends on how much it has to be reduced. With Light or Recommended you'll hardly notice on a phone; with Maximum you will."],
         ["What if a very long video won't fit in 64 MB?", 'Shorten it or split it into parts with Trim audio or video; the shorter it is, the better the quality at the same size.'],
       ],
     },

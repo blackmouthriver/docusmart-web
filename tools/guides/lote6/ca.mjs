@@ -332,7 +332,7 @@ export default {
         {
           h2: "Pas a pas",
           body: [
-            "Obre [Unir vídeos](/unir-videos) i toca **Tria els vídeos** per escollir-ne dos o més: MP4, MOV o WebM. Cadascun apareix a la llista amb el nom i el pes. Per afegir-ne d'altres, fes servir **Afegir més fitxers**.",
+            "Obre [Unir vídeos](/unir-videos) i toca **Tria o arrossega els vídeos** per escollir-ne dos o més: MP4, MOV o WebM. Cadascun apareix a la llista amb el nom i el pes. Per afegir-ne d'altres, fes servir **Afegir més fitxers**.",
             "Ordena'ls amb les fletxes de pujar i baixar, com a la imatge: el primer de la llista és el començament del vídeo. Amb la X en treus un de la llista.",
             "Toca **Unir vídeos**. En acabar veuràs **Fet**, amb un reproductor per revisar el resultat abans de baixar-lo amb **Baixar**.",
           ],

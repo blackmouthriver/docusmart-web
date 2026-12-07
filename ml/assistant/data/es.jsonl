@@ -757,7 +757,7 @@
 {"text":"Desbloquear PDF","intent":"tool:desbloquear-pdf","source":"base","split":"train"}
 {"text":"Quita la contraseña de un PDF","intent":"tool:desbloquear-pdf","source":"base","split":"train"}
 {"text":"Cómo desbloquear PDF en 3 pasos","intent":"tool:desbloquear-pdf","source":"base","split":"train"}
-{"text":"Quita la contraseña o las restricciones de impresión y copia de un PDF del que conoces la clave. Gratis, sin registro y sin subir el archivo.","intent":"tool:desbloquear-pdf","source":"base","split":"train"}
+{"text":"Quita la contraseña o las restricciones de impresión y copia de un PDF del que conoces la contraseña. Gratis, sin registro y sin subir el archivo.","intent":"tool:desbloquear-pdf","source":"base","split":"train"}
 {"text":"el pdf pide contraseña y la sé","intent":"tool:desbloquear-pdf","source":"base","split":"train"}
 {"text":"quitarle la clave a un pdf que me enviaron","intent":"tool:desbloquear-pdf","source":"base","split":"train"}
 {"text":"Reparar PDF","intent":"tool:reparar-pdf","source":"base","split":"train"}
@@ -767,7 +767,7 @@
 {"text":"el pdf se ve en negro o con error","intent":"tool:reparar-pdf","source":"base","split":"train"}
 {"text":"arreglar un pdf dañado","intent":"tool:reparar-pdf","source":"base","split":"train"}
 {"text":"PDF a PDF/A","intent":"tool:pdf-a-pdfa","source":"base","split":"train"}
-{"text":"Formato de archivo a largo plazo","intent":"tool:pdf-a-pdfa","source":"base","split":"train"}
+{"text":"Para archivar documentos a largo plazo","intent":"tool:pdf-a-pdfa","source":"base","split":"train"}
 {"text":"Cómo PDF a PDF/A en 3 pasos","intent":"tool:pdf-a-pdfa","source":"base","split":"train"}
 {"text":"Convierte un PDF al formato de archivo PDF/A-2b que piden entidades públicas, juzgados y universidades: fuentes y colores incluidos. Gratis, sin registro y sin subir el archivo.","intent":"tool:pdf-a-pdfa","source":"base","split":"train"}
 {"text":"el juzgado pide pdf/a","intent":"tool:pdf-a-pdfa","source":"base","split":"train"}
@@ -783,7 +783,7 @@
 {"text":"Redimensionar imagen","intent":"tool:redimensionar-imagen","source":"base","split":"train"}
 {"text":"Cambia el tamaño de fotos","intent":"tool:redimensionar-imagen","source":"base","split":"train"}
 {"text":"Cómo redimensionar imágenes en 3 pasos","intent":"tool:redimensionar-imagen","source":"base","split":"train"}
-{"text":"Cambia el tamaño de una o varias imágenes a los pixeles exactos o a un porcentaje, conservando la proporción. Gratis y sin subir las fotos.","intent":"tool:redimensionar-imagen","source":"base","split":"train"}
+{"text":"Cambia el tamaño de una o varias imágenes a los píxeles exactos o a un porcentaje, conservando la proporción. Gratis y sin subir las fotos.","intent":"tool:redimensionar-imagen","source":"base","split":"train"}
 {"text":"cambiar las medidas de una foto","intent":"tool:redimensionar-imagen","source":"base","split":"train"}
 {"text":"poner una imagen de cierto ancho en pixeles","intent":"tool:redimensionar-imagen","source":"base","split":"train"}
 {"text":"Recortar imagen","intent":"tool:recortar-imagen","source":"base","split":"train"}
@@ -803,7 +803,7 @@
 {"text":"Leer código QR","intent":"tool:leer-codigo-qr","source":"base","split":"train"}
 {"text":"Escanea un QR con la cámara o una foto","intent":"tool:leer-codigo-qr","source":"base","split":"train"}
 {"text":"Cómo leer un código QR en 3 pasos","intent":"tool:leer-codigo-qr","source":"base","split":"train"}
-{"text":"Escanea un código QR con la cámara o desde una foto o captura: abre enlaces, copia textos, guarda contactos y ve la clave del Wi-Fi. Gratis y sin apps.","intent":"tool:leer-codigo-qr","source":"base","split":"train"}
+{"text":"Escanea un código QR con la cámara o desde una foto o captura: abre enlaces, copia textos, guarda contactos y ve la contraseña del Wi-Fi. Gratis y sin apps.","intent":"tool:leer-codigo-qr","source":"base","split":"train"}
 {"text":"escanear un qr sin app","intent":"tool:leer-codigo-qr","source":"base","split":"train"}
 {"text":"leer un código qr de una foto o captura","intent":"tool:leer-codigo-qr","source":"base","split":"train"}
 {"text":"Resumir PDF","intent":"tool:resumir-pdf","source":"base","split":"train"}
@@ -875,28 +875,28 @@
 {"text":"sacar todo el texto de un pdf","intent":"tool:pdf-a-texto","source":"base","split":"train"}
 {"text":"copiar el texto de un pdf a un txt","intent":"tool:pdf-a-texto","source":"base","split":"train"}
 {"text":"Crear y leer códigos QR","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
-{"text":"Genera y escanea QR","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
+{"text":"Crea y escanea QR","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
 {"text":"Cómo crear y leer códigos QR en 3 pasos","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
-{"text":"Genera códigos QR para enlaces, texto, Wi-Fi, contactos, WhatsApp, eventos y más; protégelos con contraseña y léelos con la cámara o desde una imagen. Gratis y sin registro.","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
+{"text":"Crea códigos QR para enlaces, texto, Wi-Fi, contactos, WhatsApp, eventos y más; protégelos con contraseña y léelos con la cámara o desde una imagen. Gratis y sin registro.","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
 {"text":"hacer un qr para mi negocio","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
 {"text":"código qr para un enlace o un menú","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
 {"text":"qr con la clave del wifi","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
-{"text":"Ordenar páginas PDF","intent":"tool:ordenar-paginas-pdf","source":"base","split":"train"}
+{"text":"Ordenar páginas de un PDF","intent":"tool:ordenar-paginas-pdf","source":"base","split":"train"}
 {"text":"Cambia el orden de las páginas","intent":"tool:ordenar-paginas-pdf","source":"base","split":"train"}
 {"text":"Cómo ordenar las páginas de un PDF en 3 pasos","intent":"tool:ordenar-paginas-pdf","source":"base","split":"train"}
 {"text":"Cambia el orden de las páginas u hojas de un PDF y quita las que sobran, viendo cada página. Gratis, sin registro y sin subir el documento.","intent":"tool:ordenar-paginas-pdf","source":"base","split":"train"}
 {"text":"cambiar el orden de las hojas de un pdf","intent":"tool:ordenar-paginas-pdf","source":"base","split":"train"}
 {"text":"poner las páginas de un pdf en otro orden","intent":"tool:ordenar-paginas-pdf","source":"base","split":"train"}
-{"text":"Numerar páginas PDF","intent":"tool:numerar-paginas-pdf","source":"base","split":"train"}
+{"text":"Numerar páginas de un PDF","intent":"tool:numerar-paginas-pdf","source":"base","split":"train"}
 {"text":"Agrega números de página","intent":"tool:numerar-paginas-pdf","source":"base","split":"train"}
 {"text":"Cómo numerar las páginas de un PDF en 3 pasos","intent":"tool:numerar-paginas-pdf","source":"base","split":"train"}
-{"text":"Agrega números de página a un PDF: arriba o abajo, a un lado o al centro, como \"1\", \"1 / 10\" o \"Página 1 de 10\". Gratis, sin registro y sin subir el archivo.","intent":"tool:numerar-paginas-pdf","source":"base","split":"train"}
+{"text":"Agrega números de página a un PDF: arriba o abajo, a un lado o al centro, como «1», «1 / 10» o «Página 1 de 10». Gratis, sin registro y sin subir el archivo.","intent":"tool:numerar-paginas-pdf","source":"base","split":"train"}
 {"text":"poner número de página a un pdf","intent":"tool:numerar-paginas-pdf","source":"base","split":"train"}
 {"text":"enumerar las hojas de un documento","intent":"tool:numerar-paginas-pdf","source":"base","split":"train"}
 {"text":"Marca de agua en PDF","intent":"tool:marca-de-agua-pdf","source":"base","split":"train"}
 {"text":"Pon un texto o logo en cada página","intent":"tool:marca-de-agua-pdf","source":"base","split":"train"}
 {"text":"Cómo poner una marca de agua en un PDF en 3 pasos","intent":"tool:marca-de-agua-pdf","source":"base","split":"train"}
-{"text":"Pon un texto o tu logo como marca de agua en un PDF, por ejemplo \"CONFIDENCIAL\" o \"COPIA\", en una posición o en mosaico. Gratis, sin registro y sin subir el documento.","intent":"tool:marca-de-agua-pdf","source":"base","split":"train"}
+{"text":"Pon un texto o tu logo como marca de agua en un PDF, por ejemplo «CONFIDENCIAL» o «COPIA», en una posición o en mosaico. Gratis, sin registro y sin subir el documento.","intent":"tool:marca-de-agua-pdf","source":"base","split":"train"}
 {"text":"poner borrador o copia sobre un pdf","intent":"tool:marca-de-agua-pdf","source":"base","split":"train"}
 {"text":"marca de agua en un documento pdf","intent":"tool:marca-de-agua-pdf","source":"base","split":"train"}
 {"text":"JPG a PNG","intent":"tool:jpg-a-png","source":"base","split":"train"}

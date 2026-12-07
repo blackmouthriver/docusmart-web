@@ -332,7 +332,7 @@ export default {
         {
           h2: 'Step by step',
           body: [
-            'Open [Merge videos](/unir-videos) and tap **Choose the videos** to pick two or more: MP4, MOV or WebM. Each one appears in the list with its name and file size. To add others, use **Add more files**.',
+            'Open [Merge videos](/unir-videos) and tap **Choose or drag the videos** to pick two or more: MP4, MOV or WebM. Each one appears in the list with its name and file size. To add others, use **Add more files**.',
             'Put them in order with the up and down arrows, as in the image: the first one in the list is the start of the video. The X removes one from the list.',
             "Press **Merge videos**. When it's done you'll see **Done**, with a player to check the result before downloading it with **Download**.",
           ],

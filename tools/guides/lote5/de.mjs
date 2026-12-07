@@ -27,7 +27,7 @@ export default {
           h2: 'Welche Stufe du wählen solltest',
           body: [
             { ul: [
-              '**Niedrig**: kaum ein sichtbarer Unterschied; die ursprünglichen Maße des Fotos bleiben erhalten.',
+              '**Leicht**: kaum ein sichtbarer Unterschied; die ursprünglichen Maße des Fotos bleiben erhalten.',
               '**Empfohlen**: ein guter Kompromiss; das Foto wird auf höchstens 2560 px an der längsten Seite gebracht, ideal zum Verschicken oder Posten.',
               '**Maximal**: am kleinsten; höchstens 1600 px an der längsten Seite, für E-Mail oder WhatsApp.',
               '**Benutzerdefiniert**: Du stellst die **Qualität** mit einem Schieberegler ein, von 10 % bis 100 %.',
@@ -52,13 +52,13 @@ export default {
       ],
       steps: [
         { name: 'Fotos auswählen', text: 'Öffne docusmart.online/de/bild-komprimieren und wähle ein oder mehrere Bilder.' },
-        { name: 'Stufe wählen', text: 'Niedrig, Empfohlen, Maximal oder Benutzerdefiniert und, falls verlangt, eine maximale Größe.' },
+        { name: 'Stufe wählen', text: 'Leicht, Empfohlen, Maximal oder Benutzerdefiniert und, falls verlangt, eine maximale Größe.' },
         { name: 'Komprimieren', text: 'Tippe auf Komprimieren und vergleiche vorher und nachher.' },
         { name: 'Herunterladen', text: 'Lade jedes Bild einzeln oder alle zusammen als ZIP herunter.' },
       ],
       faq: [
         ['Wie viel kleiner wird das Foto?', 'Das hängt vom Foto ab. Mit der Stufe Empfohlen wird ein Handyfoto meist um 60 % bis 90 % kleiner.'],
-        ['Sieht man den Unterschied?', 'Mit den Stufen Niedrig und Empfohlen mit bloßem Auge kaum. Die Stufe Maximal verkleinert außerdem die Maße, auf 1600 px an der längsten Seite.'],
+        ['Sieht man den Unterschied?', 'Mit den Stufen Leicht und Empfohlen mit bloßem Auge kaum. Die Stufe Maximal verkleinert außerdem die Maße, auf 1600 px an der längsten Seite.'],
         ['Kann ich mehrere Fotos auf einmal komprimieren?', 'Ja. Wähle sie alle aus: Sie werden mit denselben Optionen komprimiert, und du lädst sie zusammen als ZIP herunter.'],
       ],
     },
