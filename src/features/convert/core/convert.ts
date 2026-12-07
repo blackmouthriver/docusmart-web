@@ -1,5 +1,4 @@
 /** Conversiones de imagen y PDF en el navegador (subconjunto de las 17 de la app). */
-import { PDFDocument } from 'pdf-lib'
 import { canvasToBlob, closePdf, extractText, openPdf, renderPage } from '../../../shared/pdf/pdf'
 import { specialImage } from './formats'
 import { DEFAULT_IMAGE_PDF, imagePageLayout, jpegInfo, type ImagePdfOptions } from './imagePdf'
@@ -143,6 +142,8 @@ export async function convertImagePages(file: File, target: ImageTarget, quality
  * y los CMYK pasan por un canvas para que salgan derechos y con los colores correctos.
  */
 export async function imagesToPdf(files: File[], opts: ImagePdfOptions = DEFAULT_IMAGE_PDF): Promise<Uint8Array> {
+  // pdf-lib se pide al crear el PDF, no al abrir el Convertidor (W-169).
+  const { PDFDocument } = await import('pdf-lib')
   const doc = await PDFDocument.create()
   const embedCanvas = async (canvas: HTMLCanvasElement) => {
     flatten(canvas, '#ffffff')

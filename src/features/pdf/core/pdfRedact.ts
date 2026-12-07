@@ -9,8 +9,7 @@
  * W-147.2: sobre la imagen va una capa de texto invisible con las palabras que quedaron fuera de
  * las zonas censuradas, así el resto de la página se sigue pudiendo buscar y copiar.
  */
-import { PDFDocument } from 'pdf-lib'
-import { drawPieces, fontsForText } from '../../../shared/pdf/pdfFonts'
+import type { PDFDocument } from 'pdf-lib'
 import { loadPdf } from '../../security/core/openPdf'
 
 export type Area = { page: number; x: number; y: number; w: number; h: number }
@@ -50,6 +49,8 @@ export function areaFromCorners(page: number, x1: number, y1: number, x2: number
 export async function redactPdf(bytes: ArrayBuffer | Uint8Array, areas: Area[], rasterize: Rasterizer): Promise<Uint8Array> {
   const byPage = groupByPage(areas)
   if (!byPage.size) throw new Error('Marca al menos una zona para censurar.')
+  // pdf-lib se pide al censurar: la pantalla abre sin él (W-169).
+  const { PDFDocument } = await import('pdf-lib')
   const src = await loadPdf(bytes)
   const out = await PDFDocument.create()
   for (const i of src.getPageIndices()) {
@@ -70,6 +71,7 @@ export async function redactPdf(bytes: ArrayBuffer | Uint8Array, areas: Area[], 
 
 /** Texto invisible (transparente) encima de la imagen: se puede buscar y seleccionar, no se ve. */
 async function drawHiddenText(doc: PDFDocument, page: { drawText(text: string, o: object): void }, words: KeptWord[], widthPt: number, heightPt: number) {
+  const { drawPieces, fontsForText } = await import('../../../shared/pdf/pdfFonts')
   const set = await fontsForText(doc, 'sans', [], words.map((w) => w.str).join(' '))
   for (const w of words) {
     const size = Math.max(1, (w.h * heightPt) / 1.2)

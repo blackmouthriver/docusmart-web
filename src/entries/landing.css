@@ -212,6 +212,10 @@ html:not(.fonts-ready) .hero h1 { visibility: hidden; animation: show-late 0s 2s
   box-shadow: 0 0 0 1px rgba(255,255,255,.12) inset, 0 0 0 1px rgba(0,0,0,.6), 0 50px 100px -30px rgba(37,99,235,.55), 0 30px 60px -30px rgba(0,0,0,.8);
 }
 .phone-screen { position: relative; height: 100%; border-radius: 35px; overflow: hidden; background: #EFF4FB; }
+/* La línea de escaneo recorre toda la pantalla con unidades de contenedor: antes se medía con JS
+   al cargar, y esa medida forzaba a calcular el diseño de toda la portada (W-169). */
+#hero-phone .phone-screen { container-type: size; }
+#hero-phone .scanline { --scan-h: 100cqh; }
 .phone-screen img { width: 100%; height: 100%; object-fit: cover; object-position: top; }
 .phone::before { content: ""; position: absolute; top: 20px; left: 50%; width: 22px; height: 22px; margin-left: -11px; border-radius: 50%; background: #05070d; z-index: 2; box-shadow: 0 0 0 2px #1a2036; }
 /* Línea de escaneo: el motivo del ícono de la app */
@@ -589,6 +593,16 @@ details[open] .answer { grid-template-rows: 1fr; }
 .js .reveal.is-in { opacity: 1; transform: none; filter: none; }
 .fonts-ready .hero h1 .word { opacity: 0; transform: translateY(24px); filter: blur(8px); animation: word-in 800ms var(--ease-out) forwards; animation-delay: calc(120ms + var(--i) * 70ms); }
 @keyframes word-in { to { opacity: 1; transform: none; filter: none; } }
+/* W-169: el párrafo del hero es el elemento LCP; se ve desde el primer pintado, sin esperar al JS
+   ni a la animación (antes aparecía ~1,1 s después). */
+.js .hero .hero-lead.reveal { opacity: 1; transform: none; filter: none; transition: none; }
+/* En celular, el desenfoque de las entradas y de las tarjetas flotantes es lo que más cuesta pintar:
+   se anima solo con opacidad y desplazamiento. */
+@media (pointer: coarse) {
+  .js .reveal, .fonts-ready .hero h1 .word { filter: none; }
+  @keyframes word-in { to { opacity: 1; transform: none; } }
+  .float-chip { backdrop-filter: none; -webkit-backdrop-filter: none; }
+}
 
 /* ── Microinteracciones de tarjetas (Funciones y Planes) ──
    Se elevan al pasar el ratón (con `translate`, que no choca con el `transform` de la aparición),
@@ -638,3 +652,4 @@ details[open] .answer { grid-template-rows: 1fr; }
 .tile .timer-note { text-align: center; margin: 14px auto 0; }
 .section.section-flush { padding-top: 0; }
 .faq-title { margin-top: 14px; }
+
