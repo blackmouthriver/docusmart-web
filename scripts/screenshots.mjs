@@ -725,12 +725,15 @@ const heightFor = (h, w) => (typeof h === 'object' ? (h[w] ?? MAX_HEIGHT) : (h ?
 
 /** Captura de un elemento, cortada a `maxHeight` si es muy alto. */
 async function capture(page, target, maxHeight) {
+  // El enlace «Saltar al contenido» aparece cuando recibe el foco y quedaba encima de la herramienta en algunas
+  // capturas: se oculta solo mientras se captura (sin quitar el foco, para no disparar cambios de la herramienta).
+  const style = '.skip-link { display: none !important; }'
   await target.scrollIntoViewIfNeeded()
   const box = await target.boundingBox()
   if (!box) throw new Error('el elemento a capturar no se ve')
-  if (box.height <= maxHeight) return target.screenshot({ animations: 'disabled' })
+  if (box.height <= maxHeight) return target.screenshot({ animations: 'disabled', style })
   const scrollY = await page.evaluate(() => window.scrollY)
-  return page.screenshot({ animations: 'disabled', fullPage: true, clip: { x: box.x, y: box.y + scrollY, width: box.width, height: maxHeight } })
+  return page.screenshot({ animations: 'disabled', style, fullPage: true, clip: { x: box.x, y: box.y + scrollY, width: box.width, height: maxHeight } })
 }
 
 const [onlyTool, onlyLangs] = process.argv.slice(2)
