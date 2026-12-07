@@ -308,7 +308,7 @@ export default {
       short: 'Treu la contrasenya d’un PDF',
       steps: [
         'Tria el PDF protegit.',
-        'Escriu-ne la contrasenya. Si s’obre sense contrasenya però no deixa imprimir o copiar, deixa-la buida.',
+        "Si el PDF demana contrasenya, escriu-la. Si només té restriccions d’imprimir o copiar, no cal.",
         'Prem "Desbloquejar PDF" i es baixa una còpia sense contrasenya.',
       ],
       faq: [
@@ -674,11 +674,11 @@ export default {
       howTo: "Com comparar dos textos en 3 passos",
       lead: "Troba què ha canviat entre dues versions d'un contracte, un treball o un correu, amb el que s'ha afegit i esborrat marcat al seu lloc, sense que els teus textos surtin del teu dispositiu.",
       short: "El que s'ha afegit i esborrat, marcat",
-      steps: ["Enganxa el text original a l'esquerra i el modificat a la dreta (o obre dos fitxers .txt).", "Tria comparar per paraules o per línies i, si vols, ignorar majúscules o espais.", "Prem \"Comparar textos\": el que s'ha esborrat apareix ratllat en vermell i el que s'ha afegit, en verd."],
+      steps: ["Enganxa el text original a l’esquerra i el modificat a la dreta (o obre els fitxers: .txt, Word o PDF amb text).", "Tria comparar per paraules o per línies i, si vols, ignorar majúscules o espais.", "Prem \"Comparar textos\": el que s'ha esborrat apareix ratllat en vermell i el que s'ha afegit, en verd."],
       faq: [
         ["Per paraules o per línies?", "Per paraules mostra exactament quines paraules han canviat dins d'una frase; és el millor per a textos i documents. Per línies serveix per a llistes, dades o codi."],
         ["Què vol dir el percentatge de semblança?", "És la proporció de paraules que els dos textos tenen en comú. 100 % és idèntic; com més baix, més canvis hi ha."],
-        ["Puc comparar PDF o Word?", "Per a PDF fes servir Comparar PDF, que llegeix el text dels dos fitxers. Des de Word pots copiar el text i enganxar-lo aquí."],
+        ["Puc comparar PDF o Word?", "Sí: amb Obrir fitxer carregues un Word (.docx) o un PDF amb text a cada costat. Per a PDF també tens Comparar PDF, que et diu a quina pàgina és cada canvi."],
         ["Puc desar les diferències?", "Sí. \"Copiar diferències\" copia el resultat amb el que s'ha esborrat entre [- -] i el que s'ha afegit entre {+ +}, per enganxar-lo en un correu o un document."],
         ["Els meus textos s'envien a algun servidor?", "No. La comparació es fa al teu navegador: els textos no surten mai del teu dispositiu."],
       ],
@@ -744,8 +744,8 @@ export default {
       steps: ["Tria el PDF.", "Prem \"Convertir\".", "Descarrega el .pptx: cada pàgina és una diapositiva que pots presentar, reordenar o completar al PowerPoint."],
       faq: [
         ["Puc editar el text al PowerPoint?", "No directament: cada pàgina s'hi posa com a imatge perquè es vegi idèntica al PDF. Hi pots afegir a sobre quadres de text, notes o diapositives noves."],
-        ["Funciona a Google Slides i Keynote?", "Sí. El fitxer .pptx s'obre a PowerPoint, Google Slides, Keynote i LibreOffice Impress."],
-        ["De quina mida són les diapositives?", "Del mateix format que la primera pàgina del PDF: horitzontal si el PDF és horitzontal, vertical si és vertical."],
+        ["Funciona a Google Slides?", "Sí. El fitxer .pptx s’obre a PowerPoint, Google Slides i LibreOffice Impress."],
+        ["De quina mida són les diapositives?", "Amb la forma de les pàgines del PDF: horitzontal si el PDF és horitzontal i vertical si és vertical. Si hi ha pàgines de formes diferents, mana la que més es repeteix i les altres queden centrades, sense deformar-se."],
         ["Els meus fitxers es pugen a internet?", "No. La conversió es fa dins del teu navegador."],
       ],
     },

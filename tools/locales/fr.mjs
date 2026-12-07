@@ -308,7 +308,7 @@ export default {
       short: "Retire le mot de passe d'un PDF",
       steps: [
         'Choisissez le PDF protégé.',
-        'Saisissez son mot de passe. S’il s’ouvre sans mot de passe mais empêche l’impression ou la copie, laissez le champ vide.',
+        "Si le PDF demande un mot de passe, saisissez-le. S’il n’a que des restrictions d’impression ou de copie, ce n’est pas nécessaire.",
         'Appuyez sur « Déverrouiller le PDF » et une copie sans mot de passe se télécharge.',
       ],
       faq: [
@@ -674,11 +674,11 @@ export default {
       howTo: "Comment comparer deux textes en 3 étapes",
       lead: "Trouvez ce qui a changé entre deux versions d'un contrat, d'un devoir ou d'un e-mail, avec les ajouts et les suppressions marqués sur place, sans que vos textes quittent votre appareil.",
       short: "Ajouts et suppressions, mis en évidence",
-      steps: ["Collez le texte original à gauche et le texte modifié à droite (ou ouvrez deux fichiers .txt).", "Choisissez de comparer par mots ou par lignes et, si vous le souhaitez, d'ignorer la casse ou les espaces.", "Appuyez sur «Comparer les textes» : les suppressions apparaissent barrées en rouge et les ajouts en vert."],
+      steps: ["Collez le texte original à gauche et le texte modifié à droite (ou ouvrez les fichiers : .txt, Word ou PDF avec du texte).", "Choisissez de comparer par mots ou par lignes et, si vous le souhaitez, d'ignorer la casse ou les espaces.", "Appuyez sur «Comparer les textes» : les suppressions apparaissent barrées en rouge et les ajouts en vert."],
       faq: [
         ["Par mots ou par lignes ?", "Par mots montre exactement quels mots ont changé dans une phrase ; c'est l'idéal pour les textes et documents. Par lignes convient aux listes, aux données ou au code."],
         ["Que signifie le pourcentage de similarité ?", "C'est la proportion de mots que les deux textes ont en commun. 100 % signifie identique ; plus il est bas, plus il y a de modifications."],
-        ["Puis-je comparer des PDF ou des fichiers Word ?", "Pour les PDF, utilisez Comparer des PDF, qui lit le texte des deux fichiers. Depuis Word, vous pouvez copier le texte et le coller ici."],
+        ["Puis-je comparer des PDF ou des fichiers Word ?", "Oui : avec Ouvrir un fichier, vous chargez un Word (.docx) ou un PDF contenant du texte de chaque côté. Pour les PDF, il y a aussi Comparer des PDF, qui indique à quelle page se trouve chaque modification."],
         ["Puis-je enregistrer les différences ?", "Oui. «Copier les différences» copie le résultat avec les suppressions entre [- -] et les ajouts entre {+ +}, à coller dans un e-mail ou un document."],
         ["Mes textes sont-ils envoyés à un serveur ?", "Non. La comparaison se fait dans votre navigateur : vos textes ne quittent jamais votre appareil."],
       ],
@@ -744,8 +744,8 @@ export default {
       steps: ["Choisissez le PDF.", "Appuyez sur «Convertir».", "Téléchargez le .pptx : chaque page est une diapositive que vous pouvez présenter, réorganiser ou compléter dans PowerPoint."],
       faq: [
         ["Puis-je modifier le texte dans PowerPoint ?", "Pas directement : chaque page est placée en image pour rester identique au PDF. Vous pouvez ajouter par-dessus des zones de texte, des notes ou de nouvelles diapositives."],
-        ["Est-ce compatible avec Google Slides et Keynote ?", "Oui. Le fichier .pptx s'ouvre dans PowerPoint, Google Slides, Keynote et LibreOffice Impress."],
-        ["Quelle est la taille des diapositives ?", "Le même format que la première page du PDF : paysage si le PDF est en paysage, portrait s'il est en portrait."],
+        ["Est-ce que ça fonctionne dans Google Slides ?", "Oui. Le fichier .pptx s’ouvre dans PowerPoint, Google Slides et LibreOffice Impress."],
+        ["Quelle est la taille des diapositives ?", "Elles prennent la forme des pages du PDF : paysage si le PDF est en paysage, portrait s’il est en portrait. Si les pages ont des formes différentes, c’est la plus fréquente qui l’emporte et les autres sont centrées, sans être déformées."],
         ["Mes fichiers sont-ils envoyés sur internet ?", "Non. La conversion se fait dans votre navigateur."],
       ],
     },

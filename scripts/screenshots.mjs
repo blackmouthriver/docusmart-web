@@ -23,6 +23,7 @@ import { LANGS, pagePath } from '../tools/locales/index.mjs'
 import { pages } from '../tools/pages.mjs'
 import { SHOT_WIDTHS, SHOTS } from '../tools/guide-shots.mjs'
 import { sampleCsv, samplePptx, sampleText } from './sample-texts.mjs'
+import { lote6Sample } from './sample-lote6.mjs'
 import { buildExif, jpegWithMeta } from '../tests/shared/metaFixtures.ts'
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..')
@@ -418,20 +419,11 @@ async function portraitPhoto(page) {
   return Buffer.from(b64, 'base64')
 }
 
-/** Informe de ejemplo para Resumir PDF (inventado). */
-const SAMPLE_REPORT = [
-  'Informe de gestión del primer semestre. Durante el primer semestre, la biblioteca municipal atendió a 18.400 visitantes, un 22 % más que en el mismo periodo del año anterior. El crecimiento se concentró en los fines de semana y en las actividades para niños.',
-  'El programa de lectura en familia fue la actividad con más asistencia. Se realizaron 48 sesiones, con un promedio de 35 participantes por sesión. Los padres valoraron sobre todo los horarios de los sábados en la mañana.',
-  'La sala de computadores se usó principalmente para tareas escolares y búsqueda de empleo. Los usuarios pidieron más equipos y una conexión a internet más rápida. Por eso, el informe recomienda ampliar la sala con diez equipos nuevos durante el segundo semestre.',
-  'El préstamo de libros aumentó un 15 %. Los libros más pedidos fueron las novelas juveniles y los textos de apoyo para el colegio. En cambio, el préstamo de revistas siguió bajando, por lo que se propone reemplazar parte de las suscripciones por libros digitales.',
-  'En cuanto al presupuesto, se ejecutó el 47 % de lo asignado para el año. Los mayores gastos fueron la compra de libros nuevos y el mantenimiento del edificio. El informe concluye que la biblioteca va por buen camino y que la prioridad del segundo semestre debe ser la sala de computadores.',
-].join('\n\n')
-
-/** Dos versiones de una cláusula de arriendo (inventadas) para Comparar textos. */
-const SAMPLE_CLAUSE = [
-  'Cláusula quinta. El arrendatario pagará el canon mensual dentro de los treinta días siguientes a la entrega de la factura. Si el pago se retrasa, se cobrará un interés de mora del 1 % mensual.',
-  'Cláusula quinta. El arrendatario pagará el canon mensual dentro de los sesenta días siguientes a la entrega de la factura electrónica. Si el pago se retrasa, se cobrará un interés de mora del 1,5 % mensual.',
-]
+/** Muestras del lote 6 en el idioma de la guía (scripts/sample-lote6.mjs): informe, cláusula, marca de agua y clips. */
+function lote6Files(lang) {
+  const t = lote6Sample(lang)
+  return { report: t.report, clause: t.clause, watermark: t.watermark, clips: t.clips }
+}
 
 /* ───────────── Lote 5: Word, Excel, formulario, QR y ZIP de muestra (datos inventados) ───────────── */
 
@@ -791,10 +783,9 @@ try {
   for (const loc of langs) office[loc.lang] = { docx: sampleDocx(loc.lang), xlsx: sampleXlsx(loc.lang), form: await sampleFormPdf(loc.lang) }
   files.qr = await QRCode.toBuffer('https://docusmart.online', { width: 400, margin: 2 })
   files.zip = sampleZip(files)
-  // Lote 6: retrato ilustrado (no es una persona real), informe y cláusula inventados.
+  // Lote 6: retrato ilustrado (no es una persona real); el informe, la cláusula, la marca de agua y los
+  // nombres de los clips van en el idioma de la guía (W-177, lote6Files).
   files.portrait = await portraitPhoto(helper)
-  files.report = SAMPLE_REPORT
-  files.clause = SAMPLE_CLAUSE
   for (const [w, width] of Object.entries(SHOT_WIDTHS)) {
     const context = await browser.newContext({
       viewport: { width, height: w === 'movil' ? 844 : 900 },
@@ -813,7 +804,7 @@ try {
     })
     for (const loc of langs) {
       // Las muestras de texto van en el idioma de la guía.
-      const local = { ...files, ...office[loc.lang], formName: officeSample(loc.lang).formName, csv: Buffer.from(sampleCsv(loc.lang), 'utf8'), text: sampleText(loc.lang, SAMPLE_TEXT), pptx: samplePptx(loc.lang, files.pptx) }
+      const local = { ...files, ...office[loc.lang], formName: officeSample(loc.lang).formName, csv: Buffer.from(sampleCsv(loc.lang), 'utf8'), text: sampleText(loc.lang, SAMPLE_TEXT), pptx: samplePptx(loc.lang, files.pptx), ...lote6Files(loc.lang) }
       for (const shot of shots) {
         const tool = pages.find((p) => p.slug === shot.tool)
         const page = await context.newPage()
