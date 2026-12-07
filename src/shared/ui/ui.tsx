@@ -1,5 +1,6 @@
 import { useContext, useEffect, useRef, useState, type ReactNode } from 'react'
 import { checkFile, expectFromAccept, problemMessage } from '../files/sniff'
+import { bigFileThreshold, isOutOfMemory } from '../files/limits'
 import { Icon, type IconName } from './Icon'
 import { formatBytes, isOwnBlobUrl, kindOf } from '../files/files'
 import { fileThumb, thumbKind } from '../files/fileThumb'
@@ -72,9 +73,13 @@ export function DropZone({
   const input = useRef<HTMLInputElement>(null)
   const [over, setOver] = useState(false)
   const [rejected, setRejected] = useState<string[]>([])
+  // W-172: aviso (no bloquea) si un archivo es tan grande que puede tardar o cerrar la pestaña.
+  const [big, setBig] = useState<string | null>(null)
   const expect = check ? expectFromAccept(accept) : null
   /** Entrega los archivos que sirven y anota los que no. */
   const deliver = async (files: File[]) => {
+    const huge = files.find((f) => f.size > bigFileThreshold())
+    setBig(huge ? tr('files.bigWarning', { name: huge.name, size: formatBytes(huge.size) }) : null)
     if (!expect) return (reportFiles(files), rememberScreenFiles(files), onFiles(files))
     const problems = await Promise.all(files.map((f) => checkFile(f, expect)))
     const bad = files.flatMap((f, i) => (problems[i] ? [`${f.name}: ${problemMessage(problems[i])}`] : []))
@@ -136,6 +141,7 @@ export function DropZone({
         }}
       />
     </div>
+    {big && <Notice kind="info">{big}</Notice>}
     {rejected.length > 0 && (
       <Notice kind="error">
         {rejected.length === 1 ? rejected[0] : (
@@ -321,5 +327,8 @@ export function errorMessage(e: unknown): string {
   if (/file is empty|zero bytes/i.test(msg)) return shown('pdf-danado', tr('err.emptyFile'))
   if (/encrypt/i.test(msg) || /password/i.test(msg)) return shown('pdf-protegido', tr('err.lockedPdf'))
   if (/Invalid PDF|No PDF header|InvalidPDF/i.test(msg)) return shown('pdf-danado', tr('err.invalidPdf'))
+  // W-172: un archivo que no cabe en memoria o el navegador sin memoria, con su propio mensaje.
+  if (e instanceof Error && e.name === 'TooBigError') return shown(null, tr('err.tooBig'))
+  if (isOutOfMemory(e)) return shown(null, tr('err.memory'))
   return shown(null, tr('err.generic'))
 }

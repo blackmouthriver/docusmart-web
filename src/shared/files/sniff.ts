@@ -1,4 +1,5 @@
 import { tr } from '../i18n/translate'
+import { tooManyPixels } from './limits'
 
 /**
  * Qué es un archivo según sus primeros bytes (la "firma" del formato), sin abrirlo entero: así se
@@ -48,7 +49,7 @@ function isSvgText(text: string): boolean {
 const IMAGE: ReadonlySet<Sniffed> = new Set(['jpeg', 'png', 'gif', 'webp', 'bmp', 'tiff', 'heif', 'avif', 'svg'])
 
 /** Problema de un archivo para lo que se espera de él: vacío, no es de ese tipo, o null si sirve. */
-export type FileProblem = 'empty' | 'notPdf' | 'notImage'
+export type FileProblem = 'empty' | 'notPdf' | 'notImage' | 'tooManyPixels'
 /** Qué se espera: PDF, imagen, cualquiera de los dos, o cualquier archivo de los tipos aceptados (solo se revisa que no esté vacío). */
 export type Expect = 'pdf' | 'image' | 'pdfOrImage' | 'any'
 
@@ -57,21 +58,24 @@ export function problemOf(size: number, head: Uint8Array, expect: Expect, name =
   if (expect === 'any') return null
   const kind = sniff(head)
   if (expect === 'pdf') return kind === 'pdf' ? null : 'notPdf'
+  // W-172: una imagen de más de ~268 Mpx cerraría la pestaña al decodificarla.
+  if (IMAGE.has(kind) && tooManyPixels(head)) return 'tooManyPixels'
   if (expect === 'image') return IMAGE.has(kind) ? null : 'notImage'
   if (kind === 'pdf' || IMAGE.has(kind)) return null
   return /\.pdf$/i.test(name) ? 'notPdf' : 'notImage'
 }
 
-/** Lo mismo leyendo solo el primer KB del archivo. */
+/** Lo mismo leyendo solo el principio del archivo (256 KB: en un JPEG el tamaño puede venir tras un EXIF largo). */
 export async function checkFile(file: Blob & { name?: string }, expect: Expect): Promise<FileProblem | null> {
   if (file.size === 0) return 'empty'
   if (expect === 'any') return null
-  return problemOf(file.size, new Uint8Array(await file.slice(0, 1024).arrayBuffer()), expect, file.name)
+  return problemOf(file.size, new Uint8Array(await file.slice(0, 256 * 1024).arrayBuffer()), expect, file.name)
 }
 
 /** El mensaje para mostrar de cada problema. */
 export function problemMessage(p: FileProblem): string {
   if (p === 'empty') return tr('err.emptyFile')
+  if (p === 'tooManyPixels') return tr('err.tooManyPixels')
   return p === 'notPdf' ? tr('err.invalidPdf') : tr('libErr.imageOpen')
 }
 

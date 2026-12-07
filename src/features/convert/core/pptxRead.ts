@@ -4,7 +4,8 @@
  * los marcadores, tamaños, viñetas y colores del tema), imágenes PNG/JPG, formas, tablas y
  * grupos. Lo que no se puede dibujar (gráficos, SmartArt, EMF) se cuenta para avisar.
  */
-import { strFromU8, unzipSync } from 'fflate'
+import { strFromU8 } from 'fflate'
+import { TooBigError, unzipLimited } from '../../../shared/files/limits'
 import { child, children, find, parseXml, path, type XNode } from './xml'
 
 export type PRun = { text: string; size: number; bold: boolean; italic: boolean; underline: boolean; color: string }
@@ -405,8 +406,10 @@ function background(parts: Array<Part | undefined>, ctx: Ctx): { color: string; 
 export function readPptx(bytes: Uint8Array): PDeck {
   let files: Record<string, Uint8Array>
   try {
-    files = unzipSync(bytes)
-  } catch {
+    // Con topes (W-172): un archivo que declara gigabytes se corta antes de llenar la memoria.
+    files = unzipLimited(bytes)
+  } catch (e) {
+    if (e instanceof TooBigError) throw e
     throw new PptxError()
   }
   if (!files['ppt/presentation.xml']) throw new PptxError()

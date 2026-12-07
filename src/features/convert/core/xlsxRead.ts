@@ -3,7 +3,8 @@
  * read-excel-file, conserva el formato de número de cada celda (porcentaje, moneda, decimales) y
  * sabe qué hojas están ocultas, para no imprimirlas.
  */
-import { strFromU8, unzipSync } from 'fflate'
+import { strFromU8 } from 'fflate'
+import { TooBigError, unzipLimited } from '../../../shared/files/limits'
 import { child, children, parseXml, type XNode } from './xml'
 import { formatParts, type SheetData } from './officeModels'
 
@@ -44,8 +45,10 @@ export class XlsxError extends Error {}
 export function readXlsx(bytes: Uint8Array): SheetData[] {
   let files: Record<string, Uint8Array>
   try {
-    files = unzipSync(bytes)
-  } catch {
+    // Con topes (W-172): un archivo que declara gigabytes se corta antes de llenar la memoria.
+    files = unzipLimited(bytes)
+  } catch (e) {
+    if (e instanceof TooBigError) throw e
     throw new XlsxError('zip')
   }
   const read = (p: string) => (files[p] ? parseXml(strFromU8(files[p])) : undefined)
