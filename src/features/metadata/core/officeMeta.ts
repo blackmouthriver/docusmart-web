@@ -3,7 +3,8 @@
  * documento (autor, última persona que lo modificó, fechas, empresa, plantilla, tiempo de
  * edición) y las propiedades personalizadas. El contenido del documento no se toca.
  */
-import { strFromU8, strToU8, unzipSync, zipSync, type Zippable } from 'fflate'
+import { strFromU8, strToU8, zipSync, type Zippable } from 'fflate'
+import { TooBigError, unzipLimited } from '../../../shared/files/limits'
 import { MetaError, type MetaField, type MetaKey } from './types'
 
 const CORE = 'docProps/core.xml'
@@ -46,11 +47,12 @@ export function isOfficeZip(files: Record<string, Uint8Array>): boolean {
 
 function unzip(bytes: Uint8Array): Record<string, Uint8Array> {
   try {
-    const files = unzipSync(bytes)
+    // Con topes (W-172): una "ZIP bomba" se corta antes de llenar la memoria.
+    const files = unzipLimited(bytes)
     if (!isOfficeZip(files)) throw new MetaError('unsupported')
     return files
   } catch (e) {
-    throw e instanceof MetaError ? e : new MetaError('damaged')
+    throw e instanceof MetaError || e instanceof TooBigError ? e : new MetaError('damaged')
   }
 }
 

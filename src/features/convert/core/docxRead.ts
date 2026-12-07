@@ -6,7 +6,8 @@
  * anchos de tabla, celdas combinadas y sombreadas, el tamaño de las imágenes y los cuadros de
  * texto. Lo que no se puede dibujar (gráficos, imágenes EMF/SVG) se cuenta en `skippedImages`.
  */
-import { strFromU8, unzipSync } from 'fflate'
+import { strFromU8 } from 'fflate'
+import { TooBigError, unzipLimited } from '../../../shared/files/limits'
 import type { FontFamily } from '../../../shared/pdf/pdfFonts'
 import { child, children, find, parseXml, path, type XNode } from './xml'
 import { imageSize } from './officeModels'
@@ -169,8 +170,10 @@ export function bulletChar(text: string): string {
 export function readDocx(bytes: Uint8Array): DocxDoc {
   let files: Record<string, Uint8Array>
   try {
-    files = unzipSync(bytes)
-  } catch {
+    // Con topes (W-172): un archivo que declara gigabytes se corta antes de llenar la memoria.
+    files = unzipLimited(bytes)
+  } catch (e) {
+    if (e instanceof TooBigError) throw e
     throw new DocxError('old')
   }
   const xml = (name: string) => (files[name] ? parseXml(strFromU8(files[name])) : undefined)

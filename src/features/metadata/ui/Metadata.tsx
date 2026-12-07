@@ -8,12 +8,16 @@ import { bundleFiles, resultFile } from '../../../shared/files/share'
 import { track } from '../../../shared/platform/analytics'
 import { tr } from '../../../shared/i18n/translate'
 import type { MessageKey } from '../../../shared/i18n/messages/es'
+import { TooBigError, isOutOfMemory } from '../../../shared/files/limits'
 import { HIDDEN_KEYS, META_ACCEPT, MetaError, cleanFileName, isKept, leftovers, readMetadataFile, stripMetadataFile, type MetaField } from '../core/metadata'
 
 type Item = { file: File; fields?: MetaField[]; error?: string }
 type Done = { file: File; before: MetaField[]; after: MetaField[]; hidden: boolean }
 
-const errorText = (e: unknown) => tr(e instanceof MetaError ? (e.reason === 'empty' ? 'err.emptyFile' : (`meta.err.${e.reason}` as MessageKey)) : 'meta.err.damaged')
+const errorText = (e: unknown) =>
+  e instanceof TooBigError || isOutOfMemory(e)
+    ? tr(e instanceof TooBigError ? 'err.tooBig' : 'err.memory')
+    : tr(e instanceof MetaError ? (e.reason === 'empty' ? 'err.emptyFile' : (`meta.err.${e.reason}` as MessageKey)) : 'meta.err.damaged')
 
 export function MetadataScreen() {
   return (
