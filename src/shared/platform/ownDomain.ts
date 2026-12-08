@@ -14,7 +14,13 @@ export function ownDomainUrl(loc: Pick<Location, 'hostname' | 'pathname' | 'sear
   if (!FIREBASE_HOSTS.test(loc.hostname)) return null
   // Las rutas internas de Firebase (/__/…) quedan donde están.
   if (loc.pathname.startsWith('/__/')) return null
-  return OWN_ORIGIN + loc.pathname + loc.search + loc.hash
+  // Se arma sobre el origen propio y solo se cambian la ruta, la consulta y el ancla: así el destino nunca puede
+  // ser otro sitio, aunque la ruta empiece con «//».
+  const url = new URL(OWN_ORIGIN)
+  url.pathname = loc.pathname
+  url.search = loc.search
+  url.hash = loc.hash
+  return url.origin === OWN_ORIGIN ? url.href : null
 }
 
 if (typeof location !== 'undefined') {
