@@ -44,7 +44,7 @@ test('Crear código QR: la descarga principal dice PNG y va antes que los otros 
   await page.goto('/app/#/qr/crear')
   await page.getByRole('radio', { name: 'WhatsApp' }).click()
   await page.getByLabel('Teléfono').fill('300 123 4567')
-  await page.getByRole('button', { name: 'Generar QR' }).click()
+  await page.getByRole('button', { name: 'Crear QR' }).click()
   const png = page.getByRole('button', { name: 'Descargar PNG', exact: true })
   const svg = page.getByRole('button', { name: 'Descargar SVG', exact: true })
   await expect(png).toBeVisible()

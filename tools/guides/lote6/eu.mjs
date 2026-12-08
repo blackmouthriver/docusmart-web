@@ -332,7 +332,7 @@ export default {
         {
           h2: "Urratsez urrats",
           body: [
-            "Ireki [Bideoak elkartu](/unir-videos) eta sakatu **Aukeratu bideoak** bi edo gehiago hautatzeko: MP4, MOV edo WebM. Bakoitza zerrendan agertzen da, bere izenarekin eta pisuarekin. Beste batzuk gehitzeko, erabili **Gehitu fitxategi gehiago**.",
+            "Ireki [Bideoak elkartu](/unir-videos) eta sakatu **Aukeratu edo arrastatu bideoak** bi edo gehiago hautatzeko: MP4, MOV edo WebM. Bakoitza zerrendan agertzen da, bere izenarekin eta pisuarekin. Beste batzuk gehitzeko, erabili **Gehitu fitxategi gehiago**.",
             "Ordenatu igotzeko eta jaisteko geziekin, irudian bezala: zerrendako lehena bideoaren hasiera da. X-arekin bat kentzen duzu zerrendatik.",
             "Sakatu **Bideoak elkartu**. Amaitzean **Prest** ikusiko duzu, emaitza berrikusteko erreproduzitzaile batekin, **Deskargatu** botoiarekin deskargatu aurretik.",
           ],

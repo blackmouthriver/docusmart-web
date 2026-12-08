@@ -332,7 +332,7 @@ export default {
         {
           h2: 'Passo a passo',
           body: [
-            'Abra o [Juntar vídeos](/unir-videos) e toque em **Escolha os vídeos** para selecionar dois ou mais: MP4, MOV ou WebM. Cada um aparece na lista com o nome e o peso. Para incluir outros, use **Adicionar mais arquivos**.',
+            'Abra o [Juntar vídeos](/unir-videos) e toque em **Escolha ou arraste os vídeos** para selecionar dois ou mais: MP4, MOV ou WebM. Cada um aparece na lista com o nome e o peso. Para incluir outros, use **Adicionar mais arquivos**.',
             'Ordene-os com as setas de subir e descer, como na imagem: o primeiro da lista é o começo do vídeo. Com o X você tira um da lista.',
             'Toque em **Juntar vídeos**. Ao terminar, você verá **Pronto**, com um player para conferir o resultado antes de baixá-lo com **Baixar**.',
           ],

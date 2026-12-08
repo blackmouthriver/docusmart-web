@@ -59,10 +59,10 @@ test('unir: solo algunas páginas de cada PDF @movil', async ({ page }) => {
   await page.getByRole('textbox', { name: /#1 a\.pdf/ }).fill('4, 1-2')
   await page.getByRole('textbox', { name: /#2 b\.pdf/ }).fill('9')
   await expect(page.getByText('Rango no válido para un PDF de 3 páginas.')).toBeVisible()
-  await expect(page.getByRole('button', { name: 'Unir 2 PDFs' })).toBeDisabled()
+  await expect(page.getByRole('button', { name: 'Unir 2 PDF' })).toBeDisabled()
   await page.getByRole('textbox', { name: /#2 b\.pdf/ }).fill('3')
   await expect(page.locator('.file-item').first()).toContainText('3 de 5 págs.')
-  await page.getByRole('button', { name: 'Unir 2 PDFs' }).click()
+  await page.getByRole('button', { name: 'Unir 2 PDF' }).click()
   // Las páginas elegidas se ordenan de menor a mayor.
   expect(await texts((await save(page)).bytes)).toEqual(['A1', 'A2', 'A4', 'B3'])
 })

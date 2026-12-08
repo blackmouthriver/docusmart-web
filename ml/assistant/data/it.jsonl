@@ -854,19 +854,19 @@
 {"text":"copiare tutto il testo di un pdf","intent":"tool:pdf-a-texto","source":"base","split":"train"}
 {"text":"salvare un pdf come txt","intent":"tool:pdf-a-texto","source":"base","split":"train"}
 {"text":"Creare e leggere codici QR","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
-{"text":"Genera e scansiona QR","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
+{"text":"Crea e scansiona QR","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
 {"text":"Come creare un codice QR in 3 passi","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
-{"text":"Genera codici QR per link, testo, Wi-Fi, contatti, WhatsApp, eventi e altro; proteggili con password e leggili con la fotocamera o da un’immagine. Gratis e senza registrazione.","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
+{"text":"Crea codici QR per link, testo, Wi-Fi, contatti, WhatsApp, eventi e altro; proteggili con password e leggili con la fotocamera o da un’immagine. Gratis e senza registrazione.","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
 {"text":"fare un qr per il mio negozio","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
 {"text":"qr per un link o un menù","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
 {"text":"qr con la password del wifi","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
-{"text":"Riordinare pagine PDF","intent":"tool:ordenar-paginas-pdf","source":"base","split":"train"}
+{"text":"Riordinare le pagine di un PDF","intent":"tool:ordenar-paginas-pdf","source":"base","split":"train"}
 {"text":"Cambia l’ordine delle pagine","intent":"tool:ordenar-paginas-pdf","source":"base","split":"train"}
 {"text":"Come riordinare le pagine di un PDF in 3 passaggi","intent":"tool:ordenar-paginas-pdf","source":"base","split":"train"}
 {"text":"Cambia l’ordine delle pagine di un PDF ed elimina quelle in più, con un’anteprima di ogni pagina. Gratis, senza registrazione e senza caricare il documento.","intent":"tool:ordenar-paginas-pdf","source":"base","split":"train"}
 {"text":"cambiare l'ordine dei fogli di un pdf","intent":"tool:ordenar-paginas-pdf","source":"base","split":"train"}
 {"text":"rimettere le pagine del pdf in sequenza","intent":"tool:ordenar-paginas-pdf","source":"base","split":"train"}
-{"text":"Numerare pagine PDF","intent":"tool:numerar-paginas-pdf","source":"base","split":"train"}
+{"text":"Numerare le pagine di un PDF","intent":"tool:numerar-paginas-pdf","source":"base","split":"train"}
 {"text":"Aggiungi i numeri di pagina","intent":"tool:numerar-paginas-pdf","source":"base","split":"train"}
 {"text":"Come numerare le pagine di un PDF in 3 passaggi","intent":"tool:numerar-paginas-pdf","source":"base","split":"train"}
 {"text":"Aggiungi i numeri di pagina a un PDF: in alto o in basso, di lato o al centro, come \"1\", \"1 / 10\" o \"Pagina 1 di 10\". Gratis, senza registrazione e senza caricare il file.","intent":"tool:numerar-paginas-pdf","source":"base","split":"train"}

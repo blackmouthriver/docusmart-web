@@ -95,7 +95,7 @@ const INPUT: Record<string, number> = { 'escanear-documento': 1 }
 const SIN_ARCHIVO: Record<string, (page: Page, host: Locator) => Promise<void>> = {
   'crear-codigo-qr': async (page, h) => {
     await page.getByPlaceholder('https://docusmart.online').first().fill('https://docusmart.online/guias')
-    await byName(h, 'Generar QR').click()
+    await byName(h, 'Crear QR').click()
   },
 }
 
@@ -160,7 +160,7 @@ for (const tool of pages) {
       await page.waitForTimeout(2500)
       if (PREP[tool.slug]) await PREP[tool.slug](page, host)
       if (SIN_ARCHIVO[tool.slug]) {
-        result.boton = 'Generar QR'
+        result.boton = 'Crear QR'
         await SIN_ARCHIVO[tool.slug](page, host)
       } else if (tool.slug !== 'leer-codigo-qr') {
         const go = primary(host)

@@ -740,7 +740,7 @@
 {"text":"o pdf fica preto ou dá erro","intent":"tool:reparar-pdf","source":"base","split":"train"}
 {"text":"consertar um pdf corrompido","intent":"tool:reparar-pdf","source":"base","split":"train"}
 {"text":"PDF para PDF/A","intent":"tool:pdf-a-pdfa","source":"base","split":"train"}
-{"text":"Formato de arquivamento de longo prazo","intent":"tool:pdf-a-pdfa","source":"base","split":"train"}
+{"text":"Para arquivar documentos a longo prazo","intent":"tool:pdf-a-pdfa","source":"base","split":"train"}
 {"text":"Como converter um PDF para PDF/A em 3 passos","intent":"tool:pdf-a-pdfa","source":"base","split":"train"}
 {"text":"Converta um PDF para o formato de arquivamento PDF/A-2b exigido por órgãos públicos, tribunais e universidades: fontes e cores incluídas. Grátis, sem cadastro e sem enviar o arquivo.","intent":"tool:pdf-a-pdfa","source":"base","split":"train"}
 {"text":"o tribunal pede pdf/a","intent":"tool:pdf-a-pdfa","source":"base","split":"train"}
@@ -847,19 +847,19 @@
 {"text":"copiar todo o texto de um pdf","intent":"tool:pdf-a-texto","source":"base","split":"train"}
 {"text":"salvar um pdf como txt","intent":"tool:pdf-a-texto","source":"base","split":"train"}
 {"text":"Criar e ler códigos QR","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
-{"text":"Gere e leia QR","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
+{"text":"Crie e leia QR","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
 {"text":"Como criar um código QR em 3 passos","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
-{"text":"Gere códigos QR para links, texto, Wi-Fi, contatos, WhatsApp, eventos e mais; proteja-os com senha e leia-os com a câmera ou de uma imagem. Grátis e sem cadastro.","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
+{"text":"Crie códigos QR para links, texto, Wi-Fi, contatos, WhatsApp, eventos e mais; proteja-os com senha e leia-os com a câmera ou de uma imagem. Grátis e sem cadastro.","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
 {"text":"fazer um qr para minha loja","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
 {"text":"qr para um link ou cardápio","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
 {"text":"qr com a senha do wi-fi","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
-{"text":"Organizar páginas PDF","intent":"tool:ordenar-paginas-pdf","source":"base","split":"train"}
+{"text":"Organizar páginas de um PDF","intent":"tool:ordenar-paginas-pdf","source":"base","split":"train"}
 {"text":"Mude a ordem das páginas","intent":"tool:ordenar-paginas-pdf","source":"base","split":"train"}
 {"text":"Como organizar as páginas de um PDF em 3 passos","intent":"tool:ordenar-paginas-pdf","source":"base","split":"train"}
 {"text":"Mude a ordem das páginas de um PDF e remova as que sobram, vendo cada página. Grátis, sem cadastro e sem enviar o documento.","intent":"tool:ordenar-paginas-pdf","source":"base","split":"train"}
 {"text":"trocar as folhas de lugar no pdf","intent":"tool:ordenar-paginas-pdf","source":"base","split":"train"}
 {"text":"colocar as páginas do pdf em outra sequência","intent":"tool:ordenar-paginas-pdf","source":"base","split":"train"}
-{"text":"Numerar páginas PDF","intent":"tool:numerar-paginas-pdf","source":"base","split":"train"}
+{"text":"Numerar páginas de um PDF","intent":"tool:numerar-paginas-pdf","source":"base","split":"train"}
 {"text":"Adicione números de página","intent":"tool:numerar-paginas-pdf","source":"base","split":"train"}
 {"text":"Como numerar as páginas de um PDF em 3 passos","intent":"tool:numerar-paginas-pdf","source":"base","split":"train"}
 {"text":"Adicione números de página a um PDF: em cima ou embaixo, de um lado ou no centro, como \"1\", \"1 / 10\" ou \"Página 1 de 10\". Grátis, sem cadastro e sem enviar o arquivo.","intent":"tool:numerar-paginas-pdf","source":"base","split":"train"}

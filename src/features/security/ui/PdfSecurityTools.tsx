@@ -26,7 +26,7 @@ function friendly(e: unknown): string {
 /** Selector de un PDF con la fila del archivo elegido y botón para cambiarlo. */
 function PickPdf({ file, onFile, check = true }: { file: File | null; onFile: (f: File | null) => void; check?: boolean }) {
   if (!file) {
-    return <DropZone accept={PDF} check={check} title={tr('common.pickPdf')} hint={tr('common.dragHere')} onFiles={([f]) => onFile(f)} />
+    return <DropZone accept={PDF} check={check} title={tr('common.pickPdf')} onFiles={([f]) => onFile(f)} />
   }
   return (
     <ul className="file-list" style={{ marginTop: 0 }}>
@@ -174,7 +174,7 @@ export function CompressTool() {
   return (
     <div className="card stack">
       {files.length === 0 ? (
-        <DropZone accept={PDF} multiple title={tr('compress.pickMany')} hint={tr('common.dragHere')} onFiles={(f) => { setFiles(f); reset() }} />
+        <DropZone accept={PDF} multiple title={tr('compress.pickMany')} onFiles={(f) => { setFiles(f); reset() }} />
       ) : (
         <ul className="file-list" style={{ marginTop: 0 }}>
           {files.map((f, i) => (

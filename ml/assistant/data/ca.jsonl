@@ -205,6 +205,7 @@
 {"text":"no trobo el fitxer descarregat","intent":"descarga","source":"base","split":"train"}
 {"text":"el botó de descarregar no fa res","intent":"descarga","source":"base","split":"train"}
 {"text":"no surt a baixades","intent":"descarga","source":"base","split":"train"}
+{"text":"no puc baixar l'arxiu","intent":"descarga","source":"base","split":"train"}
 {"text":"compartir el fitxer","intent":"compartir","source":"base","split":"train"}
 {"text":"enviar per whatsapp","intent":"compartir","source":"base","split":"train"}
 {"text":"enviar per correu","intent":"compartir","source":"base","split":"train"}
@@ -730,7 +731,7 @@
 {"text":"Desbloquejar PDF","intent":"tool:desbloquear-pdf","source":"base","split":"train"}
 {"text":"Treu la contrasenya d’un PDF","intent":"tool:desbloquear-pdf","source":"base","split":"train"}
 {"text":"Com desbloquejar un PDF en 3 passos","intent":"tool:desbloquear-pdf","source":"base","split":"train"}
-{"text":"Treu la contrasenya o les restriccions d’impressió i còpia d’un PDF del qual coneixes la clau. Gratis, sense registre i sense pujar el fitxer.","intent":"tool:desbloquear-pdf","source":"base","split":"train"}
+{"text":"Treu la contrasenya o les restriccions d’impressió i còpia d’un PDF del qual coneixes la contrasenya. Gratis, sense registre i sense pujar el fitxer.","intent":"tool:desbloquear-pdf","source":"base","split":"train"}
 {"text":"el pdf demana contrasenya i la sé","intent":"tool:desbloquear-pdf","source":"base","split":"train"}
 {"text":"treure la clau a un pdf que m'han enviat","intent":"tool:desbloquear-pdf","source":"base","split":"train"}
 {"text":"Reparar PDF","intent":"tool:reparar-pdf","source":"base","split":"train"}
@@ -741,7 +742,7 @@
 {"text":"el pdf es veu negre o dona error","intent":"tool:reparar-pdf","source":"base","split":"train"}
 {"text":"arreglar un pdf malmès","intent":"tool:reparar-pdf","source":"base","split":"train"}
 {"text":"PDF a PDF/A","intent":"tool:pdf-a-pdfa","source":"base","split":"train"}
-{"text":"Format d’arxiu a llarg termini","intent":"tool:pdf-a-pdfa","source":"base","split":"train"}
+{"text":"Per arxivar documents a llarg termini","intent":"tool:pdf-a-pdfa","source":"base","split":"train"}
 {"text":"Com convertir un PDF a PDF/A en 3 passos","intent":"tool:pdf-a-pdfa","source":"base","split":"train"}
 {"text":"Converteix un PDF al format d’arxiu PDF/A-2b que demanen entitats públiques, jutjats i universitats: lletres i colors inclosos. Gratis, sense registre i sense pujar el fitxer.","intent":"tool:pdf-a-pdfa","source":"base","split":"train"}
 {"text":"el jutjat demana pdf/a","intent":"tool:pdf-a-pdfa","source":"base","split":"train"}
@@ -848,19 +849,19 @@
 {"text":"copiar tot el text d'un pdf","intent":"tool:pdf-a-texto","source":"base","split":"train"}
 {"text":"desar un pdf com a txt","intent":"tool:pdf-a-texto","source":"base","split":"train"}
 {"text":"Crear i llegir codis QR","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
-{"text":"Genera i escaneja QR","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
+{"text":"Crea i escaneja QR","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
 {"text":"Com crear un codi QR en 3 passos","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
-{"text":"Genera codis QR per a enllaços, text, Wi-Fi, contactes, WhatsApp, esdeveniments i més; protegeix-los amb contrasenya i llegeix-los amb la càmera o des d’una imatge. Gratis i sense registre.","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
+{"text":"Crea codis QR per a enllaços, text, Wi-Fi, contactes, WhatsApp, esdeveniments i més; protegeix-los amb contrasenya i llegeix-los amb la càmera o des d’una imatge. Gratis i sense registre.","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
 {"text":"fer un qr per a la meva botiga","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
 {"text":"qr per a un enllaç o una carta","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
 {"text":"qr amb la clau del wifi","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
-{"text":"Ordenar pàgines PDF","intent":"tool:ordenar-paginas-pdf","source":"base","split":"train"}
+{"text":"Ordenar pàgines d’un PDF","intent":"tool:ordenar-paginas-pdf","source":"base","split":"train"}
 {"text":"Canvia l’ordre de les pàgines","intent":"tool:ordenar-paginas-pdf","source":"base","split":"train"}
 {"text":"Com ordenar les pàgines d’un PDF en 3 passos","intent":"tool:ordenar-paginas-pdf","source":"base","split":"train"}
 {"text":"Canvia l’ordre de les pàgines d’un PDF i treu les que sobren, veient cada pàgina. Gratis, sense registre i sense pujar el document.","intent":"tool:ordenar-paginas-pdf","source":"base","split":"train"}
 {"text":"canviar l'ordre dels fulls d'un pdf","intent":"tool:ordenar-paginas-pdf","source":"base","split":"train"}
 {"text":"posar les pàgines del pdf en una altra seqüència","intent":"tool:ordenar-paginas-pdf","source":"base","split":"train"}
-{"text":"Numerar pàgines PDF","intent":"tool:numerar-paginas-pdf","source":"base","split":"train"}
+{"text":"Numerar pàgines d’un PDF","intent":"tool:numerar-paginas-pdf","source":"base","split":"train"}
 {"text":"Afegeix números de pàgina","intent":"tool:numerar-paginas-pdf","source":"base","split":"train"}
 {"text":"Com numerar les pàgines d’un PDF en 3 passos","intent":"tool:numerar-paginas-pdf","source":"base","split":"train"}
 {"text":"Afegeix números de pàgina a un PDF: a dalt o a baix, a un costat o al centre, com \"1\", \"1 / 10\" o \"Pàgina 1 de 10\". Gratis, sense registre i sense pujar el fitxer.","intent":"tool:numerar-paginas-pdf","source":"base","split":"train"}

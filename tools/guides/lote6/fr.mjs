@@ -332,7 +332,7 @@ export default {
         {
           h2: 'Pas à pas',
           body: [
-            "Ouvrez [Fusionner des vidéos](/unir-videos) et touchez **Choisissez les vidéos** pour en sélectionner deux ou plus : MP4, MOV ou WebM. Chacune apparaît dans la liste avec son nom et son poids. Pour en ajouter d'autres, utilisez **Ajouter d'autres fichiers**.",
+            "Ouvrez [Fusionner des vidéos](/unir-videos) et touchez **Choisissez ou faites glisser les vidéos** pour en sélectionner deux ou plus : MP4, MOV ou WebM. Chacune apparaît dans la liste avec son nom et son poids. Pour en ajouter d'autres, utilisez **Ajouter d'autres fichiers**.",
             "Mettez-les dans l'ordre avec les flèches haut et bas, comme sur l'image : la première de la liste est le début de la vidéo. Le X retire une vidéo de la liste.",
             "Appuyez sur **Fusionner les vidéos**. À la fin, vous verrez **Terminé**, avec un lecteur pour vérifier le résultat avant de le télécharger avec **Télécharger**.",
           ],

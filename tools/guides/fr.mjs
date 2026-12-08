@@ -54,7 +54,7 @@ export default {
         {
           h2: 'Si le PDF final est trop lourd',
           body: [
-            "Beaucoup de portails administratifs et de messageries limitent la taille des pièces jointes (2 Mo, 5 Mo ou 10 Mo sont des limites courantes). Si vous dépassez, utilisez [Compresser un PDF](/comprimir-pdf) : le niveau « Sans perte » ne touche pas à la qualité, et « Moyen » réduit beaucoup plus les PDF issus de scans ou de photos.",
+            "Beaucoup de portails administratifs et de messageries limitent la taille des pièces jointes (2 Mo, 5 Mo ou 10 Mo sont des limites courantes). Si vous dépassez, utilisez [Compresser un PDF](/comprimir-pdf) : le niveau « Sans perte » ne touche pas à la qualité, et « Recommandée » ou « Forte » réduisent beaucoup plus les PDF issus de scans ou de photos.",
           ],
         },
         {
@@ -115,7 +115,7 @@ export default {
         {
           h2: 'Pour que le fichier ne soit pas trop lourd',
           body: [
-            "Une photo prise avec un téléphone récent peut peser 3 ou 4 Mo ; dix photos font déjà un PDF lourd pour un e-mail. Si le résultat est gros, passez-le dans [Compresser un PDF](/comprimir-pdf) au niveau « Moyen », qui réduit fortement les pages composées de photos. Vous pouvez aussi compresser les photos avant avec [Compresser une image](/comprimir-imagen).",
+            "Une photo prise avec un téléphone récent peut peser 3 ou 4 Mo ; dix photos font déjà un PDF lourd pour un e-mail. Si le résultat est gros, passez-le dans [Compresser un PDF](/comprimir-pdf) au niveau « Recommandée », qui compresse les photos et laisse le texte intact. Vous pouvez aussi compresser les photos avant avec [Compresser une image](/comprimir-imagen).",
           ],
         },
         {
@@ -164,10 +164,11 @@ export default {
           body: [
             { ul: [
               "**Sans perte :** optimise la structure du fichier sans toucher à la qualité. Le texte reste sélectionnable. C'est l'option sûre pour les contrats, les factures et les documents numériques.",
-              "**Moyen :** recommandé pour les scans et les photos. Le poids baisse beaucoup et le document reste bien lisible.",
-              "**Élevé :** quand la limite est très stricte. Attention : aux niveaux Moyen et Élevé, le texte devient une image et ne peut plus être sélectionné.",
+              "**Recommandée :** compresse seulement les photos et garde le texte en texte, sélectionnable et consultable. Convient à la plupart des documents avec des images.",
+              "**Forte :** pour les scans et les photos. Le poids baisse beaucoup et le document reste bien lisible.",
+              "**Maximale :** quand la limite est très stricte. Attention : aux niveaux Forte et Maximale, le texte devient une image et ne peut plus être sélectionné.",
             ] },
-            { tip: "Commencez par « Sans perte ». Si vous n'atteignez pas la taille voulue, essayez « Moyen ». DocuSmart vous montre de combien le fichier a été réduit avant que vous l'envoyiez." },
+            { tip: "Commencez par « Sans perte ». Si vous n'atteignez pas la taille voulue, essayez « Recommandée », puis « Forte ». DocuSmart vous montre de combien le fichier a été réduit avant que vous l'envoyiez." },
           ],
         },
         {
@@ -197,11 +198,11 @@ export default {
       steps: [
         { name: 'Ouvrez Compresser un PDF', text: "Ouvrez l'outil Compresser un PDF sur docusmart.online." },
         { name: 'Choisissez le fichier', text: 'Sélectionnez le PDF trop lourd.' },
-        { name: 'Choisissez le niveau', text: '« Sans perte » pour les documents numériques ; « Moyen » ou « Élevé » pour les scans et les photos.' },
+        { name: 'Choisissez le niveau', text: '« Sans perte » ou « Recommandée » pour les documents numériques ; « Forte » ou « Maximale » pour les scans et les photos.' },
         { name: 'Compressez', text: 'Touchez « Compresser le PDF », vérifiez la réduction obtenue et téléchargez le résultat.' },
       ],
       faq: [
-        ['La compression abîme-t-elle le document ?', "Avec « Sans perte », non : le contenu reste identique. Avec « Moyen » et « Élevé », les pages deviennent des images plus légères, qui se lisent bien mais perdent le texte sélectionnable."],
+        ['La compression abîme-t-elle le document ?', "Avec « Sans perte », non : le contenu reste identique. Avec « Recommandée », seules les photos sont compressées. Avec « Forte » et « Maximale », les pages deviennent des images plus légères, qui se lisent bien mais perdent le texte sélectionnable."],
         ['Mon PDF est-il envoyé sur internet ?', "Non. La compression se fait dans votre navigateur : le fichier ne quitte jamais votre appareil."],
         ["Pourquoi mon PDF n'a presque pas été réduit ?", "Il s'agit sans doute d'un PDF texte ou d'un fichier déjà optimisé. Dans ces cas, le poids est déjà faible et il reste peu à gagner."],
       ],
@@ -1488,7 +1489,7 @@ export default {
           h2: 'Pas à pas',
           body: [
             "Ouvrez [Créer et lire des codes QR](/crear-codigo-qr) et choisissez ce qu'il va contenir : **URL**, **Texte**, **E-mail**, **Téléphone**, **WhatsApp**, **SMS**, **Lieu**, **Wi-Fi**, **Contact** ou **Événement**. Saisissez les informations (pour un lien, l'adresse complète avec https://).",
-            "Appuyez sur **Générer le QR**. Le code apparaît aussitôt et vous pouvez le télécharger en PNG, en **SVG** (vectoriel, net à l'impression quelle que soit la taille), en **PDF (10 cm)**, le copier comme image ou l'imprimer.",
+            "Appuyez sur **Créer le QR**. Le code apparaît aussitôt et vous pouvez le télécharger en PNG, en **SVG** (vectoriel, net à l'impression quelle que soit la taille), en **PDF (10 cm)**, le copier comme image ou l'imprimer.",
             { tip: 'Avant d’imprimer cent prospectus, scannez le QR avec votre téléphone pour vérifier qu’il ouvre bien ce que vous attendez.' },
           ],
         },
@@ -1527,7 +1528,7 @@ export default {
       steps: [
         { name: 'Choisissez le type', text: 'Allez sur docusmart.online/fr/generateur-code-qr et choisissez URL, WhatsApp, Wi-Fi ou un autre type.' },
         { name: 'Saisissez les informations', text: 'Indiquez le lien, le numéro ou les informations du réseau.' },
-        { name: 'Générez le QR', text: 'Appuyez sur Générer le QR et, si vous voulez, changez la couleur ou ajoutez votre logo.' },
+        { name: 'Créez le QR', text: 'Appuyez sur Créer le QR et, si vous voulez, changez la couleur ou ajoutez votre logo.' },
         { name: 'Téléchargez-le', text: 'Téléchargez-le en PNG, SVG ou PDF, ou imprimez-le.' },
       ],
       faq: [
@@ -1620,7 +1621,7 @@ export default {
           h2: 'Avec mot de passe ou en plusieurs parties',
           body: [
             { ul: [
-              "**Protéger par mot de passe (AES-256)** : personne n'ouvre le ZIP sans la clé. En ZIP, le mot de passe ne peut pas contenir d'accents ni de ñ ; si vous en avez besoin, choisissez le format 7Z.",
+              "**Protéger par mot de passe (AES-256)** : personne n'ouvre le ZIP sans le mot de passe. En ZIP, le mot de passe ne peut pas contenir d'accents ni de ñ ; si vous en avez besoin, choisissez le format 7Z.",
               "**Diviser en parties** : si votre messagerie refuse un fichier aussi gros, vous le découpez en plusieurs (.001, .002…). Pour l'ouvrir, il faut toutes les parties, avec DocuSmart, 7-Zip ou WinRAR.",
               "**7Z** : compresse davantage que le ZIP, mais sur certains appareils il faut installer un logiciel pour l'ouvrir. Le ZIP s'ouvre sur n'importe quel ordinateur ou téléphone sans rien installer.",
             ] },

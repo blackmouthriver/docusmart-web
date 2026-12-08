@@ -54,7 +54,7 @@ export default {
         {
           h2: 'Se o PDF final ficar pesado demais',
           body: [
-            'Muitos portais de serviços públicos e serviços de e-mail limitam o tamanho dos anexos (2 MB, 5 MB ou 10 MB são limites comuns). Se passar do limite, use o [Comprimir PDF](/comprimir-pdf): o nível "Sem perda" não mexe na qualidade, e o "Média" reduz bem mais os PDFs que vêm de digitalizações ou fotos.',
+            'Muitos portais de serviços públicos e serviços de e-mail limitam o tamanho dos anexos (2 MB, 5 MB ou 10 MB são limites comuns). Se passar do limite, use o [Comprimir PDF](/comprimir-pdf): o nível "Sem perda" não mexe na qualidade, e o "Recomendada" ou o "Forte" reduzem bem mais os PDFs que vêm de digitalizações ou fotos.',
           ],
         },
         {
@@ -115,7 +115,7 @@ export default {
         {
           h2: 'Para não ficar pesado demais',
           body: [
-            'Uma foto de celular moderno pode ter 3 ou 4 MB; dez fotos já formam um PDF pesado para mandar por e-mail. Se o resultado ficar grande, passe-o pelo [Comprimir PDF](/comprimir-pdf) no nível "Média", que reduz bastante as páginas que são fotos. Você também pode comprimir as fotos antes com o [Comprimir imagem](/comprimir-imagen).',
+            'Uma foto de celular moderno pode ter 3 ou 4 MB; dez fotos já formam um PDF pesado para mandar por e-mail. Se o resultado ficar grande, passe-o pelo [Comprimir PDF](/comprimir-pdf) no nível "Recomendada", que comprime as fotos e deixa o texto intacto. Você também pode comprimir as fotos antes com o [Comprimir imagem](/comprimir-imagen).',
           ],
         },
         {
@@ -164,10 +164,11 @@ export default {
           body: [
             { ul: [
               '**Sem perda:** otimiza a estrutura do arquivo sem mexer na qualidade. O texto continua selecionável. É a opção segura para contratos, notas fiscais e documentos digitais.',
-              '**Média:** recomendado para digitalizações e fotos. Reduz muito o tamanho e continua fácil de ler.',
-              '**Alta:** para quando o limite é muito rígido. Atenção: nos níveis Média e Alta o texto vira imagem, então não dá mais para selecioná-lo.',
+              '**Recomendada:** comprime só as fotos e deixa o texto como texto, que pode ser selecionado e pesquisado. Serve para a maioria dos documentos com imagens.',
+              '**Forte:** para digitalizações e fotos. Reduz muito o tamanho e continua fácil de ler.',
+              '**Máxima:** para quando o limite é muito rígido. Atenção: nos níveis Forte e Máxima o texto vira imagem, então não dá mais para selecioná-lo.',
             ] },
-            { tip: 'Comece pelo "Sem perda". Se não chegar ao tamanho que você precisa, tente o "Média". O DocuSmart mostra quanto o arquivo diminuiu antes de você enviá-lo.' },
+            { tip: 'Comece pelo "Sem perda". Se não chegar ao tamanho que você precisa, tente o "Recomendada" e depois o "Forte". O DocuSmart mostra quanto o arquivo diminuiu antes de você enviá-lo.' },
           ],
         },
         {
@@ -197,11 +198,11 @@ export default {
       steps: [
         { name: 'Abra o Comprimir PDF', text: 'Abra a ferramenta Comprimir PDF no docusmart.online.' },
         { name: 'Escolha o arquivo', text: 'Selecione o PDF que está pesado demais.' },
-        { name: 'Selecione o nível', text: '"Sem perda" para documentos digitais; "Média" ou "Alta" para digitalizações e fotos.' },
+        { name: 'Selecione o nível', text: '"Sem perda" ou "Recomendada" para documentos digitais; "Forte" ou "Máxima" para digitalizações e fotos.' },
         { name: 'Comprima', text: 'Toque em "Comprimir PDF", veja quanto diminuiu e baixe o resultado.' },
       ],
       faq: [
-        ['Comprimir estraga o documento?', 'Com "Sem perda", não: o conteúdo fica idêntico. Com "Média" e "Alta", as páginas viram imagens mais leves, que se leem bem, mas perdem o texto selecionável.'],
+        ['Comprimir estraga o documento?', 'Com "Sem perda", não: o conteúdo fica idêntico. Com "Recomendada", só as fotos são comprimidas. Com "Forte" e "Máxima", as páginas viram imagens mais leves, que se leem bem, mas perdem o texto selecionável.'],
         ['Meu PDF é enviado para a internet?', 'Não. A compressão acontece dentro do seu navegador: o arquivo nunca sai do seu aparelho.'],
         ['Por que meu PDF quase não diminuiu?', 'Provavelmente é um PDF de texto ou que já vinha otimizado. Nesses casos o tamanho já é pequeno e há pouco para tirar.'],
       ],
@@ -1488,7 +1489,7 @@ export default {
           h2: 'Passo a passo',
           body: [
             'Abra o [Criar e ler códigos QR](/crear-codigo-qr) e escolha o que ele vai guardar: **URL**, **Texto**, **E-mail**, **Telefone**, **WhatsApp**, **SMS**, **Localização**, **Wi-Fi**, **Contato** ou **Evento**. Escreva os dados (para um link, o endereço completo com https://).',
-            'Toque em **Gerar QR**. O código aparece na hora e você pode baixá-lo em PNG, em **SVG** (vetorial, imprime nítido em qualquer tamanho), em **PDF (10 cm)**, copiá-lo como imagem ou imprimi-lo.',
+            'Toque em **Criar QR**. O código aparece na hora e você pode baixá-lo em PNG, em **SVG** (vetorial, imprime nítido em qualquer tamanho), em **PDF (10 cm)**, copiá-lo como imagem ou imprimi-lo.',
             { tip: 'Antes de imprimir cem panfletos, escaneie o QR com o celular para conferir se ele abre o que você espera.' },
           ],
         },
@@ -1527,7 +1528,7 @@ export default {
       steps: [
         { name: 'Escolha o tipo', text: 'Acesse docusmart.online/pt/gerar-codigo-qr e escolha URL, WhatsApp, Wi-Fi ou outro tipo.' },
         { name: 'Escreva os dados', text: 'Coloque o link, o número ou os dados da rede.' },
-        { name: 'Gere o QR', text: 'Toque em Gerar QR e, se quiser, mude a cor ou adicione seu logo.' },
+        { name: 'Crie o QR', text: 'Toque em Criar QR e, se quiser, mude a cor ou adicione seu logo.' },
         { name: 'Baixe', text: 'Baixe em PNG, SVG ou PDF, ou imprima.' },
       ],
       faq: [

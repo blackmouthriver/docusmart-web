@@ -62,7 +62,7 @@ export function DropZone({
   multiple?: boolean
   onFiles: (files: File[]) => void
   title: string
-  hint: string
+  hint?: string
   /**
    * Revisar la firma de los archivos antes de entregarlos (si el selector es solo de PDF o solo de
    * imágenes): los vacíos o dañados se rechazan con un mensaje claro en vez de fallar después.
@@ -128,7 +128,7 @@ export function DropZone({
     >
       <Icon name="upload" />
       <b>{title}</b>
-      <small>{hint}</small>
+      {hint && <small>{hint}</small>}
       <input
         ref={input}
         type="file"

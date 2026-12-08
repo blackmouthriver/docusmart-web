@@ -27,7 +27,7 @@ test('QR con color libre y fondo de color: se ve con esos colores, se lee y sale
   await page.getByText('Personalizar diseño').click()
   await page.getByLabel('Otro color', { exact: true }).fill('#1e3a8a')
   await page.getByRole('radio', { name: 'Fondo #FFF8E1' }).click()
-  await page.getByRole('button', { name: 'Generar QR' }).click()
+  await page.getByRole('button', { name: 'Crear QR' }).click()
   // La esquina es del fondo y hay módulos del color elegido.
   const colors = await page.getByRole('img', { name: 'Código QR generado' }).evaluate(async (img: HTMLImageElement) => {
     const bmp = await createImageBitmap(await (await fetch(img.src)).blob())
@@ -57,13 +57,13 @@ test('QR con colores invertidos o sin contraste: avisa y no deja generar', async
   await page.getByLabel('Otro color', { exact: true }).fill('#ffffff')
   await page.getByLabel('Otro fondo').fill('#1e3a8a')
   await expect(page.getByText('El código es más claro que el fondo', { exact: false })).toBeVisible()
-  await expect(page.getByRole('button', { name: 'Generar QR' })).toBeDisabled()
+  await expect(page.getByRole('button', { name: 'Crear QR' })).toBeDisabled()
   await page.getByLabel('Otro color', { exact: true }).fill('#000000')
   await page.getByLabel('Otro fondo').fill('#333333')
   await expect(page.getByText('Estos colores tienen poco contraste', { exact: false })).toBeVisible()
   await page.getByRole('radio', { name: 'Transparente' }).click()
   await expect(page.getByText('Sin fondo, para ponerlo sobre tu diseño', { exact: false })).toBeVisible()
-  await expect(page.getByRole('button', { name: 'Generar QR' })).toBeEnabled()
+  await expect(page.getByRole('button', { name: 'Crear QR' })).toBeEnabled()
 })
 
 test('varios QR desde un CSV: hoja para imprimir y ZIP de PNG, saltando la línea que no cabe @movil', async ({ page }) => {

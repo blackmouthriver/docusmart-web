@@ -8,7 +8,7 @@ test('la página del lector lee un QR desde una imagen y muestra el enlace', asy
   const tool = page.locator('#tool')
   // Solo el lector: el generador vive en su propia página.
   await expect(tool.getByRole('button', { name: 'Abrir cámara' })).toBeVisible()
-  await expect(tool.getByRole('button', { name: 'Generar QR' })).toHaveCount(0)
+  await expect(tool.getByRole('button', { name: 'Crear QR' })).toHaveCount(0)
 
   await tool.getByRole('button', { name: 'Desde imagen' }).click()
   const png = await QRCode.toBuffer('https://docusmart.online/herramientas', { width: 400, margin: 2 })
@@ -20,6 +20,6 @@ test('la página del lector lee un QR desde una imagen y muestra el enlace', asy
 test('la página del generador sigue teniendo las dos herramientas', async ({ page }) => {
   await page.goto('/crear-codigo-qr')
   const tool = page.locator('#tool')
-  await expect(tool.getByRole('button', { name: 'Generar QR' })).toBeVisible()
+  await expect(tool.getByRole('button', { name: 'Crear QR' })).toBeVisible()
   await expect(tool.getByRole('button', { name: 'Abrir cámara' })).toBeVisible()
 })

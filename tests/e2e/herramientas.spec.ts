@@ -17,7 +17,7 @@ test('unir dos PDF y descargar el resultado', async ({ page }) => {
     { name: 'a.pdf', mimeType: 'application/pdf', buffer: makePdf(2) },
     { name: 'b.pdf', mimeType: 'application/pdf', buffer: makePdf(1) },
   ])
-  await page.getByRole('button', { name: 'Unir 2 PDFs' }).click()
+  await page.getByRole('button', { name: 'Unir 2 PDF' }).click()
   const download = page.waitForEvent('download')
   await page.getByRole('button', { name: 'Descargar' }).click()
   expect((await download).suggestedFilename()).toMatch(/\.pdf$/)
@@ -29,7 +29,7 @@ test('el resultado se puede renombrar antes de descargarlo @movil', async ({ pag
     { name: 'a.pdf', mimeType: 'application/pdf', buffer: makePdf(2) },
     { name: 'b.pdf', mimeType: 'application/pdf', buffer: makePdf(1) },
   ])
-  await page.getByRole('button', { name: 'Unir 2 PDFs' }).click()
+  await page.getByRole('button', { name: 'Unir 2 PDF' }).click()
   const name = page.getByRole('textbox', { name: 'Nombre del archivo' })
   await expect(name).toBeVisible()
   await name.fill('Contrato: final')
@@ -83,11 +83,11 @@ test('las conversiones de imagen también aparecen en Imagen, sin duplicarse al 
 test('rotar imagen ofrece voltear en horizontal y en vertical (W-120)', async ({ page }) => {
   await page.goto('/rotar-imagen')
   await upload(page, [{ name: 'foto.png', mimeType: 'image/png', buffer: PNG }])
-  const h = page.getByRole('button', { name: 'Voltear horizontal' })
+  const h = page.getByRole('button', { name: 'Voltear en horizontal' })
   await h.click()
   await expect(h).toHaveAttribute('aria-pressed', 'true')
-  await expect(page.getByRole('button', { name: 'Voltear vertical' })).toHaveAttribute('aria-pressed', 'false')
-  await page.getByRole('button', { name: 'Aplicar giro' }).click()
+  await expect(page.getByRole('button', { name: 'Voltear en vertical' })).toHaveAttribute('aria-pressed', 'false')
+  await page.getByRole('button', { name: 'Aplicar rotación' }).click()
   const download = page.waitForEvent('download')
   await page.getByRole('button', { name: 'Descargar' }).click()
   expect((await download).suggestedFilename()).toMatch(/\.png$/)

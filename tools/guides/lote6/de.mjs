@@ -332,7 +332,7 @@ export default {
         {
           h2: 'Schritt für Schritt',
           body: [
-            'Öffne [Videos zusammenfügen](/unir-videos) und tippe auf **Videos auswählen**, um zwei oder mehr auszuwählen: MP4, MOV oder WebM. Jedes erscheint mit Namen und Dateigröße in der Liste. Um weitere hinzuzufügen, nutze **Weitere Dateien hinzufügen**.',
+            'Öffne [Videos zusammenfügen](/unir-videos) und tippe auf **Videos auswählen oder hierher ziehen**, um zwei oder mehr auszuwählen: MP4, MOV oder WebM. Jedes erscheint mit Namen und Dateigröße in der Liste. Um weitere hinzuzufügen, nutze **Weitere Dateien hinzufügen**.',
             'Bring sie mit den Pfeilen nach oben und unten in die richtige Reihenfolge, wie im Bild: Das erste in der Liste ist der Anfang des Videos. Mit dem X entfernst du eines aus der Liste.',
             'Tippe auf **Videos zusammenfügen**. Danach siehst du **Fertig**, mit einem Player, um das Ergebnis zu prüfen, bevor du es über **Herunterladen** speicherst.',
           ],

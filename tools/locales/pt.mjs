@@ -69,7 +69,7 @@ export default {
       steps: [
         'Escolha ou arraste os PDFs que você quer juntar.',
         'Ordene-os com as setas: o primeiro da lista será o início do documento.',
-        'Toque em "Juntar" e um único PDF com todas as páginas é baixado.',
+        'Toque no botão "Juntar" e um único PDF com todas as páginas é baixado.',
       ],
       faq: [
         ['Meus PDFs são enviados a algum servidor?', 'Não. A junção é feita dentro do seu navegador, com tecnologia que roda no seu próprio aparelho. Ninguém mais recebe seus arquivos.'],
@@ -243,7 +243,7 @@ export default {
       faq: [
         ['Tem validade legal?', 'Depende de como você assina. A imagem da sua assinatura é uma assinatura eletrônica simples, válida para a maioria dos trâmites do dia a dia. Se você também marcar "Assinar também com meu certificado digital (.p12 ou .pfx)", o PDF leva uma assinatura digital com o seu certificado, que o Adobe Acrobat e outros leitores verificam; sua validade legal depende da entidade que emitiu o certificado.'],
         ['Minha assinatura fica salva em algum lugar?', 'Não é enviada a nenhum servidor: a assinatura e o PDF são processados no seu navegador. Se você marcar "Lembrar minha assinatura neste dispositivo", ela fica salva só neste navegador para a próxima vez; se não, é apagada ao fechar a página.'],
-        ['Posso assinar várias páginas?', 'Sim. Adicione a assinatura em cada página que quiser, ou use "Repetir em todas as páginas" para colocar suas iniciais no documento inteiro.'],
+        ['Posso assinar várias páginas?', 'Sim. Adicione a assinatura em cada página que quiser, ou use "Repetir em todas as páginas" para colocá-la em todas; você também pode adicionar suas iniciais com "Adicionar iniciais".'],
         ['Como tiro uma boa foto da minha assinatura?', 'Assine com tinta escura em papel branco e tire a foto com boa luz e sem sombras. O DocuSmart remove o fundo branco automaticamente.'],
       ],
     },
@@ -258,7 +258,7 @@ export default {
       steps: ['Escolha o PDF.', 'Arraste as bordas do retângulo na pré-visualização, ou toque em "Remover margens em branco".', 'Escolha se corta todas as páginas ou só a atual e toque em "Cortar PDF".'],
       faq: [
         ['Perde qualidade ao cortar?', 'Não. O corte só muda a área visível de cada página: o texto e as imagens ficam iguais e o texto continua selecionável.'],
-        ['O que corto é apagado do arquivo?', 'Não: fica oculto, mas continua dentro do PDF. Se precisa eliminar informação sensível, cortar não basta; use uma ferramenta de ocultar dados.'],
+        ['O que corto é apagado do arquivo?', 'Não: fica oculto, mas continua dentro do PDF. Se precisa eliminar informação sensível, cortar não basta; use "Ocultar dados no PDF".'],
         ['Posso cortar só uma página?', 'Sim. Vá até a página, ajuste o retângulo e escolha "Só a página" antes de baixar.'],
         ['Meus arquivos são enviados à internet?', 'Não. Tudo é feito dentro do seu navegador, sem cadastro.'],
       ],
@@ -273,11 +273,11 @@ export default {
       short: 'Reduza o tamanho de um PDF',
       steps: [
         'Escolha ou arraste o PDF.',
-        'Escolha o nível: "Sem perda" mantém tudo; "Média" e "Alta" reduzem muito mais o tamanho de digitalizações e fotos.',
+        'Escolha o nível: "Sem perda" mantém tudo; "Recomendada" comprime as fotos e deixa o texto intacto; "Forte" e "Máxima" reduzem muito mais o tamanho de digitalizações e fotos.',
         'Toque em "Comprimir PDF": você verá quanto diminuiu e o arquivo é baixado.',
       ],
       faq: [
-        ['Que nível de compressão escolho?', '"Sem perda" otimiza o arquivo sem mexer na qualidade e o texto continua selecionável. Se o PDF é uma digitalização ou tem muitas fotos, "Média" ou "Alta" o reduzem muito mais, em troca de o texto virar imagem.'],
+        ['Que nível de compressão escolho?', '"Sem perda" otimiza o arquivo sem mexer na qualidade e o texto continua selecionável. "Recomendada" comprime as fotos e mantém o texto selecionável. Se o PDF é uma digitalização ou tem muitas fotos, "Forte" ou "Máxima" o reduzem muito mais, em troca de o texto virar imagem.'],
         ['Meu PDF é enviado à internet?', 'Não. A compressão é feita dentro do seu navegador: o arquivo nunca sai do seu aparelho.'],
         ['Por que às vezes não diminui?', 'Alguns PDFs já vêm otimizados. Nesse caso o DocuSmart avisa e não baixa um arquivo igual ou mais pesado.'],
         ['Tem limite de tamanho?', 'Não há um limite fixo; depende da memória do seu aparelho. PDFs muito grandes podem demorar um pouco mais.'],
@@ -357,11 +357,11 @@ export default {
       h1: 'PDF para PDF/A',
       howTo: 'Como converter um PDF para PDF/A em 3 passos',
       lead: 'Passe seus documentos para o formato padrão de arquivamento para que fiquem iguais daqui a muitos anos, sem depender de fontes nem programas externos.',
-      short: 'Formato de arquivamento de longo prazo',
+      short: 'Para arquivar documentos a longo prazo',
       steps: ['Escolha o PDF.', 'Toque em "Converter para PDF/A".', 'O PDF/A é baixado e contamos o que foi ajustado para cumprir a norma.'],
       faq: [
         ['O que é PDF/A?', 'É a versão do PDF pensada para arquivamento (norma ISO 19005): o arquivo leva dentro suas fontes, seu perfil de cor e seus metadados, e não pode depender de nada externo. Muitos trâmites com órgãos públicos, tribunais e universidades o exigem.'],
-        ['Que nível de PDF/A ele cria?', 'PDF/A-2b, o nível mais usado: garante que o documento fique igual no futuro. Validamos com o veraPDF, o validador de referência da PDF Association. Você também pode escolher PDF/A-1b (a mais antiga, para sistemas que só aceitam esta) ou PDF/A-3b (mantém os anexos, como o XML de uma nota fiscal eletrônica).'],
+        ['Que nível de PDF/A ele cria?', 'PDF/A-2b, o nível mais usado: garante que o documento fique igual no futuro. Validamos com o veraPDF, o validador de referência da PDF Association. Você também pode escolher PDF/A-1b (o mais antigo, para sistemas que só aceitam esse) ou PDF/A-3b (mantém os anexos, como o XML de uma nota fiscal eletrônica).'],
         ['Algo muda no meu documento?', 'As fontes que faltavam são incluídas e são retiradas coisas que a norma não permite, como scripts, anexos ou sons. Se uma página usa cores de gráfica (CMYK) ou fontes que não estão no arquivo, essa página é salva como imagem.'],
         ['O arquivo é enviado?', 'Não. A conversão acontece no seu navegador.'],
       ],
@@ -376,7 +376,7 @@ export default {
       short: 'Fotos mais leves',
       steps: [
         'Escolha uma ou várias imagens (JPG, PNG, WebP, GIF ou BMP).',
-        'Escolha o nível: baixa, recomendada ou máxima.',
+        'Escolha o nível: leve, recomendada ou máxima.',
         'Toque em "Comprimir" e baixe cada imagem ou todas em um ZIP; você verá quanto espaço economizou.',
       ],
       faq: [
@@ -577,7 +577,7 @@ export default {
       steps: ["Escolha o vídeo ou o áudio que você quer cortar.", "Digite o início e o fim, ou reproduza o arquivo e use \"Marcar início aqui\" e \"Marcar fim aqui\".", "Toque em \"Cortar\" e baixe o arquivo cortado."],
       faq: [
         ["Em que formato fica?", "No mesmo do original quando possível (um MP4 continua MP4, um MP3 continua MP3), assim ele é copiado sem recomprimir e não perde qualidade."],
-        ["Qual é a precisão do corte?", "Você pode digitar os tempos com décimos de segundo, por exemplo 1:23.5. O corte respeita exatamente esses tempos."],
+        ["Qual é a precisão do corte?", "Você pode digitar os tempos com décimos de segundo, por exemplo 1:23,5. O corte respeita exatamente esses tempos."],
         ["Posso cortar mensagens de voz?", "Sim. Funciona com mensagens de voz e áudios em MP3, M4A, OGG ou WAV, além de vídeos."],
         ["Meus arquivos são enviados para a internet?", "Não. O corte acontece no seu navegador: seus vídeos e áudios nunca saem do seu dispositivo."],
       ],
@@ -590,10 +590,10 @@ export default {
       howTo: "Como comprimir um vídeo em 3 passos",
       lead: "Deixe um vídeo mais leve para enviar pelo WhatsApp ou por e-mail, ou para subir em um formulário com limite de tamanho, sem que ele saia do seu aparelho.",
       short: "Vídeos mais leves, em MP4",
-      steps: ["Escolha o vídeo que você quer comprimir.", "Escolha a compressão (leve, recomendada ou forte) e o tamanho máximo.", "Toque em \"Comprimir vídeo\" e baixe o MP4 mais leve."],
+      steps: ["Escolha o vídeo que você quer comprimir.", "Escolha a compressão (leve, recomendada ou máxima) e o tamanho máximo.", "Toque em \"Comprimir vídeo\" e baixe o MP4 mais leve."],
       faq: [
         ["Quanto ele diminui?", "Depende do vídeo. Um vídeo gravado no celular em 1080p costuma diminuir entre 50% e 90% com a compressão recomendada em 720p. No final você vê o tamanho antes e depois."],
-        ["Qual tamanho devo escolher?", "720p fica bom no celular e é bem menor que 1080p. 480p é para o menor arquivo possível. Se você escolher Igual ao original, só a qualidade é ajustada."],
+        ["Qual tamanho devo escolher?", "720p fica bom no celular e é bem menor que 1080p. 480p é para o menor arquivo possível. Se você escolher \"Igual ao original\", só a qualidade é ajustada."],
         ["E se o vídeo já estava comprimido?", "Se a nova versão não ficar menor, mantemos o original, para você nunca acabar com um arquivo maior."],
         ["Meus vídeos são enviados para a internet?", "Não. A compressão acontece no seu navegador, usando a aceleração por hardware do seu aparelho quando disponível: o vídeo nunca sai do seu dispositivo."],
       ],
@@ -678,7 +678,7 @@ export default {
       faq: [
         ["Por palavras ou por linhas?", "Por palavras mostra exatamente quais palavras mudaram dentro de uma frase; é o melhor para textos e documentos. Por linhas serve para listas, dados ou código."],
         ["O que significa a porcentagem de semelhança?", "É a proporção de palavras que os dois textos têm em comum. 100 % é idêntico; quanto mais baixa, mais mudanças há."],
-        ["Posso comparar PDF ou Word?", "Sim: com Abrir arquivo você carrega um Word (.docx) ou um PDF com texto em cada lado. Para PDF também há o Comparar PDF, que diz em que página está cada mudança."],
+        ["Posso comparar PDF ou Word?", "Sim: com \"Abrir arquivo\" você carrega um Word (.docx) ou um PDF com texto em cada lado. Para PDF você também tem o Comparar PDF, que mostra em que página está cada mudança."],
         ["Posso salvar as diferenças?", "Sim. \"Copiar diferenças\" copia o resultado com o que foi removido entre [- -] e o que foi adicionado entre {+ +}, para colar num e-mail ou documento."],
         ["Meus textos são enviados a algum servidor?", "Não. A comparação é feita no seu navegador: os textos nunca saem do seu dispositivo."],
       ],
@@ -807,7 +807,7 @@ export default {
       howTo: 'Como compactar arquivos em ZIP ou 7Z em 3 passos',
       lead: 'Junte arquivos e pastas em um único ZIP ou 7Z para enviar ou guardar, e proteja-os com senha se quiser.',
       short: 'Crie um ZIP ou 7Z',
-      steps: ['Adicione os arquivos ou uma pasta inteira.', 'Escolha o formato (ZIP ou 7Z), o nível de compressão e, se quiser, uma senha.', 'Toque em "Criar" e o arquivo compactado é baixado.'],
+      steps: ['Adicione os arquivos ou uma pasta inteira.', 'Escolha o formato (ZIP ou 7Z), o nível de compressão e, se quiser, uma senha.', 'Toque em "Criar ZIP" ou "Criar 7Z" e o arquivo compactado é baixado.'],
       faq: [
         ['ZIP ou 7Z?', 'ZIP abre em qualquer aparelho sem instalar nada. 7Z comprime mais e, com senha, também oculta os nomes dos arquivos; para abri-lo se usa 7-Zip, WinRAR ou DocuSmart.'],
         ['Posso criar um arquivo RAR?', 'Não. RAR é um formato proprietário e sua licença não permite que outros programas o criem. 7Z é a alternativa livre e costuma comprimir igual ou melhor.'],
@@ -868,7 +868,7 @@ export default {
         ['Que formatos de imagem são aceitos?', 'JPG, PNG, WebP, BMP e GIF. Você pode misturá-los no mesmo PDF.'],
         ['Posso juntar várias fotos em um único PDF?', 'Sim. Adicione todas as imagens, ordene-as e é gerado um único PDF com uma página por foto.'],
         ['Minhas fotos são enviadas à internet?', 'Não. A conversão é feita no seu navegador; suas fotos não saem do seu aparelho.'],
-        ['E se eu quiser digitalizar com a câmera?', 'O app do DocuSmart para Android digitaliza com detecção de bordas e gera o PDF diretamente.'],
+        ['E se eu quiser digitalizar com a câmera?', 'Use a ferramenta "Digitalizar documento": tire a foto com o celular e ela vira uma digitalização reta e limpa, pronta para enviar em PDF.'],
       ],
     },
     'pdf-a-jpg': {
@@ -971,13 +971,13 @@ export default {
     'crear-codigo-qr': {
       slug: 'gerar-codigo-qr',
       title: 'Criar e ler códigos QR grátis, também com senha | DocuSmart',
-      description: 'Gere códigos QR para links, texto, Wi-Fi, contatos, WhatsApp, eventos e mais; proteja-os com senha e leia-os com a câmera ou de uma imagem. Grátis e sem cadastro.',
+      description: 'Crie códigos QR para links, texto, Wi-Fi, contatos, WhatsApp, eventos e mais; proteja-os com senha e leia-os com a câmera ou de uma imagem. Grátis e sem cadastro.',
       h1: 'Criar e ler códigos QR',
       howTo: 'Como criar um código QR em 3 passos',
-      lead: 'Gere um QR para um link ou um texto, proteja-o com senha se quiser, ou leia um com a câmera.',
-      short: 'Gere e leia QR',
+      lead: 'Crie um QR para um link ou um texto, proteja-o com senha se quiser, ou leia um com a câmera.',
+      short: 'Crie e leia QR',
       steps: [
-        'Digite o link ou o texto e toque em "Gerar QR".',
+        'Digite o link ou o texto e toque em "Criar QR".',
         'Se for privado, escolha "Protegido" e defina uma senha: o conteúdo fica criptografado.',
         'Baixe o PNG, ou use "Ler QR" com a câmera ou uma imagem.',
       ],
@@ -991,7 +991,7 @@ export default {
       slug: "organizar-paginas-pdf",
       title: "Organizar páginas de um PDF grátis | DocuSmart",
       description: "Mude a ordem das páginas de um PDF e remova as que sobram, vendo cada página. Grátis, sem cadastro e sem enviar o documento.",
-      h1: "Organizar páginas PDF",
+      h1: "Organizar páginas de um PDF",
       howTo: "Como organizar as páginas de um PDF em 3 passos",
       lead: "Coloque cada página do seu PDF no lugar certo e remova as que não precisa, com uma prévia de cada uma. O documento não sai do seu dispositivo.",
       short: "Mude a ordem das páginas",
@@ -1011,7 +1011,7 @@ export default {
       slug: "numerar-paginas-pdf",
       title: "Numerar páginas de um PDF grátis | DocuSmart",
       description: "Adicione números de página a um PDF: em cima ou embaixo, de um lado ou no centro, como \"1\", \"1 / 10\" ou \"Página 1 de 10\". Grátis, sem cadastro e sem enviar o arquivo.",
-      h1: "Numerar páginas PDF",
+      h1: "Numerar páginas de um PDF",
       howTo: "Como numerar as páginas de um PDF em 3 passos",
       lead: "Numere todo o documento em segundos: escolha onde ficam os números e o formato. Seu PDF não sai do seu dispositivo.",
       short: "Adicione números de página",

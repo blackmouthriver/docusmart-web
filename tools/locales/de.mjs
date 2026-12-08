@@ -243,7 +243,7 @@ export default {
       faq: [
         ['Ist das rechtsgültig?', 'Das hängt davon ab, wie du unterschreibst. Das Bild deiner Unterschrift ist eine einfache elektronische Signatur, die für die meisten alltäglichen Vorgänge reicht. Wenn du zusätzlich „Zusätzlich mit meinem digitalen Zertifikat signieren (.p12 oder .pfx)“ aktivierst, enthält das PDF eine digitale Signatur mit deinem Zertifikat, die Adobe Acrobat und andere Reader prüfen; ihre rechtliche Gültigkeit hängt von der Stelle ab, die das Zertifikat ausgestellt hat.'],
         ['Wird meine Unterschrift irgendwo gespeichert?', 'Sie wird auf keinen Server hochgeladen: Unterschrift und PDF werden in deinem Browser verarbeitet. Wenn du „Meine Unterschrift auf diesem Gerät merken“ aktivierst, bleibt sie nur in diesem Browser für das nächste Mal gespeichert; sonst wird sie beim Schließen der Seite gelöscht.'],
-        ['Kann ich mehrere Seiten unterschreiben?', 'Ja. Füge die Unterschrift auf jeder gewünschten Seite hinzu oder nutze „Auf allen Seiten wiederholen“, um das ganze Dokument zu paraphieren.'],
+        ['Kann ich mehrere Seiten unterschreiben?', 'Ja. Füge die Unterschrift auf jeder gewünschten Seite hinzu oder nutze „Auf allen Seiten wiederholen“, um sie auf alle Seiten zu setzen; deine Initialen fügst du mit „Initialen hinzufügen“ hinzu.'],
         ['Wie mache ich ein gutes Foto meiner Unterschrift?', 'Unterschreibe mit dunkler Tinte auf weißem Papier und fotografiere bei gutem Licht ohne Schatten. DocuSmart entfernt den weißen Hintergrund automatisch.'],
       ],
     },
@@ -258,7 +258,7 @@ export default {
       steps: ['Wähle das PDF.', 'Ziehe die Kanten des Rahmens in der Vorschau oder tippe auf „Leere Ränder entfernen“.', 'Wähle, ob alle Seiten oder nur die aktuelle zugeschnitten werden, und tippe auf „PDF zuschneiden“.'],
       faq: [
         ['Geht beim Zuschneiden Qualität verloren?', 'Nein. Das Zuschneiden ändert nur den sichtbaren Bereich jeder Seite: Text und Bilder bleiben gleich und der Text bleibt markierbar.'],
-        ['Wird das Abgeschnittene aus der Datei gelöscht?', 'Nein: Es ist verborgen, aber noch im PDF. Um sensible Informationen zu entfernen, reicht Zuschneiden nicht; nutze ein Schwärzungswerkzeug.'],
+        ['Wird das Abgeschnittene aus der Datei gelöscht?', 'Nein: Es ist verborgen, aber noch im PDF. Um sensible Informationen zu entfernen, reicht Zuschneiden nicht; nutze „PDF schwärzen“.'],
         ['Kann ich nur eine Seite zuschneiden?', 'Ja. Geh zu der Seite, passe den Rahmen an und wähle „Nur Seite“ vor dem Herunterladen.'],
         ['Werden meine Dateien ins Internet hochgeladen?', 'Nein. Alles passiert in deinem Browser, ohne Anmeldung.'],
       ],
@@ -273,11 +273,11 @@ export default {
       short: 'PDF verkleinern',
       steps: [
         'Wähle das PDF oder ziehe es hierher.',
-        'Wähle die Stufe: „Verlustfrei“ behält alles; „Mittel“ und „Hoch“ verkleinern Scans und Fotos deutlich stärker.',
+        'Wähle die Stufe: „Verlustfrei“ behält alles; „Empfohlen“ komprimiert die Fotos und lässt den Text unverändert; „Stark“ und „Maximal“ verkleinern Scans und Fotos deutlich stärker.',
         'Tippe auf „PDF komprimieren“: Du siehst, wie viel es kleiner wurde, und die Datei wird heruntergeladen.',
       ],
       faq: [
-        ['Welche Komprimierungsstufe soll ich wählen?', '„Verlustfrei“ optimiert die Datei ohne Qualitätsverlust und der Text bleibt markierbar. Ist das PDF ein Scan oder hat viele Fotos, verkleinern „Mittel“ oder „Hoch“ es viel stärker, dafür wird der Text zum Bild.'],
+        ['Welche Komprimierungsstufe soll ich wählen?', '„Verlustfrei“ optimiert die Datei ohne Qualitätsverlust und der Text bleibt markierbar. „Empfohlen“ komprimiert die Fotos und der Text bleibt markierbar. Ist das PDF ein Scan oder hat viele Fotos, verkleinern „Stark“ oder „Maximal“ es viel stärker, dafür wird der Text zum Bild.'],
         ['Wird mein PDF ins Internet hochgeladen?', 'Nein. Die Komprimierung passiert in deinem Browser: Die Datei verlässt nie dein Gerät.'],
         ['Warum wird es manchmal nicht kleiner?', 'Manche PDFs sind schon optimiert. Dann weist DocuSmart dich darauf hin und lädt keine gleich große oder größere Datei herunter.'],
         ['Gibt es eine Größenbeschränkung?', 'Keine feste Grenze; es hängt vom Speicher deines Geräts ab. Sehr große PDFs dauern etwas länger.'],
@@ -376,7 +376,7 @@ export default {
       short: 'Leichtere Fotos',
       steps: [
         'Wähle ein oder mehrere Bilder (JPG, PNG, WebP, GIF oder BMP).',
-        'Wähle die Stufe: niedrig, empfohlen oder maximal.',
+        'Wähle die Stufe: leicht, empfohlen oder maximal.',
         'Tippe auf „Komprimieren“ und lade jedes Bild einzeln oder alle als ZIP herunter; du siehst, wie viel Platz du gespart hast.',
       ],
       faq: [
@@ -577,7 +577,7 @@ export default {
       steps: ["Wähle das Video oder die Audiodatei aus, die du schneiden willst.", "Gib Anfang und Ende ein, oder spiel die Datei ab und nutze „Start hier setzen“ und „Ende hier setzen“.", "Tippe auf „Zuschneiden“ und lade die geschnittene Datei herunter."],
       faq: [
         ["In welchem Format ist das Ergebnis?", "Wenn möglich im selben wie das Original (eine MP4 bleibt MP4, eine MP3 bleibt MP3), so wird sie ohne Neukodierung kopiert und verliert keine Qualität."],
-        ["Wie genau ist der Schnitt?", "Du kannst Zeiten mit Zehntelsekunden eingeben, zum Beispiel 1:23.5. Der Schnitt hält sich genau an diese Zeiten."],
+        ["Wie genau ist der Schnitt?", "Du kannst Zeiten mit Zehntelsekunden eingeben, zum Beispiel 1:23,5. Der Schnitt hält sich genau an diese Zeiten."],
         ["Kann ich Sprachnachrichten schneiden?", "Ja. Es funktioniert mit Sprachnachrichten und Audiodateien in MP3, M4A, OGG oder WAV und natürlich mit Videos."],
         ["Werden meine Dateien hochgeladen?", "Nein. Der Schnitt passiert in deinem Browser: Deine Videos und Audiodateien verlassen dein Gerät nie."],
       ],
@@ -590,10 +590,10 @@ export default {
       howTo: "So komprimierst du ein Video in 3 Schritten",
       lead: "Verkleinere ein Video, um es per WhatsApp oder E-Mail zu senden oder in ein Formular mit Größenlimit hochzuladen, ohne dass es dein Gerät verlässt.",
       short: "Kleinere Videos, als MP4",
-      steps: ["Wähle das Video aus, das du komprimieren willst.", "Wähle die Komprimierung (leicht, empfohlen oder stark) und die maximale Größe.", "Tippe auf „Video komprimieren“ und lade die kleinere MP4 herunter."],
+      steps: ["Wähle das Video aus, das du komprimieren willst.", "Wähle die Komprimierung (leicht, empfohlen oder maximal) und die maximale Größe.", "Tippe auf „Video komprimieren“ und lade die kleinere MP4 herunter."],
       faq: [
         ["Wie viel kleiner wird es?", "Das hängt vom Video ab. Ein Handyvideo in 1080p wird mit der empfohlenen Komprimierung in 720p meist um 50 % bis 90 % kleiner. Du siehst die Größe vorher und nachher."],
-        ["Welche Größe soll ich wählen?", "720p sieht auf dem Handy gut aus und ist viel kleiner als 1080p. 480p ist für die kleinstmögliche Datei. Wenn du Wie das Original wählst, wird nur die Qualität angepasst."],
+        ["Welche Größe soll ich wählen?", "720p sieht auf dem Handy gut aus und ist viel kleiner als 1080p. 480p ist für die kleinstmögliche Datei. Wenn du „Wie das Original“ wählst, wird nur die Qualität angepasst."],
         ["Und wenn das Video schon komprimiert war?", "Wenn die neue Version nicht kleiner ist, behalten wir das Original, damit du nie eine größere Datei bekommst."],
         ["Werden meine Videos hochgeladen?", "Nein. Die Komprimierung passiert in deinem Browser, mit der Hardwarebeschleunigung deines Geräts, wenn verfügbar: Das Video verlässt dein Gerät nie."],
       ],
@@ -678,7 +678,7 @@ export default {
       faq: [
         ["Nach Wörtern oder nach Zeilen?", "Nach Wörtern zeigt genau, welche Wörter sich innerhalb eines Satzes geändert haben; das ist ideal für Texte und Dokumente. Nach Zeilen eignet sich für Listen, Daten oder Code."],
         ["Was bedeutet der Ähnlichkeitswert in Prozent?", "Er gibt den Anteil der Wörter an, die beide Texte gemeinsam haben. 100 % bedeutet identisch; je niedriger, desto mehr Änderungen gibt es."],
-        ["Kann ich PDF- oder Word-Dateien vergleichen?", "Ja: Mit „Datei öffnen“ lädst du auf jeder Seite ein Word-Dokument (.docx) oder ein PDF mit Text. Für PDFs gibt es außerdem „PDF vergleichen“, das dir sagt, auf welcher Seite jede Änderung steht."],
+        ["Kann ich PDF- oder Word-Dateien vergleichen?", "Ja: Mit „Datei öffnen“ lädst du auf jeder Seite ein Word-Dokument (.docx) oder ein PDF mit Text. Für PDFs gibt es außerdem PDF vergleichen, das dir zeigt, auf welcher Seite jede Änderung steht."],
         ["Kann ich die Unterschiede speichern?", "Ja. „Unterschiede kopieren“ kopiert das Ergebnis mit Gelöschtem zwischen [- -] und Hinzugefügtem zwischen {+ +}, zum Einfügen in eine E-Mail oder ein Dokument."],
         ["Werden meine Texte an einen Server gesendet?", "Nein. Der Vergleich findet in deinem Browser statt: Deine Texte verlassen nie dein Gerät."],
       ],
@@ -807,7 +807,7 @@ export default {
       howTo: 'Dateien in 3 Schritten als ZIP oder 7Z packen',
       lead: 'Pack Dateien und Ordner in ein einziges ZIP oder 7Z, um sie zu senden oder zu archivieren, und schütze sie bei Bedarf mit Passwort.',
       short: 'ZIP oder 7Z erstellen',
-      steps: ['Füge die Dateien oder einen ganzen Ordner hinzu.', 'Wähle Format (ZIP oder 7Z), Komprimierungsstufe und, wenn du willst, ein Passwort.', 'Tippe auf „Erstellen“ und das Archiv wird heruntergeladen.'],
+      steps: ['Füge die Dateien oder einen ganzen Ordner hinzu.', 'Wähle Format (ZIP oder 7Z), Komprimierungsstufe und, wenn du willst, ein Passwort.', 'Tippe auf „ZIP erstellen“ oder „7Z erstellen“ und das Archiv wird heruntergeladen.'],
       faq: [
         ['ZIP oder 7Z?', 'ZIP lässt sich auf jedem Gerät ohne Installation öffnen. 7Z komprimiert stärker und verbirgt mit Passwort auch die Dateinamen; geöffnet wird es mit 7-Zip, WinRAR oder DocuSmart.'],
         ['Kann ich eine RAR-Datei erstellen?', 'Nein. RAR ist ein proprietäres Format, dessen Lizenz anderen Programmen das Erstellen verbietet. 7Z ist die freie Alternative und komprimiert meist genauso gut oder besser.'],
@@ -868,7 +868,7 @@ export default {
         ['Welche Bildformate werden unterstützt?', 'JPG, PNG, WebP, BMP und GIF. Du kannst sie im selben PDF mischen.'],
         ['Kann ich mehrere Fotos in einem PDF zusammenfassen?', 'Ja. Füge alle Bilder hinzu, ordne sie und es entsteht ein einziges PDF mit einer Seite pro Foto.'],
         ['Werden meine Fotos ins Internet hochgeladen?', 'Nein. Die Umwandlung passiert in deinem Browser; deine Fotos verlassen dein Gerät nicht.'],
-        ['Und wenn ich mit der Kamera scannen will?', 'Die DocuSmart-App für Android scannt mit Kantenerkennung und erstellt das PDF direkt.'],
+        ['Und wenn ich mit der Kamera scannen will?', 'Nutze das Werkzeug „Dokument scannen“: Mach das Foto mit dem Handy, und es wird zu einem geraden, sauberen Scan, bereit zum Versenden als PDF.'],
       ],
     },
     'pdf-a-jpg': {
@@ -977,7 +977,7 @@ export default {
       lead: 'Erstelle einen QR-Code für einen Link oder Text, schütze ihn bei Bedarf mit Passwort, oder lies einen mit der Kamera.',
       short: 'QR-Codes erstellen und scannen',
       steps: [
-        'Gib den Link oder Text ein und tippe auf „QR erzeugen“.',
+        'Gib den Link oder Text ein und tippe auf „QR erstellen“.',
         'Ist er privat, wähle „Geschützt“ und lege ein Passwort fest: Der Inhalt wird verschlüsselt.',
         'Lade das PNG herunter oder nutze „QR lesen“ mit der Kamera oder einem Bild.',
       ],

@@ -145,7 +145,7 @@ test('la vista de una categoría: solo sus herramientas, buscar dentro y volver 
 test('crear un código QR', async ({ page }) => {
   await page.goto('/app/#/qr/crear')
   await page.getByPlaceholder('https://docusmart.online').fill('https://docusmart.online/herramientas')
-  await page.getByRole('button', { name: 'Generar QR' }).click()
+  await page.getByRole('button', { name: 'Crear QR' }).click()
   await expect(page.locator('.screen img[src^="blob:"], .screen img[src^="data:"], .screen canvas').first()).toBeVisible()
 })
 

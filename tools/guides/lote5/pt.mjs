@@ -27,7 +27,7 @@ export default {
           h2: 'Qual nível escolher',
           body: [
             { ul: [
-              '**Baixa**: quase sem diferença visível; mantém o tamanho original da foto.',
+              '**Leve**: quase sem diferença visível; mantém o tamanho original da foto.',
               '**Recomendada**: bom equilíbrio; deixa a foto com até 2560 px no lado maior, ideal para enviar ou publicar.',
               '**Máxima**: o mais leve; até 1600 px no lado maior, para e-mail ou WhatsApp.',
               '**Personalizada**: você escolhe a **Qualidade** com uma barra, de 10% a 100%.',
@@ -52,13 +52,13 @@ export default {
       ],
       steps: [
         { name: 'Escolha as fotos', text: 'Acesse docusmart.online/pt/comprimir-imagem e escolha uma ou várias imagens.' },
-        { name: 'Escolha o nível', text: 'Baixa, Recomendada, Máxima ou Personalizada e, se pedirem, um tamanho máximo.' },
+        { name: 'Escolha o nível', text: 'Leve, Recomendada, Máxima ou Personalizada e, se pedirem, um tamanho máximo.' },
         { name: 'Comprima', text: 'Toque em Comprimir e compare o antes e o depois.' },
         { name: 'Baixe', text: 'Baixe cada imagem ou todas juntas em um ZIP.' },
       ],
       faq: [
         ['Quanto o peso diminui?', 'Depende da foto. Com o nível Recomendada, uma foto de celular costuma diminuir entre 60% e 90%.'],
-        ['Dá para notar a diferença?', 'Com os níveis Baixa e Recomendada, a olho nu quase não. O nível Máxima também reduz as medidas, para 1600 px no lado maior.'],
+        ['Dá para notar a diferença?', 'Com os níveis Leve e Recomendada, a olho nu quase não. O nível Máxima também reduz as medidas, para 1600 px no lado maior.'],
         ['Posso comprimir várias fotos de uma vez?', 'Sim. Escolha todas: elas são comprimidas com as mesmas opções e você as baixa juntas em um ZIP.'],
       ],
     },

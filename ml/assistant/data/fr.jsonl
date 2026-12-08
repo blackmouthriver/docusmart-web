@@ -850,9 +850,9 @@
 {"text":"copier tout le texte d'un pdf","intent":"tool:pdf-a-texto","source":"base","split":"train"}
 {"text":"enregistrer un pdf en txt","intent":"tool:pdf-a-texto","source":"base","split":"train"}
 {"text":"Créer et lire des codes QR","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
-{"text":"Génère et scanne des QR","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
+{"text":"Crée et scanne des QR","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
 {"text":"Comment créer un code QR en 3 étapes","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
-{"text":"Générez des codes QR pour des liens, du texte, le Wi-Fi, des contacts, WhatsApp, des événements et plus ; protégez-les par mot de passe et lisez-les avec la caméra ou depuis une image. Gratuit et sans inscription.","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
+{"text":"Créez des codes QR pour des liens, du texte, le Wi-Fi, des contacts, WhatsApp, des événements et plus ; protégez-les par mot de passe et lisez-les avec la caméra ou depuis une image. Gratuit et sans inscription.","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
 {"text":"faire un qr code pour mon commerce","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
 {"text":"qr code pour un lien ou un menu","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
 {"text":"qr code avec le mot de passe wifi","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
