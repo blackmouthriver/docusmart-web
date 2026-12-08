@@ -5,6 +5,7 @@
 
 import { LOTE_4 } from './guides/lote4/index.mjs'
 import { LOTE_5 } from './guides/lote5/index.mjs'
+import { LOTE_6 } from './guides/lote6/index.mjs'
 
 export const GUIDE_IMAGES = {
   'unir-pdf-en-el-celular': [
@@ -1012,8 +1013,8 @@ export const GUIDE_IMAGES = {
   ],
 }
 
-// Textos alternativos de los lotes 4 y 5 en los demás idiomas (en el orden de las capturas).
-for (const lote of [LOTE_4, LOTE_5])
+// Textos alternativos de los lotes 4, 5 y 6 en los demás idiomas (en el orden de las capturas).
+for (const lote of [LOTE_4, LOTE_5, LOTE_6])
   for (const [lang, { alts }] of Object.entries(lote))
     for (const [slug, list] of Object.entries(alts)) GUIDE_IMAGES[slug].forEach((img, i) => (img.alt[lang] = list[i]))
 

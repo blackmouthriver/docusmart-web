@@ -308,7 +308,7 @@ export default {
       short: 'Kendu PDF baten pasahitza',
       steps: [
         'Aukeratu PDF babestua.',
-        'Idatzi bere pasahitza. Pasahitzik gabe irekitzen bada baina ez badu inprimatzen edo kopiatzen uzten, utzi hutsik.',
+        "PDFak pasahitza eskatzen badu, idatzi. Inprimatzeko edo kopiatzeko murrizketak bakarrik baditu, ez da behar.",
         'Sakatu «Desblokeatu PDFa» eta pasahitzik gabeko kopia bat deskargatuko da.',
       ],
       faq: [
@@ -679,11 +679,11 @@ export default {
       howTo: "Nola alderatu bi testu 3 urratsetan",
       lead: "Aurkitu zer aldatu den kontratu, lan edo mezu elektroniko baten bi bertsioen artean, gehitutakoa eta ezabatutakoa bere lekuan markatuta, zure testuak zure gailutik atera gabe.",
       short: "Gehitutakoa eta ezabatutakoa, markatuta",
-      steps: ["Itsatsi jatorrizko testua ezkerrean eta aldatutakoa eskuinean (edo ireki bi .txt fitxategi).", "Aukeratu hitzka edo lerroka alderatu eta, nahi baduzu, ez hartu kontuan maiuskulak edo zuriuneak.", "Sakatu «Alderatu testuak»: ezabatutakoa gorriz marratuta agertzen da eta gehitutakoa, berdez."],
+      steps: ["Itsatsi jatorrizko testua ezkerrean eta aldatua eskuinean (edo ireki fitxategiak: .txt, Word edo testua duen PDFa).", "Aukeratu hitzka edo lerroka alderatu eta, nahi baduzu, ez hartu kontuan maiuskulak edo zuriuneak.", "Sakatu «Alderatu testuak»: ezabatutakoa gorriz marratuta agertzen da eta gehitutakoa, berdez."],
       faq: [
         ["Hitzka edo lerroka?", "Hitzka aukerak zehatz erakusten du zein hitz aldatu diren esaldi baten barruan; testu eta dokumentuetarako onena da. Lerroka erabilgarria da zerrenda, datu edo koderako."],
         ["Zer esan nahi du antzekotasun-ehunekoak?", "Bi testuek komunean dituzten hitzen proportzioa da. % 100 berdin-berdina da; zenbat eta txikiagoa, orduan eta aldaketa gehiago daude."],
-        ["PDF edo Word fitxategiak alderatu ditzaket?", "PDFrako erabili PDFak alderatu tresna, bi fitxategien testua irakurtzen duena. Word-etik testua kopiatu eta hemen itsats dezakezu."],
+        ["PDF edo Word fitxategiak alderatu ditzaket?", "Bai: Ireki fitxategia erabiliz, Word (.docx) bat edo testua duen PDF bat kargatzen duzu alde bakoitzean. PDFetarako PDFak konparatu ere baduzu, aldaketa bakoitza zein orritan dagoen esaten dizuna."],
         ["Desberdintasunak gorde ditzaket?", "Bai. «Kopiatu desberdintasunak» aukerak emaitza kopiatzen du, ezabatutakoa [- -] artean eta gehitutakoa {+ +} artean, mezu elektroniko edo dokumentu batean itsasteko."],
         ["Nire testuak zerbitzariren batera bidaltzen dira?", "Ez. Alderaketa zure nabigatzailean egiten da: testuak ez dira inoiz zure gailutik ateratzen."],
       ],
@@ -749,8 +749,8 @@ export default {
       steps: ["Aukeratu PDFa.", "Sakatu «Bihurtu».", "Deskargatu .pptx fitxategia: orrialde bakoitza diapositiba bat da, PowerPoint-en aurkeztu, berrordenatu edo osa dezakezuna."],
       faq: [
         ["Testua PowerPoint-en edita dezaket?", "Ez zuzenean: orrialde bakoitza irudi gisa jartzen da PDFaren berdin-berdina ikus dadin. Testu-koadroak, oharrak edo diapositiba berriak gehi ditzakezu gainean."],
-        ["Google Slides-en eta Keynote-n funtzionatzen du?", "Bai. .pptx fitxategia PowerPoint, Google Slides, Keynote eta LibreOffice Impress-en irekitzen da."],
-        ["Zer tamaina dute diapositibek?", "PDFaren lehen orrialdearen formatu bera: horizontala PDFa horizontala bada, bertikala bertikala bada."],
+        ["Google Slides-en funtzionatzen du?", "Bai. .pptx fitxategia PowerPoint, Google Slides eta LibreOffice Impress-en irekitzen da."],
+        ["Zer tamaina dute diapositibek?", "PDFaren orrien formarekin: horizontala PDFa horizontala bada, eta bertikala bertikala bada. Forma desberdineko orriak badaude, gehien errepikatzen dena nagusitzen da, eta besteak erdian geratzen dira, deformatu gabe."],
         ["Nire fitxategiak internetera igotzen dira?", "Ez. Bihurketa zure nabigatzailean egiten da."],
       ],
     },

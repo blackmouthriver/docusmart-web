@@ -911,7 +911,7 @@ export const SHOTS = [
         run: async ({ host, files }) => {
           await upload(host, [jpg('foto-1.jpg', files.photos[0]), jpg('foto-2.jpg', files.photos[1])])
           await host.locator('.file-item').nth(1).waitFor()
-          await host.locator('input[type=text][maxlength="80"]').fill('© Tu nombre')
+          await host.locator('input[type=text][maxlength="80"]').fill(files.watermark)
           await host.locator('select.input').first().selectOption('tile')
           await host.page().waitForTimeout(800)
         },
@@ -943,7 +943,7 @@ export const SHOTS = [
         id: 'lista',
         run: async ({ host, files }) => {
           const v = files.video
-          await upload(host, ['llegada', 'playa', 'cena'].map((n) => ({ name: `${n}.${v.ext}`, mimeType: v.type, buffer: v.buffer })))
+          await upload(host, files.clips.map((n) => ({ name: `${n}.${v.ext}`, mimeType: v.type, buffer: v.buffer })))
           await host.locator('.file-item').nth(2).waitFor({ timeout: 30_000 })
           await host.page().waitForTimeout(800)
         },

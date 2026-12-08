@@ -308,7 +308,7 @@ export default {
       short: 'Remove a PDF password',
       steps: [
         'Choose the protected PDF.',
-        "Type its password. If it opens without a password but won't let you print or copy, leave it empty.",
+        "If the PDF asks for a password, type it. If it only has printing or copying restrictions, you don't need one.",
         'Press "Unlock PDF" and a copy without a password is downloaded.',
       ],
       faq: [
@@ -674,11 +674,11 @@ export default {
       howTo: "How to compare two texts in 3 steps",
       lead: "Find what changed between two versions of a contract, an assignment or an email, with additions and deletions marked in place, without your texts leaving your device.",
       short: "Additions and deletions, marked",
-      steps: ["Paste the original text on the left and the changed one on the right (or open two .txt files).", "Choose to compare by words or by lines and, if you like, ignore case or spaces.", "Press \"Compare texts\": deletions appear struck through in red and additions in green."],
+      steps: ["Paste the original text on the left and the changed one on the right (or open the files: .txt, Word or PDF with text).", "Choose to compare by words or by lines and, if you like, ignore case or spaces.", "Press \"Compare texts\": deletions appear struck through in red and additions in green."],
       faq: [
         ["By words or by lines?", "By words shows exactly which words changed inside a sentence; it's best for prose and documents. By lines is useful for lists, data or code."],
         ["What does the similarity percentage mean?", "It's the share of words the two texts have in common. 100% is identical; the lower it is, the more changes there are."],
-        ["Can I compare PDF or Word files?", "For PDF use Compare PDF, which reads the text of both files. From Word you can copy the text and paste it here."],
+        ["Can I compare PDF or Word files?", "Yes: with Open file you load a Word file (.docx) or a PDF with text on each side. For PDF you also have Compare PDF, which tells you on which page each change is."],
         ["Can I save the differences?", "Yes. \"Copy differences\" copies the result with deletions between [- -] and additions between {+ +}, to paste into an email or a document."],
         ["Are my texts sent to a server?", "No. The comparison happens in your browser: your texts never leave your device."],
       ],
@@ -744,8 +744,8 @@ export default {
       steps: ["Choose the PDF.", "Press \"Convert\".", "Download the .pptx: each page is a slide you can present, reorder or add to in PowerPoint."],
       faq: [
         ["Can I edit the text in PowerPoint?", "Not directly: each page is placed as an image so it looks identical to the PDF. You can add text boxes, notes or new slides on top."],
-        ["Does it work in Google Slides and Keynote?", "Yes. The .pptx file opens in PowerPoint, Google Slides, Keynote and LibreOffice Impress."],
-        ["What size are the slides?", "The same shape as the PDF's first page: landscape if the PDF is landscape, portrait if it's portrait."],
+        ["Does it work in Google Slides?", "Yes. The .pptx file opens in PowerPoint, Google Slides and LibreOffice Impress."],
+        ["What size are the slides?", "The shape of the PDF's pages: landscape if the PDF is landscape and portrait if it's portrait. If the pages have different shapes, the most common one wins and the rest are centered, without being distorted."],
         ["Are my files uploaded?", "No. The conversion happens in your browser."],
       ],
     },

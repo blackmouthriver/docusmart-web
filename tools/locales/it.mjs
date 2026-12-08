@@ -308,7 +308,7 @@ export default {
       short: 'Togli la password da un PDF',
       steps: [
         'Scegli il PDF protetto.',
-        'Scrivi la sua password. Se si apre senza password ma non permette di stampare o copiare, lasciala vuota.',
+        "Se il PDF chiede una password, scrivila. Se ha solo restrizioni di stampa o copia, non serve.",
         'Premi "Sblocca PDF" e viene scaricata una copia senza password.',
       ],
       faq: [
@@ -674,11 +674,11 @@ export default {
       howTo: "Come confrontare due testi in 3 passaggi",
       lead: "Trova cosa è cambiato tra due versioni di un contratto, una tesina o un'email, con aggiunte ed eliminazioni segnate al loro posto, senza che i testi lascino il tuo dispositivo.",
       short: "Aggiunte ed eliminazioni, evidenziate",
-      steps: ["Incolla il testo originale a sinistra e quello modificato a destra (oppure apri due file .txt).", "Scegli se confrontare per parole o per righe e, se vuoi, ignorare maiuscole o spazi.", "Premi \"Confronta testi\": le eliminazioni appaiono barrate in rosso e le aggiunte in verde."],
+      steps: ["Incolla il testo originale a sinistra e quello modificato a destra (oppure apri i file: .txt, Word o PDF con testo).", "Scegli se confrontare per parole o per righe e, se vuoi, ignorare maiuscole o spazi.", "Premi \"Confronta testi\": le eliminazioni appaiono barrate in rosso e le aggiunte in verde."],
       faq: [
         ["Per parole o per righe?", "Per parole mostra esattamente quali parole sono cambiate all'interno di una frase; è l'ideale per testi e documenti. Per righe è utile per elenchi, dati o codice."],
         ["Cosa significa la percentuale di somiglianza?", "È la proporzione di parole che i due testi hanno in comune. 100 % significa identici; più è bassa, più modifiche ci sono."],
-        ["Posso confrontare PDF o Word?", "Per i PDF usa Confronta PDF, che legge il testo dei due file. Da Word puoi copiare il testo e incollarlo qui."],
+        ["Posso confrontare PDF o Word?", "Sì: con Apri file carichi un Word (.docx) o un PDF con testo su ciascun lato. Per i PDF c’è anche Confrontare PDF, che ti dice in quale pagina si trova ogni modifica."],
         ["Posso salvare le differenze?", "Sì. \"Copia differenze\" copia il risultato con le eliminazioni tra [- -] e le aggiunte tra {+ +}, da incollare in un'email o in un documento."],
         ["I miei testi vengono inviati a un server?", "No. Il confronto avviene nel tuo browser: i testi non lasciano mai il tuo dispositivo."],
       ],
@@ -744,8 +744,8 @@ export default {
       steps: ["Scegli il PDF.", "Premi \"Converti\".", "Scarica il .pptx: ogni pagina è una diapositiva che puoi presentare, riordinare o completare in PowerPoint."],
       faq: [
         ["Posso modificare il testo in PowerPoint?", "Non direttamente: ogni pagina viene inserita come immagine per essere identica al PDF. Puoi aggiungere sopra caselle di testo, note o nuove diapositive."],
-        ["Funziona con Google Slides e Keynote?", "Sì. Il file .pptx si apre in PowerPoint, Google Slides, Keynote e LibreOffice Impress."],
-        ["Di che dimensioni sono le diapositive?", "Dello stesso formato della prima pagina del PDF: orizzontale se il PDF è orizzontale, verticale se è verticale."],
+        ["Funziona con Google Slides?", "Sì. Il file .pptx si apre in PowerPoint, Google Slides e LibreOffice Impress."],
+        ["Di che dimensioni sono le diapositive?", "Con la forma delle pagine del PDF: orizzontali se il PDF è orizzontale e verticali se è verticale. Se le pagine hanno forme diverse, prevale quella più frequente e le altre restano centrate, senza deformarsi."],
         ["I miei file vengono caricati su internet?", "No. La conversione avviene nel tuo browser."],
       ],
     },

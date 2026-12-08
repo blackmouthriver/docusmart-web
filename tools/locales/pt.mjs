@@ -308,7 +308,7 @@ export default {
       short: 'Tire a senha de um PDF',
       steps: [
         'Escolha o PDF protegido.',
-        'Digite a senha dele. Se ele abre sem senha mas não deixa imprimir ou copiar, deixe em branco.',
+        "Se o PDF pedir senha, digite-a. Se tiver só restrições de imprimir ou copiar, não é preciso.",
         'Toque em "Desbloquear PDF" e uma cópia sem senha é baixada.',
       ],
       faq: [
@@ -674,11 +674,11 @@ export default {
       howTo: "Como comparar dois textos em 3 passos",
       lead: "Descubra o que mudou entre duas versões de um contrato, um trabalho ou um e-mail, com o que foi adicionado e removido marcado no lugar, sem que seus textos saiam do seu aparelho.",
       short: "Adições e remoções, marcadas",
-      steps: ["Cole o texto original à esquerda e o modificado à direita (ou abra dois arquivos .txt).", "Escolha comparar por palavras ou por linhas e, se quiser, ignorar maiúsculas ou espaços.", "Toque em \"Comparar textos\": o que foi removido aparece riscado em vermelho e o que foi adicionado, em verde."],
+      steps: ["Cole o texto original à esquerda e o modificado à direita (ou abra os arquivos: .txt, Word ou PDF com texto).", "Escolha comparar por palavras ou por linhas e, se quiser, ignorar maiúsculas ou espaços.", "Toque em \"Comparar textos\": o que foi removido aparece riscado em vermelho e o que foi adicionado, em verde."],
       faq: [
         ["Por palavras ou por linhas?", "Por palavras mostra exatamente quais palavras mudaram dentro de uma frase; é o melhor para textos e documentos. Por linhas serve para listas, dados ou código."],
         ["O que significa a porcentagem de semelhança?", "É a proporção de palavras que os dois textos têm em comum. 100 % é idêntico; quanto mais baixa, mais mudanças há."],
-        ["Posso comparar PDF ou Word?", "Para PDF use Comparar PDF, que lê o texto dos dois arquivos. No Word você pode copiar o texto e colá-lo aqui."],
+        ["Posso comparar PDF ou Word?", "Sim: com Abrir arquivo você carrega um Word (.docx) ou um PDF com texto em cada lado. Para PDF também há o Comparar PDF, que diz em que página está cada mudança."],
         ["Posso salvar as diferenças?", "Sim. \"Copiar diferenças\" copia o resultado com o que foi removido entre [- -] e o que foi adicionado entre {+ +}, para colar num e-mail ou documento."],
         ["Meus textos são enviados a algum servidor?", "Não. A comparação é feita no seu navegador: os textos nunca saem do seu dispositivo."],
       ],
@@ -744,8 +744,8 @@ export default {
       steps: ["Escolha o PDF.", "Toque em \"Converter\".", "Baixe o .pptx: cada página é um slide que você pode apresentar, reordenar ou complementar no PowerPoint."],
       faq: [
         ["Posso editar o texto no PowerPoint?", "Não diretamente: cada página é inserida como imagem para ficar idêntica ao PDF. Você pode adicionar caixas de texto, notas ou novos slides por cima."],
-        ["Funciona no Google Slides e no Keynote?", "Sim. O arquivo .pptx abre no PowerPoint, Google Slides, Keynote e LibreOffice Impress."],
-        ["De que tamanho são os slides?", "Do mesmo formato da primeira página do PDF: paisagem se o PDF for paisagem, retrato se for retrato."],
+        ["Funciona no Google Slides?", "Sim. O arquivo .pptx abre no PowerPoint, no Google Slides e no LibreOffice Impress."],
+        ["De que tamanho são os slides?", "Com o formato das páginas do PDF: horizontal se o PDF for horizontal e vertical se for vertical. Se houver páginas de formatos diferentes, vale o que mais se repete e as demais ficam centralizadas, sem se deformar."],
         ["Meus arquivos são enviados para a internet?", "Não. A conversão acontece no seu navegador."],
       ],
     },

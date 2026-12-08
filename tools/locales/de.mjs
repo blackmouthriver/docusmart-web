@@ -308,7 +308,7 @@ export default {
       short: 'Passwort von PDF entfernen',
       steps: [
         'Wähle das geschützte PDF.',
-        'Gib das Passwort ein. Öffnet es sich ohne Passwort, lässt aber kein Drucken oder Kopieren zu, lass das Feld leer.',
+        "Wenn das PDF nach einem Passwort fragt, gib es ein. Hat es nur Druck- oder Kopiereinschränkungen, ist keins nötig.",
         'Tippe auf „PDF entsperren“ und eine Kopie ohne Passwort wird heruntergeladen.',
       ],
       faq: [
@@ -674,11 +674,11 @@ export default {
       howTo: "So vergleichst du zwei Texte in 3 Schritten",
       lead: "Finde heraus, was sich zwischen zwei Versionen eines Vertrags, einer Hausarbeit oder einer E-Mail geändert hat, mit Ergänzungen und Löschungen direkt markiert, ohne dass deine Texte dein Gerät verlassen.",
       short: "Ergänzungen und Löschungen, markiert",
-      steps: ["Füge den Originaltext links und den geänderten rechts ein (oder öffne zwei .txt-Dateien).", "Wähle, ob nach Wörtern oder nach Zeilen verglichen wird, und ignoriere bei Bedarf Groß-/Kleinschreibung oder Leerzeichen.", "Tippe auf „Texte vergleichen“: Gelöschtes erscheint rot durchgestrichen, Hinzugefügtes grün."],
+      steps: ["Füge den Originaltext links und den geänderten rechts ein (oder öffne die Dateien: .txt, Word oder PDF mit Text).", "Wähle, ob nach Wörtern oder nach Zeilen verglichen wird, und ignoriere bei Bedarf Groß-/Kleinschreibung oder Leerzeichen.", "Tippe auf „Texte vergleichen“: Gelöschtes erscheint rot durchgestrichen, Hinzugefügtes grün."],
       faq: [
         ["Nach Wörtern oder nach Zeilen?", "Nach Wörtern zeigt genau, welche Wörter sich innerhalb eines Satzes geändert haben; das ist ideal für Texte und Dokumente. Nach Zeilen eignet sich für Listen, Daten oder Code."],
         ["Was bedeutet der Ähnlichkeitswert in Prozent?", "Er gibt den Anteil der Wörter an, die beide Texte gemeinsam haben. 100 % bedeutet identisch; je niedriger, desto mehr Änderungen gibt es."],
-        ["Kann ich PDF- oder Word-Dateien vergleichen?", "Für PDFs nutze PDF vergleichen, das den Text beider Dateien ausliest. Aus Word kannst du den Text kopieren und hier einfügen."],
+        ["Kann ich PDF- oder Word-Dateien vergleichen?", "Ja: Mit „Datei öffnen“ lädst du auf jeder Seite ein Word-Dokument (.docx) oder ein PDF mit Text. Für PDFs gibt es außerdem „PDF vergleichen“, das dir sagt, auf welcher Seite jede Änderung steht."],
         ["Kann ich die Unterschiede speichern?", "Ja. „Unterschiede kopieren“ kopiert das Ergebnis mit Gelöschtem zwischen [- -] und Hinzugefügtem zwischen {+ +}, zum Einfügen in eine E-Mail oder ein Dokument."],
         ["Werden meine Texte an einen Server gesendet?", "Nein. Der Vergleich findet in deinem Browser statt: Deine Texte verlassen nie dein Gerät."],
       ],
@@ -744,8 +744,8 @@ export default {
       steps: ["Wähle das PDF.", "Tippe auf „Konvertieren“.", "Lade die .pptx herunter: Jede Seite ist eine Folie, die du in PowerPoint präsentieren, neu anordnen oder ergänzen kannst."],
       faq: [
         ["Kann ich den Text in PowerPoint bearbeiten?", "Nicht direkt: Jede Seite wird als Bild eingefügt, damit sie genau wie das PDF aussieht. Du kannst darüber Textfelder, Notizen oder neue Folien hinzufügen."],
-        ["Funktioniert es mit Google Slides und Keynote?", "Ja. Die .pptx-Datei lässt sich in PowerPoint, Google Slides, Keynote und LibreOffice Impress öffnen."],
-        ["Wie groß sind die Folien?", "Sie haben das gleiche Format wie die erste Seite des PDFs: Querformat, wenn das PDF quer ist, Hochformat, wenn es hoch ist."],
+        ["Funktioniert es mit Google Slides?", "Ja. Die .pptx-Datei lässt sich in PowerPoint, Google Slides und LibreOffice Impress öffnen."],
+        ["Wie groß sind die Folien?", "Sie haben die Form der PDF-Seiten: quer, wenn das PDF quer ist, und hoch, wenn es hoch ist. Haben die Seiten unterschiedliche Formen, gilt die häufigste, und die übrigen werden zentriert, ohne verzerrt zu werden."],
         ["Werden meine Dateien ins Internet hochgeladen?", "Nein. Die Umwandlung erfolgt in deinem Browser."],
       ],
     },

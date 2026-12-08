@@ -39,7 +39,7 @@ test('una guía en inglés enlaza a las herramientas en inglés y ofrece las otr
   await expect(page.locator('link[rel="alternate"][hreflang="pt"]')).toHaveAttribute('href', 'https://docusmart.online/pt/guias/juntar-pdf-no-celular')
   await page.goto('/pt/guias')
   // Las 6 de W-19 y las 41 por herramienta (W-101, lotes 1 a 5), ya traducidas.
-  await expect(page.locator('.gd-cards > li')).toHaveCount(47)
+  await expect(page.locator('.gd-cards > li')).toHaveCount(55)
 })
 
 test('las guías muestran capturas de la herramienta, en su idioma y sin mover la página (W-100) @movil', async ({ page }) => {
@@ -117,7 +117,7 @@ test('una guía del lote 2 en ruso: captura en ruso y enlaces en ruso (W-101)', 
   await expect(page.locator('.gd-article a[href="/reparar-pdf"]')).toHaveCount(0)
   await page.goto('/en/guides')
   // En inglés también el lote 5 (W-101): 39 + 8.
-  await expect(page.locator('.gd-cards > li')).toHaveCount(47)
+  await expect(page.locator('.gd-cards > li')).toHaveCount(55)
   await page.goto('/en/guides/reduce-the-size-of-a-photo')
   await expect(page.locator('html')).toHaveAttribute('lang', 'en')
   await expect(page.locator('h1')).toHaveText('How to reduce the file size of a photo')
