@@ -124,7 +124,7 @@ describe('reportText', () => {
     const b = lines(1, 'Hola mundo cruel')
     const r = reportText(compareTexts(lines(1, 'Hola mundo'), b), 'v1.pdf', 'v2.pdf')
     expect(r).toContain('"v1.pdf" (original) con "v2.pdf"')
-    expect(r).toContain('1 cambio: 1 palabras agregadas y 0 quitadas.')
+    expect(r).toContain('1 cambio. Palabras agregadas: 1; quitadas: 0.')
     expect(r).toContain('── Cambio 1 · página 1 del original, 1 de la nueva versión')
     expect(r).toContain('+ cruel')
     expect(r).not.toContain('Hola mundo\n')

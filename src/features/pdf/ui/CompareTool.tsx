@@ -212,9 +212,10 @@ export function CompareTool() {
           ) : (
             <>
               <div className="row compare-legend">
-                <span><ins className="diff-ins">+{result.added}</ins> {tr('compare.added')}</span>
-                <span><del className="diff-del">−{result.removed}</del> {tr('compare.removed')}</span>
-                {!!result.moved && <span><span className="diff-moved">↕ {result.moved}</span> {tr('compare.movedBlocks')}</span>}
+                {/* «Etiqueta: número» (los dos puntos van en cada traducción): vale para 1 y para muchos en todos los idiomas. */}
+                <span>{tr('compare.added')} <ins className="diff-ins">+{result.added}</ins></span>
+                <span>{tr('compare.removed')} <del className="diff-del">−{result.removed}</del></span>
+                {!!result.moved && <span>{tr('compare.movedBlocks')} <span className="diff-moved">↕ {result.moved}</span></span>}
               </div>
               <ol className="compare-hunks">
                 {result.hunks.slice(0, shown).map((h, i) => (

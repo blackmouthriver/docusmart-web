@@ -82,7 +82,7 @@ test('comparar: ignorar mayúsculas y marcar el párrafo movido', async ({ page 
   // 1) El canon pasó al final: se marca como movido, sin palabras agregadas ni quitadas.
   await inputs.nth(0).setInputFiles({ name: 'v2.pdf', mimeType: 'application/pdf', buffer: await pdf([base[0], base[2], base[3], base[1]]) })
   await page.getByRole('button', { name: 'Comparar', exact: true }).click()
-  await expect(page.getByText('bloques movidos')).toBeVisible()
+  await expect(page.getByText('Bloques movidos:')).toBeVisible()
   await expect(page.getByText('se movió de aquí')).toBeVisible()
   await expect(page.getByText('se movió aquí', { exact: true })).toBeVisible()
 
