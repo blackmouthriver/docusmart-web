@@ -88,6 +88,14 @@ export default {
       ]],
     ],
   },
+  notFound: {
+    title: "Ez da orria aurkitu | DocuSmart",
+    h1: "Ez dugu orri hau aurkitu",
+    lead: "Agian esteka gaizki idatzita dago, edo orriak helbidea aldatu du.",
+    home: "Joan hasierara",
+    tools: "Ikusi tresna guztiak",
+    popular: "Erabilienak",
+  },
   contact: {
     slug: 'kontaktua',
     title: 'Kontaktua — DocuSmart',
@@ -114,6 +122,56 @@ export default {
       ['Sare sozialak eta laguntza', [
         '<a href="{facebook}" target="_blank" rel="noopener">Facebooken</a>, <a href="{instagram}" target="_blank" rel="noopener">Instagramen</a> eta <a href="{tiktok}" target="_blank" rel="noopener">TikToken</a> ere bagaude. Idatzi aurretik, agian erantzuna <a href="{guides}">urratsez urratseko gidetan</a> edo laguntzailean dago, pantailaren izkinan.',
       ]],
+    ],
+  },
+  verify: {
+    slug: "pribatutasuna-egiaztatu",
+    title: "Nola egiaztatu zure fitxategiak ez direla igotzen — DocuSmart",
+    description: "Egiaztatu zuk zeuk DocuSmart-ek ez dituela zure fitxategiak igotzen: probatu konexiorik gabe edo begiratu nabigatzailearen Sarea fitxa. Eta zer konektatzen den internetera.",
+    h1: "Egiaztatu zuk zeuk zure fitxategiak ez direla igotzen",
+    lead: "Ez duzu gu sinetsi beharrik: bi minututan ikus dezakezu zure nabigatzailearekin.",
+    sections: [
+      [
+        "Zergatik egiazta daitekeen",
+        [
+          "DocuSmart-ek zure nabigatzailearen barruan prozesatzen ditu fitxategiak, orria irekitzean deskargatzen den kodearekin. Behin deskargatuta, tresnak ez du internetik behar lan egiteko. Horregatik, bi modu erraz daude egiaztatzeko: konexioa kendu edo nabigatzaileak zer bidaltzen duen begiratu.",
+        ],
+      ],
+      [
+        "1. proba: konexiorik gabe (errazena)",
+        [
+          [
+            "Ireki tresna eta sakatu «Konexiorik gabe probatu», orriaren amaieran. Tresnak deskargatzen dira internetik gabe erabiltzeko (5 MB inguru, behin bakarrik).",
+            "Prest dagoela esaten duenean, aktibatu hegaldi modua edo deskonektatu wifia eta sare-kablea.",
+            "Aukeratu zure fitxategia eta erabili tresna beti bezala. Emaitza konexiorik gabe lortzen baduzu, zure fitxategia ezin izan da zure gailutik atera.",
+            "Amaitzean, konektatu berriro.",
+          ],
+          "Tresna batzuek osagai handi bat deskargatzen dute lehen aldiz erabiltzean (testua ezagutu, atzeko planoa kendu, audioa transkribatu). Erabili behin konexioarekin proba egin aurretik.",
+        ],
+      ],
+      [
+        "2. proba: nabigatzailearen Sarea fitxa (ordenagailuan)",
+        [
+          [
+            "Chrome edo Edge-n, sakatu F12 (edo Ctrl + Shift + I; Mac-en, Cmd + Option + I). Firefox-en, Ctrl + Shift + E.",
+            "Ireki «Sarea» (Network) fitxa eta utzi irekita.",
+            "Erabili tresna zure fitxategiarekin.",
+            "Begiratu zerrenda: deskargak bakarrik ikusiko dituzu (kodea, letra-tipoak, irudiak) eta, onartu badituzu, iragarkiak eta estatistikak. Zer bidaltzen den ikusteko, idatzi <code>method:POST</code> iragazkian: eskaera horietako batek ere ez darama zure dokumentua.",
+          ],
+        ],
+      ],
+      [
+        "Zer konektatzen den internetera",
+        [
+          [
+            "Gunearen eta tresnen deskarga, edozein web-orritan bezala.",
+            "Iragarkiak eta erabilera-estatistikak, cookieen oharrean onartzen badituzu bakarrik. Ez dituzte zure fitxategiak ez haien edukia jasotzen.",
+            "Google Drive edo Dropbox, emaitza bertan gordetzea aukeratzen baduzu bakarrik: kasu horretan fitxategia zure nabigatzailetik zure kontura doa.",
+            "Tresna batzuen osagai handiak (testua ezagutu, atzeko planoa kendu, transkribatu), zure gailura deskargatzen direnak; zure fitxategiak ez doaz haiekin.",
+          ],
+          "Xehetasun gehiago <a href=\"{privacy}\">pribatutasun-politikan</a>.",
+        ],
+      ],
     ],
   },
 }

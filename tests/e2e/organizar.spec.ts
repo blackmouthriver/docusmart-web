@@ -44,7 +44,7 @@ test('unir: arrastrar para ordenar, marcador por archivo y resultado completo', 
   await expect(rows.nth(2)).toContainText('a.pdf')
   await page.getByRole('group', { name: 'Marcadores' }).getByRole('button', { name: 'Uno por archivo' }).click()
   await expect(page.getByText('Se conservan los formularios, los marcadores y el título de los PDF.')).toBeVisible()
-  await page.getByRole('button', { name: 'Unir 3 PDFs' }).click()
+  await page.getByRole('button', { name: 'Unir 3 PDF' }).click()
   const out = await save(page)
   expect(out.name).toBe('c-unido.pdf')
   expect(await pagesOf(out.bytes)).toBe(6)

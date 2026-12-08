@@ -26,5 +26,19 @@
     "ja": "/ja/contact",
     "ko": "/ko/contact",
     "zh": "/zh/contact"
+  },
+  "verify": {
+    "es": "/comprobar-privacidad",
+    "en": "/en/verify-privacy",
+    "pt": "/pt/verificar-privacidade",
+    "fr": "/fr/verifier-confidentialite",
+    "it": "/it/verificare-privacy",
+    "de": "/de/datenschutz-pruefen",
+    "ca": "/ca/comprovar-privadesa",
+    "eu": "/eu/pribatutasuna-egiaztatu",
+    "ru": "/ru/verify-privacy",
+    "ja": "/ja/verify-privacy",
+    "ko": "/ko/verify-privacy",
+    "zh": "/zh/verify-privacy"
   }
 }

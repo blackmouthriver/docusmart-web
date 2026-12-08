@@ -5,6 +5,7 @@ import { TOOL_GUIDES_2 } from './guides-herramientas-2.mjs'
 import { TOOL_GUIDES_3 } from './guides-herramientas-3.mjs'
 import { TOOL_GUIDES_4 } from './guides-herramientas-4.mjs'
 import { TOOL_GUIDES_5 } from './guides-herramientas-5.mjs'
+import { TOOL_GUIDES_6 } from './guides-herramientas-6.mjs'
 
 const UPDATED = '2026-11-25'
 
@@ -107,7 +108,7 @@ export const TOOL_GUIDES = [
       {
         h2: 'Escaneos que salen torcidos',
         body: [
-          'Girar sirve para hojas de lado o al revés, en saltos de 90°. Si la foto quedó inclinada unos grados, es mejor volver a escanearla con [Escanear documento](/escanear-documento), que detecta los bordes de la hoja y la endereza sola.',
+          'Rotar sirve para hojas de lado o al revés, en saltos de 90°. Si la foto quedó inclinada unos grados, es mejor volver a escanearla con [Escanear documento](/escanear-documento), que detecta los bordes de la hoja y la endereza sola.',
         ],
       },
       {
@@ -300,7 +301,7 @@ export const TOOL_GUIDES = [
         h2: 'Una marca de agua para copias de documentos',
         body: [
           'Si te piden una copia de tu cédula o de un extracto, ponle una marca como "Solo para el trámite de arriendo, enero 2026" en mosaico. Así, si la copia termina en otro lado, se nota para qué la entregaste.',
-          { tip: 'Si además quieres que no la puedan abrir sin una clave, después pásala por [Proteger PDF](/proteger-pdf).' },
+          { tip: 'Si además quieres que no la puedan abrir sin una contraseña, después pásala por [Proteger PDF](/proteger-pdf).' },
         ],
       },
       {
@@ -533,3 +534,4 @@ TOOL_GUIDES.push(...TOOL_GUIDES_3)
 // Lote 4 (tools/guides-herramientas-4.mjs).
 TOOL_GUIDES.push(...TOOL_GUIDES_4)
 TOOL_GUIDES.push(...TOOL_GUIDES_5)
+TOOL_GUIDES.push(...TOOL_GUIDES_6)

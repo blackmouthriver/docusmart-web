@@ -27,7 +27,7 @@ export default {
           h2: 'Which level to choose',
           body: [
             { ul: [
-              '**Low**: almost no visible difference; keeps the original dimensions of the photo.',
+              '**Light**: almost no visible difference; keeps the original dimensions of the photo.',
               '**Recommended**: a good balance; brings the photo down to at most 2560 px on its longest side, ideal for sending or posting.',
               '**Maximum**: the lightest; at most 1600 px on its longest side, for email or WhatsApp.',
               '**Custom**: you choose the **Quality** with a slider, from 10% to 100%.',
@@ -52,13 +52,13 @@ export default {
       ],
       steps: [
         { name: 'Choose the photos', text: 'Go to docusmart.online/en/compress-image and choose one or more images.' },
-        { name: 'Pick the level', text: "Low, Recommended, Maximum or Custom and, if you're asked for one, a maximum size." },
+        { name: 'Pick the level', text: "Light, Recommended, Maximum or Custom and, if you're asked for one, a maximum size." },
         { name: 'Compress', text: 'Press Compress and compare the before and after.' },
         { name: 'Download', text: 'Download each image or all of them together in a ZIP.' },
       ],
       faq: [
         ['How much smaller does it get?', 'It depends on the photo. With the Recommended level, a phone photo usually shrinks by 60% to 90%.'],
-        ['Is the difference noticeable?', 'With the Low and Recommended levels, hardly at all to the naked eye. The Maximum level also reduces the dimensions, to 1600 px on the longest side.'],
+        ['Is the difference noticeable?', 'With the Light and Recommended levels, hardly at all to the naked eye. The Maximum level also reduces the dimensions, to 1600 px on the longest side.'],
         ['Can I compress several photos at once?', "Yes. Choose them all: they're compressed with the same options and you download them together in a ZIP."],
       ],
     },

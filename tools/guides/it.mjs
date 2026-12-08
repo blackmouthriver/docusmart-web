@@ -54,7 +54,7 @@ export default {
         {
           h2: 'Se il PDF finale pesa troppo',
           body: [
-            "Molti portali della pubblica amministrazione e servizi di posta limitano la dimensione degli allegati (2 MB, 5 MB o 10 MB sono limiti comuni). Se li superi, usa [Comprimere PDF](/comprimir-pdf): il livello «Senza perdita» non tocca la qualità, mentre «Media» riduce molto di più i PDF che derivano da scansioni o foto.",
+            "Molti portali della pubblica amministrazione e servizi di posta limitano la dimensione degli allegati (2 MB, 5 MB o 10 MB sono limiti comuni). Se li superi, usa [Comprimere PDF](/comprimir-pdf): il livello «Senza perdita» non tocca la qualità, mentre «Consigliata» o «Forte» riducono molto di più i PDF che derivano da scansioni o foto.",
           ],
         },
         {
@@ -115,7 +115,7 @@ export default {
         {
           h2: 'Perché non pesi troppo',
           body: [
-            "Una foto di un cellulare moderno può pesare 3 o 4 MB; dieci foto fanno già un PDF pesante per un'email. Se il risultato è grande, passalo in [Comprimere PDF](/comprimir-pdf) con il livello «Media», che riduce molto le pagine fatte di foto. Puoi anche comprimere le foto prima con [Comprimere immagine](/comprimir-imagen).",
+            "Una foto di un cellulare moderno può pesare 3 o 4 MB; dieci foto fanno già un PDF pesante per un'email. Se il risultato è grande, passalo in [Comprimere PDF](/comprimir-pdf) con il livello «Consigliata», che comprime le foto e lascia intatto il testo. Puoi anche comprimere le foto prima con [Comprimere immagine](/comprimir-imagen).",
           ],
         },
         {
@@ -164,10 +164,11 @@ export default {
           body: [
             { ul: [
               "**Senza perdita:** ottimizza la struttura del file senza toccare la qualità. Il testo resta selezionabile. È l'opzione sicura per contratti, fatture e documenti digitali.",
-              "**Media:** consigliata per scansioni e foto. Riduce molto il peso e si legge ancora bene.",
-              "**Alta:** per quando il limite è molto rigido. Attenzione: con i livelli Media e Alta il testo diventa un'immagine, quindi non si può più selezionare.",
+              "**Consigliata:** comprime solo le foto e lascia il testo come testo, selezionabile e ricercabile. Va bene per la maggior parte dei documenti con immagini.",
+              "**Forte:** per scansioni e foto. Riduce molto il peso e si legge ancora bene.",
+              "**Massima:** per quando il limite è molto rigido. Attenzione: con i livelli Forte e Massima il testo diventa un'immagine, quindi non si può più selezionare.",
             ] },
-            { tip: "Inizia con «Senza perdita». Se non basta per arrivare alla dimensione che ti serve, prova «Media». DocuSmart ti mostra di quanto si è ridotto prima che tu lo invii." },
+            { tip: "Inizia con «Senza perdita». Se non basta per arrivare alla dimensione che ti serve, prova «Consigliata» e poi «Forte». DocuSmart ti mostra di quanto si è ridotto prima che tu lo invii." },
           ],
         },
         {
@@ -197,11 +198,11 @@ export default {
       steps: [
         { name: 'Apri Comprimere PDF', text: 'Apri lo strumento Comprimere PDF su docusmart.online.' },
         { name: 'Scegli il file', text: 'Seleziona il PDF che pesa troppo.' },
-        { name: 'Scegli il livello', text: '«Senza perdita» per i documenti digitali; «Media» o «Alta» per scansioni e foto.' },
+        { name: 'Scegli il livello', text: '«Senza perdita» o «Consigliata» per i documenti digitali; «Forte» o «Massima» per scansioni e foto.' },
         { name: 'Comprimi', text: 'Tocca «Comprimi PDF», controlla di quanto si è ridotto e scarica il risultato.' },
       ],
       faq: [
-        ['Comprimere rovina il documento?', "Con «Senza perdita», no: il contenuto resta identico. Con «Media» e «Alta» le pagine diventano immagini più leggere, che si leggono bene ma perdono il testo selezionabile."],
+        ['Comprimere rovina il documento?', "Con «Senza perdita», no: il contenuto resta identico. Con «Consigliata» si comprimono solo le foto. Con «Forte» e «Massima» le pagine diventano immagini più leggere, che si leggono bene ma perdono il testo selezionabile."],
         ['Il mio PDF viene caricato su internet?', 'No. La compressione avviene nel tuo browser: il file non esce mai dal tuo dispositivo.'],
         ['Perché il mio PDF si è ridotto pochissimo?', "Probabilmente è un PDF di testo o era già ottimizzato. In questi casi il peso è già basso e c'è poco da togliere."],
       ],
@@ -259,7 +260,7 @@ export default {
         {
           h2: 'La tua firma non viene salvata da nessuna parte',
           body: [
-            "La firma e il documento vengono elaborati nel browser. Non vengono caricati su un server né salvati: quando chiudi la pagina, la firma si cancella. Se devi inviare il documento attraverso un canale poco affidabile, puoi aggiungere una password con [Proteggere PDF](/proteger-pdf).",
+            "La firma e il documento vengono elaborati nel browser e non vengono caricati su un server. Se selezioni «Ricorda la mia firma su questo dispositivo», la firma resta salvata solo in questo browser; altrimenti si cancella quando chiudi la pagina. Se devi inviare il documento attraverso un canale poco affidabile, puoi aggiungere una password con [Proteggere PDF](/proteger-pdf).",
           ],
         },
       ],
@@ -1488,7 +1489,7 @@ export default {
           h2: 'Passo passo',
           body: [
             "Apri [Creare e leggere codici QR](/crear-codigo-qr) e scegli cosa conterrà: **URL**, **Testo**, **Email**, **Telefono**, **WhatsApp**, **SMS**, **Posizione**, **Wi-Fi**, **Contatto** o **Evento**. Scrivi i dati (per un link, l'indirizzo completo con https://).",
-            'Premi **Genera QR**. Il codice compare subito e puoi scaricarlo in PNG, in **SVG** (vettoriale, si stampa nitido in qualsiasi dimensione), in **PDF (10 cm)**, copiarlo come immagine o stamparlo.',
+            'Premi **Crea QR**. Il codice compare subito e puoi scaricarlo in PNG, in **SVG** (vettoriale, si stampa nitido in qualsiasi dimensione), in **PDF (10 cm)**, copiarlo come immagine o stamparlo.',
             { tip: 'Prima di stampare cento volantini, scansiona il QR con il telefono per verificare che apra ciò che ti aspetti.' },
           ],
         },
@@ -1527,7 +1528,7 @@ export default {
       steps: [
         { name: 'Scegli il tipo', text: 'Vai su docusmart.online/it/generatore-codice-qr e scegli URL, WhatsApp, Wi-Fi o un altro tipo.' },
         { name: 'Scrivi i dati', text: 'Inserisci il link, il numero o i dati della rete.' },
-        { name: 'Genera il QR', text: 'Premi Genera QR e, se vuoi, cambia il colore o aggiungi il tuo logo.' },
+        { name: 'Crea il QR', text: 'Premi Crea QR e, se vuoi, cambia il colore o aggiungi il tuo logo.' },
         { name: 'Scaricalo', text: 'Scaricalo in PNG, SVG o PDF, oppure stampalo.' },
       ],
       faq: [
@@ -1620,7 +1621,7 @@ export default {
           h2: 'Con password o in parti',
           body: [
             { ul: [
-              '**Proteggi con password (AES-256)**: nessuno apre lo ZIP senza la chiave. Nello ZIP la password non può contenere lettere accentate né ñ; se ti servono, scegli il formato 7Z.',
+              '**Proteggi con password (AES-256)**: nessuno apre lo ZIP senza la password. Nello ZIP la password non può contenere lettere accentate né ñ; se ti servono, scegli il formato 7Z.',
               "**Dividi in parti**: se l'email non accetta un file così grande, lo dividi in più parti (.001, .002…). Per aprirlo servono tutte le parti, con DocuSmart, 7-Zip o WinRAR.",
               '**7Z**: comprime più dello ZIP, ma su alcuni dispositivi bisogna installare un programma per aprirlo. Lo ZIP si apre su qualsiasi computer e telefono senza installare nulla.',
             ] },

@@ -2,7 +2,7 @@
  * Comprimir (sin pérdida), proteger, desbloquear y reparar PDF con qpdf.
  * Todo ocurre en el navegador: el archivo nunca sale del equipo.
  */
-import { PDFDocument } from 'pdf-lib'
+import type { PDFDocument } from 'pdf-lib'
 import { QPDF_ERROR, QPDF_OK, QPDF_WARNINGS, runQpdf } from '../infra/qpdf'
 import { tr } from '../../../shared/i18n/translate'
 import { SalvageError, salvagePdf } from './pdfSalvage'
@@ -25,6 +25,8 @@ const toBytes = (b: ArrayBuffer | Uint8Array) => (b instanceof Uint8Array ? b : 
 
 /** ¿El PDF está cifrado (con contraseña de apertura o solo con restricciones)? */
 export async function isEncrypted(bytes: ArrayBuffer | Uint8Array): Promise<boolean> {
+  // pdf-lib se pide al usarlo: la pantalla de Proteger o Comprimir no lo descarga al abrir (W-169).
+  const { PDFDocument } = await import('pdf-lib')
   const doc = await PDFDocument.load(toBytes(bytes), { ignoreEncryption: true, updateMetadata: false })
   return doc.isEncrypted
 }
@@ -124,6 +126,7 @@ export type RepairResult = {
  */
 export async function repair(bytes: ArrayBuffer | Uint8Array): Promise<RepairResult> {
   const input = toBytes(bytes)
+  const { PDFDocument } = await import('pdf-lib')
   let doc: PDFDocument | null = null
   try {
     doc = await PDFDocument.load(input, { ignoreEncryption: true, throwOnInvalidObject: false, updateMetadata: false })
@@ -140,6 +143,7 @@ export async function repair(bytes: ArrayBuffer | Uint8Array): Promise<RepairRes
 }
 
 async function rescue(input: Uint8Array): Promise<RepairResult> {
+  const { PDFDocument } = await import('pdf-lib')
   let saved
   try {
     saved = salvagePdf(input)

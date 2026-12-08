@@ -1,3 +1,5 @@
+// Primero: en los dominios de Firebase la página salta a docusmart.online (W-173).
+import '../shared/platform/ownDomain'
 import '../shared/platform/trustedTypes'
 import { registerServiceWorker } from '../shared/platform/pwa'
 import '../shared/platform/fonts'
@@ -87,14 +89,6 @@ if (matchMedia('(hover: hover) and (pointer: fine)').matches && !prefersReducedM
       card.style.setProperty('--my', `${Math.round(e.clientY - r.top)}px`)
     }),
   )
-}
-
-// Altura real del recorrido de la línea de escaneo del teléfono
-const phoneScreen = document.querySelector<HTMLElement>('#hero-phone .phone-screen')
-if (phoneScreen) {
-  const setScan = () => phoneScreen.style.setProperty('--scan-h', phoneScreen.clientHeight + 'px')
-  setScan()
-  addEventListener('resize', setScan)
 }
 
 // QR decorativo (determinista, con los tres marcadores de esquina)

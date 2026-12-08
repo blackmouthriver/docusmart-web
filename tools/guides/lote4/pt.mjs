@@ -89,7 +89,7 @@ export default {
             { ul: [
               '**Leve**: quase igual ao original, mas menor.',
               '**Recomendada**: bom equilíbrio para WhatsApp, e-mail ou redes sociais.',
-              '**Forte**: o menor tamanho possível; a qualidade cai de forma visível.',
+              '**Máxima**: o menor tamanho possível; a qualidade cai de forma visível.',
             ] },
             'Em **Tamanho máximo** você também pode reduzir a imagem para 1080p, 720p ou 480p. Um vídeo em 720p fica bom em qualquer celular e pesa muito menos que um em 4K.',
             { tip: 'Se o vídeo já estava bem comprimido e não dá para reduzir mais, o DocuSmart deixa o original em vez de entregar um pior e com o mesmo peso.' },
@@ -116,7 +116,7 @@ export default {
       ],
       faq: [
         ['Quanto um vídeo pode pesar no WhatsApp?', 'Como vídeo normal, até 100 MB com uma boa conexão e 64 MB com uma lenta; como documento, até 2 GB. A opção usa 64 MB para servir nos dois casos.'],
-        ['O vídeo fica pior?', 'Depende de quanto é preciso reduzir. Com Leve ou Recomendada quase não se nota no celular; com Forte, sim.'],
+        ['O vídeo fica pior?', 'Depende de quanto é preciso reduzir. Com Leve ou Recomendada quase não se nota no celular; com Máxima, sim.'],
         ['O que faço se um vídeo muito longo não cabe em 64 MB?', 'Corte-o ou divida-o em partes com o Cortar áudio ou vídeo; quanto menor a duração, melhor a qualidade com o mesmo peso.'],
       ],
     },
@@ -140,7 +140,7 @@ export default {
           h2: 'Marcar o ponto exato',
           body: [
             'Se você não sabe em que segundo começa a parte que interessa, reproduza o arquivo e pause bem ali: o botão **Marcar início aqui** copia esse momento para o campo Início. Faça o mesmo com **Marcar fim aqui**.',
-            'Você também pode digitar o tempo: **1:23** é um minuto e 23 segundos, e **1:23.5** acrescenta meio segundo. Se o fim ficar antes do início ou passar da duração, a ferramenta avisa antes de cortar.',
+            'Você também pode digitar o tempo: **1:23** é um minuto e 23 segundos, e **1:23,5** acrescenta meio segundo. Se o fim ficar antes do início ou passar da duração, a ferramenta avisa antes de cortar.',
             { tip: 'O corte é exato: não fica nada escondido antes do ponto inicial, como acontece com alguns programas que cortam no quadro-chave mais próximo.' },
           ],
         },

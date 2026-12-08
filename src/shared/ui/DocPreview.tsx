@@ -171,7 +171,8 @@ function PdfPreview({ source, page, label, onPages, password, displaySize, note 
 type CloudState = { kind: 'drive' | 'dropbox'; status: 'busy' | 'done'; text?: string; link?: string } | null
 
 /** Descargar, compartir con la hoja del sistema y guardar en Google Drive o Dropbox. */
-export function SaveOptions({ file: original, toolName }: { file: File; toolName: string }) {
+/** `downloadLabel`: cuando hay otras descargas al lado (QR: SVG, PDF), dice el formato de esta (W-168). */
+export function SaveOptions({ file: original, toolName, downloadLabel }: { file: File; toolName: string; downloadLabel?: string }) {
   const { toast } = useApp()
   // El usuario puede cambiar el nombre antes de descargar, compartir o guardar en la nube.
   const [base, setBase] = useState(() => baseName(original.name))
@@ -266,7 +267,7 @@ export function SaveOptions({ file: original, toolName }: { file: File; toolName
       <div className="save-options">
         <button type="button" className="btn btn-primary save-main" onClick={save}>
           <Icon name="download" />
-          {tr('save.download')}
+          {downloadLabel ?? tr('save.download')}
         </button>
         {shareable && (
           <button type="button" className="btn btn-outline" onClick={() => void share()}>
@@ -466,6 +467,7 @@ export function BeforeAfter({
       return
     }
     // Al aparecer el resultado, la comparación se lleva a la vista.
+    window.dispatchEvent(new Event('docusmart:result'))
     const reduce = typeof matchMedia === 'function' && matchMedia('(prefers-reduced-motion: reduce)').matches
     ref.current?.scrollIntoView?.({ behavior: reduce ? 'auto' : 'smooth', block: 'start' })
   }, [done, result, results])
@@ -474,7 +476,7 @@ export function BeforeAfter({
   const navPages = Math.max(originals ? 0 : pagesBefore, results ? 0 : pagesAfter)
 
   return (
-    <section ref={ref} className="compare-panel stack" aria-label={done ? title : previewTitle}>
+    <section ref={ref} className="compare-panel stack" data-result={done ? '' : undefined} aria-label={done ? title : previewTitle}>
       <div className="compare-head">
         <h3>{done ? title : previewTitle}</h3>
         <PageNav pageNo={page} pages={navPages} onChange={setPage} />

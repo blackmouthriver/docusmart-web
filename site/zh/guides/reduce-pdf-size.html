@@ -87,7 +87,7 @@
         "@type": "HowToStep",
         "position": 3,
         "name": "选择档位",
-        "text": "电子文档选“无损”；扫描件和照片选“中”或“高”。"
+        "text": "电子文档选“无损”或“推荐”；扫描件和照片选“强力”或“最大”。"
       },
       {
         "@type": "HowToStep",
@@ -106,7 +106,7 @@
         "name": "压缩会损坏文档吗？",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "选“无损”不会，内容完全一样。选“中”和“高”时，页面会变成更小的图片，阅读没问题，但文字无法再选中。"
+          "text": "选“无损”不会，内容完全一样。选“推荐”时只压缩照片。选“强力”和“最大”时，页面会变成更小的图片，阅读没问题，但文字无法再选中。"
         }
       },
       {
@@ -155,6 +155,7 @@
 </script>
 </head>
 <body class="tool-page guide-page">
+<a class="skip-link" href="#main">跳到主要内容</a>
 <header class="tp-nav">
   <div class="tp-wrap tp-nav-inner">
     <a class="tp-brand" href="/zh/"><img src="/img/icon.svg" alt="" width="30" height="30">DocuSmart</a>
@@ -184,7 +185,7 @@
   </div>
 </header>
 
-<main>
+<main id="main" tabindex="-1">
   <section class="tp-hero gd-hero">
     <div class="tp-wrap tp-hero-grid">
       <div class="tp-hero-text">
@@ -212,10 +213,11 @@
       <h2>选哪个档位</h2>
       <ul>
         <li><strong>无损：</strong>在不影响画质的情况下优化文件结构，文字仍可选中。合同、发票和电子文档选这个最稳妥。</li>
-        <li><strong>中：</strong>推荐用于扫描件和照片。体积大幅减小，依然清晰可读。</li>
-        <li><strong>高：</strong>适用于限制非常严格的情况。注意：在“中”和“高”档下，文字会变成图片，无法再选中。</li>
+        <li><strong>推荐：</strong>只压缩照片，文字仍是文字，可以选中和搜索。适合大多数带图片的文档。</li>
+        <li><strong>强力：</strong>适用于扫描件和照片。体积大幅减小，依然清晰可读。</li>
+        <li><strong>最大：</strong>适用于限制非常严格的情况。注意：在“强力”和“最大”档下，文字会变成图片，无法再选中。</li>
       </ul>
-      <aside class="gd-tip"><svg class="gd-tip-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22a10 10 0 1 0 0-20 10 10 0 0 0 0 20M12 11v6M12 7h.01"/></svg><p>先试“无损”。如果达不到需要的大小，再试“中”。发送之前，DocuSmart 会显示压缩了多少。</p></aside>
+      <aside class="gd-tip"><svg class="gd-tip-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22a10 10 0 1 0 0-20 10 10 0 0 0 0 20M12 11v6M12 7h.01"/></svg><p>先试“无损”。如果达不到需要的大小，先试“推荐”，再试“强力”。发送之前，DocuSmart 会显示压缩了多少。</p></aside>
     </section>
     <section class="gd-section reveal">
       <h2>操作步骤</h2>
@@ -245,7 +247,7 @@
       <ol class="gd-steps">
         <li><b>打开压缩 PDF.</b> 打开 docusmart.online 上的压缩 PDF 工具。</li>
         <li><b>选择文件.</b> 选中体积太大的 PDF。</li>
-        <li><b>选择档位.</b> 电子文档选“无损”；扫描件和照片选“中”或“高”。</li>
+        <li><b>选择档位.</b> 电子文档选“无损”或“推荐”；扫描件和照片选“强力”或“最大”。</li>
         <li><b>压缩.</b> 点击“压缩 PDF”，查看压缩了多少，然后下载结果。</li>
       </ol>
     </section>
@@ -265,7 +267,7 @@
     <div class="tp-faq">
       <details>
         <summary>压缩会损坏文档吗？</summary>
-        <p>选“无损”不会，内容完全一样。选“中”和“高”时，页面会变成更小的图片，阅读没问题，但文字无法再选中。</p>
+        <p>选“无损”不会，内容完全一样。选“推荐”时只压缩照片。选“强力”和“最大”时，页面会变成更小的图片，阅读没问题，但文字无法再选中。</p>
       </details>
       <details>
         <summary>我的 PDF 会上传到网上吗？</summary>
@@ -327,6 +329,14 @@
       <li><a href="/zh/guides/extract-images-from-pdf"><b>如何提取 PDF 中的图片</b><span>阅读约 3 分钟</span></a></li>
       <li><a href="/zh/guides/read-qr-code"><b>如何识别二维码</b><span>阅读约 3 分钟</span></a></li>
       <li><a href="/zh/guides/open-rar-or-zip-file"><b>如何打开 RAR 或 ZIP 文件</b><span>阅读约 3 分钟</span></a></li>
+      <li><a href="/zh/guides/remove-pdf-password"><b>如何移除 PDF 密码</b><span>阅读约 3 分钟</span></a></li>
+      <li><a href="/zh/guides/make-passport-photo"><b>如何制作证件照</b><span>阅读约 4 分钟</span></a></li>
+      <li><a href="/zh/guides/summarize-pdf"><b>如何总结 PDF</b><span>阅读约 3 分钟</span></a></li>
+      <li><a href="/zh/guides/add-watermark-to-photo"><b>如何给照片加水印</b><span>阅读约 3 分钟</span></a></li>
+      <li><a href="/zh/guides/convert-pdf-to-powerpoint"><b>如何把 PDF 转成 PowerPoint</b><span>阅读约 3 分钟</span></a></li>
+      <li><a href="/zh/guides/merge-videos-into-one"><b>如何把多个视频合并成一个</b><span>阅读约 3 分钟</span></a></li>
+      <li><a href="/zh/guides/convert-video-to-gif"><b>如何把视频转成 GIF</b><span>阅读约 3 分钟</span></a></li>
+      <li><a href="/zh/guides/compare-two-texts"><b>如何对比两段文本</b><span>阅读约 3 分钟</span></a></li>
     </ul>
   </section>
 
@@ -334,7 +344,7 @@
     <div class="tp-cta">
       <div>
         <h2>把 DocuSmart 装进手机</h2>
-        <p>Android 应用还提供边缘检测扫描、PIN 保护的安全文件夹、Word、Excel 和 PowerPoint，以及 OCR。可离线使用。</p>
+        <p>Android 应用还提供 PIN 保护的安全文件夹、带回收站的文档库，以及实时边缘检测扫描。可离线使用。</p>
       </div>
       <a class="btn btn-primary ds-press" href="https://play.google.com/store/apps/details?id=com.docsmart" target="_blank" rel="noopener" data-track="play_store_guide_cta">在 Google Play 下载</a>
     </div>

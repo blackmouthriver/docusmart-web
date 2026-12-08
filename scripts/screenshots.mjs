@@ -23,6 +23,7 @@ import { LANGS, pagePath } from '../tools/locales/index.mjs'
 import { pages } from '../tools/pages.mjs'
 import { SHOT_WIDTHS, SHOTS } from '../tools/guide-shots.mjs'
 import { sampleCsv, samplePptx, sampleText } from './sample-texts.mjs'
+import { lote6Sample } from './sample-lote6.mjs'
 import { buildExif, jpegWithMeta } from '../tests/shared/metaFixtures.ts'
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..')
@@ -344,6 +345,86 @@ const SAMPLE_TEXT = [
   'Si cada familia ahorra un poco de agua cada día, al final del año el ahorro es enorme. El agua que no gastamos hoy es el agua que tendremos mañana.',
 ].join('\n\n')
 
+/* ───────────── Lote 6: retrato ilustrado, informe y cláusula (inventados) ───────────── */
+
+/** Retrato dibujado (una ilustración, no la foto de una persona real) sobre una pared, como para una foto de documento. */
+async function portraitPhoto(page) {
+  const b64 = await page.evaluate(() => {
+    const c = document.createElement('canvas')
+    c.width = 900
+    c.height = 1200
+    const g = c.getContext('2d')
+    const wall = g.createLinearGradient(0, 0, 900, 1200)
+    wall.addColorStop(0, '#c9ccc4')
+    wall.addColorStop(1, '#a9ada3')
+    g.fillStyle = wall
+    g.fillRect(0, 0, 900, 1200)
+    // Hombros y camisa
+    g.fillStyle = '#2f4f7f'
+    g.beginPath()
+    g.moveTo(120, 1200)
+    g.quadraticCurveTo(140, 860, 450, 840)
+    g.quadraticCurveTo(760, 860, 780, 1200)
+    g.closePath()
+    g.fill()
+    g.fillStyle = '#f4f1ea'
+    g.beginPath()
+    g.moveTo(380, 850)
+    g.lineTo(450, 960)
+    g.lineTo(520, 850)
+    g.closePath()
+    g.fill()
+    // Cuello y cara
+    g.fillStyle = '#d9a07c'
+    g.fillRect(395, 700, 110, 160)
+    g.beginPath()
+    g.ellipse(450, 560, 165, 205, 0, 0, Math.PI * 2)
+    g.fill()
+    // Orejas
+    g.beginPath()
+    g.ellipse(287, 575, 26, 45, 0, 0, Math.PI * 2)
+    g.ellipse(613, 575, 26, 45, 0, 0, Math.PI * 2)
+    g.fill()
+    // Pelo
+    g.fillStyle = '#3b2a20'
+    g.beginPath()
+    g.ellipse(450, 420, 180, 120, 0, Math.PI, Math.PI * 2)
+    g.ellipse(450, 440, 175, 70, 0, 0, Math.PI * 2)
+    g.fill()
+    // Cejas, ojos, nariz y boca
+    g.strokeStyle = '#3b2a20'
+    g.lineWidth = 10
+    g.lineCap = 'round'
+    g.beginPath()
+    g.moveTo(360, 505); g.lineTo(415, 498)
+    g.moveTo(485, 498); g.lineTo(540, 505)
+    g.stroke()
+    g.fillStyle = '#2b2b2b'
+    g.beginPath()
+    g.ellipse(390, 545, 13, 16, 0, 0, Math.PI * 2)
+    g.ellipse(510, 545, 13, 16, 0, 0, Math.PI * 2)
+    g.fill()
+    g.strokeStyle = '#b77d5c'
+    g.lineWidth = 7
+    g.beginPath()
+    g.moveTo(450, 560); g.lineTo(438, 625); g.lineTo(458, 630)
+    g.stroke()
+    g.strokeStyle = '#8f4f45'
+    g.lineWidth = 8
+    g.beginPath()
+    g.moveTo(400, 680); g.quadraticCurveTo(450, 705, 500, 680)
+    g.stroke()
+    return c.toDataURL('image/jpeg', 0.92).split(',')[1]
+  })
+  return Buffer.from(b64, 'base64')
+}
+
+/** Muestras del lote 6 en el idioma de la guía (scripts/sample-lote6.mjs): informe, cláusula, marca de agua y clips. */
+function lote6Files(lang) {
+  const t = lote6Sample(lang)
+  return { report: t.report, clause: t.clause, watermark: t.watermark, clips: t.clips }
+}
+
 /* ───────────── Lote 5: Word, Excel, formulario, QR y ZIP de muestra (datos inventados) ───────────── */
 
 const W_NS = 'xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships"'
@@ -644,12 +725,15 @@ const heightFor = (h, w) => (typeof h === 'object' ? (h[w] ?? MAX_HEIGHT) : (h ?
 
 /** Captura de un elemento, cortada a `maxHeight` si es muy alto. */
 async function capture(page, target, maxHeight) {
+  // El enlace «Saltar al contenido» aparece cuando recibe el foco y quedaba encima de la herramienta en algunas
+  // capturas: se oculta solo mientras se captura (sin quitar el foco, para no disparar cambios de la herramienta).
+  const style = '.skip-link { display: none !important; }'
   await target.scrollIntoViewIfNeeded()
   const box = await target.boundingBox()
   if (!box) throw new Error('el elemento a capturar no se ve')
-  if (box.height <= maxHeight) return target.screenshot({ animations: 'disabled' })
+  if (box.height <= maxHeight) return target.screenshot({ animations: 'disabled', style })
   const scrollY = await page.evaluate(() => window.scrollY)
-  return page.screenshot({ animations: 'disabled', fullPage: true, clip: { x: box.x, y: box.y + scrollY, width: box.width, height: maxHeight } })
+  return page.screenshot({ animations: 'disabled', style, fullPage: true, clip: { x: box.x, y: box.y + scrollY, width: box.width, height: maxHeight } })
 }
 
 const [onlyTool, onlyLangs] = process.argv.slice(2)
@@ -702,6 +786,9 @@ try {
   for (const loc of langs) office[loc.lang] = { docx: sampleDocx(loc.lang), xlsx: sampleXlsx(loc.lang), form: await sampleFormPdf(loc.lang) }
   files.qr = await QRCode.toBuffer('https://docusmart.online', { width: 400, margin: 2 })
   files.zip = sampleZip(files)
+  // Lote 6: retrato ilustrado (no es una persona real); el informe, la cláusula, la marca de agua y los
+  // nombres de los clips van en el idioma de la guía (W-177, lote6Files).
+  files.portrait = await portraitPhoto(helper)
   for (const [w, width] of Object.entries(SHOT_WIDTHS)) {
     const context = await browser.newContext({
       viewport: { width, height: w === 'movil' ? 844 : 900 },
@@ -720,7 +807,7 @@ try {
     })
     for (const loc of langs) {
       // Las muestras de texto van en el idioma de la guía.
-      const local = { ...files, ...office[loc.lang], formName: officeSample(loc.lang).formName, csv: Buffer.from(sampleCsv(loc.lang), 'utf8'), text: sampleText(loc.lang, SAMPLE_TEXT), pptx: samplePptx(loc.lang, files.pptx) }
+      const local = { ...files, ...office[loc.lang], formName: officeSample(loc.lang).formName, csv: Buffer.from(sampleCsv(loc.lang), 'utf8'), text: sampleText(loc.lang, SAMPLE_TEXT), pptx: samplePptx(loc.lang, files.pptx), ...lote6Files(loc.lang) }
       for (const shot of shots) {
         const tool = pages.find((p) => p.slug === shot.tool)
         const page = await context.newPage()

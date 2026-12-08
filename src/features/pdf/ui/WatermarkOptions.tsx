@@ -4,7 +4,7 @@ import { DropZone, FileRow, Segmented } from '../../../shared/ui/ui'
 import { tr } from '../../../shared/i18n/translate'
 import type { MessageKey } from '../../../shared/i18n/messages/es'
 import { canvasToBlob } from '../../../shared/pdf/pdf'
-import { DEFAULT_WATERMARK, WATERMARK_POSITIONS, type WatermarkOptions, type WatermarkPosition, type WatermarkSize } from '../core/pdfWatermark'
+import { DEFAULT_WATERMARK, WATERMARK_POSITIONS, type WatermarkOptions, type WatermarkPosition, type WatermarkSize } from '../core/pdfOptions'
 
 export type WatermarkUi = {
   mode: 'text' | 'image'

@@ -70,7 +70,7 @@
         "name": "Quels changements détecte-t-il ?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Les changements de texte : mots, chiffres ou paragraphes ajoutés, supprimés ou modifiés. Si seuls les retours à la ligne ou l’espacement changent, ce n’est pas compté. Les changements d’images ou de mise en page ne sont pas détectés."
+          "text": "En mode Texte, les changements de mots, de chiffres et de paragraphes ; si seuls les retours à la ligne ou l’espacement changent, ce n’est pas compté. En mode Visuel (page par page), aussi les images, les couleurs, les signatures et la mise en page."
         }
       },
       {
@@ -78,7 +78,7 @@
         "name": "Ça marche avec des documents numérisés ?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Un scan est une image sans texte à comparer. Passez d’abord chaque version par l’outil OCR et comparez les PDF consultables qu’il crée."
+          "text": "Oui, avec le mode Visuel, qui compare l’apparence de chaque page. Le mode Texte a besoin d’un PDF qui contient du texte : s’il s’agit d’un scan, passez-le d’abord par l’outil OCR."
         }
       },
       {
@@ -121,6 +121,7 @@
 </script>
 </head>
 <body class="tool-page">
+<a class="skip-link" href="#tool">Aller au contenu</a>
 <header class="tp-nav">
   <div class="tp-wrap tp-nav-inner">
     <a class="tp-brand" href="/fr/"><img src="/img/icon.svg" alt="" width="30" height="30">DocuSmart</a>
@@ -181,7 +182,7 @@
     <h2>Comment comparer deux PDF en 3 étapes</h2>
     <ol class="tp-steps" data-stagger="120">
       <li class="reveal"><span class="tp-step-ico"><svg class="tp-step-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 16V4M7 9l5-5 5 5M4 16v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3"/></svg></span><span>Choisissez le PDF d’origine et la nouvelle version.</span></li>
-      <li class="reveal"><span class="tp-step-ico"><svg class="tp-step-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4H5v16h4M15 4h4v16h-4M12 2v20"/></svg></span><span>Appuyez sur « Comparer ».</span></li>
+      <li class="reveal"><span class="tp-step-ico"><svg class="tp-step-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4H5v16h4M15 4h4v16h-4M12 2v20"/></svg></span><span>Choisissez comment comparer (Texte ou Visuel) et appuyez sur « Comparer ».</span></li>
       <li class="reveal"><span class="tp-step-ico"><svg class="tp-step-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v12M7 11l5 5 5-5M4 20h16"/></svg></span><span>Passez en revue chaque changement : ajouts en vert, suppressions barrées en rouge. Téléchargez le rapport si besoin.</span></li>
     </ol>
   </section>
@@ -196,11 +197,11 @@
     <div class="tp-faq">
       <details>
         <summary>Quels changements détecte-t-il ?</summary>
-        <p>Les changements de texte : mots, chiffres ou paragraphes ajoutés, supprimés ou modifiés. Si seuls les retours à la ligne ou l’espacement changent, ce n’est pas compté. Les changements d’images ou de mise en page ne sont pas détectés.</p>
+        <p>En mode Texte, les changements de mots, de chiffres et de paragraphes ; si seuls les retours à la ligne ou l’espacement changent, ce n’est pas compté. En mode Visuel (page par page), aussi les images, les couleurs, les signatures et la mise en page.</p>
       </details>
       <details>
         <summary>Ça marche avec des documents numérisés ?</summary>
-        <p>Un scan est une image sans texte à comparer. Passez d’abord chaque version par l’outil OCR et comparez les PDF consultables qu’il crée.</p>
+        <p>Oui, avec le mode Visuel, qui compare l’apparence de chaque page. Le mode Texte a besoin d’un PDF qui contient du texte : s’il s’agit d’un scan, passez-le d’abord par l’outil OCR.</p>
       </details>
       <details>
         <summary>Est-ce grave si les pages ne correspondent pas ?</summary>
@@ -217,6 +218,7 @@
     <h2>Guides associés</h2>
     <ul class="tp-related">
       <li><a href="/fr/guides/comparer-deux-versions-pdf"><b>Comment comparer deux versions d'un PDF et voir ce qui a changé</b><span>3 min de lecture</span></a></li>
+      <li><a href="/fr/guides/comparer-deux-textes"><b>Comment comparer deux textes</b><span>3 min de lecture</span></a></li>
     </ul>
   </section>
 
@@ -275,10 +277,10 @@
       <li><a href="/fr/csv-en-excel"><b>CSV en Excel</b><span>Données CSV dans une feuille .xlsx</span></a></li>
       <li><a href="/fr/excel-en-csv"><b>Excel en CSV</b><span>Feuilles .xlsx en CSV</span></a></li>
       <li><a href="/fr/pdf-en-texte"><b>PDF en texte</b><span>Extrait le texte d'un PDF</span></a></li>
-      <li><a href="/fr/generateur-code-qr"><b>Créer et lire des codes QR</b><span>Génère et scanne des QR</span></a></li>
+      <li><a href="/fr/generateur-code-qr"><b>Créer et lire des codes QR</b><span>Crée et scanne des QR</span></a></li>
       <li><a href="/fr/organiser-pages-pdf"><b>Organiser les pages d’un PDF</b><span>Changez l’ordre des pages</span></a></li>
       <li><a href="/fr/numeroter-pages-pdf"><b>Numéroter les pages d’un PDF</b><span>Ajoutez des numéros de page</span></a></li>
-      <li><a href="/fr/filigrane-pdf"><b>Filigrane PDF</b><span>Ajoutez un texte sur chaque page</span></a></li>
+      <li><a href="/fr/filigrane-pdf"><b>Filigrane PDF</b><span>Ajoutez un texte ou un logo sur chaque page</span></a></li>
       <li><a href="/fr/jpg-en-png"><b>JPG en PNG</b><span>Convertissez des images en PNG</span></a></li>
       <li><a href="/fr/heic-en-jpg"><b>HEIC en JPG</b><span>Photos d'iPhone en JPG</span></a></li>
       <li><a href="/fr/image-en-gif"><b>Image en GIF</b><span>Convertissez des images en GIF</span></a></li>
@@ -301,7 +303,7 @@
     <div class="tp-cta">
       <div>
         <h2>Emportez DocuSmart sur votre téléphone</h2>
-        <p>L'app Android ajoute un scanner avec détection des bords, un dossier sécurisé par PIN, Word, Excel et PowerPoint, et l'OCR. Elle fonctionne hors connexion.</p>
+        <p>L'app Android ajoute le dossier sécurisé par PIN, une bibliothèque avec corbeille pour vos documents et le scanner avec détection des bords en direct. Elle fonctionne hors connexion.</p>
       </div>
       <a class="btn btn-primary ds-press" href="https://play.google.com/store/apps/details?id=com.docsmart" target="_blank" rel="noopener" data-track="play_store_tool_cta">Télécharger sur Google Play</a>
     </div>

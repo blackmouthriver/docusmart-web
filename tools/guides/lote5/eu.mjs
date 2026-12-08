@@ -27,7 +27,7 @@ export default {
           h2: "Zein maila aukeratu",
           body: [
             { ul: [
-              "**Txikia**: ia alderik ez da ikusten; argazkiaren jatorrizko tamaina gordetzen du.",
+              "**Arina**: ia alderik ez da ikusten; argazkiaren jatorrizko tamaina gordetzen du.",
               "**Gomendatua**: oreka ona; argazkia gehienez 2560 px-ra uzten du alde luzeenean, bidaltzeko edo argitaratzeko aproposa.",
               "**Handiena**: arinena; gehienez 1600 px alde luzeenean, postarako edo WhatsApperako.",
               "**Pertsonalizatua**: zuk aukeratzen duzu **Kalitatea** barra batekin, % 10etik % 100era.",
@@ -52,13 +52,13 @@ export default {
       ],
       steps: [
         { name: "Aukeratu argazkiak", text: "Ireki docusmart.online/eu/irudia-konprimitu eta aukeratu irudi bat edo batzuk." },
-        { name: "Aukeratu maila", text: "Txikia, Gomendatua, Handiena edo Pertsonalizatua eta, eskatzen badizute, gehienezko tamaina bat." },
+        { name: "Aukeratu maila", text: "Arina, Gomendatua, Handiena edo Pertsonalizatua eta, eskatzen badizute, gehienezko tamaina bat." },
         { name: "Konprimitu", text: "Sakatu «Konprimitu» eta alderatu lehen eta ondoren." },
         { name: "Deskargatu", text: "Deskargatu irudi bakoitza edo denak batera ZIP batean." },
       ],
       faq: [
         ["Zenbat jaisten da pisua?", "Argazkiaren araberakoa da. Gomendatua mailarekin, mugikorreko argazki batek % 60 eta % 90 artean jaitsi ohi du."],
-        ["Aldea nabaritzen da?", "Txikia eta Gomendatua mailekin, begi hutsez ia ez. Handiena mailak neurriak ere murrizten ditu, 1600 px-ra alde luzeenean."],
+        ["Aldea nabaritzen da?", "Arina eta Gomendatua mailekin, begi hutsez ia ez. Handiena mailak neurriak ere murrizten ditu, 1600 px-ra alde luzeenean."],
         ["Hainbat argazki konprimi ditzaket aldi berean?", "Bai. Aukeratu denak: aukera berekin konprimitzen dira eta denak batera deskargatzen dituzu ZIP batean."],
       ],
     },

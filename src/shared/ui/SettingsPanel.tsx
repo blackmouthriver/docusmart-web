@@ -1,18 +1,31 @@
 // Ajustes de DocuSmart Web, como en la app: idioma, tema, color de acento y tamaño de letra.
-import { useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { Icon } from './Icon'
-import { Segmented } from './ui'
+import { Notice, Segmented } from './ui'
 import { useDialog } from './useDialog'
 import { LANGS } from '../i18n/languages'
 import { useT } from '../i18n/I18n'
 import { GRADIENT_ACCENTS, SIDEBAR_STYLES, SOLID_ACCENTS, accentSwatch, applyAppearance, systemDark, loadAppearance, saveAppearance, type Appearance, type FontScale, type SidebarStyle, type ThemeMode } from '../../app/appearance'
 import { track } from '../platform/analytics'
 import { nextStepsEnabled, setNextStepsEnabled } from '../../features/assistant/core/prefs'
+import { wipeAndReload } from '../platform/wipe'
+import { infoHref } from '../platform/privacyPath'
+import { prefersReducedMotion } from '../platform/motion'
 
-export function SettingsPanel({ onClose: close }: { onClose: () => void }) {
+export function SettingsPanel({ onClose: close, wiped = false }: { onClose: () => void; wiped?: boolean }) {
   const { t, lang, setLang } = useT()
   const [look, setLook] = useState<Appearance>(loadAppearance)
   const [assistantNext, setAssistantNext] = useState(nextStepsEnabled)
+  const [confirmWipe, setConfirmWipe] = useState(false)
+  const [wiping, setWiping] = useState(false)
+  // Tras borrar, el panel se abre arriba: se baja hasta el «Listo» para que se vea.
+  const dataSection = useRef<HTMLElement>(null)
+  useEffect(() => {
+    if (!wiped) return
+    // Después de la animación de entrada (el panel sube desde abajo y antes no hay a dónde bajar).
+    const id = setTimeout(() => dataSection.current?.scrollIntoView({ block: 'center' }), prefersReducedMotion() ? 0 : 400)
+    return () => clearTimeout(id)
+  }, [wiped])
   // Sale animado al cerrar (W-74); Esc cierra y el foco entra a la opción marcada.
   const { panel, closing, onClose } = useDialog(close, '[aria-checked="true"]')
 
@@ -156,6 +169,44 @@ export function SettingsPanel({ onClose: close }: { onClose: () => void }) {
               { value: 'xlarge', label: t('settings.font.xlarge') },
             ]}
           />
+        </section>
+
+        {/* W-174: todo lo personal vive solo en este navegador; en un computador compartido, se borra aquí. */}
+        <section ref={dataSection} className="stack" style={{ gap: 10 }} data-testid="settings-data">
+          <h3>{t('settings.data')}</h3>
+          <small className="faint" style={{ display: 'block' }}>{t('settings.data.sub')}</small>
+          {/* W-175: cómo comprobar que nada se sube. */}
+          <a href={infoHref('verify', lang)} style={{ alignSelf: 'flex-start' }}>{t('offline.how')}</a>
+          <small className="faint" style={{ display: 'block' }}>{t('settings.data.shared')}</small>
+          {wiped && <Notice kind="success">{t('settings.wipe.done')}</Notice>}
+          {confirmWipe ? (
+            <div className="stack" style={{ gap: 10 }} role="group" aria-labelledby="wipe-confirm">
+              <Notice kind="error"><span id="wipe-confirm">{t('settings.wipe.confirm')}</span></Notice>
+              <div className="row" style={{ gap: 8, flexWrap: 'wrap' }}>
+                <button
+                  type="button"
+                  className="btn btn-danger"
+                  disabled={wiping}
+                  aria-busy={wiping}
+                  onClick={() => {
+                    setWiping(true)
+                    track('data_wiped')
+                    void wipeAndReload()
+                  }}
+                >
+                  {t('settings.wipe.yes')}
+                </button>
+                <button type="button" className="btn btn-ghost" disabled={wiping} onClick={() => setConfirmWipe(false)}>
+                  {t('settings.wipe.cancel')}
+                </button>
+              </div>
+            </div>
+          ) : (
+            <button type="button" className="btn btn-danger" style={{ alignSelf: 'flex-start' }} onClick={() => setConfirmWipe(true)}>
+              <Icon name="trash" />
+              {t('settings.wipe')}
+            </button>
+          )}
         </section>
 
         <small className="faint">{t('settings.saved')}</small>

@@ -88,6 +88,14 @@ export default {
       ]],
     ],
   },
+  notFound: {
+    title: "Pàgina no trobada | DocuSmart",
+    h1: "No hem trobat aquesta pàgina",
+    lead: "Potser l’enllaç està mal escrit o la pàgina ha canviat d’adreça.",
+    home: "Ves a l’inici",
+    tools: "Mostra totes les eines",
+    popular: "El més utilitzat",
+  },
   contact: {
     slug: 'contacte',
     title: 'Contacte — DocuSmart',
@@ -114,6 +122,56 @@ export default {
       ['Xarxes socials i ajuda', [
         'També som a <a href="{facebook}" target="_blank" rel="noopener">Facebook</a>, <a href="{instagram}" target="_blank" rel="noopener">Instagram</a> i <a href="{tiktok}" target="_blank" rel="noopener">TikTok</a>. Abans d’escriure, potser la resposta ja és a les <a href="{guides}">guies pas a pas</a> o a l’assistent, al racó de la pantalla.',
       ]],
+    ],
+  },
+  verify: {
+    slug: "comprovar-privadesa",
+    title: "Com comprovar que els teus fitxers no es pugen — DocuSmart",
+    description: "Comprova tu mateix que DocuSmart no puja els teus fitxers: prova’l sense connexió o mira la pestanya Xarxa del navegador. I què sí que es connecta a internet.",
+    h1: "Comprova tu mateix que els teus fitxers no es pugen",
+    lead: "No cal que ens creguis: en dos minuts ho pots veure amb el teu propi navegador.",
+    sections: [
+      [
+        "Per què es pot comprovar",
+        [
+          "DocuSmart processa els fitxers dins del teu navegador, amb codi que es descarrega en obrir la pàgina. Un cop descarregada, l’eina no necessita internet per funcionar. Per això hi ha dues maneres senzilles de verificar-ho: treure la connexió o mirar què envia el navegador.",
+        ],
+      ],
+      [
+        "Prova 1: sense connexió (la més fàcil)",
+        [
+          [
+            "Obre l’eina i toca «Provar sense connexió», al final de la pàgina. Es descarreguen les eines per fer-les servir sense internet (uns 5 MB, una sola vegada).",
+            "Quan digui que està llesta, activa el mode avió o desconnecta la wifi i el cable de xarxa.",
+            "Tria el teu fitxer i fes-la servir com sempre. Si obtens el resultat sense connexió, el teu fitxer no pot haver sortit del teu equip.",
+            "En acabar, torna a connectar-te.",
+          ],
+          "Algunes eines descarreguen un component gran la primera vegada que es fan servir (reconèixer text, treure el fons, transcriure àudio). Fes-les servir una vegada amb connexió abans de fer la prova.",
+        ],
+      ],
+      [
+        "Prova 2: la pestanya Xarxa del navegador (a l’ordinador)",
+        [
+          [
+            "A Chrome o Edge, prem F12 (o Ctrl + Maj + I; a Mac, Cmd + Opció + I). A Firefox, Ctrl + Maj + E.",
+            "Obre la pestanya «Xarxa» (Network) i deixa-la oberta.",
+            "Fes servir l’eina amb el teu fitxer.",
+            "Revisa la llista: només hi veuràs descàrregues (codi, tipus de lletra, imatges) i, si els has acceptat, anuncis i estadístiques. Per veure què s’envia, escriu <code>method:POST</code> al filtre: cap d’aquestes peticions porta el teu document.",
+          ],
+        ],
+      ],
+      [
+        "Què sí que es connecta a internet",
+        [
+          [
+            "La descàrrega del lloc i de les eines, com a qualsevol pàgina web.",
+            "Els anuncis i les estadístiques d’ús, només si els acceptes a l’avís de galetes. No reben els teus fitxers ni el seu contingut.",
+            "Google Drive o Dropbox, només si tries desar-hi el resultat: en aquest cas el fitxer va del teu navegador al teu propi compte.",
+            "Els components grans d’algunes eines (reconèixer text, treure el fons, transcriure), que es descarreguen al teu equip; els teus fitxers no hi viatgen.",
+          ],
+          "Més detalls a la <a href=\"{privacy}\">política de privadesa</a>.",
+        ],
+      ],
     ],
   },
 }

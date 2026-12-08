@@ -81,7 +81,7 @@
         "@type": "HowToStep",
         "position": 2,
         "name": "Выберите уровень",
-        "text": "«Низкий», «Рекомендуемый», «Максимальный» или «Своя» и, если нужно, максимальный размер."
+        "text": "«Лёгкий», «Рекомендуемый», «Максимальный» или «Своя» и, если нужно, максимальный размер."
       },
       {
         "@type": "HowToStep",
@@ -114,7 +114,7 @@
         "name": "Будет ли заметна разница?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "На уровнях «Низкий» и «Рекомендуемый» на глаз её почти не видно. Уровень «Максимальный» ещё и уменьшает размер — до 1600 пикс. по длинной стороне."
+          "text": "На уровнях «Лёгкий» и «Рекомендуемый» на глаз её почти не видно. Уровень «Максимальный» ещё и уменьшает размер — до 1600 пикс. по длинной стороне."
         }
       },
       {
@@ -155,6 +155,7 @@
 </script>
 </head>
 <body class="tool-page guide-page">
+<a class="skip-link" href="#main">Перейти к содержимому</a>
 <header class="tp-nav">
   <div class="tp-wrap tp-nav-inner">
     <a class="tp-brand" href="/ru/"><img src="/img/icon.svg" alt="" width="30" height="30">DocuSmart</a>
@@ -184,7 +185,7 @@
   </div>
 </header>
 
-<main>
+<main id="main" tabindex="-1">
   <section class="tp-hero gd-hero">
     <div class="tp-wrap tp-hero-grid">
       <div class="tp-hero-text">
@@ -213,7 +214,7 @@
       <p>Выберите <strong>Уровень сжатия</strong>, <strong>Формат</strong> и, если от вас требуют определённый вес, <strong>Максимальный размер</strong>, как на изображении. Затем нажмите <strong>Сжать</strong> (если фото несколько, на кнопке указано их число).</p>
       <figure class="gd-shot">
         <picture>
-          <source media="(max-width: 600px)" srcset="/img/guides/ru/comprimir-imagen/opciones-390.webp" width="700" height="2152">
+          <source media="(max-width: 600px)" srcset="/img/guides/ru/comprimir-imagen/opciones-390.webp" width="700" height="2192">
           <img src="/img/guides/ru/comprimir-imagen/opciones-1280.webp" width="940" height="810" alt="«Сжать изображение» с двумя фото в списке: уровень «Рекомендуемый», формат «Как в оригинале», выбран максимальный размер 200 КБ и кнопка «Сжать изображения (2)»." loading="lazy" decoding="async">
         </picture>
       </figure>
@@ -222,7 +223,7 @@
     <section class="gd-section reveal">
       <h2>Какой уровень выбрать</h2>
       <ul>
-        <li><strong>Низкий</strong>: разница почти не видна; фото сохраняет исходный размер в пикселях.</li>
+        <li><strong>Лёгкий</strong>: разница почти не видна; фото сохраняет исходный размер в пикселях.</li>
         <li><strong>Рекомендуемый</strong>: хороший баланс; фото уменьшается максимум до 2560 пикс. по длинной стороне — то, что нужно для отправки или публикации.</li>
         <li><strong>Максимальный</strong>: самый лёгкий результат; максимум 1600 пикс. по длинной стороне, для почты или WhatsApp.</li>
         <li><strong>Своя</strong>: вы сами выбираете <strong>Качество</strong> ползунком, от 10 % до 100 %.</li>
@@ -243,7 +244,7 @@
       <h2>Кратко</h2>
       <ol class="gd-steps">
         <li><b>Выберите фото.</b> Перейдите на docusmart.online/ru/compress-image и выберите одно или несколько изображений.</li>
-        <li><b>Выберите уровень.</b> «Низкий», «Рекомендуемый», «Максимальный» или «Своя» и, если нужно, максимальный размер.</li>
+        <li><b>Выберите уровень.</b> «Лёгкий», «Рекомендуемый», «Максимальный» или «Своя» и, если нужно, максимальный размер.</li>
         <li><b>Сожмите.</b> Нажмите «Сжать» и сравните фото до и после.</li>
         <li><b>Скачайте.</b> Скачайте каждое изображение отдельно или все вместе в ZIP.</li>
       </ol>
@@ -268,7 +269,7 @@
       </details>
       <details>
         <summary>Будет ли заметна разница?</summary>
-        <p>На уровнях «Низкий» и «Рекомендуемый» на глаз её почти не видно. Уровень «Максимальный» ещё и уменьшает размер — до 1600 пикс. по длинной стороне.</p>
+        <p>На уровнях «Лёгкий» и «Рекомендуемый» на глаз её почти не видно. Уровень «Максимальный» ещё и уменьшает размер — до 1600 пикс. по длинной стороне.</p>
       </details>
       <details>
         <summary>Можно ли сжать несколько фото сразу?</summary>
@@ -326,6 +327,14 @@
       <li><a href="/ru/rukovodstva/izvlech-izobrazheniya-iz-pdf"><b>Как извлечь изображения из PDF</b><span>3 мин чтения</span></a></li>
       <li><a href="/ru/rukovodstva/schitat-qr-kod"><b>Как считать QR-код</b><span>3 мин чтения</span></a></li>
       <li><a href="/ru/rukovodstva/otkryt-fayl-rar-ili-zip"><b>Как открыть файл RAR или ZIP</b><span>3 мин чтения</span></a></li>
+      <li><a href="/ru/rukovodstva/snyat-parol-s-pdf"><b>Как снять пароль с PDF</b><span>3 мин чтения</span></a></li>
+      <li><a href="/ru/rukovodstva/sdelat-foto-na-dokumenty"><b>Как сделать фото на документы</b><span>4 мин чтения</span></a></li>
+      <li><a href="/ru/rukovodstva/sdelat-kratkoe-soderzhanie-pdf"><b>Как сделать краткое содержание PDF</b><span>3 мин чтения</span></a></li>
+      <li><a href="/ru/rukovodstva/postavit-vodyanoy-znak-na-foto"><b>Как поставить водяной знак на фото</b><span>3 мин чтения</span></a></li>
+      <li><a href="/ru/rukovodstva/konvertirovat-pdf-v-powerpoint"><b>Как конвертировать PDF в PowerPoint</b><span>3 мин чтения</span></a></li>
+      <li><a href="/ru/rukovodstva/obedinit-neskolko-video-v-odno"><b>Как объединить несколько видео в одно</b><span>3 мин чтения</span></a></li>
+      <li><a href="/ru/rukovodstva/konvertirovat-video-v-gif"><b>Как превратить видео в GIF</b><span>3 мин чтения</span></a></li>
+      <li><a href="/ru/rukovodstva/sravnit-dva-teksta"><b>Как сравнить два текста</b><span>3 мин чтения</span></a></li>
     </ul>
   </section>
 
@@ -333,7 +342,7 @@
     <div class="tp-cta">
       <div>
         <h2>DocuSmart на вашем телефоне</h2>
-        <p>Приложение для Android добавляет сканер с определением краёв, защищённую PIN-кодом папку, Word, Excel и PowerPoint, а также OCR. Работает без интернета.</p>
+        <p>Приложение для Android добавляет защищённую PIN-кодом папку, библиотеку с корзиной для ваших документов и сканер с определением краёв в реальном времени. Работает без интернета.</p>
       </div>
       <a class="btn btn-primary ds-press" href="https://play.google.com/store/apps/details?id=com.docsmart" target="_blank" rel="noopener" data-track="play_store_guide_cta">Скачать в Google Play</a>
     </div>

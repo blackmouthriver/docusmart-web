@@ -447,6 +447,8 @@ export function CreateQr() {
       )}
       {qrFile && (
         <>
+          {/* Primero la descarga principal (PNG); después los otros formatos (W-168). */}
+          <SaveOptions file={qrFile} toolName="qr" downloadLabel={tr('qr.png')} />
           <div className="row qr-extra">
             <button type="button" className="btn btn-outline btn-sm" onClick={() => void downloadSvg()}><Icon name="download" /> {tr('qr.svg')}</button>
             <button type="button" className="btn btn-outline btn-sm" onClick={() => void downloadPdf()}><Icon name="pdf" /> {tr('qr.pdf', { cm: QR_PRINT_CM[size] })}</button>
@@ -456,7 +458,6 @@ export function CreateQr() {
           <small className="faint">{tr('qr.svgHint')}</small>
           {/* Solo esto sale al imprimir (ver @media print en app.css). */}
           {img && <div className="qr-print" aria-hidden="true"><img src={img} alt="" /></div>}
-          <SaveOptions file={qrFile} toolName="qr" />
           <ShareApp toolName="qr" />
         </>
       )}

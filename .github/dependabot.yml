@@ -2,12 +2,17 @@ version: 2
 updates:
   - package-ecosystem: npm
     directory: /
+    # Los PR van a la rama de preproduccion, como todos los cambios; a main llegan en el paquete a produccion.
+    target-branch: preproduccion
     schedule:
       interval: weekly
     groups:
       dependencias:
         patterns: ["*"]
     open-pull-requests-limit: 5
+    # W-170: no proponer versiones con menos de 3 días publicadas (paquetes comprometidos suelen retirarse antes).
+    cooldown:
+      default-days: 3
     ignore:
       # Audio a texto yerra algo más y pesa más con la 1.30 y la 1.31 (W-29 en docs/BACKLOG.md): se vuelve a
       # probar con la 1.32 o posterior, que Dependabot sí propondrá.
@@ -15,5 +20,8 @@ updates:
         versions: ["1.24.x", "1.25.x", "1.26.x", "1.27.x", "1.28.x", "1.29.x", "1.30.x", "1.31.x"]
   - package-ecosystem: github-actions
     directory: /
+    target-branch: preproduccion
     schedule:
       interval: monthly
+    cooldown:
+      default-days: 3

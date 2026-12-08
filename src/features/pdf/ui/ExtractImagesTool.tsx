@@ -87,7 +87,7 @@ export function ExtractImagesTool() {
             <FileRow file={file} actions={<button type="button" className="btn btn-ghost btn-sm" disabled={busy} onClick={() => reset(null)}>{tr('common.change')}</button>} />
           </ul>
         ) : (
-          <DropZone accept="application/pdf" title={tr('common.pickPdf')} hint={tr('common.dragHere')} onFiles={([f]) => reset(f)} />
+          <DropZone accept="application/pdf" title={tr('common.pickPdf')} onFiles={([f]) => reset(f)} />
         )}
         <label className="check">
           <input type="checkbox" checked={skipSmall} onChange={(e) => { setSkipSmall(e.target.checked); setItems(null) }} />

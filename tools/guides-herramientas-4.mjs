@@ -102,7 +102,7 @@ export const TOOL_GUIDES_4 = [
           { ul: [
             '**Ligera**: casi igual al original, con menos peso.',
             '**Recomendada**: buen equilibrio para WhatsApp, correo o redes sociales.',
-            '**Fuerte**: el menor peso posible; la calidad baja de forma visible.',
+            '**Máxima**: el menor peso posible; la calidad baja de forma visible.',
           ] },
           'En **Tamaño máximo** también puedes bajar la imagen a 1080p, 720p o 480p. Un video en 720p se ve bien en cualquier celular y pesa mucho menos que uno en 4K.',
           { tip: 'Si el video ya estaba bien comprimido y no se puede reducir más, DocuSmart te deja el original en vez de entregarte uno peor y del mismo peso.' },
@@ -129,7 +129,7 @@ export const TOOL_GUIDES_4 = [
     ],
     faq: [
       ['¿Cuánto puede pesar un video en WhatsApp?', 'Como video normal, hasta 100 MB con una buena conexión y 64 MB con una lenta; como documento, hasta 2 GB. La opción usa 64 MB para que sirva en los dos casos.'],
-      ['¿El video se ve peor?', 'Depende de cuánto haya que reducirlo. Con Ligera o Recomendada casi no se nota en un celular; con Fuerte sí.'],
+      ['¿El video se ve peor?', 'Depende de cuánto haya que reducirlo. Con Ligera o Recomendada casi no se nota en un celular; con Máxima sí.'],
       ['¿Qué hago si un video muy largo no entra en 64 MB?', 'Recórtalo o divídelo en partes con Recortar audio o video; a menos duración, mejor calidad con el mismo peso.'],
     ],
   },
@@ -157,7 +157,7 @@ export const TOOL_GUIDES_4 = [
         h2: 'Marcar el punto exacto',
         body: [
           'Si no sabes en qué segundo empieza la parte que te interesa, reproduce el archivo y pausa justo ahí: el botón **Marcar inicio aquí** copia ese momento en el campo Inicio. Haz lo mismo con **Marcar final aquí**.',
-          'También puedes escribir el tiempo a mano: **1:23** es un minuto y 23 segundos, y **1:23.5** agrega medio segundo. Si el final queda antes del inicio o pasa de la duración, la herramienta te avisa antes de recortar.',
+          'También puedes escribir el tiempo a mano: **1:23** es un minuto y 23 segundos, y **1:23,5** agrega medio segundo. Si el final queda antes del inicio o pasa de la duración, la herramienta te avisa antes de recortar.',
           { tip: 'El recorte es exacto: no queda nada escondido antes del punto de inicio, como pasa con algunos programas que cortan en el fotograma clave más cercano.' },
         ],
       },

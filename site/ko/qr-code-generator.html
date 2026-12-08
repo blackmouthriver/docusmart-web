@@ -5,7 +5,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>QR 코드 무료 생성 및 읽기, 비밀번호도 | DocuSmart</title>
-<meta name="description" content="링크나 텍스트용 QR 코드를 만들고, 비밀번호로 보호하고, 카메라나 이미지로 읽으세요. 무료, 가입 없이.">
+<meta name="description" content="링크, 텍스트, Wi-Fi, 연락처, 왓츠앱, 일정 등의 QR 코드를 만들고, 비밀번호로 보호하고, 카메라나 이미지로 읽으세요. 무료, 가입 없이.">
 <meta name="theme-color" content="#0B1020">
 <link rel="canonical" href="https://docusmart.online/ko/qr-code-generator">
 <link rel="alternate" hreflang="es" href="https://docusmart.online/crear-codigo-qr">
@@ -26,7 +26,7 @@
 <meta property="og:site_name" content="DocuSmart">
 <meta property="og:locale" content="ko_KR">
 <meta property="og:title" content="QR 코드 무료 생성 및 읽기, 비밀번호도 | DocuSmart">
-<meta property="og:description" content="링크나 텍스트용 QR 코드를 만들고, 비밀번호로 보호하고, 카메라나 이미지로 읽으세요. 무료, 가입 없이.">
+<meta property="og:description" content="링크, 텍스트, Wi-Fi, 연락처, 왓츠앱, 일정 등의 QR 코드를 만들고, 비밀번호로 보호하고, 카메라나 이미지로 읽으세요. 무료, 가입 없이.">
 <meta property="og:url" content="https://docusmart.online/ko/qr-code-generator">
 <meta property="og:image" content="https://docusmart.online/img/og/ko.jpg">
 <meta property="og:image:type" content="image/jpeg">
@@ -40,7 +40,7 @@
     "@type": "WebApplication",
     "name": "QR 코드 생성 및 읽기 · DocuSmart",
     "url": "https://docusmart.online/ko/qr-code-generator",
-    "description": "링크나 텍스트용 QR 코드를 만들고, 비밀번호로 보호하고, 카메라나 이미지로 읽으세요. 무료, 가입 없이.",
+    "description": "링크, 텍스트, Wi-Fi, 연락처, 왓츠앱, 일정 등의 QR 코드를 만들고, 비밀번호로 보호하고, 카메라나 이미지로 읽으세요. 무료, 가입 없이.",
     "applicationCategory": "UtilitiesApplication",
     "operatingSystem": "Windows, macOS, Linux, ChromeOS, Android, iOS",
     "isAccessibleForFree": true,
@@ -86,7 +86,7 @@
         "name": "스캔한 내용이 저장되나요?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "아니요. 카메라 영상은 브라우저에서 분석될 뿐 기록되거나 어디로도 전송되지 않습니다."
+          "text": "카메라 영상은 브라우저에서 분석될 뿐 기록되거나 전송되지 않습니다. 만들거나 읽은 QR은 이 브라우저에만 기록으로 남으며, 언제든 비울 수 있습니다."
         }
       }
     ]
@@ -113,6 +113,7 @@
 </script>
 </head>
 <body class="tool-page">
+<a class="skip-link" href="#tool">본문으로 건너뛰기</a>
 <header class="tp-nav">
   <div class="tp-wrap tp-nav-inner">
     <a class="tp-brand" href="/ko/"><img src="/img/icon.svg" alt="" width="30" height="30">DocuSmart</a>
@@ -172,7 +173,7 @@
   <section class="tp-wrap tp-section reveal">
     <h2>QR 코드를 만드는 3단계</h2>
     <ol class="tp-steps" data-stagger="120">
-      <li class="reveal"><span class="tp-step-ico"><svg class="tp-step-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 7V4h14v3M12 4v16M9 20h6"/></svg></span><span>링크나 텍스트를 입력하고 &quot;QR 생성&quot;을 누르세요.</span></li>
+      <li class="reveal"><span class="tp-step-ico"><svg class="tp-step-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 7V4h14v3M12 4v16M9 20h6"/></svg></span><span>링크나 텍스트를 입력하고 &quot;QR 만들기&quot;를 누르세요.</span></li>
       <li class="reveal"><span class="tp-step-ico"><svg class="tp-step-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h2v2h-2zM18 14h2M14 18h2M18 18h2v2"/></svg></span><span>비공개라면 &quot;보호됨&quot;을 고르고 비밀번호를 정하세요. 내용이 암호화됩니다.</span></li>
       <li class="reveal"><span class="tp-step-ico"><svg class="tp-step-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v12M7 11l5 5 5-5M4 20h16"/></svg></span><span>PNG를 다운로드하거나 &quot;QR 읽기&quot;로 카메라나 이미지에서 읽으세요.</span></li>
     </ol>
@@ -196,7 +197,7 @@
       </details>
       <details>
         <summary>스캔한 내용이 저장되나요?</summary>
-        <p>아니요. 카메라 영상은 브라우저에서 분석될 뿐 기록되거나 어디로도 전송되지 않습니다.</p>
+        <p>카메라 영상은 브라우저에서 분석될 뿐 기록되거나 전송되지 않습니다. 만들거나 읽은 QR은 이 브라우저에만 기록으로 남으며, 언제든 비울 수 있습니다.</p>
       </details>
     </div>
   </section>
@@ -267,7 +268,7 @@
       <li><a href="/ko/pdf-to-text"><b>PDF를 텍스트로</b><span>PDF에서 텍스트 추출</span></a></li>
       <li><a href="/ko/reorder-pdf-pages"><b>PDF 페이지 순서 바꾸기</b><span>페이지 순서 바꾸기</span></a></li>
       <li><a href="/ko/add-page-numbers-to-pdf"><b>PDF 페이지 번호 매기기</b><span>페이지 번호 넣기</span></a></li>
-      <li><a href="/ko/add-watermark-to-pdf"><b>PDF 워터마크</b><span>모든 페이지에 텍스트 넣기</span></a></li>
+      <li><a href="/ko/add-watermark-to-pdf"><b>PDF 워터마크</b><span>모든 페이지에 텍스트나 로고 넣기</span></a></li>
       <li><a href="/ko/jpg-to-png"><b>JPG를 PNG로</b><span>이미지를 PNG로 변환</span></a></li>
       <li><a href="/ko/heic-to-jpg"><b>HEIC를 JPG로</b><span>아이폰 사진을 JPG로</span></a></li>
       <li><a href="/ko/image-to-gif"><b>이미지를 GIF로</b><span>이미지를 GIF로 변환</span></a></li>
@@ -290,7 +291,7 @@
     <div class="tp-cta">
       <div>
         <h2>휴대폰에서도 DocuSmart</h2>
-        <p>Android 앱에는 가장자리 자동 감지 스캐너, PIN으로 잠그는 보안 폴더, Word·Excel·PowerPoint, OCR까지 있습니다. 오프라인에서도 작동합니다.</p>
+        <p>Android 앱에는 PIN으로 잠그는 보안 폴더, 문서를 위한 휴지통이 있는 라이브러리, 가장자리를 실시간으로 감지하는 스캐너가 더해집니다. 오프라인에서도 작동합니다.</p>
       </div>
       <a class="btn btn-primary ds-press" href="https://play.google.com/store/apps/details?id=com.docsmart" target="_blank" rel="noopener" data-track="play_store_tool_cta">Google Play에서 받기</a>
     </div>

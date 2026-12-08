@@ -5,7 +5,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>免费为 PDF 添加页码 | DocuSmart</title>
-<meta name="description" content="为 PDF 添加页码，位置可选底部居中或右下，格式可选“1, 2, 3”或“1 / 10”。免费、无需注册、无需上传文件。">
+<meta name="description" content="为 PDF 添加页码，位置可选顶部或底部的左侧、居中或右侧，格式可选“1”“1 / 10”或“第 1 页，共 10 页”。免费、无需注册、无需上传文件。">
 <meta name="theme-color" content="#0B1020">
 <link rel="canonical" href="https://docusmart.online/zh/add-page-numbers-to-pdf">
 <link rel="alternate" hreflang="es" href="https://docusmart.online/numerar-paginas-pdf">
@@ -26,7 +26,7 @@
 <meta property="og:site_name" content="DocuSmart">
 <meta property="og:locale" content="zh_CN">
 <meta property="og:title" content="免费为 PDF 添加页码 | DocuSmart">
-<meta property="og:description" content="为 PDF 添加页码，位置可选底部居中或右下，格式可选“1, 2, 3”或“1 / 10”。免费、无需注册、无需上传文件。">
+<meta property="og:description" content="为 PDF 添加页码，位置可选顶部或底部的左侧、居中或右侧，格式可选“1”“1 / 10”或“第 1 页，共 10 页”。免费、无需注册、无需上传文件。">
 <meta property="og:url" content="https://docusmart.online/zh/add-page-numbers-to-pdf">
 <meta property="og:image" content="https://docusmart.online/img/og/zh.jpg">
 <meta property="og:image:type" content="image/jpeg">
@@ -40,7 +40,7 @@
     "@type": "WebApplication",
     "name": "为 PDF 添加页码 · DocuSmart",
     "url": "https://docusmart.online/zh/add-page-numbers-to-pdf",
-    "description": "为 PDF 添加页码，位置可选底部居中或右下，格式可选“1, 2, 3”或“1 / 10”。免费、无需注册、无需上传文件。",
+    "description": "为 PDF 添加页码，位置可选顶部或底部的左侧、居中或右侧，格式可选“1”“1 / 10”或“第 1 页，共 10 页”。免费、无需注册、无需上传文件。",
     "applicationCategory": "UtilitiesApplication",
     "operatingSystem": "Windows, macOS, Linux, ChromeOS, Android, iOS",
     "isAccessibleForFree": true,
@@ -70,7 +70,7 @@
         "name": "页码放在哪里？",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "放在每页底部的中间或右侧，字号小巧，不会遮挡内容。"
+          "text": "放在每页的顶部或底部，靠左、居中或靠右。大小和颜色由你选择。"
         }
       },
       {
@@ -78,7 +78,7 @@
         "name": "可以显示总页数吗？",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "可以。选择“1 / 10”格式后，每页都会显示当前页码和总页数。"
+          "text": "可以。选择“1 / 10”或“第 1 页，共 10 页”后，每页都会显示当前页码和总页数。"
         }
       },
       {
@@ -86,7 +86,7 @@
         "name": "所有页面都会加页码吗？",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "是的，从 1 开始为所有页面编号。如果只想给一部分加页码，请先拆分 PDF，再给那部分加页码。"
+          "text": "默认是的，从 1 开始。用“前几页不加页码”可以跳过封面，用“起始页码”可以选择第一个页码。"
         }
       },
       {
@@ -121,6 +121,7 @@
 </script>
 </head>
 <body class="tool-page">
+<a class="skip-link" href="#tool">跳到主要内容</a>
 <header class="tp-nav">
   <div class="tp-wrap tp-nav-inner">
     <a class="tp-brand" href="/zh/"><img src="/img/icon.svg" alt="" width="30" height="30">DocuSmart</a>
@@ -181,7 +182,7 @@
     <h2>三步为 PDF 添加页码</h2>
     <ol class="tp-steps" data-stagger="120">
       <li class="reveal"><span class="tp-step-ico"><svg class="tp-step-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 16V4M7 9l5-5 5 5M4 16v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3"/></svg></span><span>选择或拖入 PDF。</span></li>
-      <li class="reveal"><span class="tp-step-ico"><svg class="tp-step-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 9h14M5 15h14M10 3 8 21M16 3l-2 18"/></svg></span><span>选择位置（底部居中或右下）和格式（“1, 2, 3”或“1 / 10”）。</span></li>
+      <li class="reveal"><span class="tp-step-ico"><svg class="tp-step-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 9h14M5 15h14M10 3 8 21M16 3l-2 18"/></svg></span><span>选择位置、格式（“1”“1 / 10”“第 1 页，共 10 页”或自定义文字）、大小和颜色。</span></li>
       <li class="reveal"><span class="tp-step-ico"><svg class="tp-step-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v12M7 11l5 5 5-5M4 20h16"/></svg></span><span>点按“添加页码”并下载 PDF。</span></li>
     </ol>
   </section>
@@ -196,15 +197,15 @@
     <div class="tp-faq">
       <details>
         <summary>页码放在哪里？</summary>
-        <p>放在每页底部的中间或右侧，字号小巧，不会遮挡内容。</p>
+        <p>放在每页的顶部或底部，靠左、居中或靠右。大小和颜色由你选择。</p>
       </details>
       <details>
         <summary>可以显示总页数吗？</summary>
-        <p>可以。选择“1 / 10”格式后，每页都会显示当前页码和总页数。</p>
+        <p>可以。选择“1 / 10”或“第 1 页，共 10 页”后，每页都会显示当前页码和总页数。</p>
       </details>
       <details>
         <summary>所有页面都会加页码吗？</summary>
-        <p>是的，从 1 开始为所有页面编号。如果只想给一部分加页码，请先拆分 PDF，再给那部分加页码。</p>
+        <p>默认是的，从 1 开始。用“前几页不加页码”可以跳过封面，用“起始页码”可以选择第一个页码。</p>
       </details>
       <details>
         <summary>我的 PDF 会上传到网上吗？</summary>
@@ -240,7 +241,7 @@
       <li><a href="/zh/unlock-pdf"><b>解锁 PDF</b><span>移除 PDF 密码</span></a></li>
       <li><a href="/zh/repair-pdf"><b>修复 PDF</b><span>恢复打不开的 PDF</span></a></li>
       <li><a href="/zh/file-hash-checker"><b>计算和校验哈希（SHA-256、MD5）</b><span>文件的数字指纹</span></a></li>
-      <li><a href="/zh/pdf-to-pdfa"><b>PDF 转 PDF/A</b><span>长期归档格式</span></a></li>
+      <li><a href="/zh/pdf-to-pdfa"><b>PDF 转 PDF/A</b><span>用于长期归档文档</span></a></li>
       <li><a href="/zh/compress-image"><b>压缩图片</b><span>更轻巧的照片</span></a></li>
       <li><a href="/zh/resize-image"><b>调整图片尺寸</b><span>更改照片尺寸</span></a></li>
       <li><a href="/zh/crop-image"><b>裁剪图片</b><span>自由或 1:1、4:3、16:9…</span></a></li>
@@ -277,9 +278,9 @@
       <li><a href="/zh/csv-to-excel"><b>CSV 转 Excel</b><span>CSV 数据转为 .xlsx 工作表</span></a></li>
       <li><a href="/zh/excel-to-csv"><b>Excel 转 CSV</b><span>.xlsx 工作表转 CSV</span></a></li>
       <li><a href="/zh/pdf-to-text"><b>PDF 转文字</b><span>提取 PDF 中的文字</span></a></li>
-      <li><a href="/zh/qr-code-generator"><b>生成和读取二维码</b><span>生成和扫描二维码</span></a></li>
+      <li><a href="/zh/qr-code-generator"><b>生成和读取二维码</b><span>创建和扫描二维码</span></a></li>
       <li><a href="/zh/reorder-pdf-pages"><b>调整 PDF 页面顺序</b><span>调整页面顺序</span></a></li>
-      <li><a href="/zh/add-watermark-to-pdf"><b>PDF 添加水印</b><span>在每页加上文字</span></a></li>
+      <li><a href="/zh/add-watermark-to-pdf"><b>PDF 添加水印</b><span>在每页加上文字或标志</span></a></li>
       <li><a href="/zh/jpg-to-png"><b>JPG 转 PNG</b><span>将图片转为 PNG</span></a></li>
       <li><a href="/zh/heic-to-jpg"><b>HEIC 转 JPG</b><span>iPhone 照片转为 JPG</span></a></li>
       <li><a href="/zh/image-to-gif"><b>图片转 GIF</b><span>把图片转换为 GIF</span></a></li>
@@ -302,7 +303,7 @@
     <div class="tp-cta">
       <div>
         <h2>把 DocuSmart 装进手机</h2>
-        <p>Android 应用还提供边缘检测扫描、PIN 保护的安全文件夹、Word、Excel 和 PowerPoint，以及 OCR。可离线使用。</p>
+        <p>Android 应用还提供 PIN 保护的安全文件夹、带回收站的文档库，以及实时边缘检测扫描。可离线使用。</p>
       </div>
       <a class="btn btn-primary ds-press" href="https://play.google.com/store/apps/details?id=com.docsmart" target="_blank" rel="noopener" data-track="play_store_tool_cta">在 Google Play 下载</a>
     </div>

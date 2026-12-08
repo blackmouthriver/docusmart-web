@@ -854,28 +854,28 @@
 {"text":"copiare tutto il testo di un pdf","intent":"tool:pdf-a-texto","source":"base","split":"train"}
 {"text":"salvare un pdf come txt","intent":"tool:pdf-a-texto","source":"base","split":"train"}
 {"text":"Creare e leggere codici QR","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
-{"text":"Genera e scansiona QR","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
+{"text":"Crea e scansiona QR","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
 {"text":"Come creare un codice QR in 3 passi","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
-{"text":"Genera codici QR per link o testo, proteggili con password e leggili con la fotocamera o da un’immagine. Gratis e senza registrazione.","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
+{"text":"Crea codici QR per link, testo, Wi-Fi, contatti, WhatsApp, eventi e altro; proteggili con password e leggili con la fotocamera o da un’immagine. Gratis e senza registrazione.","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
 {"text":"fare un qr per il mio negozio","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
 {"text":"qr per un link o un menù","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
 {"text":"qr con la password del wifi","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
-{"text":"Riordinare pagine PDF","intent":"tool:ordenar-paginas-pdf","source":"base","split":"train"}
+{"text":"Riordinare le pagine di un PDF","intent":"tool:ordenar-paginas-pdf","source":"base","split":"train"}
 {"text":"Cambia l’ordine delle pagine","intent":"tool:ordenar-paginas-pdf","source":"base","split":"train"}
 {"text":"Come riordinare le pagine di un PDF in 3 passaggi","intent":"tool:ordenar-paginas-pdf","source":"base","split":"train"}
 {"text":"Cambia l’ordine delle pagine di un PDF ed elimina quelle in più, con un’anteprima di ogni pagina. Gratis, senza registrazione e senza caricare il documento.","intent":"tool:ordenar-paginas-pdf","source":"base","split":"train"}
 {"text":"cambiare l'ordine dei fogli di un pdf","intent":"tool:ordenar-paginas-pdf","source":"base","split":"train"}
 {"text":"rimettere le pagine del pdf in sequenza","intent":"tool:ordenar-paginas-pdf","source":"base","split":"train"}
-{"text":"Numerare pagine PDF","intent":"tool:numerar-paginas-pdf","source":"base","split":"train"}
+{"text":"Numerare le pagine di un PDF","intent":"tool:numerar-paginas-pdf","source":"base","split":"train"}
 {"text":"Aggiungi i numeri di pagina","intent":"tool:numerar-paginas-pdf","source":"base","split":"train"}
 {"text":"Come numerare le pagine di un PDF in 3 passaggi","intent":"tool:numerar-paginas-pdf","source":"base","split":"train"}
-{"text":"Aggiungi i numeri di pagina a un PDF, in basso al centro o a destra, come \"1, 2, 3\" o \"1 / 10\". Gratis, senza registrazione e senza caricare il file.","intent":"tool:numerar-paginas-pdf","source":"base","split":"train"}
+{"text":"Aggiungi i numeri di pagina a un PDF: in alto o in basso, di lato o al centro, come \"1\", \"1 / 10\" o \"Pagina 1 di 10\". Gratis, senza registrazione e senza caricare il file.","intent":"tool:numerar-paginas-pdf","source":"base","split":"train"}
 {"text":"mettere i numeri alle pagine di un pdf","intent":"tool:numerar-paginas-pdf","source":"base","split":"train"}
 {"text":"impaginare un documento con i numeri","intent":"tool:numerar-paginas-pdf","source":"base","split":"train"}
 {"text":"Filigrana PDF","intent":"tool:marca-de-agua-pdf","source":"base","split":"train"}
-{"text":"Metti un testo su ogni pagina","intent":"tool:marca-de-agua-pdf","source":"base","split":"train"}
+{"text":"Metti un testo o un logo su ogni pagina","intent":"tool:marca-de-agua-pdf","source":"base","split":"train"}
 {"text":"Come aggiungere una filigrana a un PDF in 3 passaggi","intent":"tool:marca-de-agua-pdf","source":"base","split":"train"}
-{"text":"Metti un testo come filigrana su tutte le pagine di un PDF, per esempio \"RISERVATO\" o \"COPIA\". Gratis, senza registrazione e senza caricare il documento.","intent":"tool:marca-de-agua-pdf","source":"base","split":"train"}
+{"text":"Metti un testo o il tuo logo come filigrana in un PDF, per esempio \"RISERVATO\" o \"COPIA\", in una posizione o a mosaico. Gratis, senza registrazione e senza caricare il documento.","intent":"tool:marca-de-agua-pdf","source":"base","split":"train"}
 {"text":"scrivere bozza o copia sopra un pdf","intent":"tool:marca-de-agua-pdf","source":"base","split":"train"}
 {"text":"timbro riservato su un pdf","intent":"tool:marca-de-agua-pdf","source":"base","split":"train"}
 {"text":"Da JPG a PNG","intent":"tool:jpg-a-png","source":"base","split":"train"}

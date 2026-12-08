@@ -87,7 +87,7 @@
         "@type": "HowToStep",
         "position": 3,
         "name": "Выберите уровень",
-        "text": "«Без потерь» — для электронных документов; «Средний» или «Высокий» — для сканов и фото."
+        "text": "«Без потерь» или «Рекомендуемое» — для электронных документов; «Сильное» или «Максимальное» — для сканов и фото."
       },
       {
         "@type": "HowToStep",
@@ -106,7 +106,7 @@
         "name": "Портит ли сжатие документ?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "С «Без потерь» — нет: содержимое остаётся точно таким же. На уровнях «Средний» и «Высокий» страницы превращаются в более лёгкие изображения: они хорошо читаются, но текст больше нельзя выделить."
+          "text": "С «Без потерь» — нет: содержимое остаётся точно таким же. На уровне «Рекомендуемое» сжимаются только фото. На уровнях «Сильное» и «Максимальное» страницы превращаются в более лёгкие изображения: они хорошо читаются, но текст больше нельзя выделить."
         }
       },
       {
@@ -155,6 +155,7 @@
 </script>
 </head>
 <body class="tool-page guide-page">
+<a class="skip-link" href="#main">Перейти к содержимому</a>
 <header class="tp-nav">
   <div class="tp-wrap tp-nav-inner">
     <a class="tp-brand" href="/ru/"><img src="/img/icon.svg" alt="" width="30" height="30">DocuSmart</a>
@@ -184,7 +185,7 @@
   </div>
 </header>
 
-<main>
+<main id="main" tabindex="-1">
   <section class="tp-hero gd-hero">
     <div class="tp-wrap tp-hero-grid">
       <div class="tp-hero-text">
@@ -212,10 +213,11 @@
       <h2>Какой уровень выбрать</h2>
       <ul>
         <li><strong>Без потерь:</strong> оптимизирует структуру файла, не трогая качество. Текст остаётся выделяемым. Безопасный вариант для договоров, счетов и электронных документов.</li>
-        <li><strong>Средний:</strong> рекомендуется для сканов и фотографий. Сильно уменьшает вес, а текст по-прежнему хорошо читается.</li>
-        <li><strong>Высокий:</strong> когда лимит очень жёсткий. Внимание: на уровнях «Средний» и «Высокий» текст превращается в изображение, поэтому выделить его уже нельзя.</li>
+        <li><strong>Рекомендуемое:</strong> сжимает только фото, а текст остаётся текстом, который можно выделять и искать. Подходит для большинства документов с изображениями.</li>
+        <li><strong>Сильное:</strong> для сканов и фотографий. Сильно уменьшает вес, а текст по-прежнему хорошо читается.</li>
+        <li><strong>Максимальное:</strong> когда лимит очень жёсткий. Внимание: на уровнях «Сильное» и «Максимальное» текст превращается в изображение, поэтому выделить его уже нельзя.</li>
       </ul>
-      <aside class="gd-tip"><svg class="gd-tip-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22a10 10 0 1 0 0-20 10 10 0 0 0 0 20M12 11v6M12 7h.01"/></svg><p>Начните с «Без потерь». Если нужного размера достичь не удалось, попробуйте «Средний». DocuSmart покажет, насколько уменьшился файл, ещё до отправки.</p></aside>
+      <aside class="gd-tip"><svg class="gd-tip-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22a10 10 0 1 0 0-20 10 10 0 0 0 0 20M12 11v6M12 7h.01"/></svg><p>Начните с «Без потерь». Если нужного размера достичь не удалось, попробуйте «Рекомендуемое», а затем «Сильное». DocuSmart покажет, насколько уменьшился файл, ещё до отправки.</p></aside>
     </section>
     <section class="gd-section reveal">
       <h2>Пошагово</h2>
@@ -245,7 +247,7 @@
       <ol class="gd-steps">
         <li><b>Откройте «Сжать PDF».</b> Откройте инструмент «Сжать PDF» на docusmart.online.</li>
         <li><b>Выберите файл.</b> Отметьте PDF, который слишком много весит.</li>
-        <li><b>Выберите уровень.</b> «Без потерь» — для электронных документов; «Средний» или «Высокий» — для сканов и фото.</li>
+        <li><b>Выберите уровень.</b> «Без потерь» или «Рекомендуемое» — для электронных документов; «Сильное» или «Максимальное» — для сканов и фото.</li>
         <li><b>Сожмите.</b> Нажмите «Сжать PDF», проверьте, насколько уменьшился файл, и скачайте результат.</li>
       </ol>
     </section>
@@ -265,7 +267,7 @@
     <div class="tp-faq">
       <details>
         <summary>Портит ли сжатие документ?</summary>
-        <p>С «Без потерь» — нет: содержимое остаётся точно таким же. На уровнях «Средний» и «Высокий» страницы превращаются в более лёгкие изображения: они хорошо читаются, но текст больше нельзя выделить.</p>
+        <p>С «Без потерь» — нет: содержимое остаётся точно таким же. На уровне «Рекомендуемое» сжимаются только фото. На уровнях «Сильное» и «Максимальное» страницы превращаются в более лёгкие изображения: они хорошо читаются, но текст больше нельзя выделить.</p>
       </details>
       <details>
         <summary>Загружается ли мой PDF в интернет?</summary>
@@ -327,6 +329,14 @@
       <li><a href="/ru/rukovodstva/izvlech-izobrazheniya-iz-pdf"><b>Как извлечь изображения из PDF</b><span>3 мин чтения</span></a></li>
       <li><a href="/ru/rukovodstva/schitat-qr-kod"><b>Как считать QR-код</b><span>3 мин чтения</span></a></li>
       <li><a href="/ru/rukovodstva/otkryt-fayl-rar-ili-zip"><b>Как открыть файл RAR или ZIP</b><span>3 мин чтения</span></a></li>
+      <li><a href="/ru/rukovodstva/snyat-parol-s-pdf"><b>Как снять пароль с PDF</b><span>3 мин чтения</span></a></li>
+      <li><a href="/ru/rukovodstva/sdelat-foto-na-dokumenty"><b>Как сделать фото на документы</b><span>4 мин чтения</span></a></li>
+      <li><a href="/ru/rukovodstva/sdelat-kratkoe-soderzhanie-pdf"><b>Как сделать краткое содержание PDF</b><span>3 мин чтения</span></a></li>
+      <li><a href="/ru/rukovodstva/postavit-vodyanoy-znak-na-foto"><b>Как поставить водяной знак на фото</b><span>3 мин чтения</span></a></li>
+      <li><a href="/ru/rukovodstva/konvertirovat-pdf-v-powerpoint"><b>Как конвертировать PDF в PowerPoint</b><span>3 мин чтения</span></a></li>
+      <li><a href="/ru/rukovodstva/obedinit-neskolko-video-v-odno"><b>Как объединить несколько видео в одно</b><span>3 мин чтения</span></a></li>
+      <li><a href="/ru/rukovodstva/konvertirovat-video-v-gif"><b>Как превратить видео в GIF</b><span>3 мин чтения</span></a></li>
+      <li><a href="/ru/rukovodstva/sravnit-dva-teksta"><b>Как сравнить два текста</b><span>3 мин чтения</span></a></li>
     </ul>
   </section>
 
@@ -334,7 +344,7 @@
     <div class="tp-cta">
       <div>
         <h2>DocuSmart на вашем телефоне</h2>
-        <p>Приложение для Android добавляет сканер с определением краёв, защищённую PIN-кодом папку, Word, Excel и PowerPoint, а также OCR. Работает без интернета.</p>
+        <p>Приложение для Android добавляет защищённую PIN-кодом папку, библиотеку с корзиной для ваших документов и сканер с определением краёв в реальном времени. Работает без интернета.</p>
       </div>
       <a class="btn btn-primary ds-press" href="https://play.google.com/store/apps/details?id=com.docsmart" target="_blank" rel="noopener" data-track="play_store_guide_cta">Скачать в Google Play</a>
     </div>

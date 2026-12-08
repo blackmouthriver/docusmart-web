@@ -23,6 +23,14 @@
   700,
   1594
  ],
+ "ca/comparar-textos/diferencias-1280": [
+  940,
+  267
+ ],
+ "ca/comparar-textos/diferencias-390": [
+  700,
+  860
+ ],
  "ca/comprimir-archivos/resultado-1280": [
   896,
   640
@@ -37,7 +45,7 @@
  ],
  "ca/comprimir-imagen/opciones-390": [
   700,
-  2152
+  2192
  ],
  "ca/comprimir-pdf/resultado-1280": [
   896,
@@ -111,6 +119,14 @@
   700,
   1520
  ],
+ "ca/desbloquear-pdf/resultado-1280": [
+  896,
+  860
+ ],
+ "ca/desbloquear-pdf/resultado-390": [
+  612,
+  2200
+ ],
  "ca/descomprimir-archivos/contenido-1280": [
   940,
   525
@@ -183,6 +199,14 @@
   700,
   1070
  ],
+ "ca/foto-tamano-documento/encuadre-1280": [
+  940,
+  1349
+ ],
+ "ca/foto-tamano-documento/encuadre-390": [
+  700,
+  2680
+ ],
  "ca/generador-de-contrasenas/contrasena-1280": [
   940,
   512
@@ -239,6 +263,14 @@
   700,
   2200
  ],
+ "ca/marca-de-agua-imagen/opciones-1280": [
+  940,
+  1500
+ ],
+ "ca/marca-de-agua-imagen/opciones-390": [
+  700,
+  3456
+ ],
  "ca/marca-de-agua-pdf/resultado-1280": [
   896,
   660
@@ -294,6 +326,14 @@
  "ca/pdf-a-pdfa/resultado-390": [
   612,
   1400
+ ],
+ "ca/pdf-a-powerpoint/resultado-1280": [
+  896,
+  860
+ ],
+ "ca/pdf-a-powerpoint/resultado-390": [
+  612,
+  2118
  ],
  "ca/pdf-a-texto/texto-1280": [
   940,
@@ -383,6 +423,14 @@
   612,
   1520
  ],
+ "ca/resumir-pdf/resumen-1280": [
+  940,
+  513
+ ],
+ "ca/resumir-pdf/resumen-390": [
+  700,
+  1646
+ ],
  "ca/rotar-pdf/paginas-1280": [
   940,
   515
@@ -406,6 +454,22 @@
  "ca/unir-pdf/resultado-390": [
   612,
   1080
+ ],
+ "ca/unir-videos/lista-1280": [
+  940,
+  544
+ ],
+ "ca/unir-videos/lista-390": [
+  700,
+  1168
+ ],
+ "ca/video-a-gif/opciones-1280": [
+  940,
+  907
+ ],
+ "ca/video-a-gif/opciones-390": [
+  700,
+  1934
  ],
  "ca/video-a-mp3/opciones-1280": [
   940,
@@ -455,6 +519,14 @@
   700,
   1516
  ],
+ "de/comparar-textos/diferencias-1280": [
+  940,
+  267
+ ],
+ "de/comparar-textos/diferencias-390": [
+  700,
+  916
+ ],
  "de/comprimir-archivos/resultado-1280": [
   896,
   640
@@ -469,7 +541,7 @@
  ],
  "de/comprimir-imagen/opciones-390": [
   700,
-  2152
+  2192
  ],
  "de/comprimir-pdf/resultado-1280": [
   896,
@@ -543,6 +615,14 @@
   700,
   1520
  ],
+ "de/desbloquear-pdf/resultado-1280": [
+  896,
+  860
+ ],
+ "de/desbloquear-pdf/resultado-390": [
+  612,
+  2200
+ ],
  "de/descomprimir-archivos/contenido-1280": [
   940,
   525
@@ -615,6 +695,14 @@
   700,
   1070
  ],
+ "de/foto-tamano-documento/encuadre-1280": [
+  940,
+  1349
+ ],
+ "de/foto-tamano-documento/encuadre-390": [
+  700,
+  2760
+ ],
  "de/generador-de-contrasenas/contrasena-1280": [
   940,
   511
@@ -671,6 +759,14 @@
   700,
   2200
  ],
+ "de/marca-de-agua-imagen/opciones-1280": [
+  940,
+  1500
+ ],
+ "de/marca-de-agua-imagen/opciones-390": [
+  700,
+  3498
+ ],
  "de/marca-de-agua-pdf/resultado-1280": [
   896,
   660
@@ -726,6 +822,14 @@
  "de/pdf-a-pdfa/resultado-390": [
   612,
   1400
+ ],
+ "de/pdf-a-powerpoint/resultado-1280": [
+  896,
+  860
+ ],
+ "de/pdf-a-powerpoint/resultado-390": [
+  612,
+  2118
  ],
  "de/pdf-a-texto/texto-1280": [
   940,
@@ -815,6 +919,14 @@
   612,
   1520
  ],
+ "de/resumir-pdf/resumen-1280": [
+  940,
+  536
+ ],
+ "de/resumir-pdf/resumen-390": [
+  700,
+  1804
+ ],
  "de/rotar-pdf/paginas-1280": [
   940,
   515
@@ -838,6 +950,22 @@
  "de/unir-pdf/resultado-390": [
   612,
   1080
+ ],
+ "de/unir-videos/lista-1280": [
+  940,
+  544
+ ],
+ "de/unir-videos/lista-390": [
+  700,
+  1250
+ ],
+ "de/video-a-gif/opciones-1280": [
+  940,
+  907
+ ],
+ "de/video-a-gif/opciones-390": [
+  700,
+  1974
  ],
  "de/video-a-mp3/opciones-1280": [
   940,
@@ -887,6 +1015,14 @@
   700,
   1514
  ],
+ "en/comparar-textos/diferencias-1280": [
+  940,
+  267
+ ],
+ "en/comparar-textos/diferencias-390": [
+  700,
+  762
+ ],
  "en/comprimir-archivos/resultado-1280": [
   896,
   640
@@ -901,7 +1037,7 @@
  ],
  "en/comprimir-imagen/opciones-390": [
   700,
-  2110
+  2152
  ],
  "en/comprimir-pdf/resultado-1280": [
   896,
@@ -975,6 +1111,14 @@
   700,
   1520
  ],
+ "en/desbloquear-pdf/resultado-1280": [
+  896,
+  860
+ ],
+ "en/desbloquear-pdf/resultado-390": [
+  612,
+  2200
+ ],
  "en/descomprimir-archivos/contenido-1280": [
   940,
   524
@@ -1047,6 +1191,14 @@
   700,
   1070
  ],
+ "en/foto-tamano-documento/encuadre-1280": [
+  940,
+  1349
+ ],
+ "en/foto-tamano-documento/encuadre-390": [
+  700,
+  2554
+ ],
  "en/generador-de-contrasenas/contrasena-1280": [
   940,
   512
@@ -1103,6 +1255,14 @@
   700,
   2200
  ],
+ "en/marca-de-agua-imagen/opciones-1280": [
+  940,
+  1500
+ ],
+ "en/marca-de-agua-imagen/opciones-390": [
+  700,
+  3456
+ ],
  "en/marca-de-agua-pdf/resultado-1280": [
   896,
   660
@@ -1158,6 +1318,14 @@
  "en/pdf-a-pdfa/resultado-390": [
   612,
   1400
+ ],
+ "en/pdf-a-powerpoint/resultado-1280": [
+  896,
+  860
+ ],
+ "en/pdf-a-powerpoint/resultado-390": [
+  612,
+  2118
  ],
  "en/pdf-a-texto/texto-1280": [
   940,
@@ -1247,6 +1415,14 @@
   612,
   1520
  ],
+ "en/resumir-pdf/resumen-1280": [
+  940,
+  536
+ ],
+ "en/resumir-pdf/resumen-390": [
+  700,
+  1880
+ ],
  "en/rotar-pdf/paginas-1280": [
   940,
   515
@@ -1270,6 +1446,22 @@
  "en/unir-pdf/resultado-390": [
   612,
   1080
+ ],
+ "en/unir-videos/lista-1280": [
+  940,
+  544
+ ],
+ "en/unir-videos/lista-390": [
+  700,
+  1168
+ ],
+ "en/video-a-gif/opciones-1280": [
+  940,
+  907
+ ],
+ "en/video-a-gif/opciones-390": [
+  700,
+  1934
  ],
  "en/video-a-mp3/opciones-1280": [
   940,
@@ -1319,6 +1511,14 @@
   700,
   1596
  ],
+ "es/comparar-textos/diferencias-1280": [
+  940,
+  267
+ ],
+ "es/comparar-textos/diferencias-390": [
+  700,
+  860
+ ],
  "es/comprimir-archivos/resultado-1280": [
   896,
   640
@@ -1333,7 +1533,7 @@
  ],
  "es/comprimir-imagen/opciones-390": [
   700,
-  2150
+  2190
  ],
  "es/comprimir-pdf/resultado-1280": [
   896,
@@ -1407,6 +1607,14 @@
   700,
   1520
  ],
+ "es/desbloquear-pdf/resultado-1280": [
+  896,
+  860
+ ],
+ "es/desbloquear-pdf/resultado-390": [
+  612,
+  2200
+ ],
  "es/descomprimir-archivos/contenido-1280": [
   940,
   525
@@ -1479,6 +1687,14 @@
   700,
   1070
  ],
+ "es/foto-tamano-documento/encuadre-1280": [
+  940,
+  1349
+ ],
+ "es/foto-tamano-documento/encuadre-390": [
+  700,
+  2680
+ ],
  "es/generador-de-contrasenas/contrasena-1280": [
   940,
   512
@@ -1535,6 +1751,14 @@
   700,
   2200
  ],
+ "es/marca-de-agua-imagen/opciones-1280": [
+  940,
+  1500
+ ],
+ "es/marca-de-agua-imagen/opciones-390": [
+  700,
+  3378
+ ],
  "es/marca-de-agua-pdf/resultado-1280": [
   896,
   660
@@ -1590,6 +1814,14 @@
  "es/pdf-a-pdfa/resultado-390": [
   612,
   1400
+ ],
+ "es/pdf-a-powerpoint/resultado-1280": [
+  896,
+  860
+ ],
+ "es/pdf-a-powerpoint/resultado-390": [
+  612,
+  2118
  ],
  "es/pdf-a-texto/texto-1280": [
   940,
@@ -1679,6 +1911,14 @@
   612,
   1520
  ],
+ "es/resumir-pdf/resumen-1280": [
+  940,
+  559
+ ],
+ "es/resumir-pdf/resumen-390": [
+  700,
+  1760
+ ],
  "es/rotar-pdf/paginas-1280": [
   940,
   515
@@ -1702,6 +1942,22 @@
  "es/unir-pdf/resultado-390": [
   612,
   1080
+ ],
+ "es/unir-videos/lista-1280": [
+  940,
+  544
+ ],
+ "es/unir-videos/lista-390": [
+  700,
+  1168
+ ],
+ "es/video-a-gif/opciones-1280": [
+  940,
+  907
+ ],
+ "es/video-a-gif/opciones-390": [
+  700,
+  1934
  ],
  "es/video-a-mp3/opciones-1280": [
   940,
@@ -1750,6 +2006,14 @@
  "eu/comparar-pdf/diferencias-390": [
   700,
   1514
+ ],
+ "eu/comparar-textos/diferencias-1280": [
+  940,
+  267
+ ],
+ "eu/comparar-textos/diferencias-390": [
+  700,
+  968
  ],
  "eu/comprimir-archivos/resultado-1280": [
   896,
@@ -1839,6 +2103,14 @@
   700,
   1520
  ],
+ "eu/desbloquear-pdf/resultado-1280": [
+  896,
+  860
+ ],
+ "eu/desbloquear-pdf/resultado-390": [
+  612,
+  2200
+ ],
  "eu/descomprimir-archivos/contenido-1280": [
   940,
   525
@@ -1911,6 +2183,14 @@
   700,
   1070
  ],
+ "eu/foto-tamano-documento/encuadre-1280": [
+  940,
+  1349
+ ],
+ "eu/foto-tamano-documento/encuadre-390": [
+  700,
+  2760
+ ],
  "eu/generador-de-contrasenas/contrasena-1280": [
   940,
   512
@@ -1967,6 +2247,14 @@
   700,
   2200
  ],
+ "eu/marca-de-agua-imagen/opciones-1280": [
+  940,
+  1500
+ ],
+ "eu/marca-de-agua-imagen/opciones-390": [
+  700,
+  3498
+ ],
  "eu/marca-de-agua-pdf/resultado-1280": [
   896,
   660
@@ -2022,6 +2310,14 @@
  "eu/pdf-a-pdfa/resultado-390": [
   612,
   1400
+ ],
+ "eu/pdf-a-powerpoint/resultado-1280": [
+  896,
+  860
+ ],
+ "eu/pdf-a-powerpoint/resultado-390": [
+  612,
+  2158
  ],
  "eu/pdf-a-texto/texto-1280": [
   940,
@@ -2111,6 +2407,14 @@
   612,
   1520
  ],
+ "eu/resumir-pdf/resumen-1280": [
+  940,
+  536
+ ],
+ "eu/resumir-pdf/resumen-390": [
+  700,
+  1646
+ ],
  "eu/rotar-pdf/paginas-1280": [
   940,
   515
@@ -2134,6 +2438,22 @@
  "eu/unir-pdf/resultado-390": [
   612,
   1080
+ ],
+ "eu/unir-videos/lista-1280": [
+  940,
+  544
+ ],
+ "eu/unir-videos/lista-390": [
+  700,
+  1168
+ ],
+ "eu/video-a-gif/opciones-1280": [
+  940,
+  907
+ ],
+ "eu/video-a-gif/opciones-390": [
+  700,
+  1934
  ],
  "eu/video-a-mp3/opciones-1280": [
   940,
@@ -2183,6 +2503,14 @@
   700,
   1514
  ],
+ "fr/comparar-textos/diferencias-1280": [
+  940,
+  267
+ ],
+ "fr/comparar-textos/diferencias-390": [
+  700,
+  862
+ ],
  "fr/comprimir-archivos/resultado-1280": [
   896,
   640
@@ -2197,7 +2525,7 @@
  ],
  "fr/comprimir-imagen/opciones-390": [
   700,
-  2150
+  2190
  ],
  "fr/comprimir-pdf/resultado-1280": [
   896,
@@ -2213,7 +2541,7 @@
  ],
  "fr/comprimir-video/opciones-390": [
   700,
-  1446
+  1494
  ],
  "fr/comprimir-video/resultado-1280": [
   940,
@@ -2221,7 +2549,7 @@
  ],
  "fr/comprimir-video/resultado-390": [
   700,
-  1334
+  1332
  ],
  "fr/contador-de-palabras/conteo-1280": [
   940,
@@ -2270,6 +2598,14 @@
  "fr/cuenta-de-cobro/resultado-390": [
   700,
   1520
+ ],
+ "fr/desbloquear-pdf/resultado-1280": [
+  896,
+  860
+ ],
+ "fr/desbloquear-pdf/resultado-390": [
+  612,
+  2200
  ],
  "fr/descomprimir-archivos/contenido-1280": [
   940,
@@ -2343,6 +2679,14 @@
   700,
   1070
  ],
+ "fr/foto-tamano-documento/encuadre-1280": [
+  940,
+  1349
+ ],
+ "fr/foto-tamano-documento/encuadre-390": [
+  700,
+  2760
+ ],
  "fr/generador-de-contrasenas/contrasena-1280": [
   940,
   511
@@ -2399,6 +2743,14 @@
   700,
   2200
  ],
+ "fr/marca-de-agua-imagen/opciones-1280": [
+  940,
+  1500
+ ],
+ "fr/marca-de-agua-imagen/opciones-390": [
+  700,
+  3458
+ ],
  "fr/marca-de-agua-pdf/resultado-1280": [
   896,
   660
@@ -2454,6 +2806,14 @@
  "fr/pdf-a-pdfa/resultado-390": [
   612,
   1400
+ ],
+ "fr/pdf-a-powerpoint/resultado-1280": [
+  896,
+  860
+ ],
+ "fr/pdf-a-powerpoint/resultado-390": [
+  612,
+  2160
  ],
  "fr/pdf-a-texto/texto-1280": [
   940,
@@ -2543,6 +2903,14 @@
   612,
   1520
  ],
+ "fr/resumir-pdf/resumen-1280": [
+  940,
+  559
+ ],
+ "fr/resumir-pdf/resumen-390": [
+  700,
+  1806
+ ],
  "fr/rotar-pdf/paginas-1280": [
   940,
   515
@@ -2566,6 +2934,22 @@
  "fr/unir-pdf/resultado-390": [
   612,
   1080
+ ],
+ "fr/unir-videos/lista-1280": [
+  940,
+  544
+ ],
+ "fr/unir-videos/lista-390": [
+  700,
+  1250
+ ],
+ "fr/video-a-gif/opciones-1280": [
+  940,
+  907
+ ],
+ "fr/video-a-gif/opciones-390": [
+  700,
+  2020
  ],
  "fr/video-a-mp3/opciones-1280": [
   940,
@@ -2615,6 +2999,14 @@
   700,
   1514
  ],
+ "it/comparar-textos/diferencias-1280": [
+  940,
+  267
+ ],
+ "it/comparar-textos/diferencias-390": [
+  700,
+  860
+ ],
  "it/comprimir-archivos/resultado-1280": [
   896,
   640
@@ -2629,7 +3021,7 @@
  ],
  "it/comprimir-imagen/opciones-390": [
   700,
-  2150
+  2190
  ],
  "it/comprimir-pdf/resultado-1280": [
   896,
@@ -2703,6 +3095,14 @@
   700,
   1520
  ],
+ "it/desbloquear-pdf/resultado-1280": [
+  896,
+  860
+ ],
+ "it/desbloquear-pdf/resultado-390": [
+  612,
+  2200
+ ],
  "it/descomprimir-archivos/contenido-1280": [
   940,
   525
@@ -2775,6 +3175,14 @@
   700,
   1070
  ],
+ "it/foto-tamano-documento/encuadre-1280": [
+  940,
+  1349
+ ],
+ "it/foto-tamano-documento/encuadre-390": [
+  700,
+  2680
+ ],
  "it/generador-de-contrasenas/contrasena-1280": [
   940,
   512
@@ -2831,6 +3239,14 @@
   700,
   2200
  ],
+ "it/marca-de-agua-imagen/opciones-1280": [
+  940,
+  1500
+ ],
+ "it/marca-de-agua-imagen/opciones-390": [
+  700,
+  3456
+ ],
  "it/marca-de-agua-pdf/resultado-1280": [
   896,
   660
@@ -2886,6 +3302,14 @@
  "it/pdf-a-pdfa/resultado-390": [
   612,
   1400
+ ],
+ "it/pdf-a-powerpoint/resultado-1280": [
+  896,
+  860
+ ],
+ "it/pdf-a-powerpoint/resultado-390": [
+  612,
+  2078
  ],
  "it/pdf-a-texto/texto-1280": [
   940,
@@ -2975,6 +3399,14 @@
   612,
   1520
  ],
+ "it/resumir-pdf/resumen-1280": [
+  940,
+  559
+ ],
+ "it/resumir-pdf/resumen-390": [
+  700,
+  1740
+ ],
  "it/rotar-pdf/paginas-1280": [
   940,
   515
@@ -2998,6 +3430,22 @@
  "it/unir-pdf/resultado-390": [
   612,
   1080
+ ],
+ "it/unir-videos/lista-1280": [
+  940,
+  544
+ ],
+ "it/unir-videos/lista-390": [
+  700,
+  1168
+ ],
+ "it/video-a-gif/opciones-1280": [
+  940,
+  907
+ ],
+ "it/video-a-gif/opciones-390": [
+  700,
+  1934
  ],
  "it/video-a-mp3/opciones-1280": [
   940,
@@ -3047,6 +3495,14 @@
   700,
   1516
  ],
+ "ja/comparar-textos/diferencias-1280": [
+  940,
+  267
+ ],
+ "ja/comparar-textos/diferencias-390": [
+  700,
+  712
+ ],
  "ja/comprimir-archivos/resultado-1280": [
   896,
   640
@@ -3061,7 +3517,7 @@
  ],
  "ja/comprimir-imagen/opciones-390": [
   700,
-  2014
+  2054
  ],
  "ja/comprimir-pdf/resultado-1280": [
   896,
@@ -3135,6 +3591,14 @@
   700,
   1520
  ],
+ "ja/desbloquear-pdf/resultado-1280": [
+  896,
+  860
+ ],
+ "ja/desbloquear-pdf/resultado-390": [
+  612,
+  2200
+ ],
  "ja/descomprimir-archivos/contenido-1280": [
   940,
   524
@@ -3207,6 +3671,14 @@
   700,
   1010
  ],
+ "ja/foto-tamano-documento/encuadre-1280": [
+  940,
+  1349
+ ],
+ "ja/foto-tamano-documento/encuadre-390": [
+  700,
+  2636
+ ],
  "ja/generador-de-contrasenas/contrasena-1280": [
   940,
   512
@@ -3263,6 +3735,14 @@
   700,
   2200
  ],
+ "ja/marca-de-agua-imagen/opciones-1280": [
+  940,
+  1500
+ ],
+ "ja/marca-de-agua-imagen/opciones-390": [
+  700,
+  3456
+ ],
  "ja/marca-de-agua-pdf/resultado-1280": [
   896,
   660
@@ -3318,6 +3798,14 @@
  "ja/pdf-a-pdfa/resultado-390": [
   612,
   1400
+ ],
+ "ja/pdf-a-powerpoint/resultado-1280": [
+  896,
+  860
+ ],
+ "ja/pdf-a-powerpoint/resultado-390": [
+  612,
+  2078
  ],
  "ja/pdf-a-texto/texto-1280": [
   940,
@@ -3407,6 +3895,14 @@
   612,
   1520
  ],
+ "ja/resumir-pdf/resumen-1280": [
+  940,
+  513
+ ],
+ "ja/resumir-pdf/resumen-390": [
+  700,
+  1426
+ ],
  "ja/rotar-pdf/paginas-1280": [
   940,
   515
@@ -3430,6 +3926,22 @@
  "ja/unir-pdf/resultado-390": [
   612,
   1080
+ ],
+ "ja/unir-videos/lista-1280": [
+  940,
+  544
+ ],
+ "ja/unir-videos/lista-390": [
+  700,
+  1208
+ ],
+ "ja/video-a-gif/opciones-1280": [
+  940,
+  907
+ ],
+ "ja/video-a-gif/opciones-390": [
+  700,
+  1974
  ],
  "ja/video-a-mp3/opciones-1280": [
   940,
@@ -3479,6 +3991,14 @@
   700,
   1514
  ],
+ "ko/comparar-textos/diferencias-1280": [
+  940,
+  241
+ ],
+ "ko/comparar-textos/diferencias-390": [
+  700,
+  712
+ ],
  "ko/comprimir-archivos/resultado-1280": [
   896,
   640
@@ -3493,7 +4013,7 @@
  ],
  "ko/comprimir-imagen/opciones-390": [
   700,
-  1924
+  2014
  ],
  "ko/comprimir-pdf/resultado-1280": [
   896,
@@ -3567,6 +4087,14 @@
   700,
   1520
  ],
+ "ko/desbloquear-pdf/resultado-1280": [
+  896,
+  860
+ ],
+ "ko/desbloquear-pdf/resultado-390": [
+  612,
+  2200
+ ],
  "ko/descomprimir-archivos/contenido-1280": [
   940,
   524
@@ -3639,6 +4167,14 @@
   700,
   1010
  ],
+ "ko/foto-tamano-documento/encuadre-1280": [
+  940,
+  1307
+ ],
+ "ko/foto-tamano-documento/encuadre-390": [
+  700,
+  2512
+ ],
  "ko/generador-de-contrasenas/contrasena-1280": [
   940,
   491
@@ -3695,6 +4231,14 @@
   700,
   2200
  ],
+ "ko/marca-de-agua-imagen/opciones-1280": [
+  940,
+  1500
+ ],
+ "ko/marca-de-agua-imagen/opciones-390": [
+  700,
+  3368
+ ],
  "ko/marca-de-agua-pdf/resultado-1280": [
   896,
   660
@@ -3750,6 +4294,14 @@
  "ko/pdf-a-pdfa/resultado-390": [
   612,
   1400
+ ],
+ "ko/pdf-a-powerpoint/resultado-1280": [
+  896,
+  860
+ ],
+ "ko/pdf-a-powerpoint/resultado-390": [
+  612,
+  2078
  ],
  "ko/pdf-a-texto/texto-1280": [
   940,
@@ -3839,6 +4391,14 @@
   612,
   1520
  ],
+ "ko/resumir-pdf/resumen-1280": [
+  940,
+  629
+ ],
+ "ko/resumir-pdf/resumen-390": [
+  700,
+  1966
+ ],
  "ko/rotar-pdf/paginas-1280": [
   940,
   515
@@ -3862,6 +4422,22 @@
  "ko/unir-pdf/resultado-390": [
   612,
   1080
+ ],
+ "ko/unir-videos/lista-1280": [
+  940,
+  544
+ ],
+ "ko/unir-videos/lista-390": [
+  700,
+  1170
+ ],
+ "ko/video-a-gif/opciones-1280": [
+  940,
+  907
+ ],
+ "ko/video-a-gif/opciones-390": [
+  700,
+  1934
  ],
  "ko/video-a-mp3/opciones-1280": [
   940,
@@ -3911,6 +4487,14 @@
   700,
   1596
  ],
+ "pt/comparar-textos/diferencias-1280": [
+  940,
+  267
+ ],
+ "pt/comparar-textos/diferencias-390": [
+  700,
+  860
+ ],
  "pt/comprimir-archivos/resultado-1280": [
   896,
   640
@@ -3925,7 +4509,7 @@
  ],
  "pt/comprimir-imagen/opciones-390": [
   700,
-  2152
+  2192
  ],
  "pt/comprimir-pdf/resultado-1280": [
   896,
@@ -3999,6 +4583,14 @@
   700,
   1520
  ],
+ "pt/desbloquear-pdf/resultado-1280": [
+  896,
+  860
+ ],
+ "pt/desbloquear-pdf/resultado-390": [
+  612,
+  2200
+ ],
  "pt/descomprimir-archivos/contenido-1280": [
   940,
   525
@@ -4071,6 +4663,14 @@
   700,
   1070
  ],
+ "pt/foto-tamano-documento/encuadre-1280": [
+  940,
+  1349
+ ],
+ "pt/foto-tamano-documento/encuadre-390": [
+  700,
+  2636
+ ],
  "pt/generador-de-contrasenas/contrasena-1280": [
   940,
   512
@@ -4127,6 +4727,14 @@
   700,
   2200
  ],
+ "pt/marca-de-agua-imagen/opciones-1280": [
+  940,
+  1500
+ ],
+ "pt/marca-de-agua-imagen/opciones-390": [
+  700,
+  3458
+ ],
  "pt/marca-de-agua-pdf/resultado-1280": [
   896,
   660
@@ -4182,6 +4790,14 @@
  "pt/pdf-a-pdfa/resultado-390": [
   612,
   1400
+ ],
+ "pt/pdf-a-powerpoint/resultado-1280": [
+  896,
+  860
+ ],
+ "pt/pdf-a-powerpoint/resultado-390": [
+  612,
+  2158
  ],
  "pt/pdf-a-texto/texto-1280": [
   940,
@@ -4271,6 +4887,14 @@
   612,
   1520
  ],
+ "pt/resumir-pdf/resumen-1280": [
+  940,
+  559
+ ],
+ "pt/resumir-pdf/resumen-390": [
+  700,
+  1806
+ ],
  "pt/rotar-pdf/paginas-1280": [
   940,
   515
@@ -4294,6 +4918,22 @@
  "pt/unir-pdf/resultado-390": [
   612,
   1080
+ ],
+ "pt/unir-videos/lista-1280": [
+  940,
+  544
+ ],
+ "pt/unir-videos/lista-390": [
+  700,
+  1168
+ ],
+ "pt/video-a-gif/opciones-1280": [
+  940,
+  907
+ ],
+ "pt/video-a-gif/opciones-390": [
+  700,
+  1934
  ],
  "pt/video-a-mp3/opciones-1280": [
   940,
@@ -4343,6 +4983,14 @@
   700,
   1516
  ],
+ "ru/comparar-textos/diferencias-1280": [
+  940,
+  267
+ ],
+ "ru/comparar-textos/diferencias-390": [
+  700,
+  862
+ ],
  "ru/comprimir-archivos/resultado-1280": [
   896,
   640
@@ -4357,7 +5005,7 @@
  ],
  "ru/comprimir-imagen/opciones-390": [
   700,
-  2152
+  2192
  ],
  "ru/comprimir-pdf/resultado-1280": [
   896,
@@ -4431,6 +5079,14 @@
   700,
   1520
  ],
+ "ru/desbloquear-pdf/resultado-1280": [
+  896,
+  860
+ ],
+ "ru/desbloquear-pdf/resultado-390": [
+  612,
+  2200
+ ],
  "ru/descomprimir-archivos/contenido-1280": [
   940,
   525
@@ -4503,6 +5159,14 @@
   700,
   1150
  ],
+ "ru/foto-tamano-documento/encuadre-1280": [
+  940,
+  1349
+ ],
+ "ru/foto-tamano-documento/encuadre-390": [
+  700,
+  2760
+ ],
  "ru/generador-de-contrasenas/contrasena-1280": [
   940,
   511
@@ -4559,6 +5223,14 @@
   700,
   2200
  ],
+ "ru/marca-de-agua-imagen/opciones-1280": [
+  940,
+  1500
+ ],
+ "ru/marca-de-agua-imagen/opciones-390": [
+  700,
+  3496
+ ],
  "ru/marca-de-agua-pdf/resultado-1280": [
   896,
   660
@@ -4614,6 +5286,14 @@
  "ru/pdf-a-pdfa/resultado-390": [
   612,
   1400
+ ],
+ "ru/pdf-a-powerpoint/resultado-1280": [
+  896,
+  860
+ ],
+ "ru/pdf-a-powerpoint/resultado-390": [
+  612,
+  2116
  ],
  "ru/pdf-a-texto/texto-1280": [
   940,
@@ -4703,6 +5383,14 @@
   612,
   1520
  ],
+ "ru/resumir-pdf/resumen-1280": [
+  940,
+  536
+ ],
+ "ru/resumir-pdf/resumen-390": [
+  700,
+  1672
+ ],
  "ru/rotar-pdf/paginas-1280": [
   940,
   515
@@ -4726,6 +5414,22 @@
  "ru/unir-pdf/resultado-390": [
   612,
   1080
+ ],
+ "ru/unir-videos/lista-1280": [
+  940,
+  544
+ ],
+ "ru/unir-videos/lista-390": [
+  700,
+  1168
+ ],
+ "ru/video-a-gif/opciones-1280": [
+  940,
+  907
+ ],
+ "ru/video-a-gif/opciones-390": [
+  700,
+  1934
  ],
  "ru/video-a-mp3/opciones-1280": [
   940,
@@ -4775,6 +5479,14 @@
   700,
   1516
  ],
+ "zh/comparar-textos/diferencias-1280": [
+  940,
+  241
+ ],
+ "zh/comparar-textos/diferencias-390": [
+  700,
+  662
+ ],
  "zh/comprimir-archivos/resultado-1280": [
   896,
   640
@@ -4789,7 +5501,7 @@
  ],
  "zh/comprimir-imagen/opciones-390": [
   700,
-  1846
+  1886
  ],
  "zh/comprimir-pdf/resultado-1280": [
   896,
@@ -4863,6 +5575,14 @@
   700,
   1520
  ],
+ "zh/desbloquear-pdf/resultado-1280": [
+  896,
+  860
+ ],
+ "zh/desbloquear-pdf/resultado-390": [
+  612,
+  2200
+ ],
  "zh/descomprimir-archivos/contenido-1280": [
   940,
   524
@@ -4935,6 +5655,14 @@
   700,
   1010
  ],
+ "zh/foto-tamano-documento/encuadre-1280": [
+  940,
+  1307
+ ],
+ "zh/foto-tamano-documento/encuadre-390": [
+  700,
+  2388
+ ],
  "zh/generador-de-contrasenas/contrasena-1280": [
   940,
   491
@@ -4991,6 +5719,14 @@
   700,
   2200
  ],
+ "zh/marca-de-agua-imagen/opciones-1280": [
+  940,
+  1500
+ ],
+ "zh/marca-de-agua-imagen/opciones-390": [
+  700,
+  3368
+ ],
  "zh/marca-de-agua-pdf/resultado-1280": [
   896,
   660
@@ -5046,6 +5782,14 @@
  "zh/pdf-a-pdfa/resultado-390": [
   612,
   1400
+ ],
+ "zh/pdf-a-powerpoint/resultado-1280": [
+  896,
+  860
+ ],
+ "zh/pdf-a-powerpoint/resultado-390": [
+  612,
+  1990
  ],
  "zh/pdf-a-texto/texto-1280": [
   940,
@@ -5135,6 +5879,14 @@
   612,
   1520
  ],
+ "zh/resumir-pdf/resumen-1280": [
+  940,
+  513
+ ],
+ "zh/resumir-pdf/resumen-390": [
+  700,
+  1288
+ ],
  "zh/rotar-pdf/paginas-1280": [
   940,
   515
@@ -5158,6 +5910,22 @@
  "zh/unir-pdf/resultado-390": [
   612,
   1080
+ ],
+ "zh/unir-videos/lista-1280": [
+  940,
+  544
+ ],
+ "zh/unir-videos/lista-390": [
+  700,
+  1170
+ ],
+ "zh/video-a-gif/opciones-1280": [
+  940,
+  907
+ ],
+ "zh/video-a-gif/opciones-390": [
+  700,
+  1934
  ],
  "zh/video-a-mp3/opciones-1280": [
   940,

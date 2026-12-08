@@ -1,5 +1,7 @@
 // Política de privacidad (W-71): mismo tema que la web, índice que marca la sección visible,
 // aparición suave de las tarjetas y botón para volver arriba. El texto legal está en el HTML.
+// Primero: en los dominios de Firebase la página salta a docusmart.online (W-173).
+import '../shared/platform/ownDomain'
 import '../shared/platform/trustedTypes'
 import { registerServiceWorker } from '../shared/platform/pwa'
 import '../shared/platform/fonts'

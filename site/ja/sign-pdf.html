@@ -78,7 +78,7 @@
         "name": "署名はどこかに保存されますか？",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "いいえ。署名とPDFはブラウザ内で処理され、どのサーバーにもアップロードされません。ページを閉じると署名は消えます。"
+          "text": "どのサーバーにもアップロードされません。署名とPDFはブラウザ内で処理されます。「この端末に署名を保存する」にチェックを入れると、次回のためにこのブラウザにだけ保存されます。入れなければ、ページを閉じると署名は消えます。"
         }
       },
       {
@@ -86,7 +86,7 @@
         "name": "複数のページに署名できますか？",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "はい。必要なページごとに署名を追加するか、「すべてのページに繰り返す」でイニシャルを全体に入れられます。"
+          "text": "はい。必要なページごとに署名を追加するか、「すべてのページに繰り返す」で全ページに入れられます。「イニシャルを追加」でイニシャルも追加できます。"
         }
       },
       {
@@ -121,6 +121,7 @@
 </script>
 </head>
 <body class="tool-page">
+<a class="skip-link" href="#tool">本文へスキップ</a>
 <header class="tp-nav">
   <div class="tp-wrap tp-nav-inner">
     <a class="tp-brand" href="/ja/"><img src="/img/icon.svg" alt="" width="30" height="30">DocuSmart</a>
@@ -200,11 +201,11 @@
       </details>
       <details>
         <summary>署名はどこかに保存されますか？</summary>
-        <p>いいえ。署名とPDFはブラウザ内で処理され、どのサーバーにもアップロードされません。ページを閉じると署名は消えます。</p>
+        <p>どのサーバーにもアップロードされません。署名とPDFはブラウザ内で処理されます。「この端末に署名を保存する」にチェックを入れると、次回のためにこのブラウザにだけ保存されます。入れなければ、ページを閉じると署名は消えます。</p>
       </details>
       <details>
         <summary>複数のページに署名できますか？</summary>
-        <p>はい。必要なページごとに署名を追加するか、「すべてのページに繰り返す」でイニシャルを全体に入れられます。</p>
+        <p>はい。必要なページごとに署名を追加するか、「すべてのページに繰り返す」で全ページに入れられます。「イニシャルを追加」でイニシャルも追加できます。</p>
       </details>
       <details>
         <summary>署名をきれいに撮るには？</summary>
@@ -282,7 +283,7 @@
       <li><a href="/ja/qr-code-generator"><b>QRコードの作成と読み取り</b><span>QRの作成とスキャン</span></a></li>
       <li><a href="/ja/reorder-pdf-pages"><b>PDFのページを並べ替え</b><span>ページの順番を変える</span></a></li>
       <li><a href="/ja/add-page-numbers-to-pdf"><b>PDFにページ番号を付ける</b><span>ページ番号を追加</span></a></li>
-      <li><a href="/ja/add-watermark-to-pdf"><b>PDFに透かしを入れる</b><span>全ページにテキストを入れる</span></a></li>
+      <li><a href="/ja/add-watermark-to-pdf"><b>PDFに透かしを入れる</b><span>各ページにテキストやロゴを入れる</span></a></li>
       <li><a href="/ja/jpg-to-png"><b>JPGをPNGに</b><span>画像をPNGに変換</span></a></li>
       <li><a href="/ja/heic-to-jpg"><b>HEICをJPGに</b><span>iPhoneの写真をJPGに</span></a></li>
       <li><a href="/ja/image-to-gif"><b>画像をGIFに</b><span>画像をGIFに変換</span></a></li>
@@ -305,7 +306,7 @@
     <div class="tp-cta">
       <div>
         <h2>DocuSmartをスマホでも</h2>
-        <p>Androidアプリなら、端の自動検出つきスキャナー、PINで守る安全なフォルダー、Word・Excel・PowerPoint、OCRも使えます。オフラインで動作します。</p>
+        <p>Androidアプリなら、PINで守る安全なフォルダー、書類用のゴミ箱つきライブラリ、端をリアルタイムで検出するスキャナーも使えます。オフラインで動作します。</p>
       </div>
       <a class="btn btn-primary ds-press" href="https://play.google.com/store/apps/details?id=com.docsmart" target="_blank" rel="noopener" data-track="play_store_tool_cta">Google Playで入手</a>
     </div>

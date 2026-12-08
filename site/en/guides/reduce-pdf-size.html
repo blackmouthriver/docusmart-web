@@ -87,7 +87,7 @@
         "@type": "HowToStep",
         "position": 3,
         "name": "Pick the level",
-        "text": "\"Lossless\" for digital documents; \"Medium\" or \"High\" for scans and photos."
+        "text": "\"Lossless\" or \"Recommended\" for digital documents; \"Strong\" or \"Maximum\" for scans and photos."
       },
       {
         "@type": "HowToStep",
@@ -106,7 +106,7 @@
         "name": "Does compressing damage the document?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "With \"Lossless\", no: the content stays identical. With \"Medium\" and \"High\" the pages are turned into lighter images, which read well but lose selectable text."
+          "text": "With \"Lossless\", no: the content stays identical. With \"Recommended\" only the photos are compressed. With \"Strong\" and \"Maximum\" the pages are turned into lighter images, which read well but lose selectable text."
         }
       },
       {
@@ -155,6 +155,7 @@
 </script>
 </head>
 <body class="tool-page guide-page">
+<a class="skip-link" href="#main">Skip to content</a>
 <header class="tp-nav">
   <div class="tp-wrap tp-nav-inner">
     <a class="tp-brand" href="/en/"><img src="/img/icon.svg" alt="" width="30" height="30">DocuSmart</a>
@@ -184,7 +185,7 @@
   </div>
 </header>
 
-<main>
+<main id="main" tabindex="-1">
   <section class="tp-hero gd-hero">
     <div class="tp-wrap tp-hero-grid">
       <div class="tp-hero-text">
@@ -212,10 +213,11 @@
       <h2>Which level to choose</h2>
       <ul>
         <li><strong>Lossless:</strong> optimizes the structure of the file without touching the quality. The text stays selectable. It's the safe choice for contracts, invoices and digital documents.</li>
-        <li><strong>Medium:</strong> recommended for scans and photos. It cuts the size a lot and stays easy to read.</li>
-        <li><strong>High:</strong> for when the limit is very strict. Keep in mind that at the Medium and High levels the text becomes an image, so it can no longer be selected.</li>
+        <li><strong>Recommended:</strong> compresses only the photos and keeps the text as text, so it can be selected and searched. It suits most documents with images.</li>
+        <li><strong>Strong:</strong> for scans and photos. It cuts the size a lot and stays easy to read.</li>
+        <li><strong>Maximum:</strong> for when the limit is very strict. Keep in mind that at the Strong and Maximum levels the text becomes an image, so it can no longer be selected.</li>
       </ul>
-      <aside class="gd-tip"><svg class="gd-tip-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22a10 10 0 1 0 0-20 10 10 0 0 0 0 20M12 11v6M12 7h.01"/></svg><p>Start with &quot;Lossless&quot;. If that doesn't get you to the size you need, try &quot;Medium&quot;. DocuSmart shows you how much it shrank before you send it.</p></aside>
+      <aside class="gd-tip"><svg class="gd-tip-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22a10 10 0 1 0 0-20 10 10 0 0 0 0 20M12 11v6M12 7h.01"/></svg><p>Start with &quot;Lossless&quot;. If that doesn't get you to the size you need, try &quot;Recommended&quot; and then &quot;Strong&quot;. DocuSmart shows you how much it shrank before you send it.</p></aside>
     </section>
     <section class="gd-section reveal">
       <h2>Step by step</h2>
@@ -245,7 +247,7 @@
       <ol class="gd-steps">
         <li><b>Open Compress PDF.</b> Go to the Compress PDF tool on docusmart.online.</li>
         <li><b>Choose the file.</b> Select the PDF that is too large.</li>
-        <li><b>Pick the level.</b> &quot;Lossless&quot; for digital documents; &quot;Medium&quot; or &quot;High&quot; for scans and photos.</li>
+        <li><b>Pick the level.</b> &quot;Lossless&quot; or &quot;Recommended&quot; for digital documents; &quot;Strong&quot; or &quot;Maximum&quot; for scans and photos.</li>
         <li><b>Compress.</b> Tap &quot;Compress PDF&quot;, check how much it shrank and download the result.</li>
       </ol>
     </section>
@@ -265,7 +267,7 @@
     <div class="tp-faq">
       <details>
         <summary>Does compressing damage the document?</summary>
-        <p>With &quot;Lossless&quot;, no: the content stays identical. With &quot;Medium&quot; and &quot;High&quot; the pages are turned into lighter images, which read well but lose selectable text.</p>
+        <p>With &quot;Lossless&quot;, no: the content stays identical. With &quot;Recommended&quot; only the photos are compressed. With &quot;Strong&quot; and &quot;Maximum&quot; the pages are turned into lighter images, which read well but lose selectable text.</p>
       </details>
       <details>
         <summary>Is my PDF uploaded to the internet?</summary>
@@ -327,6 +329,14 @@
       <li><a href="/en/guides/extract-images-from-a-pdf"><b>How to extract the images from a PDF</b><span>3 min read</span></a></li>
       <li><a href="/en/guides/read-a-qr-code"><b>How to read a QR code</b><span>3 min read</span></a></li>
       <li><a href="/en/guides/open-a-rar-or-zip-file"><b>How to open a RAR or ZIP file</b><span>3 min read</span></a></li>
+      <li><a href="/en/guides/remove-the-password-from-a-pdf"><b>How to remove the password from a PDF</b><span>3 min read</span></a></li>
+      <li><a href="/en/guides/make-a-passport-size-photo"><b>How to make a passport-size photo</b><span>4 min read</span></a></li>
+      <li><a href="/en/guides/summarize-a-pdf"><b>How to summarize a PDF</b><span>3 min read</span></a></li>
+      <li><a href="/en/guides/add-a-watermark-to-a-photo"><b>How to add a watermark to a photo</b><span>3 min read</span></a></li>
+      <li><a href="/en/guides/convert-a-pdf-to-powerpoint"><b>How to convert a PDF to PowerPoint</b><span>3 min read</span></a></li>
+      <li><a href="/en/guides/merge-several-videos-into-one"><b>How to merge several videos into one</b><span>3 min read</span></a></li>
+      <li><a href="/en/guides/convert-a-video-to-a-gif"><b>How to convert a video into a GIF</b><span>3 min read</span></a></li>
+      <li><a href="/en/guides/compare-two-texts"><b>How to compare two texts</b><span>3 min read</span></a></li>
     </ul>
   </section>
 
@@ -334,7 +344,7 @@
     <div class="tp-cta">
       <div>
         <h2>Take DocuSmart on your phone</h2>
-        <p>The Android app adds a scanner with edge detection, a PIN-protected secure folder, Word, Excel and PowerPoint, and OCR. It works offline.</p>
+        <p>The Android app adds the PIN-protected secure folder, a library with a trash bin for your documents and the scanner with live edge detection. It works offline.</p>
       </div>
       <a class="btn btn-primary ds-press" href="https://play.google.com/store/apps/details?id=com.docsmart" target="_blank" rel="noopener" data-track="play_store_guide_cta">Get it on Google Play</a>
     </div>

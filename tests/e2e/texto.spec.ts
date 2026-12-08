@@ -26,7 +26,7 @@ test('comparar textos: marca lo borrado y lo agregado', async ({ page }) => {
   await tool.getByRole('button', { name: 'Comparar textos' }).click()
   await expect(tool.locator('.txt-diff del')).toHaveText('negro')
   await expect(tool.locator('.txt-diff ins').first()).toHaveText('blanco')
-  await expect(tool.getByText('2 palabras agregadas y 1 borradas', { exact: false })).toBeVisible()
+  await expect(tool.getByText('Palabras agregadas: 2 · borradas: 1', { exact: false })).toBeVisible()
   // Iguales si se ignoran mayúsculas.
   await tool.getByLabel('Texto modificado').fill('EL GATO NEGRO DUERME.')
   await tool.getByLabel('Ignorar mayúsculas').check()

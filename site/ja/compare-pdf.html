@@ -70,7 +70,7 @@
         "name": "どんな変更を検出しますか？",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "文字の変更です。追加・削除・変更された単語、数字、段落を検出します。改行や間隔だけの変化は変更として数えません。画像やレイアウトの変更は検出されません。"
+          "text": "「テキスト」モードでは、単語・数字・段落の変更を検出します。改行や間隔だけの変化は変更として数えません。「見た目（ページごと）」モードでは、画像、色、署名、レイアウトの変更も検出します。"
         }
       },
       {
@@ -78,7 +78,7 @@
         "name": "スキャンした書類でも使えますか？",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "スキャンは画像なので、比較する文字がありません。先に各版をOCRツールにかけ、できた検索可能なPDFで比較してください。"
+          "text": "はい。「見た目（ページごと）」モードなら、各ページの見た目を比較します。「テキスト」モードはPDFに文字が必要なので、スキャンした書類は先にOCRツールにかけてください。"
         }
       },
       {
@@ -121,6 +121,7 @@
 </script>
 </head>
 <body class="tool-page">
+<a class="skip-link" href="#tool">本文へスキップ</a>
 <header class="tp-nav">
   <div class="tp-wrap tp-nav-inner">
     <a class="tp-brand" href="/ja/"><img src="/img/icon.svg" alt="" width="30" height="30">DocuSmart</a>
@@ -181,7 +182,7 @@
     <h2>2つのPDFを比較する3ステップ</h2>
     <ol class="tp-steps" data-stagger="120">
       <li class="reveal"><span class="tp-step-ico"><svg class="tp-step-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 16V4M7 9l5-5 5 5M4 16v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3"/></svg></span><span>元のPDFと新しい版を選びます。</span></li>
-      <li class="reveal"><span class="tp-step-ico"><svg class="tp-step-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4H5v16h4M15 4h4v16h-4M12 2v20"/></svg></span><span>「比較」を押します。</span></li>
+      <li class="reveal"><span class="tp-step-ico"><svg class="tp-step-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4H5v16h4M15 4h4v16h-4M12 2v20"/></svg></span><span>比較方法（「テキスト」または「見た目（ページごと）」）を選び、「比較」を押します。</span></li>
       <li class="reveal"><span class="tp-step-ico"><svg class="tp-step-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v12M7 11l5 5 5-5M4 20h16"/></svg></span><span>変更を1つずつ確認します。追加は緑、削除は赤の取り消し線で表示されます。必要ならレポートをダウンロードします。</span></li>
     </ol>
   </section>
@@ -196,11 +197,11 @@
     <div class="tp-faq">
       <details>
         <summary>どんな変更を検出しますか？</summary>
-        <p>文字の変更です。追加・削除・変更された単語、数字、段落を検出します。改行や間隔だけの変化は変更として数えません。画像やレイアウトの変更は検出されません。</p>
+        <p>「テキスト」モードでは、単語・数字・段落の変更を検出します。改行や間隔だけの変化は変更として数えません。「見た目（ページごと）」モードでは、画像、色、署名、レイアウトの変更も検出します。</p>
       </details>
       <details>
         <summary>スキャンした書類でも使えますか？</summary>
-        <p>スキャンは画像なので、比較する文字がありません。先に各版をOCRツールにかけ、できた検索可能なPDFで比較してください。</p>
+        <p>はい。「見た目（ページごと）」モードなら、各ページの見た目を比較します。「テキスト」モードはPDFに文字が必要なので、スキャンした書類は先にOCRツールにかけてください。</p>
       </details>
       <details>
         <summary>ページがずれていても大丈夫？</summary>
@@ -217,6 +218,7 @@
     <h2>関連ガイド</h2>
     <ul class="tp-related">
       <li><a href="/ja/guides/compare-two-pdf-versions"><b>2つのPDFを比較して、どこが変わったかを確認する方法</b><span>約3分で読めます</span></a></li>
+      <li><a href="/ja/guides/compare-two-texts"><b>2つのテキストを比較する方法</b><span>約3分で読めます</span></a></li>
     </ul>
   </section>
 
@@ -278,7 +280,7 @@
       <li><a href="/ja/qr-code-generator"><b>QRコードの作成と読み取り</b><span>QRの作成とスキャン</span></a></li>
       <li><a href="/ja/reorder-pdf-pages"><b>PDFのページを並べ替え</b><span>ページの順番を変える</span></a></li>
       <li><a href="/ja/add-page-numbers-to-pdf"><b>PDFにページ番号を付ける</b><span>ページ番号を追加</span></a></li>
-      <li><a href="/ja/add-watermark-to-pdf"><b>PDFに透かしを入れる</b><span>全ページにテキストを入れる</span></a></li>
+      <li><a href="/ja/add-watermark-to-pdf"><b>PDFに透かしを入れる</b><span>各ページにテキストやロゴを入れる</span></a></li>
       <li><a href="/ja/jpg-to-png"><b>JPGをPNGに</b><span>画像をPNGに変換</span></a></li>
       <li><a href="/ja/heic-to-jpg"><b>HEICをJPGに</b><span>iPhoneの写真をJPGに</span></a></li>
       <li><a href="/ja/image-to-gif"><b>画像をGIFに</b><span>画像をGIFに変換</span></a></li>
@@ -301,7 +303,7 @@
     <div class="tp-cta">
       <div>
         <h2>DocuSmartをスマホでも</h2>
-        <p>Androidアプリなら、端の自動検出つきスキャナー、PINで守る安全なフォルダー、Word・Excel・PowerPoint、OCRも使えます。オフラインで動作します。</p>
+        <p>Androidアプリなら、PINで守る安全なフォルダー、書類用のゴミ箱つきライブラリ、端をリアルタイムで検出するスキャナーも使えます。オフラインで動作します。</p>
       </div>
       <a class="btn btn-primary ds-press" href="https://play.google.com/store/apps/details?id=com.docsmart" target="_blank" rel="noopener" data-track="play_store_tool_cta">Google Playで入手</a>
     </div>

@@ -23,7 +23,8 @@ function appTexts(lang: string): string {
 describe('textos citados en las páginas de herramientas', () => {
   for (const loc of LANGS) {
     it(`${loc.lang}: cada botón u opción citado existe en la app`, () => {
-      // También valen los nombres de otras herramientas ("PDF a JPG") y los ejemplos de formato ("2-4, 7").
+      // También valen los nombres de otras herramientas ("PDF a JPG"), los ejemplos de formato ("2-4, 7") y las
+      // plantillas con números de ejemplo ("Página 1 de 10" = "Página {n} de {total}").
       const hay = [appTexts(loc.lang), ...pages.map((p) => clean(localized(p, loc).h1))].join(' ‖ ')
       const missing: string[] = []
       for (const page of pages) {
@@ -32,7 +33,8 @@ describe('textos citados en las páginas de herramientas', () => {
           for (const m of text.matchAll(QUOTES)) {
             const quote = m.slice(1).find(Boolean) as string
             const n = clean(quote)
-            if (hay.includes(n) || /^[\d\s,./-]+$/.test(n)) continue
+            // «Crear ZIP» = «Crear {fmt}»: el formato también cuenta como marcador.
+            if (hay.includes(n) || hay.includes(n.replace(/\d+/g, 'n')) || hay.includes(n.replace(/(zip|7z)/g, 'n')) || /^[\d\s,./-]+$/.test(n)) continue
             missing.push(`${page.slug}: ${quote}`)
           }
       }

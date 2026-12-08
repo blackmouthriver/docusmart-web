@@ -1,4 +1,4 @@
-// Páginas de información (W-156/W-157): Términos de uso, Acerca de y Contacto, en los 12 idiomas.
+// Páginas de información (W-156/W-157): Términos de uso, Acerca de, Contacto y Comprobar privacidad (W-175), en los 12 idiomas.
 // El español (es.mjs) es la fuente. Cada idioma trae las mismas secciones, con el mismo número de
 // párrafos y de puntos en cada lista. Marcas dentro del texto: {privacy}, {tools}, {guides}, {contact},
 // {terms}, {home}, {play}, {mail}, {facebook}, {instagram}, {tiktok}; y el bloque {mailbox}.
@@ -16,9 +16,9 @@ import ko from './ko.mjs'
 import zh from './zh.mjs'
 
 const INFO = { es, en, pt, fr, it, de, ca, eu, ru, ja, ko, zh }
-export const INFO_PAGES = ['terms', 'about', 'contact']
+export const INFO_PAGES = ['terms', 'about', 'contact', 'verify']
 /** Fecha de cada página: la de Términos también se muestra en la página. */
-export const INFO_UPDATED = { terms: '2026-11-30', about: '2026-11-30', contact: '2026-11-29' }
+export const INFO_UPDATED = { terms: '2026-11-30', about: '2026-11-30', contact: '2026-11-29', verify: '2026-12-06' }
 
 // Cada traducción debe tener la misma forma que el español: nada puede quedar sin traducir.
 const shape = (p) => JSON.stringify(p.sections.map(([, blocks]) => blocks.map((b) => (Array.isArray(b) ? b.length : b === '{mailbox}' ? 'm' : 'p'))))

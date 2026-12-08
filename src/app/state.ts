@@ -10,6 +10,14 @@ export function parseHash(): Route {
   return { section, sub }
 }
 
+/** Secciones que tiene la app (las mismas del switch de App.tsx). */
+export const SECTIONS = ['ver', 'convertir', 'herramientas', 'abrir', 'pdf', 'qr', 'archivos', 'texto', 'metadatos', 'hash', 'multimedia', 'documentos', 'imagen', 'estudio'] as const
+
+/** W-167: una ruta #/algo que la app no conoce (el inicio es la sección vacía). */
+export function isUnknownSection(section: string, hash: string = location.hash): boolean {
+  return hash.startsWith('#/') && section !== '' && !(SECTIONS as readonly string[]).includes(section)
+}
+
 export function go(section: string, sub?: string) {
   location.hash = '/' + section + (sub ? '/' + sub : '')
 }

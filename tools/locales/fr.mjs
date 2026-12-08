@@ -5,6 +5,7 @@ export default {
   ogLocale: 'fr_FR',
   ui: {
     navMain: 'Principal',
+    skip: 'Aller au contenu',
     navTools: 'Outils',
     navWebApp: 'App web',
     navDownload: "Télécharger l'app",
@@ -24,7 +25,7 @@ export default {
     openWeb: 'Ouvrir DocuSmart Web',
     ctaTitle: 'Emportez DocuSmart sur votre téléphone',
     ctaText:
-      "L'app Android ajoute un scanner avec détection des bords, un dossier sécurisé par PIN, Word, Excel et PowerPoint, et l'OCR. Elle fonctionne hors connexion.",
+      "L'app Android ajoute le dossier sécurisé par PIN, une bibliothèque avec corbeille pour vos documents et le scanner avec détection des bords en direct. Elle fonctionne hors connexion.",
     ctaBtn: 'Télécharger sur Google Play',
     footAria: 'Pied de page',
     footHome: 'Accueil',
@@ -68,7 +69,7 @@ export default {
       steps: [
         'Choisissez ou faites glisser les PDF à fusionner.',
         'Classez-les avec les flèches : le premier de la liste sera le début du document.',
-        'Appuyez sur « Fusionner » et un seul PDF contenant toutes les pages est téléchargé.',
+        'Appuyez sur le bouton « Fusionner » et un seul PDF contenant toutes les pages est téléchargé.',
       ],
       faq: [
         ['Mes PDF sont-ils envoyés sur un serveur ?', "Non. La fusion se fait dans votre navigateur, avec une technologie qui tourne sur votre propre appareil. Personne d'autre ne reçoit vos fichiers."],
@@ -198,10 +199,10 @@ export default {
       howTo: 'Comment comparer deux PDF en 3 étapes',
       lead: 'Trouvez en quelques secondes ce qui a changé entre deux versions d’un contrat, d’une proposition ou d’un devoir, sans tout relire.',
       short: 'Ce qui a changé entre deux versions',
-      steps: ['Choisissez le PDF d’origine et la nouvelle version.', 'Appuyez sur « Comparer ».', 'Passez en revue chaque changement : ajouts en vert, suppressions barrées en rouge. Téléchargez le rapport si besoin.'],
+      steps: ['Choisissez le PDF d’origine et la nouvelle version.', 'Choisissez comment comparer (Texte ou Visuel) et appuyez sur « Comparer ».', 'Passez en revue chaque changement : ajouts en vert, suppressions barrées en rouge. Téléchargez le rapport si besoin.'],
       faq: [
-        ['Quels changements détecte-t-il ?', 'Les changements de texte : mots, chiffres ou paragraphes ajoutés, supprimés ou modifiés. Si seuls les retours à la ligne ou l’espacement changent, ce n’est pas compté. Les changements d’images ou de mise en page ne sont pas détectés.'],
-        ['Ça marche avec des documents numérisés ?', 'Un scan est une image sans texte à comparer. Passez d’abord chaque version par l’outil OCR et comparez les PDF consultables qu’il crée.'],
+        ['Quels changements détecte-t-il ?', 'En mode Texte, les changements de mots, de chiffres et de paragraphes ; si seuls les retours à la ligne ou l’espacement changent, ce n’est pas compté. En mode Visuel (page par page), aussi les images, les couleurs, les signatures et la mise en page.'],
+        ['Ça marche avec des documents numérisés ?', 'Oui, avec le mode Visuel, qui compare l’apparence de chaque page. Le mode Texte a besoin d’un PDF qui contient du texte : s’il s’agit d’un scan, passez-le d’abord par l’outil OCR.'],
         ['Est-ce grave si les pages ne correspondent pas ?', 'Non. Le document entier est comparé : si un nouveau paragraphe décale tout à la page suivante, seul ce paragraphe est signalé. Chaque changement indique sa page dans chaque version.'],
         ['Mes documents sont-ils envoyés sur Internet ?', 'Non. La comparaison se fait dans votre navigateur.'],
       ],
@@ -241,8 +242,8 @@ export default {
       ],
       faq: [
         ['A-t-elle une valeur légale ?', 'Cela dépend de la façon dont vous signez. L\'image de votre signature est une signature électronique simple, valable pour la plupart des démarches courantes. Si vous cochez aussi « Signer aussi avec mon certificat numérique (.p12 ou .pfx) », le PDF porte une signature numérique avec votre certificat, qu\'Adobe Acrobat et d\'autres lecteurs vérifient ; sa valeur juridique dépend de l\'autorité qui a émis le certificat.'],
-        ['Ma signature est-elle enregistrée quelque part ?', 'Non. La signature et le PDF sont traités dans votre navigateur et ne sont envoyés sur aucun serveur. En fermant la page, la signature est effacée.'],
-        ['Puis-je signer plusieurs pages ?', 'Oui. Ajoutez la signature sur chaque page voulue, ou utilisez « Répéter sur toutes les pages » pour parapher tout le document.'],
+        ['Ma signature est-elle enregistrée quelque part ?', 'Elle n’est envoyée sur aucun serveur : la signature et le PDF sont traités dans votre navigateur. Si vous cochez « Mémoriser ma signature sur cet appareil », elle est enregistrée uniquement dans ce navigateur pour la prochaine fois ; sinon, elle est effacée quand vous fermez la page.'],
+        ['Puis-je signer plusieurs pages ?', 'Oui. Ajoutez la signature sur chaque page voulue, ou utilisez « Répéter sur toutes les pages » pour la placer sur toutes ; vous pouvez aussi ajouter vos initiales avec « Ajouter les initiales ».'],
         ['Comment bien photographier ma signature ?', 'Signez à l’encre foncée sur papier blanc et prenez la photo avec une bonne lumière, sans ombre. DocuSmart retire le fond blanc automatiquement.'],
       ],
     },
@@ -257,7 +258,7 @@ export default {
       steps: ['Choisissez le PDF.', 'Faites glisser les bords du cadre sur l’aperçu, ou appuyez sur « Supprimer les marges blanches ».', 'Choisissez de rogner toutes les pages ou seulement la page actuelle et appuyez sur « Rogner le PDF ».'],
       faq: [
         ['Perd-on en qualité en rognant ?', 'Non. Le rognage change seulement la zone visible de chaque page : texte et images restent identiques et le texte reste sélectionnable.'],
-        ['Ce que je rogne est-il supprimé du fichier ?', 'Non : c’est caché, mais toujours dans le PDF. Pour supprimer des informations sensibles, rogner ne suffit pas ; utilisez un outil de caviardage.'],
+        ['Ce que je rogne est-il supprimé du fichier ?', 'Non : c’est caché, mais toujours dans le PDF. Pour supprimer des informations sensibles, rogner ne suffit pas ; utilisez « Caviarder un PDF ».'],
         ['Puis-je rogner une seule page ?', 'Oui. Allez à la page, ajustez le cadre et choisissez « Seulement la page » avant de télécharger.'],
         ['Mes fichiers sont-ils envoyés sur Internet ?', 'Non. Tout se fait dans votre navigateur, sans inscription.'],
       ],
@@ -272,11 +273,11 @@ export default {
       short: "Réduit le poids d'un PDF",
       steps: [
         'Choisissez ou faites glisser le PDF.',
-        'Choisissez le niveau : « Sans perte » garde tout ; « Moyenne » et « Haute » réduisent beaucoup plus les scans et photos.',
+        'Choisissez le niveau : « Sans perte » garde tout ; « Recommandée » compresse les photos et laisse le texte intact ; « Forte » et « Maximale » réduisent beaucoup plus les scans et photos.',
         'Appuyez sur « Compresser le PDF » : vous verrez le gain et le fichier se télécharge.',
       ],
       faq: [
-        ['Quel niveau de compression choisir ?', '« Sans perte » optimise le fichier sans toucher à la qualité et le texte reste sélectionnable. Si le PDF est un scan ou contient beaucoup de photos, « Moyenne » ou « Haute » le réduisent bien plus, mais le texte devient une image.'],
+        ['Quel niveau de compression choisir ?', '« Sans perte » optimise le fichier sans toucher à la qualité et le texte reste sélectionnable. « Recommandée » compresse les photos et laisse le texte sélectionnable. Si le PDF est un scan ou contient beaucoup de photos, « Forte » ou « Maximale » le réduisent bien plus, mais le texte devient une image.'],
         ['Mon PDF est-il envoyé sur Internet ?', 'Non. La compression se fait dans votre navigateur : le fichier ne quitte jamais votre appareil.'],
         ['Pourquoi n’est-il parfois pas réduit ?', 'Certains PDF sont déjà optimisés. Dans ce cas, DocuSmart vous prévient et ne télécharge pas un fichier identique ou plus lourd.'],
         ['Y a-t-il une limite de taille ?', 'Pas de limite fixe ; tout dépend de la mémoire de votre appareil. Les très gros PDF peuvent prendre un peu plus de temps.'],
@@ -307,7 +308,7 @@ export default {
       short: "Retire le mot de passe d'un PDF",
       steps: [
         'Choisissez le PDF protégé.',
-        'Saisissez son mot de passe. S’il s’ouvre sans mot de passe mais empêche l’impression ou la copie, laissez le champ vide.',
+        "Si le PDF demande un mot de passe, saisissez-le. S’il n’a que des restrictions d’impression ou de copie, ce n’est pas nécessaire.",
         'Appuyez sur « Déverrouiller le PDF » et une copie sans mot de passe se télécharge.',
       ],
       faq: [
@@ -375,7 +376,7 @@ export default {
       short: 'Photos plus légères',
       steps: [
         'Choisissez une ou plusieurs images (JPG, PNG, WebP, GIF ou BMP).',
-        'Choisissez le niveau : faible, recommandée ou maximale.',
+        'Choisissez le niveau : légère, recommandée ou maximale.',
         'Appuyez sur « Compresser » et téléchargez chaque image ou toutes dans un ZIP ; vous verrez la place gagnée.',
       ],
       faq: [
@@ -397,7 +398,7 @@ export default {
       faq: [
         ['L’image sera-t-elle déformée ?', 'Non, si vous laissez coché « Conserver les proportions » : saisissez la largeur ou la hauteur et l’autre côté se calcule tout seul.'],
         ['Puis-je agrandir une image ?', 'Oui, jusqu’à 200 % ou la taille en pixels indiquée, mais agrandir n’ajoute pas de détails : la photo paraîtra plus douce.'],
-        ['Dans quel format est-elle enregistrée ?', 'Le même que l’original s’il s’agit de JPG, PNG ou WebP ; les autres formats sont enregistrés en PNG.'],
+        ['Dans quel format est-elle enregistrée ?', 'Le même que l’original s’il s’agit de JPG, PNG ou WebP. Les photos HEIC de l’iPhone sortent en JPG et les autres formats en PNG.'],
         ['Mes photos sont-elles envoyées sur Internet ?', 'Non. Tout se fait dans votre navigateur.'],
       ],
     },
@@ -576,7 +577,7 @@ export default {
       steps: ["Choisissez la vidéo ou le fichier audio à couper.", "Saisissez le début et la fin, ou lisez le fichier et utilisez «Définir le début ici» et «Définir la fin ici».", "Appuyez sur «Couper» puis téléchargez le fichier coupé."],
       faq: [
         ["Dans quel format est le résultat ?", "Dans le même format que l'original quand c'est possible (un MP4 reste en MP4, un MP3 en MP3) : il est copié sans réencodage et ne perd aucune qualité."],
-        ["Quelle est la précision de la coupe ?", "Vous pouvez saisir les temps au dixième de seconde, par exemple 1:23.5. La coupe respecte exactement ces temps."],
+        ["Quelle est la précision de la coupe ?", "Vous pouvez saisir les temps au dixième de seconde, par exemple 1:23,5. La coupe respecte exactement ces temps."],
         ["Puis-je couper des messages vocaux ?", "Oui. Ça fonctionne avec les messages vocaux et les fichiers audio en MP3, M4A, OGG ou WAV, ainsi qu'avec les vidéos."],
         ["Mes fichiers sont-ils envoyés sur Internet ?", "Non. La coupe se fait dans votre navigateur : vos vidéos et fichiers audio ne quittent jamais votre appareil."],
       ],
@@ -589,10 +590,10 @@ export default {
       howTo: "Comment compresser une vidéo en 3 étapes",
       lead: "Allégez une vidéo pour l'envoyer sur WhatsApp ou par e-mail, ou pour la déposer sur un formulaire à taille limitée, sans qu'elle quitte votre appareil.",
       short: "Des vidéos plus légères, en MP4",
-      steps: ["Choisissez la vidéo à compresser.", "Choisissez la compression (légère, recommandée ou forte) et la taille maximale.", "Appuyez sur «Compresser la vidéo» puis téléchargez le MP4 allégé."],
+      steps: ["Choisissez la vidéo à compresser.", "Choisissez la compression (légère, recommandée ou maximale) et la taille maximale.", "Appuyez sur « Compresser la vidéo » puis téléchargez le MP4 allégé."],
       faq: [
         ["De combien est-elle réduite ?", "Cela dépend de la vidéo. Une vidéo de téléphone en 1080p perd en général de 50 % à 90 % de son poids avec la compression recommandée en 720p. Vous voyez le poids avant et après."],
-        ["Quelle taille choisir ?", "Le 720p rend bien sur un téléphone et pèse bien moins que le 1080p. Le 480p sert à obtenir le fichier le plus léger. Si vous choisissez Identique à l'original, seule la qualité est ajustée."],
+        ["Quelle taille choisir ?", "Le 720p rend bien sur un téléphone et pèse bien moins que le 1080p. Le 480p sert à obtenir le fichier le plus léger. Si vous choisissez « Identique à l'original », seule la qualité est ajustée."],
         ["Et si la vidéo était déjà compressée ?", "Si la nouvelle version n'est pas plus légère, nous gardons l'original : vous ne vous retrouvez jamais avec un fichier plus lourd."],
         ["Mes vidéos sont-elles envoyées sur Internet ?", "Non. La compression se fait dans votre navigateur, avec l'accélération matérielle de votre appareil quand elle est disponible : la vidéo ne quitte jamais votre appareil."],
       ],
@@ -673,11 +674,11 @@ export default {
       howTo: "Comment comparer deux textes en 3 étapes",
       lead: "Trouvez ce qui a changé entre deux versions d'un contrat, d'un devoir ou d'un e-mail, avec les ajouts et les suppressions marqués sur place, sans que vos textes quittent votre appareil.",
       short: "Ajouts et suppressions, mis en évidence",
-      steps: ["Collez le texte original à gauche et le texte modifié à droite (ou ouvrez deux fichiers .txt).", "Choisissez de comparer par mots ou par lignes et, si vous le souhaitez, d'ignorer la casse ou les espaces.", "Appuyez sur «Comparer les textes» : les suppressions apparaissent barrées en rouge et les ajouts en vert."],
+      steps: ["Collez le texte original à gauche et le texte modifié à droite (ou ouvrez les fichiers : .txt, Word ou PDF avec du texte).", "Choisissez de comparer par mots ou par lignes et, si vous le souhaitez, d'ignorer la casse ou les espaces.", "Appuyez sur «Comparer les textes» : les suppressions apparaissent barrées en rouge et les ajouts en vert."],
       faq: [
         ["Par mots ou par lignes ?", "Par mots montre exactement quels mots ont changé dans une phrase ; c'est l'idéal pour les textes et documents. Par lignes convient aux listes, aux données ou au code."],
         ["Que signifie le pourcentage de similarité ?", "C'est la proportion de mots que les deux textes ont en commun. 100 % signifie identique ; plus il est bas, plus il y a de modifications."],
-        ["Puis-je comparer des PDF ou des fichiers Word ?", "Pour les PDF, utilisez Comparer des PDF, qui lit le texte des deux fichiers. Depuis Word, vous pouvez copier le texte et le coller ici."],
+        ["Puis-je comparer des PDF ou des fichiers Word ?", "Oui : avec « Ouvrir un fichier », vous chargez un Word (.docx) ou un PDF avec du texte de chaque côté. Pour les PDF, vous avez aussi Comparer des PDF, qui indique à quelle page se trouve chaque changement."],
         ["Puis-je enregistrer les différences ?", "Oui. «Copier les différences» copie le résultat avec les suppressions entre [- -] et les ajouts entre {+ +}, à coller dans un e-mail ou un document."],
         ["Mes textes sont-ils envoyés à un serveur ?", "Non. La comparaison se fait dans votre navigateur : vos textes ne quittent jamais votre appareil."],
       ],
@@ -743,8 +744,8 @@ export default {
       steps: ["Choisissez le PDF.", "Appuyez sur «Convertir».", "Téléchargez le .pptx : chaque page est une diapositive que vous pouvez présenter, réorganiser ou compléter dans PowerPoint."],
       faq: [
         ["Puis-je modifier le texte dans PowerPoint ?", "Pas directement : chaque page est placée en image pour rester identique au PDF. Vous pouvez ajouter par-dessus des zones de texte, des notes ou de nouvelles diapositives."],
-        ["Est-ce compatible avec Google Slides et Keynote ?", "Oui. Le fichier .pptx s'ouvre dans PowerPoint, Google Slides, Keynote et LibreOffice Impress."],
-        ["Quelle est la taille des diapositives ?", "Le même format que la première page du PDF : paysage si le PDF est en paysage, portrait s'il est en portrait."],
+        ["Est-ce que ça fonctionne dans Google Slides ?", "Oui. Le fichier .pptx s’ouvre dans PowerPoint, Google Slides et LibreOffice Impress."],
+        ["Quelle est la taille des diapositives ?", "Elles prennent la forme des pages du PDF : paysage si le PDF est en paysage, portrait s’il est en portrait. Si les pages ont des formes différentes, c’est la plus fréquente qui l’emporte et les autres sont centrées, sans être déformées."],
         ["Mes fichiers sont-ils envoyés sur internet ?", "Non. La conversion se fait dans votre navigateur."],
       ],
     },
@@ -806,7 +807,7 @@ export default {
       howTo: 'Comment compresser des fichiers en ZIP ou 7Z en 3 étapes',
       lead: 'Regroupez fichiers et dossiers dans un seul ZIP ou 7Z pour les envoyer ou les archiver, et protégez-les par mot de passe si vous voulez.',
       short: 'Crée un ZIP ou un 7Z',
-      steps: ['Ajoutez les fichiers ou un dossier entier.', 'Choisissez le format (ZIP ou 7Z), le niveau de compression et, si vous voulez, un mot de passe.', 'Appuyez sur « Créer » et l’archive se télécharge.'],
+      steps: ['Ajoutez les fichiers ou un dossier entier.', 'Choisissez le format (ZIP ou 7Z), le niveau de compression et, si vous voulez, un mot de passe.', 'Appuyez sur « Créer le ZIP » ou « Créer le 7Z » et l’archive se télécharge.'],
       faq: [
         ['ZIP ou 7Z ?', 'Le ZIP s’ouvre sur n’importe quel appareil sans rien installer. Le 7Z compresse davantage et, avec un mot de passe, masque aussi les noms des fichiers ; il s’ouvre avec 7-Zip, WinRAR ou DocuSmart.'],
         ['Puis-je créer un fichier RAR ?', 'Non. RAR est un format propriétaire dont la licence interdit la création par d’autres logiciels. Le 7Z est l’alternative libre et compresse en général aussi bien ou mieux.'],
@@ -867,7 +868,7 @@ export default {
         ['Quels formats d’image sont acceptés ?', 'JPG, PNG, WebP, BMP et GIF. Vous pouvez les mélanger dans le même PDF.'],
         ['Puis-je réunir plusieurs photos dans un seul PDF ?', 'Oui. Ajoutez toutes les images, classez-les et un seul PDF est créé avec une page par photo.'],
         ['Mes photos sont-elles envoyées sur Internet ?', 'Non. La conversion se fait dans votre navigateur ; vos photos ne quittent pas votre appareil.'],
-        ['Et si je veux scanner avec l’appareil photo ?', 'L’app DocuSmart pour Android scanne avec détection des bords et crée le PDF directement.'],
+        ['Et si je veux scanner avec l’appareil photo ?', 'Utilisez l’outil « Numériser un document » : prenez la photo avec le téléphone et il la transforme en un scan droit et net, prêt à envoyer en PDF.'],
       ],
     },
     'pdf-a-jpg': {
@@ -970,20 +971,20 @@ export default {
     'crear-codigo-qr': {
       slug: 'generateur-code-qr',
       title: 'Créer et lire des codes QR gratuitement, aussi avec mot de passe | DocuSmart',
-      description: "Générez des codes QR pour des liens ou du texte, protégez-les par mot de passe et lisez-les avec la caméra ou depuis une image. Gratuit et sans inscription.",
+      description: "Créez des codes QR pour des liens, du texte, le Wi-Fi, des contacts, WhatsApp, des événements et plus ; protégez-les par mot de passe et lisez-les avec la caméra ou depuis une image. Gratuit et sans inscription.",
       h1: 'Créer et lire des codes QR',
       howTo: 'Comment créer un code QR en 3 étapes',
-      lead: 'Générez un QR pour un lien ou un texte, protégez-le par mot de passe si vous voulez, ou lisez-en un avec la caméra.',
-      short: 'Génère et scanne des QR',
+      lead: 'Créez un QR pour un lien ou un texte, protégez-le par mot de passe si vous voulez, ou lisez-en un avec la caméra.',
+      short: 'Crée et scanne des QR',
       steps: [
-        'Saisissez le lien ou le texte et appuyez sur « Générer le QR ».',
+        'Saisissez le lien ou le texte et appuyez sur « Créer le QR ».',
         'S’il est privé, choisissez « Protégé » et définissez un mot de passe : le contenu est chiffré.',
         'Téléchargez le PNG, ou utilisez « Lire un QR » avec la caméra ou une image.',
       ],
       faq: [
         ['Qu’est-ce qu’un QR protégé ?', 'Un QR dont le contenu est chiffré en AES-256 : la personne qui le scanne a besoin du mot de passe pour le voir.'],
         ['Puis-je l’ouvrir dans l’app DocuSmart ?', 'Oui. Les QR protégés du web et de l’app utilisent le même format, ils fonctionnent donc dans les deux.'],
-        ['Ce que je scanne est-il enregistré ?', 'Non. L’image de la caméra est analysée dans votre navigateur et n’est ni enregistrée ni envoyée nulle part.'],
+        ['Ce que je scanne est-il enregistré ?', 'L’image de la caméra est analysée dans votre navigateur et n’est ni enregistrée ni envoyée. Les QR que vous créez ou lisez restent dans l’historique, uniquement dans ce navigateur, et vous pouvez le vider quand vous voulez.'],
       ],
     },
     'ordenar-paginas-pdf': {
@@ -1009,38 +1010,38 @@ export default {
     'numerar-paginas-pdf': {
       slug: "numeroter-pages-pdf",
       title: "Numéroter les pages d’un PDF gratuitement | DocuSmart",
-      description: "Ajoutez des numéros de page à un PDF, en bas au centre ou à droite, au format « 1, 2, 3 » ou « 1 / 10 ». Gratuit, sans inscription et sans envoyer le fichier.",
+      description: "Ajoutez des numéros de page à un PDF : en haut ou en bas, sur un côté ou au centre, au format « 1 », « 1 / 10 » ou « Page 1 sur 10 ». Gratuit, sans inscription et sans envoyer le fichier.",
       h1: "Numéroter les pages d’un PDF",
       howTo: "Comment numéroter les pages d’un PDF en 3 étapes",
       lead: "Numérotez tout le document en quelques secondes : choisissez l’emplacement et le format des numéros. Votre PDF ne quitte pas votre appareil.",
       short: "Ajoutez des numéros de page",
       steps: [
         "Choisissez ou glissez le PDF.",
-        "Choisissez la position (en bas au centre ou à droite) et le format : « 1, 2, 3 » ou « 1 / 10 ».",
+        "Choisissez la position, le format (« 1 », « 1 / 10 », « Page 1 sur 10 » ou votre propre texte), la taille et la couleur.",
         "Appuyez sur « Numéroter les pages » et téléchargez le PDF.",
       ],
       faq: [
-        ["Où sont placés les numéros ?", "En bas de chaque page, centrés ou à droite, dans une taille discrète qui ne cache pas le contenu."],
-        ["Puis-je afficher le nombre total de pages ?", "Oui. Avec le format « 1 / 10 », chaque page affiche son numéro et le total du document."],
-        ["Toutes les pages sont-elles numérotées ?", "Oui, toutes, à partir de 1. Pour n’en numéroter qu’une partie, divisez d’abord le PDF puis numérotez cette partie."],
+        ["Où sont placés les numéros ?", "En haut ou en bas de chaque page, à gauche, au centre ou à droite. Vous choisissez la taille et la couleur."],
+        ["Puis-je afficher le nombre total de pages ?", "Oui. Avec « 1 / 10 » ou « Page 1 sur 10 », chaque page affiche son numéro et le total."],
+        ["Toutes les pages sont-elles numérotées ?", "Par défaut oui, à partir de 1. Avec « Sans numéro sur les premières », vous sautez la couverture, et avec « Commencer à », vous choisissez le premier numéro."],
         ["Mon PDF est-il envoyé sur internet ?", "Non. Les numéros sont ajoutés dans votre navigateur ; le document ne quitte pas votre appareil."],
       ],
     },
     'marca-de-agua-pdf': {
       slug: "filigrane-pdf",
       title: "Ajouter un filigrane à un PDF gratuitement | DocuSmart",
-      description: "Ajoutez un texte en filigrane sur toutes les pages d’un PDF, par exemple « CONFIDENTIEL » ou « COPIE ». Gratuit, sans inscription et sans envoyer le document.",
+      description: "Ajoutez un texte ou votre logo en filigrane sur un PDF, par exemple « CONFIDENTIEL » ou « COPIE », à un emplacement ou en mosaïque. Gratuit, sans inscription et sans envoyer le document.",
       h1: "Filigrane PDF",
       howTo: "Comment ajouter un filigrane à un PDF en 3 étapes",
-      lead: "Écrivez un texte : il apparaît en diagonale et en semi-transparence sur chaque page, sans masquer le contenu. Idéal pour marquer des copies ou des brouillons.",
-      short: "Ajoutez un texte sur chaque page",
+      lead: "Écrivez un texte ou choisissez un logo : il apparaît en semi-transparence sur les pages que vous choisissez, sans masquer le contenu. Idéal pour marquer des copies ou des brouillons.",
+      short: "Ajoutez un texte ou un logo sur chaque page",
       steps: [
         "Choisissez ou glissez le PDF.",
-        "Écrivez le texte du filigrane (40 caractères maximum), par exemple « CONFIDENTIEL ».",
+        "Écrivez le texte (40 caractères maximum) ou choisissez le logo, puis réglez la position, la couleur et l’opacité.",
         "Appuyez sur « Appliquer le filigrane » et téléchargez le PDF.",
       ],
       faq: [
-        ["À quoi ressemble le filigrane ?", "À un grand texte en diagonale, bleu et semi-transparent, au centre de chaque page. Le contenu reste lisible en dessous."],
+        ["À quoi ressemble le filigrane ?", "À ce que vous voulez : texte ou logo, à l’un des 9 emplacements ou en mosaïque, avec rotation, couleur (bleu, rouge, gris ou noir) et opacité. Il peut passer au-dessus ou derrière le contenu, sur toutes les pages ou seulement sur certaines."],
         ["Puis-je utiliser des accents ?", "Oui. Le filigrane accepte les accents, le ç et le ñ, ainsi que d'autres alphabets : cyrillique, grec, chinois, japonais et coréen."],
         ["Peut-on l’enlever ensuite ?", "Le filigrane est intégré aux pages du nouveau PDF. Gardez votre original au cas où vous auriez besoin d’une version sans filigrane."],
         ["Mon PDF est-il envoyé sur un serveur ?", "Non. Le filigrane est ajouté dans votre navigateur ; le document ne quitte pas votre appareil."],

@@ -89,7 +89,7 @@ export default {
             { ul: [
               "**Lleugera**: gairebé igual que l'original, amb menys pes.",
               "**Recomanada**: bon equilibri per a WhatsApp, correu o xarxes socials.",
-              "**Forta**: el menor pes possible; la qualitat baixa de manera visible.",
+              "**Màxima**: el menor pes possible; la qualitat baixa de manera visible.",
             ] },
             "A **Mida màxima** també pots baixar la imatge a 1080p, 720p o 480p. Un vídeo en 720p es veu bé en qualsevol mòbil i pesa molt menys que un en 4K.",
             { tip: "Si el vídeo ja estava ben comprimit i no es pot reduir més, DocuSmart et deixa l'original en lloc de donar-te'n un de pitjor i del mateix pes." },
@@ -116,7 +116,7 @@ export default {
       ],
       faq: [
         ["Quant pot pesar un vídeo a WhatsApp?", 'Com a vídeo normal, fins a 100 MB amb una bona connexió i 64 MB amb una de lenta; com a document, fins a 2 GB. L’opció fa servir 64 MB perquè vagi bé en tots dos casos.'],
-        ["El vídeo es veu pitjor?", "Depèn de quant calgui reduir-lo. Amb Lleugera o Recomanada gairebé no es nota en un mòbil; amb Forta, sí."],
+        ["El vídeo es veu pitjor?", "Depèn de quant calgui reduir-lo. Amb Lleugera o Recomanada gairebé no es nota en un mòbil; amb Màxima, sí."],
         ["Què faig si un vídeo molt llarg no entra en 64 MB?", "Retalla'l o divideix-lo en parts amb Retallar àudio o vídeo; com menys durada, millor qualitat amb el mateix pes."],
       ],
     },
@@ -140,7 +140,7 @@ export default {
           h2: "Marcar el punt exacte",
           body: [
             "Si no saps en quin segon comença la part que t'interessa, reprodueix el fitxer i posa'l en pausa just allà: el botó **Marca l'inici aquí** copia aquell moment al camp Inici. Fes el mateix amb **Marca el final aquí**.",
-            "També pots escriure el temps a mà: **1:23** és un minut i 23 segons, i **1:23.5** hi afegeix mig segon. Si el final queda abans de l'inici o passa de la durada, l'eina t'avisa abans de retallar.",
+            "També pots escriure el temps a mà: **1:23** és un minut i 23 segons, i **1:23,5** hi afegeix mig segon. Si el final queda abans de l'inici o passa de la durada, l'eina t'avisa abans de retallar.",
             { tip: "El retall és exacte: no queda res amagat abans del punt d'inici, com passa amb alguns programes que tallen al fotograma clau més proper." },
           ],
         },

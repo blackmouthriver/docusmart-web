@@ -70,7 +70,7 @@
         "name": "어떤 변경을 찾나요?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "텍스트 변경입니다. 추가, 삭제, 수정된 단어·숫자·문단을 찾습니다. 줄바꿈이나 간격만 바뀐 것은 변경으로 세지 않습니다. 이미지나 레이아웃 변경은 감지하지 않습니다."
+          "text": "\"텍스트\" 모드에서는 단어·숫자·문단의 변경을 찾습니다. 줄바꿈이나 간격만 바뀐 것은 변경으로 세지 않습니다. \"시각(페이지별)\" 모드에서는 이미지, 색상, 서명, 레이아웃의 변경도 찾습니다."
         }
       },
       {
@@ -78,7 +78,7 @@
         "name": "스캔한 문서도 되나요?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "스캔은 비교할 텍스트가 없는 이미지입니다. 먼저 각 버전을 OCR 도구로 처리하고, 만들어진 검색 가능한 PDF끼리 비교하세요."
+          "text": "네, 각 페이지가 어떻게 보이는지 비교하는 \"시각(페이지별)\" 모드를 쓰면 됩니다. \"텍스트\" 모드는 PDF에 텍스트가 있어야 하므로, 스캔본이라면 먼저 OCR 도구로 처리하세요."
         }
       },
       {
@@ -121,6 +121,7 @@
 </script>
 </head>
 <body class="tool-page">
+<a class="skip-link" href="#tool">본문으로 건너뛰기</a>
 <header class="tp-nav">
   <div class="tp-wrap tp-nav-inner">
     <a class="tp-brand" href="/ko/"><img src="/img/icon.svg" alt="" width="30" height="30">DocuSmart</a>
@@ -181,7 +182,7 @@
     <h2>두 PDF를 비교하는 3단계</h2>
     <ol class="tp-steps" data-stagger="120">
       <li class="reveal"><span class="tp-step-ico"><svg class="tp-step-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 16V4M7 9l5-5 5 5M4 16v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3"/></svg></span><span>원본 PDF와 새 버전을 선택하세요.</span></li>
-      <li class="reveal"><span class="tp-step-ico"><svg class="tp-step-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4H5v16h4M15 4h4v16h-4M12 2v20"/></svg></span><span>&quot;비교&quot;를 누르세요.</span></li>
+      <li class="reveal"><span class="tp-step-ico"><svg class="tp-step-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4H5v16h4M15 4h4v16h-4M12 2v20"/></svg></span><span>비교 방식(&quot;텍스트&quot; 또는 &quot;시각(페이지별)&quot;)을 고르고 &quot;비교&quot;를 누르세요.</span></li>
       <li class="reveal"><span class="tp-step-ico"><svg class="tp-step-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v12M7 11l5 5 5-5M4 20h16"/></svg></span><span>변경 사항을 하나씩 확인하세요. 추가된 부분은 초록색, 삭제된 부분은 빨간 취소선입니다. 필요하면 보고서를 다운로드하세요.</span></li>
     </ol>
   </section>
@@ -196,11 +197,11 @@
     <div class="tp-faq">
       <details>
         <summary>어떤 변경을 찾나요?</summary>
-        <p>텍스트 변경입니다. 추가, 삭제, 수정된 단어·숫자·문단을 찾습니다. 줄바꿈이나 간격만 바뀐 것은 변경으로 세지 않습니다. 이미지나 레이아웃 변경은 감지하지 않습니다.</p>
+        <p>&quot;텍스트&quot; 모드에서는 단어·숫자·문단의 변경을 찾습니다. 줄바꿈이나 간격만 바뀐 것은 변경으로 세지 않습니다. &quot;시각(페이지별)&quot; 모드에서는 이미지, 색상, 서명, 레이아웃의 변경도 찾습니다.</p>
       </details>
       <details>
         <summary>스캔한 문서도 되나요?</summary>
-        <p>스캔은 비교할 텍스트가 없는 이미지입니다. 먼저 각 버전을 OCR 도구로 처리하고, 만들어진 검색 가능한 PDF끼리 비교하세요.</p>
+        <p>네, 각 페이지가 어떻게 보이는지 비교하는 &quot;시각(페이지별)&quot; 모드를 쓰면 됩니다. &quot;텍스트&quot; 모드는 PDF에 텍스트가 있어야 하므로, 스캔본이라면 먼저 OCR 도구로 처리하세요.</p>
       </details>
       <details>
         <summary>페이지가 맞지 않아도 괜찮나요?</summary>
@@ -217,6 +218,7 @@
     <h2>관련 가이드</h2>
     <ul class="tp-related">
       <li><a href="/ko/guides/compare-two-pdf-versions"><b>PDF 두 버전을 비교해 무엇이 바뀌었는지 확인하는 방법</b><span>3분 분량</span></a></li>
+      <li><a href="/ko/guides/compare-two-texts"><b>두 텍스트를 비교하는 방법</b><span>3분 분량</span></a></li>
     </ul>
   </section>
 
@@ -275,10 +277,10 @@
       <li><a href="/ko/csv-to-excel"><b>CSV를 Excel로</b><span>CSV 데이터를 .xlsx 시트로</span></a></li>
       <li><a href="/ko/excel-to-csv"><b>Excel을 CSV로</b><span>.xlsx 시트를 CSV로</span></a></li>
       <li><a href="/ko/pdf-to-text"><b>PDF를 텍스트로</b><span>PDF에서 텍스트 추출</span></a></li>
-      <li><a href="/ko/qr-code-generator"><b>QR 코드 생성 및 읽기</b><span>QR 생성 및 스캔</span></a></li>
+      <li><a href="/ko/qr-code-generator"><b>QR 코드 생성 및 읽기</b><span>QR 만들기 및 스캔</span></a></li>
       <li><a href="/ko/reorder-pdf-pages"><b>PDF 페이지 순서 바꾸기</b><span>페이지 순서 바꾸기</span></a></li>
       <li><a href="/ko/add-page-numbers-to-pdf"><b>PDF 페이지 번호 매기기</b><span>페이지 번호 넣기</span></a></li>
-      <li><a href="/ko/add-watermark-to-pdf"><b>PDF 워터마크</b><span>모든 페이지에 텍스트 넣기</span></a></li>
+      <li><a href="/ko/add-watermark-to-pdf"><b>PDF 워터마크</b><span>모든 페이지에 텍스트나 로고 넣기</span></a></li>
       <li><a href="/ko/jpg-to-png"><b>JPG를 PNG로</b><span>이미지를 PNG로 변환</span></a></li>
       <li><a href="/ko/heic-to-jpg"><b>HEIC를 JPG로</b><span>아이폰 사진을 JPG로</span></a></li>
       <li><a href="/ko/image-to-gif"><b>이미지를 GIF로</b><span>이미지를 GIF로 변환</span></a></li>
@@ -301,7 +303,7 @@
     <div class="tp-cta">
       <div>
         <h2>휴대폰에서도 DocuSmart</h2>
-        <p>Android 앱에는 가장자리 자동 감지 스캐너, PIN으로 잠그는 보안 폴더, Word·Excel·PowerPoint, OCR까지 있습니다. 오프라인에서도 작동합니다.</p>
+        <p>Android 앱에는 PIN으로 잠그는 보안 폴더, 문서를 위한 휴지통이 있는 라이브러리, 가장자리를 실시간으로 감지하는 스캐너가 더해집니다. 오프라인에서도 작동합니다.</p>
       </div>
       <a class="btn btn-primary ds-press" href="https://play.google.com/store/apps/details?id=com.docsmart" target="_blank" rel="noopener" data-track="play_store_tool_cta">Google Play에서 받기</a>
     </div>

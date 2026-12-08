@@ -27,7 +27,7 @@ export default {
           h2: 'Quel niveau choisir',
           body: [
             { ul: [
-              "**Faible** : presque aucune différence visible ; garde les dimensions d'origine de la photo.",
+              "**Légère** : presque aucune différence visible ; garde les dimensions d'origine de la photo.",
               '**Recommandée** : un bon équilibre ; ramène la photo à 2560 px maximum sur son plus grand côté, idéal pour l’envoyer ou la publier.',
               '**Maximale** : la plus légère ; 1600 px maximum sur le plus grand côté, pour un e-mail ou WhatsApp.',
               '**Personnalisée** : vous choisissez la **Qualité** avec un curseur, de 10 % à 100 %.',
@@ -52,13 +52,13 @@ export default {
       ],
       steps: [
         { name: 'Choisissez les photos', text: 'Allez sur docusmart.online/fr/compresser-image et choisissez une ou plusieurs images.' },
-        { name: 'Choisissez le niveau', text: "Faible, Recommandée, Maximale ou Personnalisée et, si on vous le demande, une taille maximale." },
+        { name: 'Choisissez le niveau', text: "Légère, Recommandée, Maximale ou Personnalisée et, si on vous le demande, une taille maximale." },
         { name: 'Compressez', text: "Appuyez sur Compresser et comparez l'avant et l'après." },
         { name: 'Téléchargez', text: 'Téléchargez chaque image ou toutes ensemble dans un ZIP.' },
       ],
       faq: [
         ['De combien le poids baisse-t-il ?', 'Cela dépend de la photo. Avec le niveau Recommandée, une photo de téléphone perd en général entre 60 % et 90 % de son poids.'],
-        ['La différence se voit-elle ?', "Avec les niveaux Faible et Recommandée, presque pas à l'œil nu. Le niveau Maximale réduit aussi les dimensions, à 1600 px sur le plus grand côté."],
+        ['La différence se voit-elle ?', "Avec les niveaux Légère et Recommandée, presque pas à l'œil nu. Le niveau Maximale réduit aussi les dimensions, à 1600 px sur le plus grand côté."],
         ['Puis-je compresser plusieurs photos à la fois ?', 'Oui. Choisissez-les toutes : elles sont compressées avec les mêmes options et vous les téléchargez ensemble dans un ZIP.'],
       ],
     },

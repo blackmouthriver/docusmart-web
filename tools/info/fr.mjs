@@ -88,6 +88,14 @@ export default {
       ]],
     ],
   },
+  notFound: {
+    title: "Page introuvable | DocuSmart",
+    h1: "Nous n’avons pas trouvé cette page",
+    lead: "Le lien est peut-être mal saisi, ou la page a changé d’adresse.",
+    home: "Aller à l’accueil",
+    tools: "Voir tous les outils",
+    popular: "Les plus utilisés",
+  },
   contact: {
     slug: 'contact',
     title: 'Contact — DocuSmart',
@@ -114,6 +122,56 @@ export default {
       ['Réseaux sociaux et aide', [
         'Nous sommes aussi sur <a href="{facebook}" target="_blank" rel="noopener">Facebook</a>, <a href="{instagram}" target="_blank" rel="noopener">Instagram</a> et <a href="{tiktok}" target="_blank" rel="noopener">TikTok</a>. Avant d’écrire, la réponse se trouve peut-être déjà dans les <a href="{guides}">guides pas à pas</a> ou auprès de l’assistant, dans le coin de l’écran.',
       ]],
+    ],
+  },
+  verify: {
+    slug: "verifier-confidentialite",
+    title: "Comment vérifier que vos fichiers ne sont pas envoyés — DocuSmart",
+    description: "Vérifiez vous-même que DocuSmart n’envoie pas vos fichiers : testez hors connexion ou regardez l’onglet Réseau du navigateur. Et ce qui se connecte à Internet.",
+    h1: "Vérifiez vous-même que vos fichiers ne sont pas envoyés",
+    lead: "Inutile de nous croire sur parole : en deux minutes, vous pouvez le constater dans votre propre navigateur.",
+    sections: [
+      [
+        "Pourquoi c’est vérifiable",
+        [
+          "DocuSmart traite les fichiers dans votre navigateur, avec du code téléchargé à l’ouverture de la page. Une fois téléchargé, l’outil n’a pas besoin d’Internet pour fonctionner. Il existe donc deux façons simples de le vérifier : couper la connexion ou regarder ce qu’envoie le navigateur.",
+        ],
+      ],
+      [
+        "Test 1 : hors connexion (le plus simple)",
+        [
+          [
+            "Ouvrez l’outil et appuyez sur « Tester hors connexion », en bas de la page. Les outils sont téléchargés pour fonctionner sans Internet (environ 5 Mo, une seule fois).",
+            "Quand il indique qu’il est prêt, activez le mode avion ou déconnectez le Wi‑Fi et le câble réseau.",
+            "Choisissez votre fichier et utilisez l’outil comme d’habitude. Si vous obtenez le résultat hors connexion, votre fichier n’a pas pu quitter votre appareil.",
+            "Une fois terminé, reconnectez-vous.",
+          ],
+          "Certains outils téléchargent un composant volumineux la première fois (reconnaissance de texte, suppression de l’arrière-plan, transcription audio). Utilisez-les une fois en ligne avant de faire le test.",
+        ],
+      ],
+      [
+        "Test 2 : l’onglet Réseau du navigateur (sur ordinateur)",
+        [
+          [
+            "Dans Chrome ou Edge, appuyez sur F12 (ou Ctrl + Maj + I ; sur Mac, Cmd + Option + I). Dans Firefox, Ctrl + Maj + E.",
+            "Ouvrez l’onglet « Réseau » (Network) et laissez-le ouvert.",
+            "Utilisez l’outil avec votre fichier.",
+            "Parcourez la liste : vous ne verrez que des téléchargements (code, polices, images) et, si vous les avez acceptées, des publicités et des statistiques. Pour voir ce qui est envoyé, tapez <code>method:POST</code> dans le filtre : aucune de ces requêtes ne contient votre document.",
+          ],
+        ],
+      ],
+      [
+        "Ce qui se connecte à Internet",
+        [
+          [
+            "Le téléchargement du site et des outils, comme pour n’importe quelle page web.",
+            "Les publicités et les statistiques d’utilisation, seulement si vous les acceptez dans le bandeau des cookies. Elles ne reçoivent ni vos fichiers ni leur contenu.",
+            "Google Drive ou Dropbox, seulement si vous choisissez d’y enregistrer le résultat : le fichier va alors de votre navigateur à votre propre compte.",
+            "Les composants volumineux de certains outils (reconnaissance de texte, suppression de l’arrière-plan, transcription), téléchargés sur votre appareil ; vos fichiers ne voyagent pas avec eux.",
+          ],
+          "Plus de détails dans la <a href=\"{privacy}\">politique de confidentialité</a>.",
+        ],
+      ],
     ],
   },
 }

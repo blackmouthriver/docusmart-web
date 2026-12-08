@@ -11,30 +11,8 @@ import { hexToRgb } from './pdfEdit'
 import { toPdfPoint } from './pdfNumber'
 import { loadPdf } from '../../security/core/openPdf'
 
-export type WatermarkPosition = 'top-left' | 'top-center' | 'top-right' | 'middle-left' | 'center' | 'middle-right' | 'bottom-left' | 'bottom-center' | 'bottom-right' | 'mosaic'
-export const WATERMARK_POSITIONS: readonly WatermarkPosition[] = ['top-left', 'top-center', 'top-right', 'middle-left', 'center', 'middle-right', 'bottom-left', 'bottom-center', 'bottom-right']
-export type WatermarkSize = 'small' | 'medium' | 'large'
-
-export type WatermarkOptions = {
-  /** Texto de la marca (si no hay imagen). */
-  text: string
-  /** Imagen o logo: reemplaza al texto. */
-  image?: { data: Uint8Array; format: 'png' | 'jpg' }
-  position: WatermarkPosition
-  /** Giro en grados, en sentido contrario a las agujas del reloj (45 = diagonal hacia arriba). */
-  rotation: number
-  /** 0 (invisible) a 1 (opaca). */
-  opacity: number
-  size: WatermarkSize
-  /** "#RRGGBB" (solo para texto). */
-  color: string
-  /** Encima del contenido o detrás (detrás no se ve sobre páginas escaneadas, que son una imagen). */
-  layer: 'over' | 'under'
-  /** Páginas (base 0); todas si se omite. */
-  pages?: number[]
-}
-
-export const DEFAULT_WATERMARK: WatermarkOptions = { text: 'DocuSmart', position: 'center', rotation: 45, opacity: 0.2, size: 'medium', color: '#2563EB', layer: 'over' }
+import { DEFAULT_WATERMARK, type WatermarkOptions, type WatermarkPosition, type WatermarkSize } from './pdfOptions'
+export { DEFAULT_WATERMARK, WATERMARK_POSITIONS, type WatermarkOptions, type WatermarkPosition, type WatermarkSize } from './pdfOptions'
 
 /** Ancho de la marca como fracción del lado menor de la página vista. */
 const WIDTH: Record<WatermarkSize, number> = { small: 0.3, medium: 0.55, large: 0.85 }

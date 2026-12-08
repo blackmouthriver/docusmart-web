@@ -5,6 +5,7 @@ export default {
   ogLocale: 'en_GB',
   ui: {
     navMain: 'Main',
+    skip: 'Skip to content',
     navTools: 'Tools',
     navWebApp: 'Web app',
     navDownload: 'Get the app',
@@ -24,7 +25,7 @@ export default {
     openWeb: 'Open DocuSmart Web',
     ctaTitle: 'Take DocuSmart on your phone',
     ctaText:
-      'The Android app adds a scanner with edge detection, a PIN-protected secure folder, Word, Excel and PowerPoint, and OCR. It works offline.',
+      'The Android app adds the PIN-protected secure folder, a library with a trash bin for your documents and the scanner with live edge detection. It works offline.',
     ctaBtn: 'Get it on Google Play',
     footAria: 'Footer',
     footHome: 'Home',
@@ -68,7 +69,7 @@ export default {
       steps: [
         'Choose or drag in the PDFs you want to merge.',
         'Order them with the arrows: the first one in the list becomes the start of the document.',
-        'Press "Merge" and a single PDF with all the pages is downloaded.',
+        'Press the "Merge" button and a single PDF with all the pages is downloaded.',
       ],
       faq: [
         ['Are my PDFs uploaded to a server?', 'No. Merging happens inside your browser, with technology that runs on your own device. Nobody else receives your files.'],
@@ -198,10 +199,10 @@ export default {
       howTo: 'How to compare two PDFs in 3 steps',
       lead: 'Find out in seconds what changed between two versions of a contract, a proposal or a paper, without reading them end to end.',
       short: 'What changed between two versions',
-      steps: ['Choose the original PDF and the new version.', 'Press "Compare".', 'Review each change: additions in green and removals struck through in red. Download the report if you need it.'],
+      steps: ['Choose the original PDF and the new version.', 'Choose how to compare (Text or Visual) and press "Compare".', 'Review each change: additions in green and removals struck through in red. Download the report if you need it.'],
       faq: [
-        ['What kind of changes does it detect?', "Changes in the text: words, numbers or paragraphs added, removed or modified. If only the line breaks or spacing changed, it doesn't count as a change. Changes in images or layout are not detected."],
-        ['Does it work with scanned documents?', "A scan is an image and has no text to compare. Run each version through the OCR tool first and compare the searchable PDFs it creates."],
+        ['What kind of changes does it detect?', "In Text mode, changes to words, numbers and paragraphs; if only the line breaks or spacing changed, it doesn't count as a change. In Visual mode (page by page), also images, colors, signatures and layout."],
+        ['Does it work with scanned documents?', "Yes, with Visual mode, which compares how each page looks. Text mode needs the PDF to have text: if it's a scan, run it through the OCR tool first."],
         ["Does it matter if the pages don't match?", 'No. The whole document is compared, so if a new paragraph pushes everything to the next page, only that paragraph is marked. Each change shows which page it is on in each version.'],
         ['Are my documents uploaded to the internet?', 'No. The comparison happens inside your browser.'],
       ],
@@ -241,8 +242,8 @@ export default {
       ],
       faq: [
         ['Is it legally valid?', "It depends on how you sign. The image of your signature is a simple electronic signature, valid for most everyday paperwork. If you also tick \"Also sign with my digital certificate (.p12 or .pfx)\", the PDF carries a digital signature with your certificate, which Adobe Acrobat and other readers verify; its legal validity depends on the authority that issued the certificate."],
-        ['Is my signature stored anywhere?', 'No. The signature and the PDF are processed inside your browser and are not uploaded to any server. When you close the page, the signature is gone.'],
-        ['Can I sign several pages?', 'Yes. Add the signature to every page you want, or use "Repeat on every page" to put your initials on the whole document.'],
+        ['Is my signature stored anywhere?', 'It is not uploaded to any server: the signature and the PDF are processed in your browser. If you tick "Remember my signature on this device", it is saved only in this browser for next time; otherwise, it is gone when you close the page.'],
+        ['Can I sign several pages?', 'Yes. Add the signature to every page you want, or use "Repeat on every page" to put it on every page; you can also add your initials with "Add initials".'],
         ['How do I take a good photo of my signature?', 'Sign with dark ink on white paper and take the photo in good light without shadows. DocuSmart removes the white background automatically.'],
       ],
     },
@@ -257,7 +258,7 @@ export default {
       steps: ['Choose the PDF.', 'Drag the edges of the box on the preview, or press "Remove blank margins".', 'Choose whether to crop all pages or only the current one and press "Crop PDF".'],
       faq: [
         ['Is quality lost when cropping?', 'No. Cropping only changes the visible area of each page: text and images stay the same and the text can still be selected.'],
-        ['Is what I crop deleted from the file?', "No: it's hidden, but it's still inside the PDF. If you need to remove sensitive information, cropping isn't enough; use a redaction tool."],
+        ['Is what I crop deleted from the file?', "No: it's hidden, but it's still inside the PDF. If you need to remove sensitive information, cropping isn't enough; use \"Redact PDF\"."],
         ['Can I crop just one page?', 'Yes. Go to that page, adjust the box and choose "Only page" before downloading.'],
         ['Are my files uploaded to the internet?', 'No. Everything happens inside your browser, without signing up.'],
       ],
@@ -272,11 +273,11 @@ export default {
       short: 'Reduce the size of a PDF',
       steps: [
         'Choose or drag in the PDF.',
-        'Pick the level: "Lossless" keeps everything; "Medium" and "High" shrink scans and photos much more.',
+        'Pick the level: "Lossless" keeps everything; "Recommended" compresses the photos and leaves the text intact; "Strong" and "Maximum" shrink scans and photos much more.',
         'Press "Compress PDF": you\'ll see how much it shrank and the file is downloaded.',
       ],
       faq: [
-        ['Which compression level should I choose?', '"Lossless" optimizes the file without touching the quality and the text stays selectable. If the PDF is a scan or has many photos, "Medium" or "High" shrink it much more, at the cost of turning the text into an image.'],
+        ['Which compression level should I choose?', '"Lossless" optimizes the file without touching the quality and the text stays selectable. "Recommended" compresses the photos and keeps the text selectable. If the PDF is a scan or has many photos, "Strong" or "Maximum" shrink it much more, at the cost of turning the text into an image.'],
         ['Is my PDF uploaded to the internet?', 'No. Compression happens inside your browser: the file never leaves your device.'],
         ["Why doesn't it shrink sometimes?", "Some PDFs are already optimized. In that case DocuSmart tells you and doesn't download an identical or larger file."],
         ['Is there a size limit?', "There's no fixed limit; it depends on your device's memory. Very large PDFs may take a little longer."],
@@ -307,7 +308,7 @@ export default {
       short: 'Remove a PDF password',
       steps: [
         'Choose the protected PDF.',
-        "Type its password. If it opens without a password but won't let you print or copy, leave it empty.",
+        "If the PDF asks for a password, type it. If it only has printing or copying restrictions, you don't need one.",
         'Press "Unlock PDF" and a copy without a password is downloaded.',
       ],
       faq: [
@@ -356,7 +357,7 @@ export default {
       h1: 'PDF to PDF/A',
       howTo: 'How to convert a PDF to PDF/A in 3 steps',
       lead: 'Convert your documents to the standard archival format so they look the same many years from now, without depending on external fonts or software.',
-      short: 'Long-term archival format',
+      short: 'For long-term document archiving',
       steps: ['Choose the PDF.', 'Press "Convert to PDF/A".', 'The PDF/A is downloaded and we tell you what was adjusted to meet the standard.'],
       faq: [
         ['What is PDF/A?', "It's the version of PDF designed for archiving (ISO 19005): the file contains its fonts, color profile and metadata, and can't depend on anything external. Many procedures with public bodies, courts and universities require it."],
@@ -375,7 +376,7 @@ export default {
       short: 'Lighter photos',
       steps: [
         'Choose one or more images (JPG, PNG, WebP, GIF or BMP).',
-        'Pick the level: low, recommended or maximum.',
+        'Pick the level: light, recommended or maximum.',
         "Press \"Compress\" and download each image or all of them in a ZIP; you'll see how much space you saved.",
       ],
       faq: [
@@ -397,7 +398,7 @@ export default {
       faq: [
         ['Will the image get distorted?', 'Not if you leave "Keep the aspect ratio" ticked: just type the width or the height and the other side is calculated for you.'],
         ['Can I make an image bigger?', "Yes, up to 200% or the size in pixels you enter, although enlarging doesn't add detail: the photo will look softer."],
-        ['What format is it saved in?', 'The same as the original if it is JPG, PNG or WebP; other formats are saved as PNG.'],
+        ['What format is it saved in?', 'The same as the original if it is JPG, PNG or WebP. HEIC photos from the iPhone come out as JPG and other formats as PNG.'],
         ['Are my photos uploaded to the internet?', 'No. Everything happens inside your browser.'],
       ],
     },
@@ -589,10 +590,10 @@ export default {
       howTo: "How to compress a video in 3 steps",
       lead: "Shrink a video to send it on WhatsApp or by email, or to upload it to a form with a size limit, without it leaving your device.",
       short: "Smaller videos, as MP4",
-      steps: ["Choose the video you want to compress.", "Pick the compression (light, recommended or strong) and the maximum size.", "Press \"Compress video\" and download the smaller MP4."],
+      steps: ["Choose the video you want to compress.", "Pick the compression (light, recommended or maximum) and the maximum size.", "Press \"Compress video\" and download the smaller MP4."],
       faq: [
         ["How much smaller does it get?", "It depends on the video. A 1080p phone video usually shrinks by 50% to 90% with the recommended compression at 720p. You'll see the size before and after."],
-        ["Which size should I choose?", "720p looks good on a phone and is much smaller than 1080p. 480p is for the smallest file. If you choose Same as the original, only the quality is adjusted."],
+        ["Which size should I choose?", "720p looks good on a phone and is much smaller than 1080p. 480p is for the smallest file. If you choose \"Same as the original\", only the quality is adjusted."],
         ["What if the video was already compressed?", "If the new version isn't smaller, we keep the original, so you never end up with a bigger file."],
         ["Are my videos uploaded?", "No. Compression happens in your browser, using your device's hardware acceleration when available: the video never leaves your device."],
       ],
@@ -673,11 +674,11 @@ export default {
       howTo: "How to compare two texts in 3 steps",
       lead: "Find what changed between two versions of a contract, an assignment or an email, with additions and deletions marked in place, without your texts leaving your device.",
       short: "Additions and deletions, marked",
-      steps: ["Paste the original text on the left and the changed one on the right (or open two .txt files).", "Choose to compare by words or by lines and, if you like, ignore case or spaces.", "Press \"Compare texts\": deletions appear struck through in red and additions in green."],
+      steps: ["Paste the original text on the left and the changed one on the right (or open the files: .txt, Word or PDF with text).", "Choose to compare by words or by lines and, if you like, ignore case or spaces.", "Press \"Compare texts\": deletions appear struck through in red and additions in green."],
       faq: [
         ["By words or by lines?", "By words shows exactly which words changed inside a sentence; it's best for prose and documents. By lines is useful for lists, data or code."],
         ["What does the similarity percentage mean?", "It's the share of words the two texts have in common. 100% is identical; the lower it is, the more changes there are."],
-        ["Can I compare PDF or Word files?", "For PDF use Compare PDF, which reads the text of both files. From Word you can copy the text and paste it here."],
+        ["Can I compare PDF or Word files?", "Yes: with \"Open file\" you load a Word file (.docx) or a PDF with text on each side. For PDF you also have Compare PDF, which tells you which page each change is on."],
         ["Can I save the differences?", "Yes. \"Copy differences\" copies the result with deletions between [- -] and additions between {+ +}, to paste into an email or a document."],
         ["Are my texts sent to a server?", "No. The comparison happens in your browser: your texts never leave your device."],
       ],
@@ -743,8 +744,8 @@ export default {
       steps: ["Choose the PDF.", "Press \"Convert\".", "Download the .pptx: each page is a slide you can present, reorder or add to in PowerPoint."],
       faq: [
         ["Can I edit the text in PowerPoint?", "Not directly: each page is placed as an image so it looks identical to the PDF. You can add text boxes, notes or new slides on top."],
-        ["Does it work in Google Slides and Keynote?", "Yes. The .pptx file opens in PowerPoint, Google Slides, Keynote and LibreOffice Impress."],
-        ["What size are the slides?", "The same shape as the PDF's first page: landscape if the PDF is landscape, portrait if it's portrait."],
+        ["Does it work in Google Slides?", "Yes. The .pptx file opens in PowerPoint, Google Slides and LibreOffice Impress."],
+        ["What size are the slides?", "The shape of the PDF's pages: landscape if the PDF is landscape and portrait if it's portrait. If the pages have different shapes, the most common one wins and the rest are centered, without being distorted."],
         ["Are my files uploaded?", "No. The conversion happens in your browser."],
       ],
     },
@@ -806,7 +807,7 @@ export default {
       howTo: 'How to compress files into a ZIP or 7Z in 3 steps',
       lead: 'Put files and folders together in a single ZIP or 7Z to send or store them, and protect them with a password if you like.',
       short: 'Create a ZIP or 7Z',
-      steps: ['Add the files or a whole folder.', 'Choose the format (ZIP or 7Z), the compression level and, if you like, a password.', 'Press "Create" and the archive is downloaded.'],
+      steps: ['Add the files or a whole folder.', 'Choose the format (ZIP or 7Z), the compression level and, if you like, a password.', 'Press "Create ZIP" or "Create 7Z" and the archive is downloaded.'],
       faq: [
         ['ZIP or 7Z?', 'ZIP opens on any device without installing anything. 7Z compresses more and, with a password, also hides the file names; it opens with 7-Zip, WinRAR or DocuSmart.'],
         ['Can I create a RAR file?', "No. RAR is a proprietary format and its licence doesn't allow other programs to create it. 7Z is the free alternative and usually compresses as well or better."],
@@ -867,7 +868,7 @@ export default {
         ['Which image formats are accepted?', 'JPG, PNG, WebP, BMP and GIF. You can mix them in the same PDF.'],
         ['Can I combine several photos into one PDF?', 'Yes. Add all the images, order them and a single PDF is created with one page per photo.'],
         ['Are my photos uploaded to the internet?', "No. The conversion happens in your browser; your photos don't leave your device."],
-        ['What if I want to scan with the camera?', 'The DocuSmart app for Android scans with edge detection and creates the PDF directly.'],
+        ['What if I want to scan with the camera?', 'Use the "Scan document" tool: take the photo with your phone and it turns it into a straight, clean scan, ready to send as a PDF.'],
       ],
     },
     'pdf-a-jpg': {
@@ -970,20 +971,20 @@ export default {
     'crear-codigo-qr': {
       slug: 'qr-code-generator',
       title: 'Create and read QR codes for free, also with a password | DocuSmart',
-      description: 'Generate QR codes for links or text, protect them with a password and read them with the camera or from an image. Free and no sign-up.',
+      description: 'Create QR codes for links, text, Wi-Fi, contacts, WhatsApp, events and more; protect them with a password and read them with the camera or from an image. Free and no sign-up.',
       h1: 'Create and read QR codes',
       howTo: 'How to create a QR code in 3 steps',
-      lead: 'Generate a QR for a link or a text, protect it with a password if you like, or read one with the camera.',
-      short: 'Generate and scan QR codes',
+      lead: 'Create a QR for a link or a text, protect it with a password if you like, or read one with the camera.',
+      short: 'Create and scan QR codes',
       steps: [
-        'Type the link or text and press "Generate QR".',
+        'Type the link or text and press "Create QR".',
         'If it\'s private, choose "Protected" and set a password: the content is encrypted.',
         'Download the PNG, or use "Read QR" with the camera or an image.',
       ],
       faq: [
         ['What is a protected QR?', 'A QR whose content is encrypted with AES-256: whoever scans it needs the password to see it.'],
         ['Can I open it in the DocuSmart app?', 'Yes. Protected QR codes from the web and the app use the same format, so they work in both.'],
-        ['Is what I scan stored?', "No. The camera image is analyzed in your browser and isn't recorded or sent anywhere."],
+        ['Is what I scan stored?', "The camera image is analyzed in your browser and isn't recorded or sent. The QR codes you create or read stay in the history, only in this browser, and you can clear it whenever you like."],
       ],
     },
     'ordenar-paginas-pdf': {
@@ -1009,38 +1010,38 @@ export default {
     'numerar-paginas-pdf': {
       slug: "add-page-numbers-to-pdf",
       title: "Add page numbers to a PDF for free | DocuSmart",
-      description: "Add page numbers to a PDF, at the bottom center or right, as \"1, 2, 3\" or \"1 / 10\". Free, no sign-up and no uploads.",
+      description: "Add page numbers to a PDF: at the top or bottom, on one side or in the center, as \"1\", \"1 / 10\" or \"Page 1 of 10\". Free, no sign-up and no uploads.",
       h1: "Add page numbers to PDF",
       howTo: "How to add page numbers to a PDF in 3 steps",
       lead: "Number every page of your document in seconds: choose where the numbers go and their format. Your PDF never leaves your device.",
       short: "Add page numbers",
       steps: [
         "Choose or drag in the PDF.",
-        "Pick the position (bottom center or bottom right) and the format: \"1, 2, 3\" or \"1 / 10\".",
+        "Pick the position, the format (\"1\", \"1 / 10\", \"Page 1 of 10\" or your own text), the size and the color.",
         "Press \"Number pages\" and download the PDF.",
       ],
       faq: [
-        ["Where are the numbers placed?", "At the foot of each page, centered or on the right, in a discreet size that doesn't cover the content."],
-        ["Can I show the total number of pages?", "Yes. With the \"1 / 10\" format each page shows its number and the total for the document."],
-        ["Are all pages numbered?", "Yes, all of them, starting at 1. If you only need to number part of it, split the PDF first and number that part."],
+        ["Where are the numbers placed?", "At the top or bottom of each page, on the left, in the center or on the right. You choose the size and the color."],
+        ["Can I show the total number of pages?", "Yes. With \"1 / 10\" or \"Page 1 of 10\", each page shows its number and the total."],
+        ["Are all pages numbered?", "By default yes, starting at 1. With \"No number on the first\" you skip the cover, and with \"Start at\" you choose the first number."],
         ["Is my PDF uploaded to the internet?", "No. The numbers are added inside your browser; the document never leaves your device."],
       ],
     },
     'marca-de-agua-pdf': {
       slug: "add-watermark-to-pdf",
       title: "Add a watermark to a PDF for free | DocuSmart",
-      description: "Put a text watermark on every page of a PDF, such as \"CONFIDENTIAL\" or \"COPY\". Free, no sign-up and no uploads.",
+      description: "Put a text or your logo as a watermark on a PDF, such as \"CONFIDENTIAL\" or \"COPY\", in one position or tiled. Free, no sign-up and no uploads.",
       h1: "Watermark PDF",
       howTo: "How to add a watermark to a PDF in 3 steps",
-      lead: "Type a text and it appears diagonally and semi-transparent on every page, without hiding the content. Ideal for marking copies or drafts.",
-      short: "Put a text on every page",
+      lead: "Type a text or choose a logo and it appears semi-transparent on the pages you choose, without hiding the content. Ideal for marking copies or drafts.",
+      short: "Put a text or logo on every page",
       steps: [
         "Choose or drag in the PDF.",
-        "Type the watermark text (up to 40 characters), for example \"CONFIDENTIAL\".",
+        "Type the text (up to 40 characters) or choose the logo, and adjust the position, the color and the opacity.",
         "Press \"Apply watermark\" and download the PDF.",
       ],
       faq: [
-        ["What does the watermark look like?", "Large diagonal text in semi-transparent blue, in the center of each page. The content can still be read underneath."],
+        ["What does the watermark look like?", "However you like: text or logo, in one of 9 positions or tiled, with rotation, color (blue, red, gray or black) and opacity. It can go over or behind the content, on every page or only on some."],
         ["Can I use accents?", "Yes. The watermark supports accented letters such as é, ñ or ü, and other alphabets too: Cyrillic, Greek, Chinese, Japanese and Korean."],
         ["Can it be removed later?", "The watermark is built into the pages of the new PDF. Keep your original in case you need a version without it later."],
         ["Is my PDF uploaded to a server?", "No. The watermark is added inside your browser; the document never leaves your device."],
@@ -1211,7 +1212,7 @@ export default {
       howTo: "How to rotate a video in 3 steps",
       lead: "Recorded with your phone sideways and the video is lying down? Rotate it in seconds, without losing quality or installing anything.",
       short: "Straighten or flip a video",
-      steps: ["Choose the video you want to rotate.", "Press \"Left\" or \"Right\" until it looks straight, or \"Flip horizontal\" to mirror it.", "Press \"Rotate video\" and download the result."],
+      steps: ["Choose the video you want to rotate.", "Press \"Left\" or \"Right\" until it looks straight, or \"Flip horizontally\" to mirror it.", "Press \"Rotate video\" and download the result."],
       faq: [
         ["Does it lose quality?", "No. The rotation is saved in the video without re-encoding it, so it stays identical to the original and is almost instant."],
         ["Does it work with iPhone and Android videos?", "Yes. It works with MP4, MOV and WebM, the formats phones record in."],

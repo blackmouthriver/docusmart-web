@@ -63,7 +63,7 @@ export const pages = [
     steps: [
       'Elige o arrastra los PDF que quieres unir.',
       'Ordénalos con las flechas: el primero de la lista será el inicio del documento.',
-      'Pulsa "Unir" y se descarga un solo PDF con todas las páginas.',
+      'Pulsa el botón «Unir» y se descarga un solo PDF con todas las páginas.',
     ],
     faq: [
       ['¿Mis PDF se suben a algún servidor?', 'No. La unión se hace dentro de tu navegador con tecnología que corre en tu propio equipo. Nadie más recibe tus archivos.'],
@@ -84,11 +84,11 @@ export const pages = [
     short: 'Extrae páginas o sepáralas',
     steps: [
       'Elige el PDF que quieres dividir.',
-      'Toca las páginas que quieres conservar, escribe un rango como "1-3, 5" o elige "Cada página por separado".',
+      'Toca las páginas que quieres conservar, escribe un rango como «1-3, 5» o elige «Cada página por separado».',
       'Descarga el resultado: un PDF con las páginas elegidas o un .zip con una página por archivo.',
     ],
     faq: [
-      ['¿Cómo extraigo solo algunas páginas?', 'Tócalas en las miniaturas o escribe un rango, por ejemplo "2-4, 7" o "5-" para ir de la página 5 hasta el final.'],
+      ['¿Cómo extraigo solo algunas páginas?', 'Tócalas en las miniaturas o escribe un rango, por ejemplo «2-4, 7» o «5-» para ir de la página 5 hasta el final.'],
       ['¿El PDF original se modifica?', 'No. Siempre se genera un archivo nuevo; el original queda igual en tu equipo.'],
       ['¿Es seguro para documentos privados?', 'Sí. El archivo no se sube a internet: todo el proceso ocurre en tu navegador.'],
     ],
@@ -105,8 +105,8 @@ export const pages = [
     short: 'Endereza páginas giradas',
     steps: [
       'Elige el PDF.',
-      'Toca cada página para girarla 90°, o usa "Todas a la derecha".',
-      'Pulsa "Rotar PDF" y descarga el documento corregido.',
+      'Toca cada página para girarla 90°, o usa «Todas a la derecha».',
+      'Pulsa «Rotar PDF» y descarga el documento corregido.',
     ],
     faq: [
       ['¿Puedo rotar solo una página?', 'Sí. Cada toque gira esa página 90°; las demás quedan como estaban.'],
@@ -126,13 +126,13 @@ export const pages = [
     short: 'Foto → PDF limpio',
     howTo: 'Cómo escanear un documento en 3 pasos',
     steps: [
-      'Pulsa "Tomar foto" (en el celular se abre la cámara) o elige fotos que ya tengas. Pon la hoja sobre una superficie oscura y con buena luz.',
+      'Pulsa «Tomar foto» (en el celular se abre la cámara) o elige fotos que ya tengas. Pon la hoja sobre una superficie oscura y con buena luz.',
       'Revisa las esquinas que encontró DocuSmart y elige un filtro: Documento blanquea el papel y quita sombras. Agrega más páginas si quieres.',
-      'Pulsa "Crear PDF" (marca "Hacer el PDF buscable" para poder buscar el texto) o descarga las páginas como JPG.',
+      'Pulsa «Crear PDF» (marca «Hacer el PDF buscable» para poder buscar el texto) o descarga las páginas como JPG.',
     ],
     faq: [
       ['¿Necesito instalar una app?', 'No. Funciona en el navegador del celular o del computador. Si escaneas seguido, la app Android de DocuSmart también lo hace sin conexión.'],
-      ['¿Qué hago si no encuentra bien los bordes?', 'Arrastra cada esquina hasta la punta de la hoja, o usa "Toda la foto". Funciona mejor si el papel contrasta con el fondo (una mesa oscura).'],
+      ['¿Qué hago si no encuentra bien los bordes?', 'Arrastra cada esquina hasta la punta de la hoja, o usa «Toda la foto». Funciona mejor si el papel contrasta con el fondo (una mesa oscura).'],
       ['¿Qué es un PDF buscable?', 'Uno en el que, además de la imagen, se reconoce el texto (OCR): puedes buscar palabras, seleccionarlas y copiarlas.'],
       ['¿Mis fotos se suben a internet?', 'No. La detección, el enderezado, los filtros y el OCR se hacen dentro de tu navegador.'],
     ],
@@ -151,10 +151,10 @@ export const pages = [
     steps: [
       'Elige el formulario PDF: DocuSmart encuentra sus campos y los marca sobre la página.',
       'Escribe tus respuestas; al tocar un recuadro de la página se abre su campo, y al revés.',
-      'Si lo vas a enviar, marca "Aplanar" para que las respuestas queden fijas, y pulsa "Llenar formulario".',
+      'Si lo vas a enviar, marca «Aplanar» para que las respuestas queden fijas, y pulsa «Llenar formulario».',
     ],
     faq: [
-      ['¿Qué formularios funcionan?', 'Los PDF con campos rellenables (AcroForm), que son la gran mayoría: cuadros de texto, casillas, opciones, listas desplegables y listas. Si un PDF no tiene campos, puedes escribir encima con "Editar PDF".'],
+      ['¿Qué formularios funcionan?', 'Los PDF con campos rellenables (AcroForm), que son la gran mayoría: cuadros de texto, casillas, opciones, listas desplegables y listas. Si un PDF no tiene campos, puedes escribir encima con «Editar PDF».'],
       ['¿Qué significa aplanar?', 'Convierte las respuestas en parte fija del documento: se ven igual en cualquier lector y nadie puede cambiarlas sin dejar rastro. Sin aplanar, el formulario sigue siendo editable.'],
       ['¿Puedo seguir llenándolo después?', "Sí, si no lo aplanas: abre el PDF guardado aquí o en cualquier lector y tus respuestas seguirán en los campos. También puedes guardar las respuestas en un archivo y cargarlas para llenar el mismo formulario otra vez."],
       ['¿Mis datos se suben a internet?', 'No. El formulario y tus respuestas se procesan dentro de tu navegador.'],
@@ -174,11 +174,11 @@ export const pages = [
     steps: [
       'Elige el PDF.',
       'Usa la barra de herramientas: Texto, Imagen, Rectángulo, Círculo, Resaltar o Tapar. Toca o arrastra sobre la página para agregarlos.',
-      'Ajusta tamaño, color y posición, y pulsa "Aplicar cambios".',
+      'Ajusta tamaño, color y posición, y pulsa «Aplicar cambios».',
     ],
     faq: [
-      ['¿Puedo cambiar el texto que ya tiene el PDF?', 'Sí. Con "Reemplazar" tocas un párrafo o una línea y escribes el texto nuevo: el original se borra del documento (ya no se puede seleccionar ni buscar) y el nuevo queda en el mismo lugar, tamaño y color, reacomodado al mismo ancho.'],
-      ['¿"Tapar" borra lo que hay debajo?', 'No: lo cubre, pero el texto original sigue dentro del archivo. Si necesitas eliminar datos sensibles de verdad, usa "Censurar PDF".'],
+      ['¿Puedo cambiar el texto que ya tiene el PDF?', 'Sí. Con «Reemplazar» tocas un párrafo o una línea y escribes el texto nuevo: el original se borra del documento (ya no se puede seleccionar ni buscar) y el nuevo queda en el mismo lugar, tamaño y color, reacomodado al mismo ancho.'],
+      ['¿«Tapar» borra lo que hay debajo?', 'No: lo cubre, pero el texto original sigue dentro del archivo. Si necesitas eliminar datos sensibles de verdad, usa «Censurar PDF».'],
       ['¿Qué letras puedo usar?', 'Tres familias (sans, serif y monoespaciada), en normal o negrita, con tildes y ñ, y también otros alfabetos: cirílico, griego, chino, japonés y coreano. Los emojis no se guardan.'],
       ['¿Mis archivos se suben a internet?', 'No. Todo se hace dentro de tu navegador, sin registro.'],
     ],
@@ -196,13 +196,13 @@ export const pages = [
     howTo: 'Cómo extraer las imágenes de un PDF en 3 pasos',
     steps: [
       'Elige el PDF.',
-      'Pulsa "Buscar imágenes": aparecen todas las fotos y gráficos que contiene.',
+      'Pulsa «Buscar imágenes»: aparecen todas las fotos y gráficos que contiene.',
       'Elige las que quieras y descárgalas una por una o todas juntas en un ZIP.',
     ],
     faq: [
       ['¿Pierden calidad las imágenes?', 'No. Las fotos JPEG se copian byte por byte, idénticas a las originales, y las demás se guardan como PNG, que no pierde calidad.'],
-      ['¿Qué diferencia hay con "PDF a JPG"?', '"PDF a JPG" convierte cada página completa en una imagen. "Extraer imágenes" saca solo las fotos y gráficos que hay dentro, cada uno por separado y con su tamaño original.'],
-      ['¿Por qué no aparece nada en un PDF escaneado?', 'Porque en un escaneo cada página es una sola imagen grande; para eso usa "PDF a JPG". Si una imagen usa un formato poco común (JPEG 2000, fax o JBIG2), DocuSmart te lo avisa.'],
+      ['¿Qué diferencia hay con «PDF a JPG»?', '«PDF a JPG» convierte cada página completa en una imagen. «Extraer imágenes» saca solo las fotos y gráficos que hay dentro, cada uno por separado y con su tamaño original.'],
+      ['¿Por qué no aparece nada en un PDF escaneado?', 'Porque en un escaneo cada página es una sola imagen grande; para eso usa «PDF a JPG». Si una imagen usa un formato poco común (JPEG 2000, fax o JBIG2), DocuSmart te lo avisa.'],
       ['¿Mis archivos se suben a internet?', 'No. Todo se hace dentro de tu navegador.'],
     ],
   },
@@ -219,12 +219,12 @@ export const pages = [
     howTo: 'Cómo comparar dos PDF en 3 pasos',
     steps: [
       'Elige el PDF original y la nueva versión.',
-      'Pulsa "Comparar".',
+      'Elige cómo comparar (Texto o Visual) y pulsa «Comparar».',
       'Revisa cada cambio: en verde lo agregado y tachado en rojo lo quitado. Descarga el informe si lo necesitas.',
     ],
     faq: [
-      ['¿Qué tipo de cambios detecta?', 'Cambios en el texto: palabras, números o párrafos agregados, quitados o modificados. Si solo cambió el salto de línea o el espaciado, no lo cuenta como cambio. Los cambios en imágenes o en el diseño no se detectan.'],
-      ['¿Funciona con documentos escaneados?', 'Un escaneo es una imagen y no tiene texto para comparar. Pasa primero cada versión por la herramienta OCR y compara los PDF buscables que genera.'],
+      ['¿Qué tipo de cambios detecta?', 'En modo Texto, los cambios de palabras, números y párrafos; si solo cambió el salto de línea o el espaciado, no cuenta como cambio. En modo Visual (página por página), también imágenes, colores, firmas y diseño.'],
+      ['¿Funciona con documentos escaneados?', 'Sí, con el modo Visual, que compara cómo se ve cada página. El modo Texto necesita que el PDF tenga texto: si es un escaneo, pásalo antes por la herramienta OCR.'],
       ['¿Importa que las páginas no coincidan?', 'No. Se compara el documento completo, así que si un párrafo nuevo corre todo a la página siguiente, solo se marca ese párrafo. Cada cambio indica en qué página está en cada versión.'],
       ['¿Mis documentos se suben a internet?', 'No. La comparación se hace dentro de tu navegador.'],
     ],
@@ -243,7 +243,7 @@ export const pages = [
     steps: [
       'Elige el PDF.',
       'Busca una palabra o marca todos los correos o números largos; también puedes arrastrar sobre la página para tapar cualquier zona.',
-      'Revisa las páginas y pulsa "Censurar PDF".',
+      'Revisa las páginas y pulsa «Censurar PDF».',
     ],
     faq: [
       ['¿Por qué no basta con poner un recuadro negro?', 'Porque el texto sigue debajo: cualquiera puede copiarlo o quitar el recuadro. DocuSmart vuelve a dibujar cada página censurada como imagen, con las zonas en negro, y así el texto original desaparece del archivo.'],
@@ -266,12 +266,12 @@ export const pages = [
     steps: [
       'Elige el PDF que quieres firmar.',
       'Crea tu firma: dibújala, escribe tu nombre o sube una foto de tu firma en papel.',
-      'Arrástrala a su lugar, ajusta el tamaño (puedes repetirla en todas las páginas) y pulsa "Firmar PDF".',
+      'Arrástrala a su lugar, ajusta el tamaño (puedes repetirla en todas las páginas) y pulsa «Firmar PDF».',
     ],
     faq: [
-      ['¿Tiene validez legal?', 'Depende de cómo firmes. La imagen de tu firma es una firma electrónica simple, válida para la mayoría de trámites cotidianos. Si además marcas "Firmar también con mi certificado digital (.p12 o .pfx)", el PDF lleva una firma digital con tu certificado, que Adobe Acrobat y otros lectores verifican; su validez legal depende de la entidad que emitió el certificado.'],
-      ['¿Se guarda mi firma en algún lado?', 'No. La firma y el PDF se procesan dentro de tu navegador y no se suben a ningún servidor. Al cerrar la página, la firma se borra.'],
-      ['¿Puedo firmar varias páginas?', 'Sí. Agrega la firma en cada página que quieras, o usa "Repetir en todas las páginas" para poner tus iniciales en todo el documento.'],
+      ['¿Tiene validez legal?', 'Depende de cómo firmes. La imagen de tu firma es una firma electrónica simple, válida para la mayoría de trámites cotidianos. Si además marcas «Firmar también con mi certificado digital (.p12 o .pfx)», el PDF lleva una firma digital con tu certificado, que Adobe Acrobat y otros lectores verifican; su validez legal depende de la entidad que emitió el certificado.'],
+      ['¿Se guarda mi firma en algún lado?', 'No se sube a ningún servidor: la firma y el PDF se procesan en tu navegador. Si marcas «Recordar mi firma en este equipo», queda guardada solo en este navegador para la próxima vez; si no, se borra al cerrar la página.'],
+      ['¿Puedo firmar varias páginas?', 'Sí. Agrega la firma en cada página que quieras, o usa «Repetir en todas las páginas» para ponerla en todas; también puedes agregar tus iniciales con «Agregar iniciales».'],
       ['¿Cómo saco una buena foto de mi firma?', 'Firma con tinta oscura sobre papel blanco y toma la foto con buena luz y sin sombras. DocuSmart quita el fondo blanco automáticamente.'],
     ],
   },
@@ -288,13 +288,13 @@ export const pages = [
     howTo: 'Cómo recortar un PDF en 3 pasos',
     steps: [
       'Elige el PDF.',
-      'Arrastra los bordes del recuadro sobre la vista previa, o pulsa "Quitar márgenes en blanco".',
-      'Elige si se recortan todas las páginas o solo la actual y pulsa "Recortar PDF".',
+      'Arrastra los bordes del recuadro sobre la vista previa, o pulsa «Quitar márgenes en blanco».',
+      'Elige si se recortan todas las páginas o solo la actual y pulsa «Recortar PDF».',
     ],
     faq: [
       ['¿Se pierde calidad al recortar?', 'No. El recorte solo cambia la zona visible de cada página: el texto y las imágenes quedan iguales y el texto se puede seguir seleccionando.'],
-      ['¿Lo que recorto se borra del archivo?', 'No: queda oculto, pero sigue dentro del PDF. Si necesitas eliminar información sensible, recortar no basta; usa una herramienta de censura.'],
-      ['¿Puedo recortar solo una página?', 'Sí. Navega hasta la página, ajusta el recuadro y elige "Solo la página" antes de descargar.'],
+      ['¿Lo que recorto se borra del archivo?', 'No: queda oculto, pero sigue dentro del PDF. Si necesitas eliminar información sensible, recortar no basta; usa «Censurar PDF».'],
+      ['¿Puedo recortar solo una página?', 'Sí. Navega hasta la página, ajusta el recuadro y elige «Solo la página» antes de descargar.'],
       ['¿Mis archivos se suben a internet?', 'No. Todo se hace dentro de tu navegador, sin registro.'],
     ],
   },
@@ -310,11 +310,11 @@ export const pages = [
     short: 'Reduce el peso de un PDF',
     steps: [
       'Elige o arrastra el PDF.',
-      'Escoge el nivel: "Sin pérdida" conserva todo; "Media" y "Alta" reducen mucho más el peso de escaneos y fotos.',
-      'Pulsa "Comprimir PDF": verás cuánto se redujo y se descarga el archivo.',
+      'Escoge el nivel: «Sin pérdida» conserva todo; «Recomendada» comprime las fotos y deja el texto intacto; «Fuerte» y «Máxima» reducen mucho más el peso de escaneos y fotos.',
+      'Pulsa «Comprimir PDF»: verás cuánto se redujo y se descarga el archivo.',
     ],
     faq: [
-      ['¿Qué nivel de compresión elijo?', '"Sin pérdida" optimiza el archivo sin tocar la calidad y el texto sigue siendo seleccionable. Si el PDF es un escaneo o tiene muchas fotos, "Media" o "Alta" lo reducen mucho más, a cambio de que el texto quede como imagen.'],
+      ['¿Qué nivel de compresión elijo?', '«Sin pérdida» optimiza el archivo sin tocar la calidad y el texto sigue siendo seleccionable. «Recomendada» comprime las fotos y deja el texto seleccionable. Si el PDF es un escaneo o tiene muchas fotos, «Fuerte» o «Máxima» lo reducen mucho más, a cambio de que el texto quede como imagen.'],
       ['¿Mi PDF se sube a internet?', 'No. La compresión se hace dentro de tu navegador: el archivo nunca sale de tu equipo.'],
       ['¿Por qué a veces no se reduce?', 'Algunos PDF ya vienen optimizados. En ese caso DocuSmart te avisa y no descarga un archivo igual o más pesado.'],
       ['¿Hay límite de tamaño?', 'No hay un límite fijo; depende de la memoria de tu equipo. Los PDF muy grandes pueden tardar un poco más.'],
@@ -333,7 +333,7 @@ export const pages = [
     steps: [
       'Elige el PDF que quieres proteger.',
       'Escribe la contraseña dos veces y marca si quieres permitir imprimir, copiar o modificar.',
-      'Pulsa "Proteger PDF" y se descarga el documento cifrado.',
+      'Pulsa «Proteger PDF» y se descarga el documento cifrado.',
     ],
     faq: [
       ['¿Qué tan seguro es?', 'Usa cifrado AES-256, el estándar más fuerte de los PDF. Lo abren Adobe Acrobat, Chrome, Edge y la app de DocuSmart.'],
@@ -347,14 +347,14 @@ export const pages = [
     tool: { kind: 'pdf', id: 'desbloquear' },
     title: 'Desbloquear PDF: quitar contraseña gratis | DocuSmart',
     description:
-      'Quita la contraseña o las restricciones de impresión y copia de un PDF del que conoces la clave. Gratis, sin registro y sin subir el archivo.',
+      'Quita la contraseña o las restricciones de impresión y copia de un PDF del que conoces la contraseña. Gratis, sin registro y sin subir el archivo.',
     h1: 'Desbloquear PDF',
     lead: 'Quita la contraseña de un PDF tuyo para no tener que escribirla cada vez, o elimina las restricciones de imprimir y copiar.',
     short: 'Quita la contraseña de un PDF',
     steps: [
       'Elige el PDF protegido.',
-      'Escribe su contraseña. Si abre sin contraseña pero no deja imprimir o copiar, déjala vacía.',
-      'Pulsa "Desbloquear PDF" y se descarga una copia sin contraseña.',
+      'Si el PDF pide contraseña, escríbela. Si solo tiene restricciones de imprimir o copiar, no hace falta.',
+      'Pulsa «Desbloquear PDF» y se descarga una copia sin contraseña.',
     ],
     faq: [
       ['¿Puede abrir un PDF sin saber la contraseña?', 'No. Para quitar la contraseña de apertura necesitas conocerla. Lo que sí se puede quitar sin contraseña son las restricciones de impresión y copia.'],
@@ -374,12 +374,12 @@ export const pages = [
     short: 'Recupera PDF que no abren',
     steps: [
       'Elige el PDF dañado.',
-      'Pulsa "Reparar PDF".',
+      'Pulsa «Reparar PDF».',
       'Se descarga una copia reconstruida y te contamos si se encontraron problemas.',
     ],
     faq: [
       ['¿Qué tipo de daños puede reparar?', 'Sobre todo problemas de estructura: la tabla interna de referencias perdida o corrida, o el final del archivo dañado. Si faltan partes del contenido (por ejemplo, una descarga que se cortó a la mitad), puede que no se recupere.'],
-      ['¿Funciona con PDF con contraseña?', 'Primero quítale la contraseña con "Desbloquear PDF" y luego repáralo.'],
+      ['¿Funciona con PDF con contraseña?', 'Primero quítale la contraseña con «Desbloquear PDF» y luego repáralo.'],
       ['¿Se sube el archivo?', 'No. La reparación ocurre en tu navegador.'],
     ],
   },
@@ -395,7 +395,7 @@ export const pages = [
     lead: 'Comprueba que un documento no fue modificado: calcula su huella digital, verifícala contra la que te dieron o compara dos archivos, sin que salgan de tu equipo.',
     short: 'Huella digital de archivos',
     steps: [
-      'Elige "Calcular", "Verificar" o "Comparar" y agrega el archivo (cualquier tipo: PDF, fotos, ZIP…).',
+      'Elige «Calcular», «Verificar» o «Comparar» y agrega el archivo (cualquier tipo: PDF, fotos, ZIP…).',
       'Escoge el algoritmo (SHA-256 recomendado) o pega el hash que te dieron; DocuSmart reconoce si es SHA-256, SHA-512, SHA-1 o MD5.',
       'Copia el hash, descarga la lista o un certificado de integridad en PDF, o mira si coincide.',
     ],
@@ -416,15 +416,15 @@ export const pages = [
       'Convierte un PDF al formato de archivo PDF/A-2b que piden entidades públicas, juzgados y universidades: fuentes y colores incluidos. Gratis, sin registro y sin subir el archivo.',
     h1: 'PDF a PDF/A',
     lead: 'Pasa tus documentos al formato estándar de archivo para que se vean igual dentro de muchos años, sin depender de fuentes ni programas externos.',
-    short: 'Formato de archivo a largo plazo',
+    short: 'Para archivar documentos a largo plazo',
     steps: [
       'Elige el PDF.',
-      'Pulsa "Convertir a PDF/A".',
+      'Pulsa «Convertir a PDF/A».',
       'Se descarga el PDF/A y te contamos qué se ajustó para cumplir la norma.',
     ],
     faq: [
       ['¿Qué es PDF/A?', 'Es la versión de PDF pensada para archivar (norma ISO 19005): el archivo lleva dentro sus fuentes, su perfil de color y sus metadatos, y no puede depender de nada externo. Lo piden muchos trámites con entidades públicas, juzgados y universidades.'],
-      ['¿Qué nivel de PDF/A crea?', 'PDF/A-2b, el nivel más usado: garantiza que el documento se vea igual en el futuro. Lo validamos con veraPDF, el validador de referencia de la PDF Association. También puedes elegir PDF/A-1b (la más antigua, para sistemas que solo aceptan esa) o PDF/A-3b (conserva los adjuntos, como el XML de una factura electrónica).'],
+      ['¿Qué nivel de PDF/A crea?', 'PDF/A-2b, el nivel más usado: garantiza que el documento se vea igual en el futuro. Lo validamos con veraPDF, el validador de referencia de la PDF Association. También puedes elegir PDF/A-1b (el más antiguo, para sistemas que solo aceptan ese) o PDF/A-3b (conserva los adjuntos, como el XML de una factura electrónica).'],
       ['¿Cambia algo de mi documento?', 'Se incluyen las fuentes que faltaban y se quitan cosas que la norma no permite, como scripts, adjuntos o sonidos. Si una página usa colores de imprenta (CMYK) o fuentes que no vienen en el archivo, esa página se guarda como imagen.'],
       ['¿Se sube el archivo?', 'No. La conversión ocurre en tu navegador.'],
     ],
@@ -442,8 +442,8 @@ export const pages = [
     howTo: 'Cómo comprimir imágenes en 3 pasos',
     steps: [
       'Elige una o varias imágenes (JPG, PNG, WebP, GIF o BMP).',
-      'Escoge el nivel: baja, recomendada o máxima.',
-      'Pulsa "Comprimir" y descarga cada imagen o todas en un ZIP; verás cuánto peso ahorraste.',
+      'Escoge el nivel: ligera, recomendada o máxima.',
+      'Pulsa «Comprimir» y descarga cada imagen o todas en un ZIP; verás cuánto peso ahorraste.',
     ],
     faq: [
       ['¿Cuánto se reduce el peso?', 'Depende de la foto: con el nivel recomendado, una foto de celular suele bajar entre 60 % y 90 %. Si una imagen ya estaba optimizada y no se puede reducir, DocuSmart te devuelve la original.'],
@@ -456,22 +456,22 @@ export const pages = [
     slug: 'redimensionar-imagen',
     category: 'imagen',
     tool: { kind: 'img', id: 'redimensionar' },
-    title: 'Redimensionar imagen online gratis, en pixeles o porcentaje | DocuSmart',
+    title: 'Redimensionar imagen online gratis, en píxeles o porcentaje | DocuSmart',
     description:
-      'Cambia el tamaño de una o varias imágenes a los pixeles exactos o a un porcentaje, conservando la proporción. Gratis y sin subir las fotos.',
+      'Cambia el tamaño de una o varias imágenes a los píxeles exactos o a un porcentaje, conservando la proporción. Gratis y sin subir las fotos.',
     h1: 'Redimensionar imagen',
     lead: 'Ajusta tus fotos al tamaño que pide un formulario, una red social o tu página web, de una en una o todas a la vez.',
     short: 'Cambia el tamaño de fotos',
     howTo: 'Cómo redimensionar imágenes en 3 pasos',
     steps: [
       'Elige una o varias imágenes.',
-      'Escoge un porcentaje o escribe el ancho y el alto en pixeles (con o sin conservar la proporción).',
-      'Pulsa "Redimensionar" y descarga el resultado.',
+      'Escoge un porcentaje o escribe el ancho y el alto en píxeles (con o sin conservar la proporción).',
+      'Pulsa «Redimensionar» y descarga el resultado.',
     ],
     faq: [
-      ['¿Se deforma la imagen?', 'No, si dejas marcado "Conservar la proporción": basta con escribir el ancho o el alto y el otro lado se calcula solo.'],
-      ['¿Puedo agrandar una imagen?', 'Sí, hasta el 200 % o el tamaño en pixeles que indiques, aunque agrandar no agrega detalle: la foto se verá más suave.'],
-      ['¿En qué formato se guarda?', 'En el mismo de la original si es JPG, PNG o WebP; los demás formatos se guardan como PNG.'],
+      ['¿Se deforma la imagen?', 'No, si dejas marcado «Conservar la proporción»: basta con escribir el ancho o el alto y el otro lado se calcula solo.'],
+      ['¿Puedo agrandar una imagen?', 'Sí, hasta el 200 % o el tamaño en píxeles que indiques, aunque agrandar no agrega detalle: la foto se verá más suave.'],
+      ['¿En qué formato se guarda?', 'En el mismo de la original si es JPG, PNG o WebP. Las fotos HEIC del iPhone salen en JPG y los demás formatos, en PNG.'],
       ['¿Mis fotos se suben a internet?', 'No. Todo se hace dentro de tu navegador.'],
     ],
   },
@@ -488,8 +488,8 @@ export const pages = [
     howTo: 'Cómo recortar una imagen en 3 pasos',
     steps: [
       'Elige la imagen.',
-      'Escoge una proporción (o "Libre") y ajusta el recuadro arrastrando sus bordes, esquinas o el recuadro entero.',
-      'Pulsa "Recortar imagen".',
+      'Escoge una proporción (o «Libre») y ajusta el recuadro arrastrando sus bordes, esquinas o el recuadro entero.',
+      'Pulsa «Recortar imagen».',
     ],
     faq: [
       ['¿Qué proporción uso para una foto de perfil?', '1:1 (cuadrada). Para portadas y videos, 16:9; para historias, 9:16; y para fotos impresas, 4:3 o 3:4.'],
@@ -511,7 +511,7 @@ export const pages = [
     steps: [
       'Elige una o varias imágenes.',
       'Gira a la izquierda o a la derecha, o voltea en horizontal (espejo) o vertical, mirando la vista previa.',
-      'Pulsa "Aplicar giro" y descarga el resultado.',
+      'Pulsa «Aplicar rotación» y descarga el resultado.',
     ],
     faq: [
       ['¿Por qué mi foto se ve girada en algunos programas?', 'Muchas cámaras guardan la orientación como un dato aparte (EXIF) que no todos los programas leen. DocuSmart aplica ese dato y guarda la foto ya derecha, sin depender de él.'],
@@ -533,12 +533,12 @@ export const pages = [
     steps: [
       'Elige una o varias fotos (JPG, PNG o WebP).',
       'Escoge el fondo: transparente, blanco o del color que quieras.',
-      'Pulsa "Quitar fondo" y descarga el PNG; con varias fotos, todas juntas en un ZIP.',
+      'Pulsa «Quitar fondo» y descarga el PNG; con varias fotos, todas juntas en un ZIP.',
     ],
     faq: [
       ['¿Mis fotos se suben a internet?', 'No. La IA corre dentro de tu navegador: tus fotos nunca salen de tu equipo. Solo la primera vez se descarga el modelo de IA desde docusmart.online y queda guardado para las próximas veces.'],
       ['¿Con qué fotos funciona mejor?', 'Con un sujeto claro: una persona, un producto, un animal o un objeto que se distinga del fondo. Fondos muy parecidos al sujeto o cabello muy fino pueden quedar menos precisos.'],
-      ['¿Puedo poner un fondo blanco para un documento?', 'Sí. Elige "Blanco" para fotos de documentos o tiendas en línea, o cualquier otro color.'],
+      ['¿Puedo poner un fondo blanco para un documento?', 'Sí. Elige «Blanco» para fotos de documentos o tiendas en línea, o cualquier otro color.'],
       ['¿Por qué tarda la primera vez?', 'Porque descarga el modelo de IA (unos 90 MB). Después queda guardado en tu navegador y cada foto tarda solo unos segundos, según tu equipo.'],
       ['¿Es gratis? ¿Pone marca de agua?', 'Es gratis, sin registro, sin límite de fotos y sin marca de agua. El resultado conserva la resolución de tu foto.'],
     ],
@@ -557,12 +557,12 @@ export const pages = [
     steps: [
       'Elige una foto de frente, con buena luz (sirve una del celular).',
       'Escoge la medida (3,5 × 4,5 cm, 2 × 2 in, 3 × 4 cm…), encuadra la cara y elige el fondo: blanco, de color o el original.',
-      'Pulsa "Crear foto" y descarga la foto sola o la hoja de 10 × 15 cm con varias copias para imprimir.',
+      'Pulsa «Crear foto» y descarga la foto sola o la hoja de 10 × 15 cm con varias copias para imprimir.',
     ],
     faq: [
-      ['¿Qué medida necesito?', 'Depende del documento y del país: 3,5 × 4,5 cm es la más usada para pasaportes y visas (Unión Europea, Schengen y gran parte de América Latina); la visa y el pasaporte de Estados Unidos piden 2 × 2 pulgadas (5 × 5 cm), y muchas cédulas y carnés usan 3 × 4 cm. Si te piden otra, escríbela en "Otra medida". Revisa siempre los requisitos de la entidad.'],
-      ['¿Cómo se pone el fondo blanco?', 'Elige "Blanco" y la IA separa a la persona del fondo dentro de tu navegador. Solo la primera vez se descarga el modelo de IA (unos 90 MB) y queda guardado. Si tu foto ya tiene fondo blanco, elige "Original" y no se descarga nada.'],
-      ['¿Sale del tamaño correcto al imprimir?', 'Sí. La foto se guarda en JPG a 300 ppp, con la resolución marcada en el archivo, así que se imprime a la medida exacta. Con "Hoja 10 × 15 cm" obtienes varias copias con una línea suave para recortar, lista para cualquier laboratorio o impresora de fotos.'],
+      ['¿Qué medida necesito?', 'Depende del documento y del país: 3,5 × 4,5 cm es la más usada para pasaportes y visas (Unión Europea, Schengen y gran parte de América Latina); la visa y el pasaporte de Estados Unidos piden 2 × 2 pulgadas (5 × 5 cm), y muchas cédulas y carnés usan 3 × 4 cm. Si te piden otra, escríbela en «Otra medida». Revisa siempre los requisitos de la entidad.'],
+      ['¿Cómo se pone el fondo blanco?', 'Elige «Blanco» y la IA separa a la persona del fondo dentro de tu navegador. Solo la primera vez se descarga el modelo de IA (unos 90 MB) y queda guardado. Si tu foto ya tiene fondo blanco, elige «Original» y no se descarga nada.'],
+      ['¿Sale del tamaño correcto al imprimir?', 'Sí. La foto se guarda en JPG a 300 ppp, con la resolución marcada en el archivo, así que se imprime a la medida exacta. Con «Hoja 10 × 15 cm» obtienes varias copias con una línea suave para recortar, lista para cualquier laboratorio o impresora de fotos.'],
       ['¿Mis fotos se suben a internet?', 'No. Todo, incluida la IA del fondo, se hace dentro de tu navegador: tu foto nunca sale de tu equipo.'],
       ['¿Es gratis? ¿Pone marca de agua?', 'Es gratis, sin registro y sin marca de agua.'],
     ],
@@ -581,10 +581,10 @@ export const pages = [
     steps: [
       'Elige una o varias imágenes (JPG, PNG, WebP o HEIC).',
       'Escribe el texto o elige tu logo, y ajusta la posición, el tamaño y la opacidad mirando la vista previa.',
-      'Pulsa "Aplicar marca de agua" y descarga el resultado; con varias imágenes, todas juntas en un ZIP.',
+      'Pulsa «Aplicar marca de agua» y descarga el resultado; con varias imágenes, todas juntas en un ZIP.',
     ],
     faq: [
-      ['¿Puedo usar mi logo?', 'Sí. Elige "Logo" y sube tu imagen; un PNG con fondo transparente queda mejor. Puedes ponerlo en una esquina, en el centro o repetido en mosaico.'],
+      ['¿Puedo usar mi logo?', 'Sí. Elige «Logo» y sube tu imagen; un PNG con fondo transparente queda mejor. Puedes ponerlo en una esquina, en el centro o repetido en mosaico.'],
       ['¿Qué es la marca en mosaico?', 'Es el texto o el logo repetido en diagonal sobre toda la foto. Cuesta mucho más quitarlo que una marca en una esquina, por eso se usa en fotos de productos, inmuebles o documentos.'],
       ['¿Se aplica igual a muchas fotos?', 'Sí. La marca se calcula según el ancho de cada imagen, así que se ve igual en fotos grandes y pequeñas, verticales u horizontales. Se descargan todas juntas en un ZIP.'],
       ['¿Pierde calidad la foto?', 'No se reduce: la imagen conserva su tamaño y su formato (JPG, PNG o WebP; las HEIC del iPhone se guardan en JPG). Además se quitan los datos ocultos de la foto (EXIF), como la ubicación GPS.'],
@@ -604,13 +604,13 @@ export const pages = [
     short: "Brillo, contraste, color y enderezar",
     steps: [
       "Elige una o varias imágenes (JPG, PNG, WebP o HEIC).",
-      "Mueve el brillo, el contraste, la saturación o el ángulo, o marca \"Blanco y negro\", mirando la vista previa.",
-      "Pulsa \"Aplicar ajustes\" y descarga el resultado; con varias imágenes, todas juntas en un ZIP.",
+      "Mueve el brillo, el contraste, la saturación o el ángulo, o marca «Blanco y negro», mirando la vista previa.",
+      "Pulsa «Aplicar ajustes» y descarga el resultado; con varias imágenes, todas juntas en un ZIP.",
     ],
     faq: [
-      ["¿Cómo aclaro una foto oscura?", "Sube el brillo y, si se ve apagada, un poco el contraste. Con \"Comparar con la original\" ves el antes y el después en la misma vista previa."],
+      ["¿Cómo aclaro una foto oscura?", "Sube el brillo y, si se ve apagada, un poco el contraste. Con «Comparar con la original» ves el antes y el después en la misma vista previa."],
       ["¿Para qué sirve enderezar?", "Para corregir fotos torcidas, como un horizonte inclinado o un documento fotografiado de lado. La foto se gira hasta 15° y se recorta un poco para que no queden esquinas vacías."],
-      ["¿Puedo pasar varias fotos a blanco y negro?", "Sí. Elige todas, marca \"Blanco y negro\" y se convierten con los mismos ajustes; se descargan juntas en un ZIP."],
+      ["¿Puedo pasar varias fotos a blanco y negro?", "Sí. Elige todas, marca «Blanco y negro» y se convierten con los mismos ajustes; se descargan juntas en un ZIP."],
       ["¿Pierde calidad la foto?", "Conserva su tamaño y su formato (JPG, PNG o WebP; las HEIC del iPhone se guardan en JPG). Solo al enderezar se recortan un poco los bordes. Además se quitan los datos ocultos de la foto (EXIF), como la ubicación GPS."],
       ["¿Mis fotos se suben a internet?", "No. Los ajustes se hacen dentro de tu navegador: tus fotos nunca salen de tu equipo."],
     ],
@@ -629,7 +629,7 @@ export const pages = [
     steps: [
       "Elige el tipo de documento y escribe tus datos y los del cliente (los tuyos se pueden recordar para la próxima vez).",
       "Agrega los conceptos con su cantidad y valor; si aplica, pon el IVA o la retención. Los totales y el valor en letras se calculan solos.",
-      "Agrega tu firma, pulsa \"Crear PDF\" y descárgalo o compártelo.",
+      "Agrega tu firma, pulsa «Crear PDF» y descárgalo o compártelo.",
     ],
     faq: [
       ["¿Qué es una cuenta de cobro?", "Es el documento con el que una persona que no factura (por ejemplo, un independiente o contratista) cobra un trabajo o servicio: indica quién debe, a quién, cuánto y por qué concepto, con fecha y firma."],
@@ -653,13 +653,13 @@ export const pages = [
     steps: [
       "Elige la plantilla clásica (ATS) o con foto y escribe tus datos personales y tu perfil.",
       "Agrega tu experiencia, estudios, habilidades, idiomas, cursos y referencias; ordénalos con las flechas.",
-      "Pulsa \"Crear PDF\" o \"Crear Word (.docx)\" y descárgala. Guarda el borrador para editarla después.",
+      "Pulsa «Crear PDF» o «Crear Word (.docx)» y descárgala. Guarda el borrador para editarla después.",
     ],
     faq: [
       ["¿Qué es una hoja de vida compatible con ATS?", "Muchas empresas y portales de empleo usan programas (ATS) que leen las hojas de vida antes que una persona. La plantilla clásica usa una sola columna, títulos estándar y texto real, sin tablas ni imágenes, para que esos programas la lean bien."],
-      ["¿Pongo foto en mi hoja de vida?", "En muchos países de Latinoamérica se acostumbra; en portales de empleo y en otros países se recomienda no ponerla. Por eso hay dos plantillas: elige \"Con foto\" solo si la empresa la pide."],
-      ["¿Puedo editarla en Word?", "Sí. Con \"Crear Word (.docx)\" obtienes un archivo que se abre y se edita en Word, Google Docs o LibreOffice, con títulos y viñetas reales."],
-      ["¿Cómo sigo editándola otro día?", "Pulsa \"Guardar borrador\": se descarga un archivo .json con tu hoja de vida. Otro día, \"Abrir borrador\" la carga de nuevo para seguir editando."],
+      ["¿Pongo foto en mi hoja de vida?", "En muchos países de Latinoamérica se acostumbra; en portales de empleo y en otros países se recomienda no ponerla. Por eso hay dos plantillas: elige «Con foto» solo si la empresa la pide."],
+      ["¿Puedo editarla en Word?", "Sí. Con «Crear Word (.docx)» obtienes un archivo que se abre y se edita en Word, Google Docs o LibreOffice, con títulos y viñetas reales."],
+      ["¿Cómo sigo editándola otro día?", "Pulsa «Guardar borrador»: se descarga un archivo .json con tu hoja de vida. Otro día, «Abrir borrador» la carga de nuevo para seguir editando."],
       ["¿Mis datos se suben a internet?", "No. Todo se hace en tu navegador: tu hoja de vida, tu foto y tus datos nunca salen de tu equipo, y no se guardan en ningún servidor."],
     ],
   },
@@ -673,7 +673,7 @@ export const pages = [
     howTo: "Cómo pasar un video a MP3 en 3 pasos",
     lead: "Guarda la canción, la clase o la nota de voz de un video como MP3, directamente en tu navegador y sin que el archivo salga de tu equipo.",
     short: "El audio de tu video en MP3",
-    steps: ["Elige el video (MP4, MOV o WebM) o el audio que quieres convertir.", "Elige el formato (MP3, M4A, WAV u OGG) y la calidad.", "Pulsa \"Extraer audio\" y descarga el archivo o compártelo."],
+    steps: ["Elige el video (MP4, MOV o WebM) o el audio que quieres convertir.", "Elige el formato (MP3, M4A, WAV u OGG) y la calidad.", "Pulsa «Extraer audio» y descarga el archivo o compártelo."],
     faq: [
       ["¿Qué formato me conviene?", "MP3 se reproduce en cualquier equipo. M4A suena un poco mejor con el mismo peso y es el de los iPhone. WAV no pierde calidad pero pesa mucho más, y OGG es un formato libre que usan la web y Android."],
       ["¿También convierte audios?", "Sí. Puedes elegir un audio (por ejemplo un M4A, un WAV o una nota de voz OGG) y pasarlo a MP3 o a cualquiera de los otros formatos."],
@@ -691,7 +691,7 @@ export const pages = [
     howTo: "Cómo convertir un video en 3 pasos",
     lead: "Convierte un video del iPhone (MOV) o de la web (WebM) a MP4 para abrirlo en cualquier lado, sin instalar programas y sin subirlo.",
     short: "Tu video en MP4 o WebM",
-    steps: ["Elige el video que quieres convertir.", "Elige MP4 o WebM y, si quieres, marca \"Quitar el sonido\".", "Pulsa \"Convertir video\" y descarga el resultado."],
+    steps: ["Elige el video que quieres convertir.", "Elige MP4 o WebM y, si quieres, marca «Quitar el sonido».", "Pulsa «Convertir video» y descarga el resultado."],
     faq: [
       ["¿MP4 o WebM?", "MP4 (H.264) se abre en cualquier celular, computador, televisor o red social: es la opción segura. WebM es el formato abierto de la web y suele pesar menos, pero algunos equipos no lo reproducen."],
       ["¿Pierde calidad?", "Si el video ya usa un códec compatible con el formato elegido (por ejemplo, un MOV del iPhone en H.264 a MP4), se copia sin recomprimir, en segundos y sin perder nada. Si no, se recodifica con buena calidad."],
@@ -709,10 +709,10 @@ export const pages = [
     howTo: "Cómo recortar un video o un audio en 3 pasos",
     lead: "Quédate solo con la parte que te sirve de un video, una canción o una nota de voz, sin instalar nada y sin subir el archivo.",
     short: "Corta el inicio y el final",
-    steps: ["Elige el video o el audio que quieres recortar.", "Escribe el inicio y el final, o reproduce el archivo y usa \"Marcar inicio aquí\" y \"Marcar final aquí\".", "Pulsa \"Recortar\" y descarga el archivo recortado."],
+    steps: ["Elige el video o el audio que quieres recortar.", "Escribe el inicio y el final, o reproduce el archivo y usa «Marcar inicio aquí» y «Marcar final aquí».", "Pulsa «Recortar» y descarga el archivo recortado."],
     faq: [
       ["¿En qué formato queda?", "En el mismo del original cuando se puede (un MP4 queda en MP4, un MP3 en MP3), así se copia sin recomprimir y no pierde calidad."],
-      ["¿Qué tan preciso es el corte?", "Puedes escribir los tiempos con décimas de segundo, por ejemplo 1:23.5. El corte respeta esos tiempos exactos."],
+      ["¿Qué tan preciso es el corte?", "Puedes escribir los tiempos con décimas de segundo, por ejemplo 1:23,5. El corte respeta esos tiempos exactos."],
       ["¿Puedo recortar notas de voz?", "Sí. Sirve con notas de voz y audios en MP3, M4A, OGG o WAV, además de videos."],
       ["¿Mis archivos se suben a internet?", "No. El recorte se hace en tu navegador: tus videos y audios nunca salen de tu dispositivo."],
     ],
@@ -727,10 +727,10 @@ export const pages = [
     howTo: "Cómo comprimir un video en 3 pasos",
     lead: "Haz más liviano un video para enviarlo por WhatsApp o correo, o para subirlo a un formulario con límite de tamaño, sin que salga de tu equipo.",
     short: "Videos más livianos, en MP4",
-    steps: ["Elige el video que quieres comprimir.", "Elige la compresión (ligera, recomendada o fuerte) y el tamaño máximo.", "Pulsa \"Comprimir video\" y descarga el MP4 más liviano."],
+    steps: ["Elige el video que quieres comprimir.", "Elige la compresión (ligera, recomendada o máxima) y el tamaño máximo.", "Pulsa «Comprimir video» y descarga el MP4 más liviano."],
     faq: [
       ["¿Cuánto se reduce?", "Depende del video. Un video grabado con el celular en 1080p suele bajar entre un 50 % y un 90 % con la compresión recomendada a 720p. Al final ves el peso antes y después."],
-      ["¿Qué tamaño elijo?", "720p se ve bien en un celular y pesa mucho menos que 1080p. 480p es para que pese lo mínimo. Si eliges Igual al original, solo se ajusta la calidad."],
+      ["¿Qué tamaño elijo?", "720p se ve bien en un celular y pesa mucho menos que 1080p. 480p es para que pese lo mínimo. Si eliges «Igual al original», solo se ajusta la calidad."],
       ["¿Y si el video ya estaba comprimido?", "Si la versión nueva no pesa menos, te dejamos el original, para que nunca termines con un archivo más pesado."],
       ["¿Mis videos se suben a internet?", "No. La compresión se hace en tu navegador, con la aceleración por hardware de tu equipo cuando está disponible: el video nunca sale de tu dispositivo."],
     ],
@@ -745,7 +745,7 @@ export const pages = [
     howTo: "Cómo quitar los metadatos en 3 pasos",
     lead: "Una foto puede decir dónde vives y un PDF quién lo escribió. Mira qué datos ocultos traen tus archivos y bórralos antes de compartirlos, sin que salgan de tu equipo.",
     short: "Borra los datos ocultos antes de compartir",
-    steps: ["Elige una o varias fotos (JPG, PNG, WebP, HEIC o TIFF) o documentos (PDF, Word, Excel o PowerPoint).", "Revisa los datos ocultos que encontramos: ubicación GPS, cámara, autor, programa y fechas.", "Pulsa \"Quitar metadatos\" y descarga los archivos limpios (si son varios, en un ZIP)."],
+    steps: ["Elige una o varias fotos (JPG, PNG, WebP, HEIC o TIFF) o documentos (PDF, Word, Excel o PowerPoint).", "Revisa los datos ocultos que encontramos: ubicación GPS, cámara, autor, programa y fechas.", "Pulsa «Quitar metadatos» y descarga los archivos limpios (si son varios, en un ZIP)."],
     faq: [
       ["¿Qué son los metadatos?", "Son datos que se guardan dentro del archivo sin que se vean: en una foto, la cámara, la fecha y muchas veces la ubicación GPS exacta; en un PDF o un Word, el nombre del autor, la empresa, el programa y las fechas de creación y modificación."],
       ["¿La foto pierde calidad?", "No. Solo se quitan los bloques de datos; la imagen se copia tal cual, sin volver a comprimirla. Se conservan el perfil de color y la orientación, para que se vea igual que antes."],
@@ -765,7 +765,7 @@ export const pages = [
     howTo: "Cómo pasar una imagen a texto en 3 pasos",
     lead: "Copia el texto de una foto de un documento, una captura de pantalla o un cartel en segundos, sin escribirlo a mano y sin que la imagen salga de tu equipo.",
     short: "Copia el texto de cualquier foto",
-    steps: ["Elige una o varias imágenes (JPG, PNG, WebP o HEIC) o pega una captura con Ctrl+V.", "Elige el idioma del texto y pulsa \"Reconocer texto\".", "Revisa y corrige el texto; luego pulsa \"Copiar\" o descárgalo en .txt o Word."],
+    steps: ["Elige una o varias imágenes (JPG, PNG, WebP o HEIC) o pega una captura con Ctrl+V.", "Elige el idioma del texto y pulsa «Reconocer texto».", "Revisa y corrige el texto; luego pulsa «Copiar» o descárgalo en .txt o Word."],
     faq: [
       ["¿Qué tan preciso es?", "Con fotos nítidas, derechas y bien iluminadas, el reconocimiento es muy bueno. Si la foto está borrosa o torcida, la herramienta te avisa de la calidad baja y puedes corregir el texto antes de copiarlo."],
       ["¿Reconoce letra a mano?", "Funciona con texto impreso o de pantalla. La letra manuscrita casi nunca se reconoce bien."],
@@ -779,15 +779,15 @@ export const pages = [
     category: 'qr',
     tool: { kind: 'qr', id: 'leer' },
     title: "Leer código QR online gratis con la cámara o una imagen | DocuSmart",
-    description: "Escanea un código QR con la cámara o desde una foto o captura: abre enlaces, copia textos, guarda contactos y ve la clave del Wi-Fi. Gratis y sin apps.",
+    description: "Escanea un código QR con la cámara o desde una foto o captura: abre enlaces, copia textos, guarda contactos y ve la contraseña del Wi-Fi. Gratis y sin apps.",
     h1: "Leer código QR",
     howTo: "Cómo leer un código QR en 3 pasos",
     lead: "Lee cualquier código QR desde el navegador, con la cámara del celular o del computador, o desde una foto o una captura de pantalla, sin instalar ninguna aplicación.",
     short: "Escanea un QR con la cámara o una foto",
-    steps: ["Pulsa \"Abrir cámara\" y apunta al código, o cambia a \"Desde imagen\" para usar una foto o una captura.", "El código se lee solo: verás su contenido y qué tipo de dato es (enlace, texto, Wi-Fi, contacto, correo o teléfono).", "Abre el enlace, copia el texto, guarda el contacto o copia la clave del Wi-Fi."],
+    steps: ["Pulsa «Abrir cámara» y apunta al código, o cambia a «Desde imagen» para usar una foto o una captura.", "El código se lee solo: verás su contenido y qué tipo de dato es (enlace, texto, Wi-Fi, contacto, correo o teléfono).", "Abre el enlace, copia el texto, guarda el contacto o copia la contraseña del Wi-Fi."],
     faq: [
       ["¿Necesito instalar una aplicación?", "No. Funciona en el navegador del celular o del computador. La primera vez el navegador te pide permiso para usar la cámara."],
-      ["¿Puedo leer un QR que está en una foto o en una captura?", "Sí. Elige \"Desde imagen\" y escoge la foto, o pega la captura con Ctrl+V. Sirve para los QR que te mandan por chat o que aparecen en tu propia pantalla."],
+      ["¿Puedo leer un QR que está en una foto o en una captura?", "Sí. Elige «Desde imagen» y escoge la foto, o pega la captura con Ctrl+V. Sirve para los QR que te mandan por chat o que aparecen en tu propia pantalla."],
       ["¿Es seguro abrir el enlace de un QR?", "Antes de abrir un enlace te mostramos a qué sitio lleva, para que revises que sea el que esperas. Un QR puede llevar a cualquier página, así que desconfía de los que te piden datos o pagos."],
       ["¿Lee los QR protegidos con contraseña?", "Sí. Si el código fue creado con DocuSmart y tiene contraseña, te la pide para mostrar el contenido."],
       ["¿Se envía la imagen a algún servidor?", "No. El código se lee en tu navegador: ni la imagen de la cámara ni tus fotos salen de tu dispositivo."],
@@ -822,12 +822,12 @@ export const pages = [
     howTo: "Cómo comparar dos textos en 3 pasos",
     lead: "Encuentra qué cambió entre dos versiones de un contrato, un trabajo o un correo, con lo agregado y lo borrado marcado en su lugar, sin que tus textos salgan de tu equipo.",
     short: "Lo agregado y lo borrado, marcado",
-    steps: ["Pega el texto original a la izquierda y el modificado a la derecha (o abre dos archivos .txt).", "Elige comparar por palabras o por líneas y, si quieres, ignorar mayúsculas o espacios.", "Pulsa \"Comparar textos\": lo borrado aparece tachado en rojo y lo agregado, en verde."],
+    steps: ["Pega el texto original a la izquierda y el modificado a la derecha (o abre los archivos: .txt, Word o PDF con texto).", "Elige comparar por palabras o por líneas y, si quieres, ignorar mayúsculas o espacios.", "Pulsa «Comparar textos»: lo borrado aparece tachado en rojo y lo agregado, en verde."],
     faq: [
       ["¿Por palabras o por líneas?", "Por palabras muestra exactamente qué palabras cambiaron dentro de una frase; es lo mejor para textos y documentos. Por líneas sirve para listas, datos o código."],
       ["¿Qué significa el porcentaje de parecido?", "Es la proporción de palabras que los dos textos tienen en común. 100 % es idéntico; cuanto más bajo, más cambios hay."],
-      ["¿Puedo comparar PDF o Word?", "Para PDF usa Comparar PDF, que lee el texto de los dos archivos. Desde Word puedes copiar el texto y pegarlo aquí."],
-      ["¿Puedo guardar las diferencias?", "Sí. \"Copiar diferencias\" copia el resultado con lo borrado entre [- -] y lo agregado entre {+ +}, para pegarlo en un correo o un documento."],
+      ["¿Puedo comparar PDF o Word?", "Sí: con «Abrir archivo» cargas un Word (.docx) o un PDF con texto en cada lado. Para PDF también tienes Comparar PDF, que te dice en qué página está cada cambio."],
+      ["¿Puedo guardar las diferencias?", "Sí. «Copiar diferencias» copia el resultado con lo borrado entre [- -] y lo agregado entre {+ +}, para pegarlo en un correo o un documento."],
       ["¿Mis textos se envían a algún servidor?", "No. La comparación se hace en tu navegador: los textos nunca salen de tu dispositivo."],
     ],
   },
@@ -842,7 +842,7 @@ export const pages = [
     howTo: "Cómo crear una contraseña segura en 3 pasos",
     lead: "Crea una contraseña fuerte y aleatoria para cada cuenta en un clic, con el generador criptográfico de tu propio navegador: nadie más la ve.",
     short: "Contraseñas fuertes y aleatorias",
-    steps: ["Elige el largo y qué caracteres usar: minúsculas, mayúsculas, números y símbolos.", "Mira la fuerza estimada; si quieres otra, pulsa \"Generar otra\".", "Pulsa \"Copiar\" y guárdala en tu gestor de contraseñas."],
+    steps: ["Elige el largo y qué caracteres usar: minúsculas, mayúsculas, números y símbolos.", "Mira la fuerza estimada; si quieres otra, pulsa «Generar otra».", "Pulsa «Copiar» y guárdala en tu gestor de contraseñas."],
     faq: [
       ["¿Qué tan segura es?", "Usa el generador criptográfico del navegador (el mismo que protege las conexiones seguras) y no repite patrones. Con 16 caracteres de todos los tipos, adivinarla por fuerza bruta llevaría miles de millones de años."],
       ["¿Se guarda o se envía mi contraseña?", "No. Se genera en tu dispositivo y desaparece al cerrar la página. DocuSmart no la ve ni la guarda."],
@@ -862,7 +862,7 @@ export const pages = [
     howTo: "Cómo resumir un PDF en 3 pasos",
     lead: "Saca las ideas principales de un informe, un contrato, un artículo o unos apuntes sin leerlos completos, con un resumen que se hace en tu propio navegador.",
     short: "Ideas principales de un PDF o un texto",
-    steps: ["Elige un PDF, un Word (.docx) o un .txt, o pega el texto.", "Elige el largo del resumen y pulsa \"Resumir\".", "Lee las ideas principales y las palabras clave, y copia el resumen o descárgalo en .txt o Word."],
+    steps: ["Elige un PDF, un Word (.docx) o un .txt, o pega el texto.", "Elige el largo del resumen y pulsa «Resumir».", "Lee las ideas principales y las palabras clave, y copia el resumen o descárgalo en .txt o Word."],
     faq: [
       ["¿Usa inteligencia artificial?", "Sí, una técnica de IA clásica que corre en tu navegador: analiza qué oraciones repiten las ideas principales del documento y cuáles se parecen más al resto, y elige esas. No usa servicios en la nube ni inventa texto: cada frase del resumen está en el documento."],
       ["¿Funciona con PDF escaneados?", "Sí. Si el PDF está escaneado, el botón «Reconocer y resumir» lee el texto con OCR en tu navegador y lo resume en el mismo paso."],
@@ -882,14 +882,14 @@ export const pages = [
     howTo: "Cómo pasar un audio a texto en 3 pasos",
     lead: "Convierte en texto una nota de voz de WhatsApp, una reunión, una entrevista o el audio de un video, en tu propio navegador y sin que el audio salga de tu equipo.",
     short: "Notas de voz y videos a texto",
-    steps: ["Elige el audio o el video, o pulsa \"Grabar con el micrófono\" para dictar.", "Elige el idioma (o deja que se detecte solo) y pulsa \"Transcribir\".", "Revisa el texto y cópialo o descárgalo en .txt o Word, o los subtítulos en .srt y .vtt."],
+    steps: ["Elige el audio o el video, o pulsa «Grabar con el micrófono» para dictar.", "Elige el idioma (o deja que se detecte solo) y pulsa «Transcribir».", "Revisa el texto y cópialo o descárgalo en .txt o Word, o los subtítulos en .srt y .vtt."],
     faq: [
       ["¿Cómo funciona sin subir el audio?", "Usa Whisper, un modelo de reconocimiento de voz de código abierto, que corre en tu navegador. La primera vez se descarga el modelo (unos 77 MB) y queda guardado; después funciona incluso sin conexión."],
       ["¿Sirve con notas de voz de WhatsApp?", "Sí. Guarda la nota de voz (OGG u OPUS) o compártela al navegador y elígela aquí. También funciona con MP3, M4A, WAV y con el audio de videos MP4, MOV o WebM."],
       ["¿Qué tan preciso es?", "Con voz clara y poco ruido, muy bueno. Con mucho ruido, varias personas hablando a la vez o acentos marcados, comete más errores; por eso puedes corregir el texto antes de descargarlo."],
       ["¿Cuánto tarda?", "Depende del equipo: en un computador, un audio suele transcribirse en menos tiempo del que dura; en un celular puede tardar más. Puedes ver el texto mientras avanza."],
       ["¿Puedo crear subtítulos para un video?", "Sí. Descarga el archivo .srt o .vtt con los tiempos de cada frase y súbelo a YouTube, a tu editor de video o a tu reproductor."],
-      ["¿Distingue quién habla en una reunión?", "Sí. Marca \"Distinguir quién habla\" y el texto sale por intervenciones (Hablante 1, Hablante 2…) con la hora; luego puedes ponerles nombre. Si sabes cuántas personas hablan, elígelo para que acierte más. La primera vez se descargan unos 13 MB más."],
+      ["¿Distingue quién habla en una reunión?", "Sí. Marca «Distinguir quién habla» y el texto sale por intervenciones (Hablante 1, Hablante 2…) con la hora; luego puedes ponerles nombre. Si sabes cuántas personas hablan, elígelo para que acierte más. La primera vez se descargan unos 13 MB más."],
     ],
   },
   {
@@ -905,7 +905,7 @@ export const pages = [
     steps: [
       'Agrega los archivos o una carpeta completa.',
       'Elige el formato (ZIP o 7Z), el nivel de compresión y, si quieres, una contraseña.',
-      'Pulsa "Crear" y se descarga el archivo comprimido.',
+      'Pulsa «Crear ZIP» o «Crear 7Z» y se descarga el archivo comprimido.',
     ],
     faq: [
       ['¿ZIP o 7Z?', 'ZIP se abre en cualquier equipo sin instalar nada. 7Z comprime más y, con contraseña, también oculta los nombres de los archivos; para abrirlo se usa 7-Zip, WinRAR o DocuSmart.'],
@@ -927,12 +927,12 @@ export const pages = [
     steps: [
       'Elige el archivo comprimido (RAR, ZIP, 7Z, TAR, GZ, BZ2 o XZ).',
       'Si tiene contraseña, escríbela. Verás la lista de archivos que contiene.',
-      'Pulsa "Extraer archivos" y descarga cada uno o todo junto en un ZIP.',
+      'Pulsa «Extraer archivos» y descarga cada uno o todo junto en un ZIP.',
     ],
     faq: [
       ['¿Qué formatos puedo abrir?', 'RAR (incluido RAR5), ZIP, 7Z, TAR, GZ, BZ2, XZ y TAR.GZ. El motor es 7-Zip, el mismo de la aplicación de escritorio.'],
       ['¿Funciona con archivos con contraseña?', 'Sí, si conoces la contraseña. En los 7Z que también ocultan los nombres, primero te la pedirá para mostrar el contenido.'],
-      ['¿Necesito instalar algo?', 'No. Funciona en el navegador de tu computadora o celular.'],
+      ['¿Necesito instalar algo?', 'No. Funciona en el navegador de tu computador o celular.'],
       ['¿Se suben mis archivos?', 'No. Todo se descomprime dentro de tu navegador.'],
     ],
   },
@@ -950,7 +950,7 @@ export const pages = [
     steps: [
       'Elige un PDF escaneado o una imagen (JPG, PNG o WebP).',
       'Escoge el idioma del documento (y marca si también tiene texto en inglés).',
-      'Pulsa "Reconocer texto": copia el resultado o descárgalo como .txt o como PDF buscable.',
+      'Pulsa «Reconocer texto»: copia el resultado o descárgalo como .txt o como PDF buscable.',
     ],
     faq: [
       ['¿Qué es un PDF buscable?', 'Es el mismo documento escaneado, con una capa de texto invisible encima: se ve igual, pero puedes seleccionar, copiar y buscar palabras.'],
@@ -972,13 +972,13 @@ export const pages = [
     steps: [
       'Elige o arrastra tus imágenes (JPG, PNG, WebP, BMP o GIF).',
       'Ordénalas con las flechas: cada imagen será una página.',
-      'Pulsa "Convertir" para obtener el PDF.',
+      'Pulsa «Convertir» para obtener el PDF.',
     ],
     faq: [
       ['¿Qué formatos de imagen acepta?', 'JPG, PNG, WebP, BMP y GIF. Puedes mezclarlos en el mismo PDF.'],
       ['¿Puedo juntar varias fotos en un solo PDF?', 'Sí. Agrega todas las imágenes, ordénalas y se genera un único PDF con una página por foto.'],
       ['¿Mis fotos se suben a internet?', 'No. La conversión se hace en tu navegador; tus fotos no salen de tu equipo.'],
-      ['¿Y si quiero escanear con la cámara?', 'La app de DocuSmart para Android escanea con detección de bordes y genera el PDF directamente.'],
+      ['¿Y si quiero escanear con la cámara?', 'Usa la herramienta «Escanear documento»: toma la foto con el celular y la convierte en un escaneo derecho y limpio, listo para enviar en PDF.'],
     ],
   },
   {
@@ -1015,7 +1015,7 @@ export const pages = [
     howTo: 'Cómo convertir un PDF a Word en 3 pasos',
     steps: [
       'Elige el PDF.',
-      'Pulsa "Convertir".',
+      'Pulsa «Convertir».',
       'Abre el .docx en Word, Google Docs o LibreOffice y revisa el resultado.',
     ],
     faq: [
@@ -1038,7 +1038,7 @@ export const pages = [
     howTo: 'Cómo convertir un PDF a Excel en 3 pasos',
     steps: [
       'Elige el PDF.',
-      'Escoge si quieres una hoja por página o todo en una sola hoja, y pulsa "Convertir".',
+      'Escoge si quieres una hoja por página o todo en una sola hoja, y pulsa «Convertir».',
       'Abre el .xlsx en Excel, Google Sheets o LibreOffice: los números ya se pueden sumar.',
     ],
     faq: [
@@ -1059,7 +1059,7 @@ export const pages = [
     lead: 'Pasa tus documentos de Word a PDF para enviarlos o imprimirlos tal como deben verse, sin instalar nada.',
     short: 'Documento .docx a PDF',
     howTo: 'Cómo convertir Word a PDF en 3 pasos',
-    steps: ['Elige el documento de Word (.docx).', 'Pulsa "Convertir".', 'Listo: el PDF se descarga con títulos, listas, tablas e imágenes.'],
+    steps: ['Elige el documento de Word (.docx).', 'Pulsa «Convertir».', 'Listo: el PDF se descarga con títulos, listas, tablas e imágenes.'],
     faq: [
       ['¿Queda igual que en Word?', 'Muy parecido: conserva el tamaño de página, los márgenes, el encabezado y el pie con el número de página, los títulos, los colores y el resaltado, las viñetas y la numeración, las sangrías y el interlineado, las tablas (anchos, celdas combinadas y fondos) y las imágenes con su tamaño. El texto usa fuentes libres con las mismas medidas que Calibri y Times New Roman, y se ven bien el cirílico, el griego, el chino, el japonés y el coreano. Los gráficos, el SmartArt y las imágenes que flotan alrededor del texto pueden quedar distintos.'],
       ['¿Sirve con archivos .doc antiguos?', 'No: solo .docx (Word 2007 en adelante). Abre el .doc en Word y guárdalo como .docx.'],
@@ -1077,7 +1077,7 @@ export const pages = [
     lead: 'Convierte tus hojas de cálculo en un PDF ordenado y fácil de leer o imprimir, hoja por hoja.',
     short: 'Hojas .xlsx a PDF',
     howTo: 'Cómo convertir Excel a PDF en 3 pasos',
-    steps: ['Elige el libro de Excel (.xlsx).', 'Pulsa "Convertir".', 'Cada hoja queda como una tabla en el PDF, con su encabezado en cada página.'],
+    steps: ['Elige el libro de Excel (.xlsx).', 'Pulsa «Convertir».', 'Cada hoja queda como una tabla en el PDF, con su encabezado en cada página.'],
     faq: [
       ['¿Qué pasa si la hoja es muy ancha?', 'Con más de 6 columnas el PDF usa página horizontal, y con más de 10 una letra más pequeña, para que todo quepa.'],
       ['¿Se conservan los colores y las fórmulas?', 'Se conservan los valores (los resultados de las fórmulas), con los números alineados a la derecha. Los colores, bordes y gráficos de Excel no se incluyen.'],
@@ -1094,7 +1094,7 @@ export const pages = [
     howTo: "Cómo convertir PowerPoint a PDF en 3 pasos",
     lead: "Convierte tus presentaciones en un PDF para enviarlas por correo, imprimirlas o subirlas a una plataforma, sin instalar PowerPoint y sin que el archivo salga de tu equipo.",
     short: "Presentaciones .pptx a PDF",
-    steps: ["Elige la presentación de PowerPoint (.pptx).", "Pulsa \"Convertir\".", "Cada diapositiva queda como una página del PDF, del mismo tamaño que la presentación."],
+    steps: ["Elige la presentación de PowerPoint (.pptx).", "Pulsa «Convertir».", "Cada diapositiva queda como una página del PDF, del mismo tamaño que la presentación."],
     faq: [
       ["¿Qué se conserva de la presentación?", "El texto con sus tamaños, negritas y colores, las viñetas, las imágenes, las formas, las tablas y el fondo de cada diapositiva. Las animaciones, los videos y los gráficos de PowerPoint no se incluyen."],
       ["¿Se ve igual que en PowerPoint?", "Muy parecido: cada elemento queda en su lugar. El texto usa Carlito, una fuente libre con las mismas medidas que Calibri (la de PowerPoint), y se ven bien el cirílico, el griego, el chino, el japonés y el coreano."],
@@ -1112,11 +1112,11 @@ export const pages = [
     howTo: "Cómo convertir un PDF a PowerPoint en 3 pasos",
     lead: "Presenta un PDF como diapositivas: cada página pasa a una diapositiva de PowerPoint del mismo tamaño, sin instalar nada y sin que el archivo salga de tu equipo.",
     short: "Cada página, una diapositiva",
-    steps: ["Elige el PDF.", "Pulsa \"Convertir\".", "Descarga el .pptx: cada página es una diapositiva que puedes presentar, reordenar o completar en PowerPoint."],
+    steps: ["Elige el PDF.", "Pulsa «Convertir».", "Descarga el .pptx: cada página es una diapositiva que puedes presentar, reordenar o completar en PowerPoint."],
     faq: [
       ["¿Puedo editar el texto en PowerPoint?", "No directamente: cada página se pone como imagen para que se vea idéntica al PDF. Puedes agregar cuadros de texto, notas o diapositivas nuevas encima."],
-      ["¿Funciona en Google Slides y Keynote?", "Sí. El archivo .pptx se abre en PowerPoint, Google Slides, Keynote y LibreOffice Impress."],
-      ["¿De qué tamaño son las diapositivas?", "Del mismo formato que la primera página del PDF: horizontal si el PDF es horizontal, vertical si es vertical."],
+      ["¿Funciona en Google Slides?", "Sí. El archivo .pptx se abre en PowerPoint, Google Slides y LibreOffice Impress."],
+      ["¿De qué tamaño son las diapositivas?", "Con la forma de las páginas del PDF: horizontal si el PDF es horizontal y vertical si es vertical. Si hay páginas de distintas formas, manda la que más se repite y las demás quedan centradas, sin deformarse."],
       ["¿Mis archivos se suben a internet?", "No. La conversión se hace dentro de tu navegador."],
     ],
   },
@@ -1130,7 +1130,7 @@ export const pages = [
     howTo: "Cómo convertir CSV a Excel en 3 pasos",
     lead: "Abre tus datos exportados de un sistema, una tienda o un banco como una hoja de Excel ordenada en columnas, sin que se dañen las tildes ni los ceros a la izquierda.",
     short: "Datos CSV en una hoja .xlsx",
-    steps: ["Elige el archivo CSV.", "Pulsa \"Convertir\".", "Descarga el .xlsx con cada dato en su columna y la primera fila en negrita si es un encabezado."],
+    steps: ["Elige el archivo CSV.", "Pulsa «Convertir».", "Descarga el .xlsx con cada dato en su columna y la primera fila en negrita si es un encabezado."],
     faq: [
       ["¿Qué separadores reconoce?", "Coma, punto y coma, tabulación y barra vertical. El separador se detecta solo, también si hay comas dentro de textos entre comillas."],
       ["¿Se pierden los ceros a la izquierda?", "No. Las cédulas, los teléfonos y los códigos con ceros a la izquierda o con más de 15 cifras se guardan como texto, tal cual. Los demás números quedan como números para sumarlos."],
@@ -1148,7 +1148,7 @@ export const pages = [
     howTo: "Cómo convertir Excel a CSV en 3 pasos",
     lead: "Prepara tus datos para importarlos en otro sistema, una tienda en línea o una base de datos, con el separador que necesites y sin que el archivo salga de tu equipo.",
     short: "Hojas .xlsx a CSV",
-    steps: ["Elige el libro de Excel (.xlsx).", "Elige el separador: coma, punto y coma o tabulación.", "Pulsa \"Convertir\" y descarga el CSV (si hay varias hojas, un CSV por hoja en un ZIP)."],
+    steps: ["Elige el libro de Excel (.xlsx).", "Elige el separador: coma, punto y coma o tabulación.", "Pulsa «Convertir» y descarga el CSV (si hay varias hojas, un CSV por hoja en un ZIP)."],
     faq: [
       ["¿Coma o punto y coma?", "Muchos sistemas y tiendas en línea piden coma. Excel en español y en otros idiomas con coma decimal abre mejor el punto y coma. Si no sabes, revisa qué pide el sistema donde lo vas a importar."],
       ["¿Qué pasa con las fórmulas?", "Se guarda el resultado de cada fórmula, no la fórmula. Las fechas quedan en formato año-mes-día (2026-03-04)."],
@@ -1168,12 +1168,12 @@ export const pages = [
     short: 'Extrae el texto de un PDF',
     steps: [
       'Elige el PDF.',
-      'Pulsa "Convertir": se genera un archivo .txt.',
+      'Pulsa «Convertir»: se genera un archivo .txt.',
       'También puedes ver el texto en pantalla y copiarlo con un clic.',
     ],
     faq: [
       ['¿Funciona con PDF escaneados?', 'Solo si el PDF ya tiene texto. Para fotos o escaneos sin texto usa la herramienta OCR de DocuSmart, que reconoce el texto de la imagen.'],
-      ['¿Se mantiene el formato?', 'Se conserva el texto y los saltos de línea; el diseño visual (columnas, tablas) se convierte en texto plano.'],
+      ['¿Se mantiene el formato?', 'Se conservan el texto y los saltos de línea; el diseño visual (columnas, tablas) se convierte en texto plano.'],
       ['¿Es privado?', 'Sí. El archivo se lee en tu navegador y no se envía a ningún servidor.'],
     ],
   },
@@ -1183,19 +1183,19 @@ export const pages = [
     tool: { kind: 'qr' },
     title: 'Crear y leer códigos QR gratis, también con contraseña | DocuSmart',
     description:
-      'Genera códigos QR para enlaces o texto, protégelos con contraseña y léelos con la cámara o desde una imagen. Gratis y sin registro.',
+      'Crea códigos QR para enlaces, texto, Wi-Fi, contactos, WhatsApp, eventos y más; protégelos con contraseña y léelos con la cámara o desde una imagen. Gratis y sin registro.',
     h1: 'Crear y leer códigos QR',
-    lead: 'Genera un QR para un enlace o un texto, protégelo con contraseña si quieres, o lee uno con la cámara.',
-    short: 'Genera y escanea QR',
+    lead: 'Crea un QR para un enlace o un texto, protégelo con contraseña si quieres, o lee uno con la cámara.',
+    short: 'Crea y escanea QR',
     steps: [
-      'Escribe el enlace o el texto y pulsa "Generar QR".',
-      'Si es privado, elige "Protegido" y pon una contraseña: el contenido queda cifrado.',
-      'Descarga el PNG, o usa "Leer QR" con la cámara o una imagen.',
+      'Escribe el enlace o el texto y pulsa «Crear QR».',
+      'Si es privado, elige «Protegido» y pon una contraseña: el contenido queda cifrado.',
+      'Descarga el PNG, o usa «Leer QR» con la cámara o una imagen.',
     ],
     faq: [
       ['¿Qué es un QR protegido?', 'Un QR cuyo contenido está cifrado con AES-256: quien lo escanea necesita la contraseña para verlo.'],
       ['¿Puedo abrirlo en la app de DocuSmart?', 'Sí. Los QR protegidos de la web y de la app usan el mismo formato, así que funcionan en ambos.'],
-      ['¿Se guarda lo que escaneo?', 'No. La imagen de la cámara se analiza en tu navegador y no se graba ni se envía a ningún lado.'],
+      ['¿Se guarda lo que escaneo?', 'La imagen de la cámara se analiza en tu navegador y no se graba ni se envía. Los QR que creas o lees quedan en el historial, solo en este navegador, y puedes vaciarlo cuando quieras.'],
     ],
   },
   {
@@ -1204,14 +1204,14 @@ export const pages = [
     tool: { kind: 'pdf', id: 'reordenar' },
     title: "Ordenar páginas de un PDF gratis | DocuSmart",
     description: "Cambia el orden de las páginas u hojas de un PDF y quita las que sobran, viendo cada página. Gratis, sin registro y sin subir el documento.",
-    h1: "Ordenar páginas PDF",
+    h1: "Ordenar páginas de un PDF",
     howTo: "Cómo ordenar las páginas de un PDF en 3 pasos",
     lead: "Mueve cada página de tu PDF al lugar correcto y quita las que no necesitas, con una vista previa de cada una. El documento no sale de tu equipo.",
     short: "Cambia el orden de las páginas",
     steps: [
       "Elige o arrastra el PDF.",
       "Mueve cada miniatura con sus flechas y quita con la papelera las páginas que sobran.",
-      "Pulsa \"Aplicar nuevo orden\" y descarga el PDF.",
+      "Pulsa «Aplicar nuevo orden» y descarga el PDF.",
     ],
     faq: [
       ["¿Puedo eliminar páginas mientras ordeno?", "Sí. Cada miniatura tiene un botón para quitarla; el PDF final solo lleva las páginas que dejes."],
@@ -1225,20 +1225,20 @@ export const pages = [
     category: 'organizar',
     tool: { kind: 'pdf', id: 'numerar' },
     title: "Numerar páginas de un PDF gratis | DocuSmart",
-    description: "Agrega números de página a un PDF, abajo al centro o a la derecha, como \"1, 2, 3\" o \"1 / 10\". Gratis, sin registro y sin subir el archivo.",
-    h1: "Numerar páginas PDF",
+    description: "Agrega números de página a un PDF: arriba o abajo, a un lado o al centro, como «1», «1 / 10» o «Página 1 de 10». Gratis, sin registro y sin subir el archivo.",
+    h1: "Numerar páginas de un PDF",
     howTo: "Cómo numerar las páginas de un PDF en 3 pasos",
     lead: "Agrega números de página a todo el documento en segundos: elige dónde van y con qué formato. Tu PDF no sale de tu equipo.",
     short: "Agrega números de página",
     steps: [
       "Elige o arrastra el PDF.",
-      "Elige la posición (abajo al centro o a la derecha) y el formato: \"1, 2, 3\" o \"1 / 10\".",
-      "Pulsa \"Numerar páginas\" y descarga el PDF.",
+      "Elige la posición, el formato («1», «1 / 10», «Página 1 de 10» o un texto tuyo), el tamaño y el color.",
+      "Pulsa «Numerar páginas» y descarga el PDF.",
     ],
     faq: [
-      ["¿Dónde se colocan los números?", "Al pie de cada página, centrados o a la derecha, en un tamaño discreto que no tapa el contenido."],
-      ["¿Puedo mostrar el total de páginas?", "Sí. Con el formato \"1 / 10\" cada página muestra su número y el total del documento."],
-      ["¿Se numeran todas las páginas?", "Sí, todas, empezando por la 1. Si solo necesitas numerar una parte, primero divide el PDF y numera esa parte."],
+      ["¿Dónde se colocan los números?", "Arriba o abajo de cada página, a la izquierda, al centro o a la derecha. Tú eliges el tamaño y el color."],
+      ["¿Puedo mostrar el total de páginas?", "Sí. Con «1 / 10» o «Página 1 de 10», cada página muestra su número y el total."],
+      ["¿Se numeran todas las páginas?", "Por defecto sí, desde la 1. Con «Sin número en las primeras» saltas la portada, y con «Empezar en» eliges el primer número."],
       ["¿Mi PDF se sube a internet?", "No. Los números se agregan dentro de tu navegador; el documento no sale de tu equipo."],
     ],
   },
@@ -1247,18 +1247,18 @@ export const pages = [
     category: 'editar',
     tool: { kind: 'pdf', id: 'marca' },
     title: "Agregar marca de agua a un PDF gratis | DocuSmart",
-    description: "Pon un texto como marca de agua en todas las páginas de un PDF, por ejemplo \"CONFIDENCIAL\" o \"COPIA\". Gratis, sin registro y sin subir el documento.",
+    description: "Pon un texto o tu logo como marca de agua en un PDF, por ejemplo «CONFIDENCIAL» o «COPIA», en una posición o en mosaico. Gratis, sin registro y sin subir el documento.",
     h1: "Marca de agua en PDF",
     howTo: "Cómo poner una marca de agua en un PDF en 3 pasos",
-    lead: "Escribe un texto y aparece en diagonal y semitransparente en cada página, sin tapar el contenido. Ideal para marcar copias o borradores.",
-    short: "Pon un texto en cada página",
+    lead: "Escribe un texto o elige un logo y aparece semitransparente en las páginas que elijas, sin tapar el contenido. Ideal para marcar copias o borradores.",
+    short: "Pon un texto o logo en cada página",
     steps: [
       "Elige o arrastra el PDF.",
-      "Escribe el texto de la marca (hasta 40 caracteres), por ejemplo \"CONFIDENCIAL\".",
-      "Pulsa \"Aplicar marca de agua\" y descarga el PDF.",
+      "Escribe el texto (hasta 40 caracteres) o elige el logo, y ajusta la posición, el color y la opacidad.",
+      "Pulsa «Aplicar marca de agua» y descarga el PDF.",
     ],
     faq: [
-      ["¿Cómo se ve la marca de agua?", "Como un texto grande en diagonal, azul y semitransparente, en el centro de cada página. El contenido se sigue leyendo debajo."],
+      ["¿Cómo se ve la marca de agua?", "Como tú elijas: texto o logo, en una de 9 posiciones o en mosaico, con rotación, color (azul, rojo, gris o negro) y opacidad. Puede ir encima o detrás del contenido, en todas las páginas o solo en algunas."],
       ["¿Puedo usar tildes y la ñ?", "Sí. La marca admite tildes, ñ y ç, y también otros alfabetos: cirílico, griego, chino, japonés y coreano."],
       ["¿Se puede quitar después?", "La marca queda incorporada en las páginas del nuevo PDF. Guarda tu original por si después necesitas una versión sin marca."],
       ["¿Mi PDF se sube a algún servidor?", "No. La marca se agrega dentro de tu navegador; el documento no sale de tu equipo."],
@@ -1277,7 +1277,7 @@ export const pages = [
     short: "Convierte imágenes a PNG",
     steps: [
       "Elige o arrastra una o varias imágenes (JPG, WebP, GIF, BMP…).",
-      "Pulsa \"Convertir\".",
+      "Pulsa «Convertir».",
       "Descarga el PNG; si convertiste varias, vienen juntas en un ZIP.",
     ],
     faq: [
@@ -1301,7 +1301,7 @@ export const pages = [
     steps: [
       "Elige o arrastra una o varias fotos HEIC (.heic o .heif).",
       "Escoge JPG o PNG y, si quieres, ajusta la calidad del JPG.",
-      "Pulsa \"Convertir\" y descarga las fotos; si son varias, vienen juntas en un ZIP.",
+      "Pulsa «Convertir» y descarga las fotos; si son varias, vienen juntas en un ZIP.",
     ],
     faq: [
       ["¿Qué es un archivo HEIC?", "Es el formato en que el iPhone y el iPad guardan las fotos desde iOS 11: ocupa la mitad que un JPG con la misma calidad, pero Windows, muchas páginas y algunos programas no lo abren. Pasarlo a JPG lo hace compatible con todo."],
@@ -1324,7 +1324,7 @@ export const pages = [
     short: "Convierte imágenes a GIF",
     steps: [
       "Elige o arrastra una o varias imágenes (JPG, PNG, WebP, HEIC…).",
-      "Pulsa \"Convertir\".",
+      "Pulsa «Convertir».",
       "Descarga el GIF; si convertiste varias, vienen juntas en un ZIP.",
     ],
     faq: [
@@ -1347,7 +1347,7 @@ export const pages = [
     short: "Convierte imágenes a AVIF",
     steps: [
       "Elige o arrastra una o varias imágenes (JPG, PNG, WebP, HEIC…).",
-      "Pulsa \"Convertir\" (la primera vez se descarga el codificador de AVIF).",
+      "Pulsa «Convertir» (la primera vez se descarga el codificador de AVIF).",
       "Descarga el AVIF; si convertiste varias, vienen juntas en un ZIP.",
     ],
     faq: [
@@ -1370,7 +1370,7 @@ export const pages = [
     short: "Crea un favicon .ico",
     steps: [
       "Elige o arrastra tu logo (PNG con fondo transparente, JPG o SVG).",
-      "Pulsa \"Convertir\".",
+      "Pulsa «Convertir».",
       "Descarga el .ico y súbelo a tu sitio como favicon.ico.",
     ],
     faq: [
@@ -1393,7 +1393,7 @@ export const pages = [
     short: "Convierte SVG a PNG",
     steps: [
       "Elige o arrastra uno o varios archivos SVG.",
-      "Pulsa \"Convertir\".",
+      "Pulsa «Convertir».",
       "Descarga el PNG; si convertiste varios, vienen juntos en un ZIP.",
     ],
     faq: [
@@ -1416,7 +1416,7 @@ export const pages = [
     short: "Convierte TIFF a JPG",
     steps: [
       "Elige o arrastra uno o varios archivos TIFF (.tif o .tiff).",
-      "Pulsa \"Convertir\".",
+      "Pulsa «Convertir».",
       "Descarga el JPG; si convertiste varios, vienen juntos en un ZIP.",
     ],
     faq: [
@@ -1439,7 +1439,7 @@ export const pages = [
     short: "Convierte imágenes a JPG",
     steps: [
       "Elige o arrastra una o varias imágenes (PNG, WebP, GIF, BMP…).",
-      "Pulsa \"Convertir\".",
+      "Pulsa «Convertir».",
       "Descarga el JPG; si convertiste varias, vienen juntas en un ZIP.",
     ],
     faq: [
@@ -1462,7 +1462,7 @@ export const pages = [
     short: "Convierte imágenes a WebP",
     steps: [
       "Elige o arrastra una o varias imágenes (JPG, PNG, GIF, BMP…).",
-      "Pulsa \"Convertir\".",
+      "Pulsa «Convertir».",
       "Descarga el WebP; si convertiste varias, vienen juntas en un ZIP.",
     ],
     faq: [
@@ -1483,7 +1483,7 @@ export const pages = [
     howTo: "Cómo girar un video en 3 pasos",
     lead: "¿Grabaste con el celular de lado y el video se ve acostado? Gíralo en segundos, sin perder calidad y sin instalar nada.",
     short: "Endereza o voltea un video",
-    steps: ["Elige el video que quieres girar.", "Pulsa \"Izquierda\" o \"Derecha\" hasta que se vea derecho, o \"Voltear horizontal\" para reflejarlo como un espejo.", "Pulsa \"Girar video\" y descarga el resultado."],
+    steps: ["Elige el video que quieres girar.", "Pulsa «Izquierda» o «Derecha» hasta que se vea derecho, o «Voltear en horizontal» para reflejarlo como un espejo.", "Pulsa «Girar video» y descarga el resultado."],
     faq: [
       ["¿Pierde calidad?", "No. El giro se guarda en el video sin volver a comprimirlo, así que queda igual que el original y el proceso es casi instantáneo."],
       ["¿Sirve con videos del iPhone y de Android?", "Sí. Funciona con MP4, MOV y WebM, los formatos que graban los celulares."],
@@ -1500,7 +1500,7 @@ export const pages = [
     howTo: "Cómo convertir un video en GIF en 3 pasos",
     lead: "Haz un GIF con el mejor momento de un video para compartirlo en un chat, un correo o una presentación, sin instalar programas.",
     short: "Un tramo del video como GIF",
-    steps: ["Elige el video.", "Marca el inicio y el final del tramo y elige el ancho (320, 480 o 640 px) y la fluidez.", "Pulsa \"Crear GIF\" y descarga el GIF animado."],
+    steps: ["Elige el video.", "Marca el inicio y el final del tramo y elige el ancho (320, 480 o 640 px) y la fluidez.", "Pulsa «Crear GIF» y descarga el GIF animado."],
     faq: [
       ["¿Cuánto puede durar el GIF?", "Hasta 30 segundos. Un GIF más largo pesaría demasiado; para eso es mejor compartir el video."],
       ["¿Pone marca de agua?", "No. El GIF sale limpio, sin marcas ni logotipos."],
@@ -1517,7 +1517,7 @@ export const pages = [
     howTo: "Cómo unir videos en 3 pasos",
     lead: "Junta los clips de un viaje, las partes de una grabación o varias tomas en un solo video, directamente en el navegador.",
     short: "Varios videos en uno solo",
-    steps: ["Elige dos o más videos.", "Ordénalos con las flechas: el primero de la lista es el comienzo.", "Pulsa \"Unir videos\" y descarga el video completo."],
+    steps: ["Elige dos o más videos.", "Ordénalos con las flechas: el primero de la lista es el comienzo.", "Pulsa «Unir videos» y descarga el video completo."],
     faq: [
       ["¿Cuántos videos puedo unir?", "Hasta 20 a la vez."],
       ["¿Se desincroniza el sonido?", "No. Cada video conserva su sonido en su lugar, uno después del otro."],
@@ -1534,7 +1534,7 @@ export const pages = [
     howTo: "Cómo renombrar varios archivos en 3 pasos",
     lead: "Ordena las fotos de un viaje, los documentos de un trámite o las facturas del mes con nombres claros, sin cambiarlos uno por uno.",
     short: "Cambia el nombre de muchos archivos",
-    steps: ["Elige los archivos, de cualquier tipo.", "Escribe un nombre nuevo, busca y reemplaza, agrega texto al inicio o al final o numéralos (1, 2, 3…), y mira cómo quedarán.", "Pulsa \"Renombrar y descargar ZIP\"."],
+    steps: ["Elige los archivos, de cualquier tipo.", "Escribe un nombre nuevo, busca y reemplaza, agrega texto al inicio o al final o numéralos (1, 2, 3…), y mira cómo quedarán.", "Pulsa «Renombrar y descargar ZIP»."],
     faq: [
       ["¿Se modifican los archivos?", "No. Solo cambia el nombre; el contenido queda exactamente igual."],
       ["¿Por qué se descargan en un ZIP?", "Porque el navegador no puede cambiar el nombre de los archivos de tu equipo: te entrega copias con el nombre nuevo, todas juntas en un ZIP."],
@@ -1552,7 +1552,7 @@ export const pages = [
     howTo: "Cómo convertir una imagen a BMP en 3 pasos",
     lead: "Algunos programas antiguos, bordadoras, máquinas de corte o pantallas solo aceptan BMP. Convierte tus imágenes en segundos.",
     short: "Mapa de bits sin compresión",
-    steps: ["Elige o arrastra una o varias imágenes (JPG, PNG, WebP…).", "Pulsa \"Convertir\".", "Descarga el BMP; si convertiste varias, vienen juntas en un ZIP."],
+    steps: ["Elige o arrastra una o varias imágenes (JPG, PNG, WebP…).", "Pulsa «Convertir».", "Descarga el BMP; si convertiste varias, vienen juntas en un ZIP."],
     faq: [
       ["¿Por qué el BMP pesa tanto?", "Porque no se comprime: guarda cada píxel tal cual. Por eso conviene solo cuando un programa o un equipo lo pide."],
       ["¿Conserva la transparencia?", "No. El BMP no tiene transparencia: las zonas transparentes quedan en blanco."],

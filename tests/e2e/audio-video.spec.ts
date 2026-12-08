@@ -134,7 +134,7 @@ test('recortar: valida los tiempos y deja solo el tramo elegido', async ({ page 
   const end = tool.getByLabel('Final')
   await expect(start).toHaveValue('0:00', { timeout: 15_000 })
   await end.fill('abc')
-  await expect(tool.getByText('Escribe el tiempo como 1:23 o 1:23.5.')).toBeVisible()
+  await expect(tool.getByText('Escribe el tiempo como 1:23 o 1:23,5.')).toBeVisible()
   await expect(tool.getByRole('button', { name: 'Recortar', exact: true })).toBeDisabled()
   await start.fill('0:02')
   await end.fill('0:01')
@@ -161,7 +161,7 @@ test('comprimir video y archivos que no son video', async ({ page }) => {
   const clip = await makeWebm(page, 2)
   await pick(page, 'clip.webm', clip)
   await expect(tool.getByText(/320 × 240/)).toBeVisible({ timeout: 15_000 })
-  await tool.getByRole('group', { name: 'Compresión' }).getByRole('button', { name: 'Fuerte' }).click()
+  await tool.getByRole('group', { name: 'Compresión' }).getByRole('button', { name: 'Máxima' }).click()
   await tool.getByRole('button', { name: 'Comprimir video' }).click()
   const out = await downloadResult(page)
   // Si no pesa menos, se entrega el original (clip.webm); si no, el MP4 comprimido.

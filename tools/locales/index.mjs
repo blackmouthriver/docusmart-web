@@ -23,6 +23,7 @@ import zh from './zh.mjs'
 /** Textos fijos de la plantilla de herramienta, en español. */
 export const ES_UI = {
   navMain: 'Principal',
+  skip: 'Saltar al contenido',
   navTools: 'Herramientas',
   navWebApp: 'App web',
   navDownload: 'Descargar app',
@@ -42,7 +43,7 @@ export const ES_UI = {
   openWeb: 'Abre DocuSmart Web',
   ctaTitle: 'Lleva DocuSmart en tu celular',
   ctaText:
-    'La app para Android suma escáner con detección de bordes, carpeta segura con PIN, Word, Excel y PowerPoint, y OCR. Funciona sin conexión.',
+    'La app para Android suma la carpeta segura con PIN, una biblioteca con papelera para tus documentos y el escáner con detección de bordes en vivo. Funciona sin conexión.',
   ctaBtn: 'Descargar en Google Play',
   footAria: 'Pie de página',
   footHome: 'Inicio',
@@ -142,4 +143,6 @@ export const generatedHtml = () => [
   ...infoHtmlFiles(),
   // Privacidad traducida (la española se escribe a mano).
   ...privacyHtmlFiles(),
+  // Página 404 de todo el sitio (W-167).
+  '404.html',
 ]

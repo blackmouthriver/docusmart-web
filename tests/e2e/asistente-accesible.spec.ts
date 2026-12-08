@@ -50,7 +50,7 @@ test('aviso de error y siguiente paso: sin problemas de accesibilidad y caben en
   // Unir acepta varios archivos: se espera su selector (el de la pantalla anterior podía seguir montado).
   await page.locator('input[type=file][multiple]').first().waitFor({ state: 'attached' })
   await upload(page, [{ name: 'a.pdf', mimeType: 'application/pdf', buffer: makePdf(1) }, { name: 'b.pdf', mimeType: 'application/pdf', buffer: makePdf(1) }])
-  await page.getByRole('button', { name: 'Unir 2 PDFs' }).click()
+  await page.getByRole('button', { name: 'Unir 2 PDF' }).click()
   await expect(page.getByRole('heading', { name: '¿Y ahora?' })).toBeVisible({ timeout: 30_000 })
   await page.getByRole('button', { name: 'Smarthy, el asistente de DocuSmart' }).click()
   await expect(page.getByText('Lo que suele venir después:')).toBeVisible()

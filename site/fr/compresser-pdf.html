@@ -70,7 +70,7 @@
         "name": "Quel niveau de compression choisir ?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "« Sans perte » optimise le fichier sans toucher à la qualité et le texte reste sélectionnable. Si le PDF est un scan ou contient beaucoup de photos, « Moyenne » ou « Haute » le réduisent bien plus, mais le texte devient une image."
+          "text": "« Sans perte » optimise le fichier sans toucher à la qualité et le texte reste sélectionnable. « Recommandée » compresse les photos et laisse le texte sélectionnable. Si le PDF est un scan ou contient beaucoup de photos, « Forte » ou « Maximale » le réduisent bien plus, mais le texte devient une image."
         }
       },
       {
@@ -121,6 +121,7 @@
 </script>
 </head>
 <body class="tool-page">
+<a class="skip-link" href="#tool">Aller au contenu</a>
 <header class="tp-nav">
   <div class="tp-wrap tp-nav-inner">
     <a class="tp-brand" href="/fr/"><img src="/img/icon.svg" alt="" width="30" height="30">DocuSmart</a>
@@ -181,7 +182,7 @@
     <h2>Comment compresser un PDF en 3 étapes</h2>
     <ol class="tp-steps" data-stagger="120">
       <li class="reveal"><span class="tp-step-ico"><svg class="tp-step-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 16V4M7 9l5-5 5 5M4 16v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3"/></svg></span><span>Choisissez ou faites glisser le PDF.</span></li>
-      <li class="reveal"><span class="tp-step-ico"><svg class="tp-step-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 14h6v6M20 10h-6V4M14 10l7-7M3 21l7-7"/></svg></span><span>Choisissez le niveau : « Sans perte » garde tout ; « Moyenne » et « Haute » réduisent beaucoup plus les scans et photos.</span></li>
+      <li class="reveal"><span class="tp-step-ico"><svg class="tp-step-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 14h6v6M20 10h-6V4M14 10l7-7M3 21l7-7"/></svg></span><span>Choisissez le niveau : « Sans perte » garde tout ; « Recommandée » compresse les photos et laisse le texte intact ; « Forte » et « Maximale » réduisent beaucoup plus les scans et photos.</span></li>
       <li class="reveal"><span class="tp-step-ico"><svg class="tp-step-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v12M7 11l5 5 5-5M4 20h16"/></svg></span><span>Appuyez sur « Compresser le PDF » : vous verrez le gain et le fichier se télécharge.</span></li>
     </ol>
   </section>
@@ -196,7 +197,7 @@
     <div class="tp-faq">
       <details>
         <summary>Quel niveau de compression choisir ?</summary>
-        <p>« Sans perte » optimise le fichier sans toucher à la qualité et le texte reste sélectionnable. Si le PDF est un scan ou contient beaucoup de photos, « Moyenne » ou « Haute » le réduisent bien plus, mais le texte devient une image.</p>
+        <p>« Sans perte » optimise le fichier sans toucher à la qualité et le texte reste sélectionnable. « Recommandée » compresse les photos et laisse le texte sélectionnable. Si le PDF est un scan ou contient beaucoup de photos, « Forte » ou « Maximale » le réduisent bien plus, mais le texte devient une image.</p>
       </details>
       <details>
         <summary>Mon PDF est-il envoyé sur Internet ?</summary>
@@ -226,6 +227,7 @@
       <li><a href="/fr/guides/compresser-fichiers-zip"><b>Comment compresser des fichiers en ZIP et ouvrir un ZIP ou RAR</b><span>4 min de lecture</span></a></li>
       <li><a href="/fr/guides/convertir-un-powerpoint-en-pdf"><b>Comment convertir un PowerPoint en PDF</b><span>3 min de lecture</span></a></li>
       <li><a href="/fr/guides/convertir-un-word-en-pdf"><b>Comment convertir un Word en PDF</b><span>3 min de lecture</span></a></li>
+      <li><a href="/fr/guides/supprimer-le-mot-de-passe-d-un-pdf"><b>Comment supprimer le mot de passe d'un PDF</b><span>3 min de lecture</span></a></li>
     </ul>
   </section>
 
@@ -284,10 +286,10 @@
       <li><a href="/fr/csv-en-excel"><b>CSV en Excel</b><span>Données CSV dans une feuille .xlsx</span></a></li>
       <li><a href="/fr/excel-en-csv"><b>Excel en CSV</b><span>Feuilles .xlsx en CSV</span></a></li>
       <li><a href="/fr/pdf-en-texte"><b>PDF en texte</b><span>Extrait le texte d'un PDF</span></a></li>
-      <li><a href="/fr/generateur-code-qr"><b>Créer et lire des codes QR</b><span>Génère et scanne des QR</span></a></li>
+      <li><a href="/fr/generateur-code-qr"><b>Créer et lire des codes QR</b><span>Crée et scanne des QR</span></a></li>
       <li><a href="/fr/organiser-pages-pdf"><b>Organiser les pages d’un PDF</b><span>Changez l’ordre des pages</span></a></li>
       <li><a href="/fr/numeroter-pages-pdf"><b>Numéroter les pages d’un PDF</b><span>Ajoutez des numéros de page</span></a></li>
-      <li><a href="/fr/filigrane-pdf"><b>Filigrane PDF</b><span>Ajoutez un texte sur chaque page</span></a></li>
+      <li><a href="/fr/filigrane-pdf"><b>Filigrane PDF</b><span>Ajoutez un texte ou un logo sur chaque page</span></a></li>
       <li><a href="/fr/jpg-en-png"><b>JPG en PNG</b><span>Convertissez des images en PNG</span></a></li>
       <li><a href="/fr/heic-en-jpg"><b>HEIC en JPG</b><span>Photos d'iPhone en JPG</span></a></li>
       <li><a href="/fr/image-en-gif"><b>Image en GIF</b><span>Convertissez des images en GIF</span></a></li>
@@ -310,7 +312,7 @@
     <div class="tp-cta">
       <div>
         <h2>Emportez DocuSmart sur votre téléphone</h2>
-        <p>L'app Android ajoute un scanner avec détection des bords, un dossier sécurisé par PIN, Word, Excel et PowerPoint, et l'OCR. Elle fonctionne hors connexion.</p>
+        <p>L'app Android ajoute le dossier sécurisé par PIN, une bibliothèque avec corbeille pour vos documents et le scanner avec détection des bords en direct. Elle fonctionne hors connexion.</p>
       </div>
       <a class="btn btn-primary ds-press" href="https://play.google.com/store/apps/details?id=com.docsmart" target="_blank" rel="noopener" data-track="play_store_tool_cta">Télécharger sur Google Play</a>
     </div>

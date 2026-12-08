@@ -726,7 +726,7 @@
 {"text":"Desblokeatu PDFa","intent":"tool:desbloquear-pdf","source":"base","split":"train"}
 {"text":"Kendu PDF baten pasahitza","intent":"tool:desbloquear-pdf","source":"base","split":"train"}
 {"text":"Nola desblokeatu PDF bat 3 urratsetan","intent":"tool:desbloquear-pdf","source":"base","split":"train"}
-{"text":"Kendu pasahitza edo inprimatzeko eta kopiatzeko murrizketak gakoa ezagutzen duzun PDF bati. Doan, erregistratu gabe eta fitxategia igo gabe.","intent":"tool:desbloquear-pdf","source":"base","split":"train"}
+{"text":"Kendu pasahitza edo inprimatzeko eta kopiatzeko murrizketak pasahitza ezagutzen duzun PDF bati. Doan, erregistratu gabe eta fitxategia igo gabe.","intent":"tool:desbloquear-pdf","source":"base","split":"train"}
 {"text":"PDFak pasahitza eskatzen du eta badakit","intent":"tool:desbloquear-pdf","source":"base","split":"train"}
 {"text":"bidali didaten PDF bati gakoa kendu","intent":"tool:desbloquear-pdf","source":"base","split":"train"}
 {"text":"Konpondu PDFa","intent":"tool:reparar-pdf","source":"base","split":"train"}
@@ -737,7 +737,7 @@
 {"text":"PDFa beltz edo errorearekin ikusten da","intent":"tool:reparar-pdf","source":"base","split":"train"}
 {"text":"hondatutako PDF bat konpondu","intent":"tool:reparar-pdf","source":"base","split":"train"}
 {"text":"PDFtik PDF/Ara","intent":"tool:pdf-a-pdfa","source":"base","split":"train"}
-{"text":"Epe luzerako artxibo-formatua","intent":"tool:pdf-a-pdfa","source":"base","split":"train"}
+{"text":"Dokumentuak epe luzera artxibatzeko","intent":"tool:pdf-a-pdfa","source":"base","split":"train"}
 {"text":"Nola bihurtu PDF bat PDF/A formatura 3 urratsetan","intent":"tool:pdf-a-pdfa","source":"base","split":"train"}
 {"text":"Bihurtu PDF bat erakunde publiko, epaitegi eta unibertsitateek eskatzen duten PDF/A-2b artxibo-formatura: letra-tipoak eta koloreak barne. Doan, erregistratu gabe eta fitxategia igo gabe.","intent":"tool:pdf-a-pdfa","source":"base","split":"train"}
 {"text":"epaitegiak PDF/A eskatzen du","intent":"tool:pdf-a-pdfa","source":"base","split":"train"}
@@ -773,7 +773,7 @@
 {"text":"QR kodea irakurri","intent":"tool:leer-codigo-qr","source":"base","split":"train"}
 {"text":"Eskaneatu QR bat kamerarekin edo argazki batekin","intent":"tool:leer-codigo-qr","source":"base","split":"train"}
 {"text":"Nola irakurri QR kode bat 3 urratsetan","intent":"tool:leer-codigo-qr","source":"base","split":"train"}
-{"text":"Eskaneatu QR kode bat kamerarekin edo argazki edo pantaila-argazki batetik: ireki estekak, kopiatu testuak, gorde kontaktuak eta ikusi Wi-Fi gakoa. Doan.","intent":"tool:leer-codigo-qr","source":"base","split":"train"}
+{"text":"Eskaneatu QR kode bat kamerarekin edo argazki edo pantaila-argazki batetik: ireki estekak, kopiatu testuak, gorde kontaktuak eta ikusi Wi-Fi pasahitza. Doan.","intent":"tool:leer-codigo-qr","source":"base","split":"train"}
 {"text":"QR bat aplikaziorik gabe eskaneatu","intent":"tool:leer-codigo-qr","source":"base","split":"train"}
 {"text":"argazki bateko QR kodea irakurri","intent":"tool:leer-codigo-qr","source":"base","split":"train"}
 {"text":"PDFa laburtu","intent":"tool:resumir-pdf","source":"base","split":"train"}
@@ -848,7 +848,7 @@
 {"text":"Sortu eta irakurri QR kodeak","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
 {"text":"Sortu eta eskaneatu QRak","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
 {"text":"Nola sortu QR kode bat 3 urratsetan","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
-{"text":"Sortu QR kodeak esteka edo testuetarako, babestu pasahitzarekin eta irakurri kamerarekin edo irudi batetik. Doan eta erregistratu gabe.","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
+{"text":"Sortu QR kodeak esteka, testu, Wi-Fi, kontaktu, WhatsApp, gertaera eta gehiagotarako; babestu pasahitzarekin eta irakurri kamerarekin edo irudi batetik. Doan eta erregistratu gabe.","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
 {"text":"nire dendarako QR bat egin","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
 {"text":"esteka edo menu baterako QR kodea","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
 {"text":"wifirako QR bat","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
@@ -861,13 +861,13 @@
 {"text":"Zenbakitu PDF orriak","intent":"tool:numerar-paginas-pdf","source":"base","split":"train"}
 {"text":"Gehitu orri-zenbakiak","intent":"tool:numerar-paginas-pdf","source":"base","split":"train"}
 {"text":"Nola zenbakitu PDF baten orriak 3 urratsetan","intent":"tool:numerar-paginas-pdf","source":"base","split":"train"}
-{"text":"Gehitu orri-zenbakiak PDF bati, behean erdian edo eskuinean, «1, 2, 3» edo «1 / 10» formatuan. Doan, erregistrorik gabe eta fitxategia igo gabe.","intent":"tool:numerar-paginas-pdf","source":"base","split":"train"}
+{"text":"Gehitu orri-zenbakiak PDF bati: goian edo behean, alboan edo erdian, «1», «1 / 10» edo «1. orrialdea / 10» formatuan. Doan, erregistrorik gabe eta fitxategia igo gabe.","intent":"tool:numerar-paginas-pdf","source":"base","split":"train"}
 {"text":"PDF bati orri-zenbakiak jarri","intent":"tool:numerar-paginas-pdf","source":"base","split":"train"}
 {"text":"dokumentu baten orriak zenbakitu","intent":"tool:numerar-paginas-pdf","source":"base","split":"train"}
 {"text":"Ur-marka PDFan","intent":"tool:marca-de-agua-pdf","source":"base","split":"train"}
-{"text":"Jarri testu bat orri bakoitzean","intent":"tool:marca-de-agua-pdf","source":"base","split":"train"}
+{"text":"Jarri testu bat edo logo bat orri bakoitzean","intent":"tool:marca-de-agua-pdf","source":"base","split":"train"}
 {"text":"Nola jarri ur-marka PDF bati 3 urratsetan","intent":"tool:marca-de-agua-pdf","source":"base","split":"train"}
-{"text":"Jarri testu bat ur-marka gisa PDF baten orri guztietan, adibidez «KONFIDENTZIALA» edo «KOPIA». Doan, erregistrorik gabe eta dokumentua igo gabe.","intent":"tool:marca-de-agua-pdf","source":"base","split":"train"}
+{"text":"Jarri testu bat edo zure logoa ur-marka gisa PDF batean, adibidez «KONFIDENTZIALA» edo «KOPIA», kokapen batean edo mosaikoan. Doan, erregistrorik gabe eta dokumentua igo gabe.","intent":"tool:marca-de-agua-pdf","source":"base","split":"train"}
 {"text":"PDF baten gainean «zirriborroa» edo «kopia» jarri","intent":"tool:marca-de-agua-pdf","source":"base","split":"train"}
 {"text":"PDF dokumentu batean ur-marka","intent":"tool:marca-de-agua-pdf","source":"base","split":"train"}
 {"text":"PDFari ur-marka jarri","intent":"tool:marca-de-agua-pdf","source":"base","split":"train"}

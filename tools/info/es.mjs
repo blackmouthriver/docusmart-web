@@ -90,6 +90,15 @@ export default {
       ]],
     ],
   },
+  // Página 404 (W-167): una sola para todo el sitio; el idioma se elige al abrirla.
+  notFound: {
+    title: "Página no encontrada | DocuSmart",
+    h1: "No encontramos esta página",
+    lead: "Puede que el enlace esté mal escrito o que la página haya cambiado de dirección.",
+    home: "Ir al inicio",
+    tools: "Ver todas las herramientas",
+    popular: "Lo más usado",
+  },
   contact: {
     slug: "contacto",
     title: "Contacto — DocuSmart",
@@ -116,6 +125,56 @@ export default {
       ["Redes sociales y ayuda", [
         "También estamos en <a href=\"{facebook}\" target=\"_blank\" rel=\"noopener\">Facebook</a>, <a href=\"{instagram}\" target=\"_blank\" rel=\"noopener\">Instagram</a> y <a href=\"{tiktok}\" target=\"_blank\" rel=\"noopener\">TikTok</a>. Antes de escribir, quizá la respuesta ya esté en las <a href=\"{guides}\">guías paso a paso</a> o en el asistente, en la esquina de la pantalla.",
       ]],
+    ],
+  },
+  verify: {
+    slug: "comprobar-privacidad",
+    title: "Cómo comprobar que tus archivos no se suben — DocuSmart",
+    description: "Comprueba tú mismo que DocuSmart no sube tus archivos: pruébalo sin conexión o mira la pestaña Red del navegador. Y qué sí se conecta a internet.",
+    h1: "Comprueba tú mismo que tus archivos no se suben",
+    lead: "No tienes que creernos: en dos minutos puedes verlo con tu propio navegador.",
+    sections: [
+      [
+        "Por qué se puede comprobar",
+        [
+          "DocuSmart procesa los archivos dentro de tu navegador, con código que se descarga al abrir la página. Una vez descargado, la herramienta no necesita internet para trabajar. Por eso hay dos formas sencillas de verificarlo: quitar la conexión o mirar qué envía el navegador.",
+        ],
+      ],
+      [
+        "Prueba 1: sin conexión (la más fácil)",
+        [
+          [
+            "Abre la herramienta y toca «Probar sin conexión», al final de la página. Se descargan las herramientas para usarlas sin internet (unos 5 MB, una sola vez).",
+            "Cuando diga que está lista, activa el modo avión o desconecta el Wi‑Fi y el cable de red.",
+            "Elige tu archivo y úsala como siempre. Si obtienes el resultado sin conexión, tu archivo no pudo haber salido de tu equipo.",
+            "Al terminar, vuelve a conectarte.",
+          ],
+          "Algunas herramientas descargan un componente grande la primera vez que se usan (reconocer texto, quitar el fondo, transcribir audio). Úsalas una vez con conexión antes de hacer la prueba.",
+        ],
+      ],
+      [
+        "Prueba 2: la pestaña Red del navegador (en computador)",
+        [
+          [
+            "En Chrome o Edge, presiona F12 (o Ctrl + Mayús + I; en Mac, Cmd + Opción + I). En Firefox, Ctrl + Mayús + E.",
+            "Abre la pestaña «Red» (Network) y déjala abierta.",
+            "Usa la herramienta con tu archivo.",
+            "Revisa la lista: solo verás descargas (código, fuentes, imágenes) y, si los aceptaste, anuncios y estadísticas. Para ver lo que se envía, escribe <code>method:POST</code> en el filtro: ninguna de esas peticiones lleva tu documento.",
+          ],
+        ],
+      ],
+      [
+        "Qué sí se conecta a internet",
+        [
+          [
+            "La descarga del sitio y de las herramientas, como en cualquier página web.",
+            "Los anuncios y las estadísticas de uso, solo si los aceptas en el aviso de cookies. No reciben tus archivos ni su contenido.",
+            "Google Drive o Dropbox, solo si eliges guardar ahí el resultado: en ese caso el archivo va de tu navegador a tu propia cuenta.",
+            "Los componentes grandes de algunas herramientas (reconocer texto, quitar el fondo, transcribir), que se descargan a tu equipo; tus archivos no viajan con ellos.",
+          ],
+          "Más detalles en la <a href=\"{privacy}\">política de privacidad</a>.",
+        ],
+      ],
     ],
   },
 }

@@ -1058,7 +1058,7 @@ html.vt-screen::view-transition-new(ds-screen) { animation: vt-screen-in 320ms v
 .scan-page-bar { display: flex; align-items: center; justify-content: space-between; margin-top: 4px; font-size: 13px; font-weight: 700; color: var(--ink-soft); }
 
 /* Vista previa: antes y después lado a lado */
-.compare-panel { min-width: 0; }
+.compare-panel { min-width: 0; scroll-margin-top: 76px; } /* debajo de la cabecera fija de las páginas de herramienta (W-168) */
 .before-after { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; align-items: start; }
 .doc-preview { display: grid; gap: 8px; min-width: 0; margin: 0; }
 .doc-preview-meta { display: flex; align-items: baseline; gap: 6px; flex-wrap: wrap; font-size: 14px; }
@@ -1570,3 +1570,13 @@ html[data-anim-bg="off"] .anim-bg { display: none; }
   .conv-grid .tool-card b { font-size: 14px; overflow-wrap: anywhere; }
 }
 
+
+/* Objetivos táctiles de 44 px en pantallas táctiles (W-168): los botones chicos crecen
+   y las muestras de color ganan un área invisible alrededor, sin cambiar su dibujo. */
+@media (pointer: coarse) {
+  .btn-sm { height: 44px; }
+  .icon-btn { width: 44px; height: 44px; }
+  .qr-color, .accent-swatch { position: relative; }
+  .qr-color::after, .accent-swatch::after, .qr-color-custom::after { content: ''; position: absolute; inset: -5px; border-radius: 50%; }
+  details.cv-extra > summary { min-height: 44px; display: flex; align-items: center; }
+}

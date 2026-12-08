@@ -86,8 +86,8 @@
       {
         "@type": "HowToStep",
         "position": 3,
-        "name": "QRを生成する",
-        "text": "「QRを生成」を押し、必要なら色を変えたりロゴを追加したりします。"
+        "name": "QRを作成する",
+        "text": "「QRを作成」を押し、必要なら色を変えたりロゴを追加したりします。"
       },
       {
         "@type": "HowToStep",
@@ -155,6 +155,7 @@
 </script>
 </head>
 <body class="tool-page guide-page">
+<a class="skip-link" href="#main">本文へスキップ</a>
 <header class="tp-nav">
   <div class="tp-wrap tp-nav-inner">
     <a class="tp-brand" href="/ja/"><img src="/img/icon.svg" alt="" width="30" height="30">DocuSmart</a>
@@ -184,7 +185,7 @@
   </div>
 </header>
 
-<main>
+<main id="main" tabindex="-1">
   <section class="tp-hero gd-hero">
     <div class="tp-wrap tp-hero-grid">
       <div class="tp-hero-text">
@@ -206,7 +207,7 @@
     <section class="gd-section reveal">
       <h2>手順</h2>
       <p><a href="/ja/qr-code-generator">QRコードの作成と読み取り</a>を開き、何を入れるかを選びます。<strong>URL</strong>、<strong>テキスト</strong>、<strong>メール</strong>、<strong>電話</strong>、<strong>WhatsApp</strong>、<strong>SMS</strong>、<strong>場所</strong>、<strong>Wi-Fi</strong>、<strong>連絡先</strong>、<strong>予定</strong>のいずれかです。続いて内容を入力します（リンクなら、https://から始まる完全なアドレスを入れます）。</p>
-      <p><strong>QRを生成</strong>を押すと、すぐにコードが表示されます。PNG、<strong>SVG</strong>（ベクター形式で、どんなサイズでもくっきり印刷できます）、<strong>PDF（10 cm）</strong>でダウンロードしたり、画像としてコピーしたり、印刷したりできます。</p>
+      <p><strong>QRを作成</strong>を押すと、すぐにコードが表示されます。PNG、<strong>SVG</strong>（ベクター形式で、どんなサイズでもくっきり印刷できます）、<strong>PDF（10 cm）</strong>でダウンロードしたり、画像としてコピーしたり、印刷したりできます。</p>
       <figure class="gd-shot">
         <picture>
           <source media="(max-width: 600px)" srcset="/img/guides/ja/crear-codigo-qr/resultado-390.webp" width="700" height="1600">
@@ -243,7 +244,7 @@
       <ol class="gd-steps">
         <li><b>種類を選ぶ.</b> docusmart.online/ja/qr-code-generatorを開き、URL、WhatsApp、Wi-Fiなどの種類を選びます。</li>
         <li><b>内容を入力する.</b> リンク、電話番号、ネットワークの情報を入力します。</li>
-        <li><b>QRを生成する.</b> 「QRを生成」を押し、必要なら色を変えたりロゴを追加したりします。</li>
+        <li><b>QRを作成する.</b> 「QRを作成」を押し、必要なら色を変えたりロゴを追加したりします。</li>
         <li><b>ダウンロードする.</b> PNG、SVG、PDFでダウンロードするか、印刷します。</li>
       </ol>
     </section>
@@ -324,6 +325,14 @@
       <li><a href="/ja/guides/extract-images-from-a-pdf"><b>PDFから画像を取り出す方法</b><span>約3分で読めます</span></a></li>
       <li><a href="/ja/guides/read-a-qr-code"><b>QRコードを読み取る方法</b><span>約3分で読めます</span></a></li>
       <li><a href="/ja/guides/open-rar-or-zip-file"><b>RARやZIPファイルを開く方法</b><span>約3分で読めます</span></a></li>
+      <li><a href="/ja/guides/remove-pdf-password"><b>PDFのパスワードを解除する方法</b><span>約3分で読めます</span></a></li>
+      <li><a href="/ja/guides/make-a-passport-photo"><b>証明写真を作る方法</b><span>約4分で読めます</span></a></li>
+      <li><a href="/ja/guides/summarize-a-pdf"><b>PDFを要約する方法</b><span>約3分で読めます</span></a></li>
+      <li><a href="/ja/guides/add-watermark-to-a-photo"><b>写真に透かしを入れる方法</b><span>約3分で読めます</span></a></li>
+      <li><a href="/ja/guides/convert-pdf-to-powerpoint"><b>PDFをPowerPointに変換する方法</b><span>約3分で読めます</span></a></li>
+      <li><a href="/ja/guides/merge-videos-into-one"><b>複数の動画を1本にまとめる方法</b><span>約3分で読めます</span></a></li>
+      <li><a href="/ja/guides/convert-video-to-gif"><b>動画をGIFに変換する方法</b><span>約3分で読めます</span></a></li>
+      <li><a href="/ja/guides/compare-two-texts"><b>2つのテキストを比較する方法</b><span>約3分で読めます</span></a></li>
     </ul>
   </section>
 
@@ -331,7 +340,7 @@
     <div class="tp-cta">
       <div>
         <h2>DocuSmartをスマホでも</h2>
-        <p>Androidアプリなら、端の自動検出つきスキャナー、PINで守る安全なフォルダー、Word・Excel・PowerPoint、OCRも使えます。オフラインで動作します。</p>
+        <p>Androidアプリなら、PINで守る安全なフォルダー、書類用のゴミ箱つきライブラリ、端をリアルタイムで検出するスキャナーも使えます。オフラインで動作します。</p>
       </div>
       <a class="btn btn-primary ds-press" href="https://play.google.com/store/apps/details?id=com.docsmart" target="_blank" rel="noopener" data-track="play_store_guide_cta">Google Playで入手</a>
     </div>

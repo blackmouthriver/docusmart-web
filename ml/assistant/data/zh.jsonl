@@ -735,7 +735,7 @@
 {"text":"pdf显示黑屏或报错","intent":"tool:reparar-pdf","source":"base","split":"train"}
 {"text":"修复损坏的pdf","intent":"tool:reparar-pdf","source":"base","split":"train"}
 {"text":"PDF 转 PDF/A","intent":"tool:pdf-a-pdfa","source":"base","split":"train"}
-{"text":"长期归档格式","intent":"tool:pdf-a-pdfa","source":"base","split":"train"}
+{"text":"用于长期归档文档","intent":"tool:pdf-a-pdfa","source":"base","split":"train"}
 {"text":"将 PDF 转为 PDF/A 的 3 个步骤","intent":"tool:pdf-a-pdfa","source":"base","split":"train"}
 {"text":"把 PDF 转换为政府机构、法院和大学要求的 PDF/A-2b 归档格式：嵌入字体和颜色。免费、无需注册、无需上传文件。","intent":"tool:pdf-a-pdfa","source":"base","split":"train"}
 {"text":"法院要求提交pdf/a","intent":"tool:pdf-a-pdfa","source":"base","split":"train"}
@@ -842,9 +842,9 @@
 {"text":"把PDF全部文字导出","intent":"tool:pdf-a-texto","source":"base","split":"train"}
 {"text":"PDF内容存成txt文件","intent":"tool:pdf-a-texto","source":"base","split":"train"}
 {"text":"生成和读取二维码","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
-{"text":"生成和扫描二维码","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
+{"text":"创建和扫描二维码","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
 {"text":"生成二维码的 3 个步骤","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
-{"text":"为链接或文字生成二维码，用密码加以保护，并用相机或从图片中读取。免费且无需注册。","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
+{"text":"为链接、文字、Wi-Fi、联系人、WhatsApp、日程等创建二维码，用密码加以保护，并用相机或从图片中读取。免费且无需注册。","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
 {"text":"给店铺做个二维码","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
 {"text":"网址或菜单的二维码","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
 {"text":"分享WiFi的二维码","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
@@ -857,13 +857,13 @@
 {"text":"为 PDF 添加页码","intent":"tool:numerar-paginas-pdf","source":"base","split":"train"}
 {"text":"添加页码","intent":"tool:numerar-paginas-pdf","source":"base","split":"train"}
 {"text":"三步为 PDF 添加页码","intent":"tool:numerar-paginas-pdf","source":"base","split":"train"}
-{"text":"为 PDF 添加页码，位置可选底部居中或右下，格式可选“1, 2, 3”或“1 / 10”。免费、无需注册、无需上传文件。","intent":"tool:numerar-paginas-pdf","source":"base","split":"train"}
+{"text":"为 PDF 添加页码，位置可选顶部或底部的左侧、居中或右侧，格式可选“1”“1 / 10”或“第 1 页，共 10 页”。免费、无需注册、无需上传文件。","intent":"tool:numerar-paginas-pdf","source":"base","split":"train"}
 {"text":"给PDF加页码","intent":"tool:numerar-paginas-pdf","source":"base","split":"train"}
 {"text":"文档每页标上编号","intent":"tool:numerar-paginas-pdf","source":"base","split":"train"}
 {"text":"PDF 添加水印","intent":"tool:marca-de-agua-pdf","source":"base","split":"train"}
-{"text":"在每页加上文字","intent":"tool:marca-de-agua-pdf","source":"base","split":"train"}
+{"text":"在每页加上文字或标志","intent":"tool:marca-de-agua-pdf","source":"base","split":"train"}
 {"text":"三步为 PDF 添加水印","intent":"tool:marca-de-agua-pdf","source":"base","split":"train"}
-{"text":"在 PDF 的每一页加上文字水印，例如“CONFIDENTIAL”或“COPY”。免费、无需注册、无需上传文档。","intent":"tool:marca-de-agua-pdf","source":"base","split":"train"}
+{"text":"在 PDF 上添加文字或标志水印，例如“CONFIDENTIAL”或“COPY”，可放在一个位置或平铺。免费、无需注册、无需上传文档。","intent":"tool:marca-de-agua-pdf","source":"base","split":"train"}
 {"text":"在PDF上加“草稿”或“复印件”字样","intent":"tool:marca-de-agua-pdf","source":"base","split":"train"}
 {"text":"PDF文件加水印","intent":"tool:marca-de-agua-pdf","source":"base","split":"train"}
 {"text":"JPG 转 PNG","intent":"tool:jpg-a-png","source":"base","split":"train"}

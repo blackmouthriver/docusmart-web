@@ -5,6 +5,7 @@ export default {
   ogLocale: 'eu_ES',
   ui: {
     navMain: 'Nagusia',
+    skip: 'Joan edukira',
     navTools: 'Tresnak',
     navWebApp: 'Web aplikazioa',
     navDownload: 'Deskargatu aplikazioa',
@@ -24,7 +25,7 @@ export default {
     openWeb: 'Ireki DocuSmart Web',
     ctaTitle: 'Eraman DocuSmart mugikorrean',
     ctaText:
-      'Androiderako aplikazioak ertzak detektatzen dituen eskanerra, PINarekin babestutako karpeta segurua, Word, Excel eta PowerPoint, eta OCR ditu. Konexiorik gabe dabil.',
+      'Androiderako aplikazioak PINarekin babestutako karpeta segurua, zure dokumentuetarako zakarrontzidun liburutegia eta ertzak zuzenean detektatzen dituen eskanerra gehitzen ditu. Konexiorik gabe dabil.',
     ctaBtn: 'Deskargatu Google Playn',
     footAria: 'Orri-oina',
     footHome: 'Hasiera',
@@ -68,7 +69,7 @@ export default {
       steps: [
         'Aukeratu edo arrastatu batu nahi dituzun PDFak.',
         'Ordenatu geziekin: zerrendako lehena izango da dokumentuaren hasiera.',
-        'Sakatu «Batu» eta orri guztiak dituen PDF bakar bat deskargatuko da.',
+        'Sakatu «Batu» botoia eta orri guztiak dituen PDF bakar bat deskargatuko da.',
       ],
       faq: [
         ['Nire PDFak zerbitzariren batera igotzen dira?', 'Ez. Batzea zure nabigatzailean egiten da, zure gailuan bertan dabilen teknologiarekin. Beste inork ez ditu zure fitxategiak jasotzen.'],
@@ -198,10 +199,10 @@ export default {
       howTo: 'Nola alderatu bi PDF 3 urratsetan',
       lead: 'Aurkitu segundo gutxitan zer aldatu den kontratu, proposamen edo lan baten bi bertsioren artean, hasieratik amaierara irakurri gabe.',
       short: 'Zer aldatu den bi bertsioren artean',
-      steps: ['Aukeratu jatorrizko PDFa eta bertsio berria.', 'Sakatu «Alderatu».', 'Berrikusi aldaketa bakoitza: gehitutakoa berdez eta kendutakoa gorriz marratuta. Deskargatu txostena behar baduzu.'],
+      steps: ['Aukeratu jatorrizko PDFa eta bertsio berria.', 'Aukeratu nola alderatu (Testua edo Bisuala) eta sakatu «Alderatu».', 'Berrikusi aldaketa bakoitza: gehitutakoa berdez eta kendutakoa gorriz marratuta. Deskargatu txostena behar baduzu.'],
       faq: [
-        ['Zer aldaketa mota detektatzen ditu?', 'Testuko aldaketak: gehitutako, kendutako edo aldatutako hitzak, zenbakiak edo paragrafoak. Lerro-jauzia edo tartea bakarrik aldatu bada, ez da aldaketatzat hartzen. Irudietako edo diseinuko aldaketak ez dira detektatzen.'],
-        ['Dokumentu eskaneatuekin dabil?', 'Eskaneatu bat irudi bat da eta ez du alderatzeko testurik. Pasa bertsio bakoitza lehenik OCR tresnatik eta alderatu sortzen dituen PDF bilagarriak.'],
+        ['Zer aldaketa mota detektatzen ditu?', 'Testua moduan, hitzen, zenbakien eta paragrafoen aldaketak; lerro-jauzia edo tartea bakarrik aldatu bada, ez da aldaketatzat hartzen. Bisuala (orriz orri) moduan, irudiak, koloreak, sinadurak eta diseinua ere bai.'],
+        ['Dokumentu eskaneatuekin dabil?', 'Bai, Bisuala moduarekin, orri bakoitzaren itxura alderatzen baitu. Testua moduak PDFak testua izatea behar du: eskaneatu bat bada, pasa lehenik OCR tresnatik.'],
         ['Garrantzirik du orriak bat ez etortzeak?', 'Ez. Dokumentu osoa alderatzen da; beraz, paragrafo berri batek dena hurrengo orrira bultzatzen badu, paragrafo hori bakarrik markatzen da. Aldaketa bakoitzak bertsio bakoitzean zein orritan dagoen adierazten du.'],
         ['Nire dokumentuak internetera igotzen dira?', 'Ez. Alderaketa zure nabigatzailean egiten da.'],
       ],
@@ -240,9 +241,9 @@ export default {
         'Arrastatu bere lekura, doitu tamaina (orri guztietan errepika dezakezu) eta sakatu «Sinatu PDFa».',
       ],
       faq: [
-        ['Baliozkotasun legala du?', 'Nola sinatzen duzun araberakoa da. Zure sinaduraren irudia sinadura elektroniko sinplea da, eguneroko izapide gehienetarako baliozkoa. "Sinatu nire ziurtagiri digitalarekin ere (.p12 edo .pfx)" ere markatzen baduzu, PDFak zure ziurtagiriarekin egindako sinadura digitala darama, Adobe Acrobat-ek eta beste irakurgailu batzuek egiaztatzen dutena; haren baliozkotasun juridikoa ziurtagiria eman zuen erakundearen araberakoa da.'],
-        ['Nire sinadura nonbait gordetzen da?', 'Ez. Sinadura eta PDFa zure nabigatzailean prozesatzen dira eta ez dira inongo zerbitzarira igotzen. Orria ixtean, sinadura ezabatzen da.'],
-        ['Hainbat orri sina ditzaket?', 'Bai. Gehitu sinadura nahi duzun orri bakoitzean, edo erabili «Errepikatu orri guztietan» dokumentu osoan zure inizialak jartzeko.'],
+        ['Baliozkotasun legala du?', 'Nola sinatzen duzun araberakoa da. Zure sinaduraren irudia sinadura elektroniko sinplea da, eguneroko izapide gehienetarako baliozkoa. «Sinatu nire ziurtagiri digitalarekin ere (.p12 edo .pfx)» ere markatzen baduzu, PDFak zure ziurtagiriarekin egindako sinadura digitala darama, Adobe Acrobat-ek eta beste irakurgailu batzuek egiaztatzen dutena; haren baliozkotasun juridikoa ziurtagiria eman zuen erakundearen araberakoa da.'],
+        ['Nire sinadura nonbait gordetzen da?', 'Ez da inongo zerbitzarira igotzen: sinadura eta PDFa zure nabigatzailean prozesatzen dira. «Gogoratu nire sinadura gailu honetan» markatzen baduzu, nabigatzaile honetan bakarrik gordetzen da hurrengorako; bestela, orria ixtean ezabatzen da.'],
+        ['Hainbat orri sina ditzaket?', 'Bai. Gehitu sinadura nahi duzun orri bakoitzean, edo erabili «Errepikatu orri guztietan» orri guztietan jartzeko; zure inizialak ere gehi ditzakezu «Gehitu inizialak» erabiliz.'],
         ['Nola atera argazki on bat nire sinadurari?', 'Sinatu tinta ilunarekin paper zurian eta atera argazkia argi onarekin eta itzalik gabe. DocuSmartek hondo zuria automatikoki kentzen du.'],
       ],
     },
@@ -257,7 +258,7 @@ export default {
       steps: ['Aukeratu PDFa.', 'Arrastatu koadroaren ertzak aurrebistan, edo sakatu «Kendu marjina zuriak».', 'Aukeratu orri guztiak edo unekoa soilik moztu, eta sakatu «Moztu PDFa».'],
       faq: [
         ['Kalitatea galtzen da moztean?', 'Ez. Mozteak orri bakoitzaren eremu ikusgaia bakarrik aldatzen du: testua eta irudiak berdin geratzen dira eta testua hautagarria izaten jarraitzen du.'],
-        ['Mozten dudana fitxategitik ezabatzen da?', 'Ez: ezkutatuta geratzen da, baina PDFaren barruan dago oraindik. Informazio sentikorra ezabatu behar baduzu, moztea ez da nahikoa; erabili datuak ezabatzeko tresna.'],
+        ['Mozten dudana fitxategitik ezabatzen da?', 'Ez: ezkutatuta geratzen da, baina PDFaren barruan dago oraindik. Informazio sentikorra ezabatu behar baduzu, moztea ez da nahikoa; erabili «Zentsuratu PDFa».'],
         ['Orri bakar bat moztu dezaket?', 'Bai. Joan orrira, doitu koadroa eta aukeratu «Orria soilik» deskargatu aurretik.'],
         ['Nire fitxategiak internetera igotzen dira?', 'Ez. Dena zure nabigatzailean egiten da, erregistratu gabe.'],
       ],
@@ -272,11 +273,11 @@ export default {
       short: 'Murriztu PDF baten pisua',
       steps: [
         'Aukeratu edo arrastatu PDFa.',
-        'Aukeratu maila: «Galerarik gabe»k dena gordetzen du; «Ertaina» eta «Handia» mailek askoz gehiago murrizten dute eskaneatu eta argazkien pisua.',
+        'Aukeratu maila: «Galerarik gabe»k dena gordetzen du; «Gomendatua» mailak argazkiak konprimitzen ditu eta testua bere horretan uzten du; «Indartsua» eta «Handiena» mailek askoz gehiago murrizten dute eskaneatu eta argazkien pisua.',
         'Sakatu «Konprimitu PDFa»: zenbat murriztu den ikusiko duzu eta fitxategia deskargatuko da.',
       ],
       faq: [
-        ['Zein konpresio-maila aukeratu?', '«Galerarik gabe»k fitxategia optimizatzen du kalitatea ukitu gabe eta testuak hautagarria izaten jarraitzen du. PDFa eskaneatu bat bada edo argazki asko baditu, «Ertaina» edo «Handia» mailek askoz gehiago murrizten dute, testua irudi bihurtzearen truke.'],
+        ['Zein konpresio-maila aukeratu?', '«Galerarik gabe»k fitxategia optimizatzen du kalitatea ukitu gabe eta testuak hautagarria izaten jarraitzen du. «Gomendatua» mailak argazkiak konprimitzen ditu eta testua hautagarri uzten du. PDFa eskaneatu bat bada edo argazki asko baditu, «Indartsua» edo «Handiena» mailek askoz gehiago murrizten dute, testua irudi bihurtzearen truke.'],
         ['Nire PDFa internetera igotzen da?', 'Ez. Konpresioa zure nabigatzailean egiten da: fitxategia ez da inoiz zure gailutik irteten.'],
         ['Zergatik ez da batzuetan murrizten?', 'PDF batzuk optimizatuta datoz jada. Kasu horretan DocuSmartek abisatzen dizu eta ez du fitxategi berdin edo astunagorik deskargatzen.'],
         ['Tamaina-mugarik ba al dago?', 'Ez dago muga finkorik; zure gailuaren memoriaren araberakoa da. PDF oso handiek pixka bat gehiago iraun dezakete.'],
@@ -300,14 +301,14 @@ export default {
     'desbloquear-pdf': {
       slug: 'pdfa-desblokeatu',
       title: 'Desblokeatu PDFa: kendu pasahitza doan | DocuSmart',
-      description: 'Kendu pasahitza edo inprimatzeko eta kopiatzeko murrizketak gakoa ezagutzen duzun PDF bati. Doan, erregistratu gabe eta fitxategia igo gabe.',
+      description: 'Kendu pasahitza edo inprimatzeko eta kopiatzeko murrizketak pasahitza ezagutzen duzun PDF bati. Doan, erregistratu gabe eta fitxategia igo gabe.',
       h1: 'Desblokeatu PDFa',
       howTo: 'Nola desblokeatu PDF bat 3 urratsetan',
       lead: 'Kendu pasahitza zure PDF bati aldi oro idatzi behar ez izateko, edo ezabatu inprimatzeko eta kopiatzeko murrizketak.',
       short: 'Kendu PDF baten pasahitza',
       steps: [
         'Aukeratu PDF babestua.',
-        'Idatzi bere pasahitza. Pasahitzik gabe irekitzen bada baina ez badu inprimatzen edo kopiatzen uzten, utzi hutsik.',
+        "PDFak pasahitza eskatzen badu, idatzi. Inprimatzeko edo kopiatzeko murrizketak bakarrik baditu, ez da behar.",
         'Sakatu «Desblokeatu PDFa» eta pasahitzik gabeko kopia bat deskargatuko da.',
       ],
       faq: [
@@ -361,7 +362,7 @@ export default {
       h1: 'PDFtik PDF/Ara',
       howTo: 'Nola bihurtu PDF bat PDF/A formatura 3 urratsetan',
       lead: 'Pasa zure dokumentuak artxibatzeko formatu estandarrera urte askoren buruan ere berdin ikus daitezen, kanpoko letra-tipo edo programen menpe egon gabe.',
-      short: 'Epe luzerako artxibo-formatua',
+      short: 'Dokumentuak epe luzera artxibatzeko',
       steps: ['Aukeratu PDFa.', 'Sakatu «Bihurtu PDF/A-ra».', 'PDF/A deskargatzen da eta araua betetzeko zer doitu den esaten dizugu.'],
       faq: [
         ['Zer da PDF/A?', 'Artxibatzeko pentsatutako PDF bertsioa da (ISO 19005 araua): fitxategiak bere letra-tipoak, kolore-profila eta metadatuak ditu barruan, eta ezin du kanpoko ezeren menpe egon. Erakunde publiko, epaitegi eta unibertsitateekiko izapide askotan eskatzen da.'],
@@ -380,7 +381,7 @@ export default {
       short: 'Argazki arinagoak',
       steps: [
         'Aukeratu irudi bat edo gehiago (JPG, PNG, WebP, GIF edo BMP).',
-        'Aukeratu maila: txikia, gomendatua edo handiena.',
+        'Aukeratu maila: arina, gomendatua edo handiena.',
         'Sakatu «Konprimitu» eta deskargatu irudi bakoitza edo denak ZIP batean; zenbat pisu aurreztu duzun ikusiko duzu.',
       ],
       faq: [
@@ -402,7 +403,7 @@ export default {
       faq: [
         ['Irudia deformatzen da?', 'Ez, «Mantendu proportzioa» markatuta uzten baduzu: nahikoa da zabalera edo altuera idaztea eta beste aldea berez kalkulatzen da.'],
         ['Irudi bat handitu dezaket?', 'Bai, % 200era arte edo adierazten duzun pixel-tamainara arte, nahiz eta handitzeak xehetasunik ez gehitu: argazkia leunagoa ikusiko da.'],
-        ['Zein formatutan gordetzen da?', 'Jatorrizkoaren berean JPG, PNG edo WebP bada; beste formatuak PNG gisa gordetzen dira.'],
+        ['Zein formatutan gordetzen da?', 'Jatorrizkoaren berean JPG, PNG edo WebP bada. iPhoneko HEIC argazkiak JPG gisa ateratzen dira eta beste formatuak, PNG gisa.'],
         ['Nire argazkiak internetera igotzen dira?', 'Ez. Dena zure nabigatzailean egiten da.'],
       ],
     },
@@ -581,7 +582,7 @@ export default {
       steps: ["Aukeratu moztu nahi duzun bideoa edo audioa.", "Idatzi hasiera eta amaiera, edo erreproduzitu fitxategia eta erabili «Hasiera hemen markatu» eta «Amaiera hemen markatu».", "Sakatu «Moztu» eta deskargatu moztutako fitxategia."],
       faq: [
         ["Zein formatutan geratzen da?", "Ahal denean jatorrizkoaren formatu berean (MP4 bat MP4n geratzen da, MP3 bat MP3n), horrela berriro konprimitu gabe kopiatzen da eta ez du kalitaterik galtzen."],
-        ["Zein zehatza da mozketa?", "Denborak segundo hamarrenekin idatz ditzakezu, adibidez 1:23.5. Mozketak denbora zehatz horiek errespetatzen ditu."],
+        ["Zein zehatza da mozketa?", "Denborak segundo hamarrenekin idatz ditzakezu, adibidez 1:23,5. Mozketak denbora zehatz horiek errespetatzen ditu."],
         ["Ahots-oharrak moztu ditzaket?", "Bai. Ahots-oharrekin eta MP3, M4A, OGG edo WAV audioekin balio du, baita bideoekin ere."],
         ["Nire fitxategiak internetera igotzen dira?", "Ez. Mozketa zure nabigatzailean egiten da: zure bideoak eta audioak ez dira inoiz zure gailutik ateratzen."],
       ],
@@ -594,10 +595,10 @@ export default {
       howTo: "Nola konprimitu bideo bat 3 urratsetan",
       lead: "Arindu bideo bat WhatsAppez edo posta elektronikoz bidaltzeko, edo tamaina-muga duen inprimaki batera igotzeko, zure gailutik atera gabe.",
       short: "Bideo arinagoak, MP4an",
-      steps: ["Aukeratu konprimitu nahi duzun bideoa.", "Aukeratu konpresioa (arina, gomendatua edo indartsua) eta gehienezko tamaina.", "Sakatu «Bideoa konprimitu» eta deskargatu MP4 arinagoa."],
+      steps: ["Aukeratu konprimitu nahi duzun bideoa.", "Aukeratu konpresioa (arina, gomendatua edo handiena) eta gehienezko tamaina.", "Sakatu «Bideoa konprimitu» eta deskargatu MP4 arinagoa."],
       faq: [
         ["Zenbat txikitzen da?", "Bideoaren araberakoa da. Mugikorrarekin 1080p-n grabatutako bideo bat % 50 eta % 90 artean txikitu ohi da gomendatutako konpresioarekin 720p-ra. Amaieran aurreko eta ondorengo pisua ikusten duzu."],
-        ["Zein tamaina aukeratu?", "720p ondo ikusten da mugikor batean eta 1080p baino askoz gutxiago pisatzen du. 480p ahalik eta gutxien pisatzeko da. Jatorrizkoaren berdina aukeratzen baduzu, kalitatea bakarrik doitzen da."],
+        ["Zein tamaina aukeratu?", "720p ondo ikusten da mugikor batean eta 1080p baino askoz gutxiago pisatzen du. 480p ahalik eta gutxien pisatzeko da. «Jatorrizkoaren berdina» aukeratzen baduzu, kalitatea bakarrik doitzen da."],
         ["Eta bideoa jada konprimituta bazegoen?", "Bertsio berriak gutxiago pisatzen ez badu, jatorrizkoa uzten dizugu, inoiz fitxategi astunagoarekin geratu ez zaitezen."],
         ["Nire bideoak internetera igotzen dira?", "Ez. Konpresioa zure nabigatzailean egiten da, eskuragarri dagoenean zure gailuaren hardware bidezko azelerazioarekin: bideoa ez da inoiz zure gailutik ateratzen."],
       ],
@@ -639,12 +640,12 @@ export default {
     'leer-codigo-qr': {
       slug: "qr-kodea-irakurri",
       title: "Irakurri QR kodeak doan linean kamerarekin edo irudi batekin | DocuSmart",
-      description: "Eskaneatu QR kode bat kamerarekin edo argazki edo pantaila-argazki batetik: ireki estekak, kopiatu testuak, gorde kontaktuak eta ikusi Wi-Fi gakoa. Doan.",
+      description: "Eskaneatu QR kode bat kamerarekin edo argazki edo pantaila-argazki batetik: ireki estekak, kopiatu testuak, gorde kontaktuak eta ikusi Wi-Fi pasahitza. Doan.",
       h1: "QR kodea irakurri",
       howTo: "Nola irakurri QR kode bat 3 urratsetan",
       lead: "Irakurri edozein QR kode nabigatzailean, mugikorreko edo ordenagailuko kamerarekin, edo argazki edo pantaila-argazki batetik, inolako aplikaziorik instalatu gabe.",
       short: "Eskaneatu QR bat kamerarekin edo argazki batekin",
-      steps: ["Sakatu «Ireki kamera» eta zuzendu kodera, edo aldatu «Iruditik» aukerara argazki edo pantaila-argazki bat erabiltzeko.", "Kodea bere kabuz irakurtzen da: haren edukia eta zer datu mota den ikusiko duzu (esteka, testua, Wi-Fi, kontaktua, posta edo telefonoa).", "Ireki esteka, kopiatu testua, gorde kontaktua edo kopiatu Wi-Fi gakoa."],
+      steps: ["Sakatu «Ireki kamera» eta zuzendu kodera, edo aldatu «Iruditik» aukerara argazki edo pantaila-argazki bat erabiltzeko.", "Kodea bere kabuz irakurtzen da: haren edukia eta zer datu mota den ikusiko duzu (esteka, testua, Wi-Fi, kontaktua, posta edo telefonoa).", "Ireki esteka, kopiatu testua, gorde kontaktua edo kopiatu Wi-Fi pasahitza."],
       faq: [
         ["Aplikaziorik instalatu behar dut?", "Ez. Mugikorreko edo ordenagailuko nabigatzailean funtzionatzen du. Lehen aldian, nabigatzaileak kamera erabiltzeko baimena eskatuko dizu."],
         ["Argazki edo pantaila-argazki batean dagoen QR bat irakur dezaket?", "Bai. Aukeratu «Iruditik» eta hautatu argazkia, edo itsatsi pantaila-argazkia Ctrl+V sakatuta. Txat bidez bidaltzen dizkizuten edo zure pantailan agertzen diren QR kodeetarako balio du."],
@@ -678,11 +679,11 @@ export default {
       howTo: "Nola alderatu bi testu 3 urratsetan",
       lead: "Aurkitu zer aldatu den kontratu, lan edo mezu elektroniko baten bi bertsioen artean, gehitutakoa eta ezabatutakoa bere lekuan markatuta, zure testuak zure gailutik atera gabe.",
       short: "Gehitutakoa eta ezabatutakoa, markatuta",
-      steps: ["Itsatsi jatorrizko testua ezkerrean eta aldatutakoa eskuinean (edo ireki bi .txt fitxategi).", "Aukeratu hitzka edo lerroka alderatu eta, nahi baduzu, ez hartu kontuan maiuskulak edo zuriuneak.", "Sakatu «Alderatu testuak»: ezabatutakoa gorriz marratuta agertzen da eta gehitutakoa, berdez."],
+      steps: ["Itsatsi jatorrizko testua ezkerrean eta aldatua eskuinean (edo ireki fitxategiak: .txt, Word edo testua duen PDFa).", "Aukeratu hitzka edo lerroka alderatu eta, nahi baduzu, ez hartu kontuan maiuskulak edo zuriuneak.", "Sakatu «Alderatu testuak»: ezabatutakoa gorriz marratuta agertzen da eta gehitutakoa, berdez."],
       faq: [
         ["Hitzka edo lerroka?", "Hitzka aukerak zehatz erakusten du zein hitz aldatu diren esaldi baten barruan; testu eta dokumentuetarako onena da. Lerroka erabilgarria da zerrenda, datu edo koderako."],
         ["Zer esan nahi du antzekotasun-ehunekoak?", "Bi testuek komunean dituzten hitzen proportzioa da. % 100 berdin-berdina da; zenbat eta txikiagoa, orduan eta aldaketa gehiago daude."],
-        ["PDF edo Word fitxategiak alderatu ditzaket?", "PDFrako erabili PDFak alderatu tresna, bi fitxategien testua irakurtzen duena. Word-etik testua kopiatu eta hemen itsats dezakezu."],
+        ["PDF edo Word fitxategiak alderatu ditzaket?", "Bai: «Ireki fitxategia» erabiliz Word (.docx) bat edo testua duen PDF bat karga dezakezu alde bakoitzean. PDFetarako «Konparatu PDFa» ere baduzu, aldaketa bakoitza zein orritan dagoen esaten dizuna."],
         ["Desberdintasunak gorde ditzaket?", "Bai. «Kopiatu desberdintasunak» aukerak emaitza kopiatzen du, ezabatutakoa [- -] artean eta gehitutakoa {+ +} artean, mezu elektroniko edo dokumentu batean itsasteko."],
         ["Nire testuak zerbitzariren batera bidaltzen dira?", "Ez. Alderaketa zure nabigatzailean egiten da: testuak ez dira inoiz zure gailutik ateratzen."],
       ],
@@ -748,8 +749,8 @@ export default {
       steps: ["Aukeratu PDFa.", "Sakatu «Bihurtu».", "Deskargatu .pptx fitxategia: orrialde bakoitza diapositiba bat da, PowerPoint-en aurkeztu, berrordenatu edo osa dezakezuna."],
       faq: [
         ["Testua PowerPoint-en edita dezaket?", "Ez zuzenean: orrialde bakoitza irudi gisa jartzen da PDFaren berdin-berdina ikus dadin. Testu-koadroak, oharrak edo diapositiba berriak gehi ditzakezu gainean."],
-        ["Google Slides-en eta Keynote-n funtzionatzen du?", "Bai. .pptx fitxategia PowerPoint, Google Slides, Keynote eta LibreOffice Impress-en irekitzen da."],
-        ["Zer tamaina dute diapositibek?", "PDFaren lehen orrialdearen formatu bera: horizontala PDFa horizontala bada, bertikala bertikala bada."],
+        ["Google Slides-en funtzionatzen du?", "Bai. .pptx fitxategia PowerPoint, Google Slides eta LibreOffice Impress-en irekitzen da."],
+        ["Zer tamaina dute diapositibek?", "PDFaren orrien formarekin: horizontala PDFa horizontala bada, eta bertikala bertikala bada. Forma desberdineko orriak badaude, gehien errepikatzen dena nagusitzen da, eta besteak erdian geratzen dira, deformatu gabe."],
         ["Nire fitxategiak internetera igotzen dira?", "Ez. Bihurketa zure nabigatzailean egiten da."],
       ],
     },
@@ -811,7 +812,7 @@ export default {
       howTo: 'Nola konprimitu fitxategiak ZIP edo 7Z batean 3 urratsetan',
       lead: 'Bildu fitxategiak eta karpetak ZIP edo 7Z bakar batean bidaltzeko edo gordetzeko, eta babestu pasahitzarekin nahi baduzu.',
       short: 'Sortu ZIP edo 7Z bat',
-      steps: ['Gehitu fitxategiak edo karpeta oso bat.', 'Aukeratu formatua (ZIP edo 7Z), konpresio-maila eta, nahi baduzu, pasahitz bat.', 'Sakatu «Sortu» eta fitxategi konprimitua deskargatuko da.'],
+      steps: ['Gehitu fitxategiak edo karpeta oso bat.', 'Aukeratu formatua (ZIP edo 7Z), konpresio-maila eta, nahi baduzu, pasahitz bat.', 'Sakatu «Sortu ZIP» edo «Sortu 7Z» eta fitxategi konprimitua deskargatuko da.'],
       faq: [
         ['ZIP edo 7Z?', 'ZIP edozein gailutan irekitzen da ezer instalatu gabe. 7Z-k gehiago konprimitzen du eta, pasahitzarekin, fitxategien izenak ere ezkutatzen ditu; irekitzeko 7-Zip, WinRAR edo DocuSmart erabiltzen da.'],
         ['RAR fitxategi bat sor dezaket?', 'Ez. RAR formatu jabeduna da eta bere lizentziak ez die beste programei sortzen uzten. 7Z da alternatiba librea eta normalean berdin edo hobeto konprimitzen du.'],
@@ -872,7 +873,7 @@ export default {
         ['Zein irudi-formatu onartzen ditu?', 'JPG, PNG, WebP, BMP eta GIF. PDF berean nahas ditzakezu.'],
         ['Hainbat argazki PDF bakar batean bildu ditzaket?', 'Bai. Gehitu irudi guztiak, ordenatu eta argazki bakoitzeko orri bat duen PDF bakar bat sortzen da.'],
         ['Nire argazkiak internetera igotzen dira?', 'Ez. Bihurketa zure nabigatzailean egiten da; zure argazkiak ez dira zure gailutik irteten.'],
-        ['Eta kamerarekin eskaneatu nahi badut?', 'DocuSmart Android aplikazioak ertzak detektatuz eskaneatzen du eta PDFa zuzenean sortzen du.'],
+        ['Eta kamerarekin eskaneatu nahi badut?', 'Erabili «Eskaneatu dokumentua» tresna: atera argazkia mugikorrarekin eta eskaneatu zuzen eta garbi bihurtzen du, PDFan bidaltzeko prest.'],
       ],
     },
     'pdf-a-jpg': {
@@ -975,7 +976,7 @@ export default {
     'crear-codigo-qr': {
       slug: 'qr-kodea-sortu',
       title: 'Sortu eta irakurri QR kodeak doan, pasahitzarekin ere bai | DocuSmart',
-      description: 'Sortu QR kodeak esteka edo testuetarako, babestu pasahitzarekin eta irakurri kamerarekin edo irudi batetik. Doan eta erregistratu gabe.',
+      description: 'Sortu QR kodeak esteka, testu, Wi-Fi, kontaktu, WhatsApp, gertaera eta gehiagotarako; babestu pasahitzarekin eta irakurri kamerarekin edo irudi batetik. Doan eta erregistratu gabe.',
       h1: 'Sortu eta irakurri QR kodeak',
       howTo: 'Nola sortu QR kode bat 3 urratsetan',
       lead: 'Sortu QR bat esteka edo testu baterako, babestu pasahitzarekin nahi baduzu, edo irakurri bat kamerarekin.',
@@ -988,7 +989,7 @@ export default {
       faq: [
         ['Zer da QR babestu bat?', 'Edukia AES-256rekin zifratuta duen QR bat: eskaneatzen duenak pasahitza behar du ikusteko.'],
         ['DocuSmart aplikazioan ireki dezaket?', 'Bai. Webeko eta aplikazioko QR babestuek formatu bera erabiltzen dute, beraz bietan dabiltza.'],
-        ['Eskaneatzen dudana gordetzen da?', 'Ez. Kamerako irudia zure nabigatzailean aztertzen da eta ez da grabatzen ez inora bidaltzen.'],
+        ['Eskaneatzen dudana gordetzen da?', 'Kamerako irudia zure nabigatzailean aztertzen da eta ez da grabatzen ez bidaltzen. Sortzen edo irakurtzen dituzun QRak historian geratzen dira, nabigatzaile honetan bakarrik, eta nahi duzunean hustu dezakezu.'],
       ],
     },
     'ordenar-paginas-pdf': {
@@ -1014,38 +1015,38 @@ export default {
     'numerar-paginas-pdf': {
       slug: "pdf-orriak-zenbakitu",
       title: "Zenbakitu PDF baten orriak doan | DocuSmart",
-      description: "Gehitu orri-zenbakiak PDF bati, behean erdian edo eskuinean, «1, 2, 3» edo «1 / 10» formatuan. Doan, erregistrorik gabe eta fitxategia igo gabe.",
+      description: "Gehitu orri-zenbakiak PDF bati: goian edo behean, alboan edo erdian, «1», «1 / 10» edo «1. orrialdea / 10» formatuan. Doan, erregistrorik gabe eta fitxategia igo gabe.",
       h1: "Zenbakitu PDF orriak",
       howTo: "Nola zenbakitu PDF baten orriak 3 urratsetan",
       lead: "Zenbakitu dokumentu osoa segundo gutxitan: aukeratu non joango diren zenbakiak eta zein formatutan. Zure PDFa ez da zure gailutik ateratzen.",
       short: "Gehitu orri-zenbakiak",
       steps: [
         "Aukeratu edo arrastatu PDFa.",
-        "Aukeratu kokapena (behean erdian edo eskuinean) eta formatua: «1, 2, 3» edo «1 / 10».",
+        "Aukeratu kokapena, formatua («1», «1 / 10», «1. orrialdea / 10» edo zuk idatzitako testu bat), tamaina eta kolorea.",
         "Sakatu «Zenbakitu orriak» eta deskargatu PDFa.",
       ],
       faq: [
-        ["Non jartzen dira zenbakiak?", "Orri bakoitzaren oinean, erdian edo eskuinean, edukia estaltzen ez duen tamaina diskretu batean."],
-        ["Orri kopuru osoa erakuts dezaket?", "Bai. «1 / 10» formatuarekin orri bakoitzak bere zenbakia eta dokumentuaren guztizkoa erakusten ditu."],
-        ["Orri guztiak zenbakitzen dira?", "Bai, guztiak, 1etik hasita. Zati bat bakarrik zenbakitu behar baduzu, zatitu lehenik PDFa eta zenbakitu zati hori."],
+        ["Non jartzen dira zenbakiak?", "Orri bakoitzaren goian edo behean, ezkerrean, erdian edo eskuinean. Zuk aukeratzen dituzu tamaina eta kolorea."],
+        ["Orri kopuru osoa erakuts dezaket?", "Bai. «1 / 10» edo «1. orrialdea / 10» formatuarekin, orri bakoitzak bere zenbakia eta guztizkoa erakusten ditu."],
+        ["Orri guztiak zenbakitzen dira?", "Lehenespenez bai, 1etik hasita. «Zenbakirik gabe lehenengoetan» aukerarekin azala saltatzen duzu, eta «Hasi hemendik» aukerarekin lehen zenbakia aukeratzen duzu."],
         ["Nire PDFa internetera igotzen da?", "Ez. Zenbakiak zure nabigatzailean gehitzen dira; dokumentua ez da zure gailutik ateratzen."],
       ],
     },
     'marca-de-agua-pdf': {
       slug: "pdf-ur-marka",
       title: "Gehitu ur-marka PDF bati doan | DocuSmart",
-      description: "Jarri testu bat ur-marka gisa PDF baten orri guztietan, adibidez «KONFIDENTZIALA» edo «KOPIA». Doan, erregistrorik gabe eta dokumentua igo gabe.",
+      description: "Jarri testu bat edo zure logoa ur-marka gisa PDF batean, adibidez «KONFIDENTZIALA» edo «KOPIA», kokapen batean edo mosaikoan. Doan, erregistrorik gabe eta dokumentua igo gabe.",
       h1: "Ur-marka PDFan",
       howTo: "Nola jarri ur-marka PDF bati 3 urratsetan",
-      lead: "Idatzi testu bat eta orri bakoitzean agertuko da, diagonalean eta erdi gardena, edukia estali gabe. Kopiak edo zirriborroak markatzeko aproposa.",
-      short: "Jarri testu bat orri bakoitzean",
+      lead: "Idatzi testu bat edo aukeratu logo bat, eta erdi garden agertuko da zuk aukeratutako orrietan, edukia estali gabe. Kopiak edo zirriborroak markatzeko aproposa.",
+      short: "Jarri testu bat edo logo bat orri bakoitzean",
       steps: [
         "Aukeratu edo arrastatu PDFa.",
-        "Idatzi markaren testua (40 karaktere gehienez), adibidez «KONFIDENTZIALA».",
+        "Idatzi testua (40 karaktere gehienez) edo aukeratu logoa, eta doitu kokapena, kolorea eta opakutasuna.",
         "Sakatu «Aplikatu ur-marka» eta deskargatu PDFa.",
       ],
       faq: [
-        ["Nolakoa da ur-marka?", "Testu handi bat da, diagonalean, urdina eta erdi gardena, orri bakoitzaren erdian. Edukia azpian irakurtzen jarraitzen da."],
+        ["Nolakoa da ur-marka?", "Zuk nahi duzun bezala: testua edo logoa, 9 kokapenetako batean edo mosaikoan, biraketarekin, kolorearekin (urdina, gorria, grisa edo beltza) eta opakutasunarekin. Edukiaren gainean edo atzean joan daiteke, orri guztietan edo batzuetan bakarrik."],
         ["Azentuak eta ñ erabil ditzaket?", "Bai. Markak azentuak, ñ eta ç onartzen ditu, baita beste alfabeto batzuk ere: zirilikoa, grekoa, txinera, japoniera eta koreera."],
         ["Gero ken daiteke?", "Marka PDF berriaren orrietan txertatuta geratzen da. Gorde jatorrizkoa, geroago markarik gabeko bertsio bat behar baduzu ere."],
         ["Nire PDFa zerbitzariren batera igotzen da?", "Ez. Marka zure nabigatzailean gehitzen da; dokumentua ez da zure gailutik ateratzen."],

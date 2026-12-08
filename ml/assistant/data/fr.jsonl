@@ -850,9 +850,9 @@
 {"text":"copier tout le texte d'un pdf","intent":"tool:pdf-a-texto","source":"base","split":"train"}
 {"text":"enregistrer un pdf en txt","intent":"tool:pdf-a-texto","source":"base","split":"train"}
 {"text":"Créer et lire des codes QR","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
-{"text":"Génère et scanne des QR","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
+{"text":"Crée et scanne des QR","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
 {"text":"Comment créer un code QR en 3 étapes","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
-{"text":"Générez des codes QR pour des liens ou du texte, protégez-les par mot de passe et lisez-les avec la caméra ou depuis une image. Gratuit et sans inscription.","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
+{"text":"Créez des codes QR pour des liens, du texte, le Wi-Fi, des contacts, WhatsApp, des événements et plus ; protégez-les par mot de passe et lisez-les avec la caméra ou depuis une image. Gratuit et sans inscription.","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
 {"text":"faire un qr code pour mon commerce","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
 {"text":"qr code pour un lien ou un menu","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
 {"text":"qr code avec le mot de passe wifi","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
@@ -865,13 +865,13 @@
 {"text":"Numéroter les pages d’un PDF","intent":"tool:numerar-paginas-pdf","source":"base","split":"train"}
 {"text":"Ajoutez des numéros de page","intent":"tool:numerar-paginas-pdf","source":"base","split":"train"}
 {"text":"Comment numéroter les pages d’un PDF en 3 étapes","intent":"tool:numerar-paginas-pdf","source":"base","split":"train"}
-{"text":"Ajoutez des numéros de page à un PDF, en bas au centre ou à droite, au format « 1, 2, 3 » ou « 1 / 10 ». Gratuit, sans inscription et sans envoyer le fichier.","intent":"tool:numerar-paginas-pdf","source":"base","split":"train"}
+{"text":"Ajoutez des numéros de page à un PDF : en haut ou en bas, sur un côté ou au centre, au format « 1 », « 1 / 10 » ou « Page 1 sur 10 ». Gratuit, sans inscription et sans envoyer le fichier.","intent":"tool:numerar-paginas-pdf","source":"base","split":"train"}
 {"text":"mettre des numéros sur les pages d'un pdf","intent":"tool:numerar-paginas-pdf","source":"base","split":"train"}
 {"text":"paginer un document","intent":"tool:numerar-paginas-pdf","source":"base","split":"train"}
 {"text":"Filigrane PDF","intent":"tool:marca-de-agua-pdf","source":"base","split":"train"}
-{"text":"Ajoutez un texte sur chaque page","intent":"tool:marca-de-agua-pdf","source":"base","split":"train"}
+{"text":"Ajoutez un texte ou un logo sur chaque page","intent":"tool:marca-de-agua-pdf","source":"base","split":"train"}
 {"text":"Comment ajouter un filigrane à un PDF en 3 étapes","intent":"tool:marca-de-agua-pdf","source":"base","split":"train"}
-{"text":"Ajoutez un texte en filigrane sur toutes les pages d’un PDF, par exemple « CONFIDENTIEL » ou « COPIE ». Gratuit, sans inscription et sans envoyer le document.","intent":"tool:marca-de-agua-pdf","source":"base","split":"train"}
+{"text":"Ajoutez un texte ou votre logo en filigrane sur un PDF, par exemple « CONFIDENTIEL » ou « COPIE », à un emplacement ou en mosaïque. Gratuit, sans inscription et sans envoyer le document.","intent":"tool:marca-de-agua-pdf","source":"base","split":"train"}
 {"text":"écrire brouillon ou copie sur un pdf","intent":"tool:marca-de-agua-pdf","source":"base","split":"train"}
 {"text":"tampon confidentiel sur un pdf","intent":"tool:marca-de-agua-pdf","source":"base","split":"train"}
 {"text":"JPG en PNG","intent":"tool:jpg-a-png","source":"base","split":"train"}

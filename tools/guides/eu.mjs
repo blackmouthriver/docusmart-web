@@ -54,7 +54,7 @@ export default {
         {
           h2: "Azken PDFa astunegia bada",
           body: [
-            "Izapideen atari eta posta-zerbitzu askok mugatu egiten dute eranskinen tamaina (2 MB, 5 MB edo 10 MB dira ohiko mugak). Gainditzen baduzu, erabili [Konprimitu PDFa](/comprimir-pdf): «Galerarik gabe» mailak ez du kalitatea ukitzen, eta «Ertaina» mailak askoz gehiago murrizten ditu eskaneatutako dokumentuetatik edo argazkietatik datozen PDFak.",
+            "Izapideen atari eta posta-zerbitzu askok mugatu egiten dute eranskinen tamaina (2 MB, 5 MB edo 10 MB dira ohiko mugak). Gainditzen baduzu, erabili [Konprimitu PDFa](/comprimir-pdf): «Galerarik gabe» mailak ez du kalitatea ukitzen, eta «Gomendatua» edo «Indartsua» mailek askoz gehiago murrizten dituzte eskaneatutako dokumentuetatik edo argazkietatik datozen PDFak.",
           ],
         },
         {
@@ -115,7 +115,7 @@ export default {
         {
           h2: "Astunegia izan ez dadin",
           body: [
-            "Gaur egungo mugikor bateko argazki batek 3 edo 4 MB pisa ditzake; hamar argazki dagoeneko PDF astuna dira posta elektroniko baterako. Emaitza handia bada, pasatu [Konprimitu PDFa](/comprimir-pdf) tresnatik «Ertaina» mailarekin; asko murrizten ditu argazkiak diren orriak. Argazkiak aurretik ere konprimi ditzakezu [Konprimitu irudia](/comprimir-imagen) tresnarekin.",
+            "Gaur egungo mugikor bateko argazki batek 3 edo 4 MB pisa ditzake; hamar argazki dagoeneko PDF astuna dira posta elektroniko baterako. Emaitza handia bada, pasatu [Konprimitu PDFa](/comprimir-pdf) tresnatik «Gomendatua» mailarekin; argazkiak konprimitzen ditu eta testua bere horretan uzten du. Argazkiak aurretik ere konprimi ditzakezu [Konprimitu irudia](/comprimir-imagen) tresnarekin.",
           ],
         },
         {
@@ -164,10 +164,11 @@ export default {
           body: [
             { ul: [
               "**Galerarik gabe:** fitxategiaren egitura optimizatzen du kalitatea ukitu gabe. Testua hautagarria izaten jarraitzen du. Aukera segurua da kontratuetarako, fakturetarako eta dokumentu digitaletarako.",
-              "**Ertaina:** eskaneatutako dokumentuetarako eta argazkietarako gomendatua. Pisua asko murrizten du eta ondo irakurtzen jarraitzen da.",
-              "**Handia:** muga oso zorrotza denerako. Kontuz: Ertaina eta Handia mailetan testua irudi gisa geratzen da, eta, beraz, ezin da hautatu.",
+              "**Gomendatua:** argazkiak bakarrik konprimitzen ditu eta testua testu gisa uzten du, hautatu eta bilatu ahal izateko. Irudiak dituzten dokumentu gehienetarako balio du.",
+              "**Indartsua:** eskaneatutako dokumentuetarako eta argazkietarako. Pisua asko murrizten du eta ondo irakurtzen jarraitzen da.",
+              "**Handiena:** muga oso zorrotza denerako. Kontuz: Indartsua eta Handiena mailetan testua irudi gisa geratzen da, eta, beraz, ezin da hautatu.",
             ] },
-            { tip: "Hasi «Galerarik gabe» mailarekin. Behar duzun tamainara iristen ez bada, probatu «Ertaina». DocuSmart-ek zenbat murriztu den erakusten dizu bidali aurretik." },
+            { tip: "Hasi «Galerarik gabe» mailarekin. Behar duzun tamainara iristen ez bada, probatu «Gomendatua» eta gero «Indartsua». DocuSmart-ek zenbat murriztu den erakusten dizu bidali aurretik." },
           ],
         },
         {
@@ -197,11 +198,11 @@ export default {
       steps: [
         { name: "Ireki Konprimitu PDFa", text: "Ireki docusmart.online webguneko Konprimitu PDFa tresna." },
         { name: "Aukeratu fitxategia", text: "Hautatu astunegia den PDFa." },
-        { name: "Hautatu maila", text: "«Galerarik gabe» dokumentu digitaletarako; «Ertaina» edo «Handia» eskaneatutakoetarako eta argazkietarako." },
+        { name: "Hautatu maila", text: "«Galerarik gabe» edo «Gomendatua» dokumentu digitaletarako; «Indartsua» edo «Handiena» eskaneatutakoetarako eta argazkietarako." },
         { name: "Konprimitu", text: "Ukitu «Konprimitu PDFa», begiratu zenbat murriztu den eta deskargatu emaitza." },
       ],
       faq: [
-        ["Konprimitzeak dokumentua hondatzen du?", "«Galerarik gabe» mailarekin, ez: edukia berdin-berdin geratzen da. «Ertaina» eta «Handia» mailekin orriak irudi arinago bihurtzen dira; ondo irakurtzen dira, baina testu hautagarria galtzen dute."],
+        ["Konprimitzeak dokumentua hondatzen du?", "«Galerarik gabe» mailarekin, ez: edukia berdin-berdin geratzen da. «Gomendatua» mailarekin argazkiak bakarrik konprimitzen dira. «Indartsua» eta «Handiena» mailekin orriak irudi arinago bihurtzen dira; ondo irakurtzen dira, baina testu hautagarria galtzen dute."],
         ["Nire PDFa Internetera igotzen da?", "Ez. Konpresioa nabigatzailearen barruan egiten da: fitxategia ez da inoiz zure gailutik ateratzen."],
         ["Zergatik ez da ia murriztu nire PDFa?", "Seguruenik testu-PDF bat da edo dagoeneko optimizatuta zegoen. Kasu horietan pisua txikia da jada eta gutxi dago kentzeko."],
       ],
@@ -259,7 +260,7 @@ export default {
         {
           h2: "Zure sinadura ez da inon gordetzen",
           body: [
-            "Sinadura eta dokumentua nabigatzailearen barruan prozesatzen dira. Ez dira zerbitzari batera igotzen eta ez dira gordetzen: orria ixtean, sinadura ezabatu egiten da. Dokumentua bide ez oso fidagarri batetik bidali behar baduzu, pasahitza jar diezaiokezu [Babestu PDFa](/proteger-pdf) tresnarekin.",
+            "Sinadura eta dokumentua nabigatzailearen barruan prozesatzen dira eta ez dira zerbitzari batera igotzen. «Gogoratu nire sinadura gailu honetan» markatzen baduzu, sinadura nabigatzaile honetan bakarrik gordetzen da; bestela, orria ixtean ezabatu egiten da. Dokumentua bide ez oso fidagarri batetik bidali behar baduzu, pasahitza jar diezaiokezu [Babestu PDFa](/proteger-pdf) tresnarekin.",
           ],
         },
       ],
@@ -339,7 +340,7 @@ export default {
       slug: 'pdf-pasahitzarekin-babestu',
       title: "Nola jarri pasahitza PDF bati (eta noiz komeni den) | DocuSmart",
       description:
-        "Babestu PDF bat pasahitzarekin eta AES-256 zifratzearekin, kontrolatu inprima edo kopia daitekeen eta ikasi gakoa modu seguruan partekatzen. Doan eta fitxategia igo gabe.",
+        "Babestu PDF bat pasahitzarekin eta AES-256 zifratzearekin, kontrolatu inprima edo kopia daitekeen eta ikasi pasahitza modu seguruan partekatzen. Doan eta fitxategia igo gabe.",
       h1: "Nola jarri pasahitza PDF bati",
       lead: "Zure datu pertsonalak, finantzarioak edo medikoak dituen PDF bat, posta elektronikoz edo txatez bidaiatzen duena, edonon amai daiteke. Pasahitza jartzeak minutu bat besterik ez du behar, eta ez dio uzten ireki behar ez duenari irekitzen.",
       sections: [
@@ -367,9 +368,9 @@ export default {
             { ul: [
               "Erabili gutxienez 10 karaktere; zenbakiak dituen esaldi labur bat erraz gogoratzen da eta zaila da asmatzen.",
               "Ez erabili zure NANaren zenbakia edo jaiotze-data: hori da norbaitek probatuko lukeen lehen gauza.",
-              "**Ez bidali inoiz pasahitza PDFaren bide beretik.** Fitxategia posta elektronikoz badoa, bidali gakoa mezu bidez edo esan telefonoz.",
+              "**Ez bidali inoiz pasahitza PDFaren bide beretik.** Fitxategia posta elektronikoz badoa, bidali pasahitza mezu bidez edo esan telefonoz.",
             ] },
-            { tip: "Gorde pasahitza leku seguru batean. Ahazten baduzu, ezin da berreskuratu: DocuSmart-ek berak ere ezin du PDFa ireki, gakoa ez baita inoiz zure gailutik ateratzen." },
+            { tip: "Gorde pasahitza leku seguru batean. Ahazten baduzu, ezin da berreskuratu: DocuSmart-ek berak ere ezin du PDFa ireki, pasahitza ez baita inoiz zure gailutik ateratzen." },
           ],
         },
         {
@@ -675,7 +676,7 @@ export default {
           h2: "Ur-marka bat dokumentuen kopietarako",
           body: [
             "Zure NANaren edo banku-laburpen baten kopia eskatzen badizute, jarri marka bat mosaikoan, «Alokairu-izapiderako bakarrik, 2026ko urtarrila» bezalakoa. Horrela, kopia beste nonbait amaitzen bada, nabarmena izango da zertarako eman zenuen.",
-            { tip: "Gainera gakorik gabe ireki ezin izatea nahi baduzu, pasa ezazu gero [Babestu PDFa pasahitzarekin](/proteger-pdf) tresnatik." },
+            { tip: "Gainera pasahitzik gabe ireki ezin izatea nahi baduzu, pasa ezazu gero [Babestu PDFa pasahitzarekin](/proteger-pdf) tresnatik." },
           ],
         },
         {
@@ -1620,7 +1621,7 @@ export default {
           h2: "Pasahitzarekin edo zatitan",
           body: [
             { ul: [
-              "**Babestu pasahitzarekin (AES-256)**: inork ez du ZIPa irekitzen gakorik gabe. ZIPean pasahitzak ezin du azenturik ezta ñ-rik izan; behar badituzu, aukeratu 7Z formatua.",
+              "**Babestu pasahitzarekin (AES-256)**: inork ez du ZIPa irekitzen pasahitzik gabe. ZIPean pasahitzak ezin du azenturik ezta ñ-rik izan; behar badituzu, aukeratu 7Z formatua.",
               "**Zatitan banatu**: posta elektronikoak hain fitxategi handirik onartzen ez badu, hainbatetan zatitzen duzu (.001, .002…). Irekitzeko zati guztiak behar dira, DocuSmart, 7-Zip edo WinRAR erabiliz.",
               "**7Z**: ZIPek baino gehiago konprimitzen du, baina ordenagailu batzuetan programa bat instalatu behar da irekitzeko. ZIPa edozein ordenagailu eta mugikorretan irekitzen da ezer instalatu gabe.",
             ] },

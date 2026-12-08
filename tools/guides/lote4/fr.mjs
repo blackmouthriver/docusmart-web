@@ -89,7 +89,7 @@ export default {
             { ul: [
               "**Légère** : presque identique à l'original, mais moins lourde.",
               "**Recommandée** : un bon équilibre pour WhatsApp, l'e-mail ou les réseaux sociaux.",
-              '**Forte** : le plus petit poids possible ; la qualité baisse visiblement.',
+              '**Maximale** : le plus petit poids possible ; la qualité baisse visiblement.',
             ] },
             "Dans **Taille maximale**, vous pouvez aussi réduire l'image à 1080p, 720p ou 480p. Une vidéo en 720p s'affiche bien sur n'importe quel téléphone et pèse beaucoup moins qu'une vidéo en 4K.",
             { tip: "Si la vidéo était déjà bien compressée et ne peut plus être réduite, DocuSmart vous laisse l'original au lieu de vous en rendre une moins bonne et du même poids." },
@@ -116,7 +116,7 @@ export default {
       ],
       faq: [
         ['Combien peut peser une vidéo sur WhatsApp ?', 'En tant que vidéo normale, jusqu’à 100 Mo avec une bonne connexion et 64 Mo avec une connexion lente ; en tant que document, jusqu’à 2 Go. L’option utilise 64 Mo pour convenir dans les deux cas.'],
-        ["La vidéo est-elle moins belle ?", 'Cela dépend de la réduction nécessaire. Avec Légère ou Recommandée, cela se voit à peine sur un téléphone ; avec Forte, oui.'],
+        ["La vidéo est-elle moins belle ?", 'Cela dépend de la réduction nécessaire. Avec Légère ou Recommandée, cela se voit à peine sur un téléphone ; avec Maximale, oui.'],
         ["Que faire si une très longue vidéo ne tient pas dans 64 Mo ?", "Coupez-la ou divisez-la en plusieurs parties avec Couper un audio ou une vidéo ; plus la durée est courte, meilleure est la qualité pour un même poids."],
       ],
     },
@@ -140,7 +140,7 @@ export default {
           h2: 'Marquer le point exact',
           body: [
             "Si vous ne savez pas à quelle seconde commence la partie qui vous intéresse, lancez la lecture et mettez en pause à cet endroit : le bouton **Définir le début ici** copie ce moment dans le champ Début. Faites de même avec **Définir la fin ici**.",
-            "Vous pouvez aussi saisir le temps à la main : **1:23** correspond à une minute et 23 secondes, et **1:23.5** ajoute une demi-seconde. Si la fin est avant le début ou dépasse la durée, l'outil vous prévient avant de couper.",
+            "Vous pouvez aussi saisir le temps à la main : **1:23** correspond à une minute et 23 secondes, et **1:23,5** ajoute une demi-seconde. Si la fin est avant le début ou dépasse la durée, l'outil vous prévient avant de couper.",
             { tip: "La coupe est exacte : rien ne reste caché avant le point de début, contrairement à certains logiciels qui coupent à l'image clé la plus proche." },
           ],
         },

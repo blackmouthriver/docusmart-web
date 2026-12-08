@@ -95,14 +95,14 @@ test('redimensionar: medida de redes (historia) y 10 cm a 300 ppp con la resoluc
   const story = await process(page, 'redimensionar', { name: 'foto.jpg', mimeType: 'image/jpeg', buffer: jpg }, async () => {
     await page.getByRole('button', { name: 'Redes sociales' }).click()
     await page.locator('main select').selectOption('story')
-  }, 'Redimensionar')
+  }, 'Redimensionar imagen')
   expect(jpegSize(story.bytes)).toEqual([1080, 1920])
 
   const cm = await process(page, 'redimensionar', { name: 'foto.jpg', mimeType: 'image/jpeg', buffer: jpg }, async () => {
     await page.getByRole('button', { name: 'En centímetros' }).click()
     await page.getByLabel('Ancho (cm)').fill('10')
     await expect(page.getByRole('group', { name: 'Resolución para imprimir' }).getByRole('button', { name: '300 ppp' })).toHaveAttribute('aria-pressed', 'true')
-  }, 'Redimensionar')
+  }, 'Redimensionar imagen')
   expect(jpegSize(cm.bytes)).toEqual([1181, 886])
   // JFIF: unidades en ppp (1) y 300 × 300.
   expect(Array.from(cm.bytes.subarray(13, 18))).toEqual([1, 1, 44, 1, 44])
@@ -113,9 +113,9 @@ test('girar un JPG sin perder calidad: la imagen queda igual y solo cambia la or
   const jpg = await canvasFile(page, 'photo', 'image/jpeg', 800, 600)
   const out = await process(page, 'rotar', { name: 'foto.jpg', mimeType: 'image/jpeg', buffer: jpg }, async () => {
     await page.getByRole('button', { name: 'Derecha' }).click()
-    await page.getByText('Girar sin perder calidad (JPG)').click()
+    await page.getByText('Rotar sin perder calidad (JPG)').click()
     await expect(page.getByText('La foto no se vuelve a comprimir', { exact: false })).toBeVisible()
-  }, 'Aplicar giro')
+  }, 'Aplicar rotación')
   // El EXIF mínimo: orientación 6 (girar 90° a la derecha).
   const text = Buffer.from(out.bytes).toString('latin1')
   expect(text).toContain('Exif')

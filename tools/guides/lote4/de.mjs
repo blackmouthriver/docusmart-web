@@ -89,7 +89,7 @@ export default {
             { ul: [
               '**Leicht**: fast wie das Original, aber kleiner.',
               '**Empfohlen**: ein guter Kompromiss für WhatsApp, E-Mail oder soziale Netzwerke.',
-              '**Stark**: so klein wie möglich; die Qualität sinkt sichtbar.',
+              '**Maximal**: so klein wie möglich; die Qualität sinkt sichtbar.',
             ] },
             'Unter **Maximale Größe** kannst du das Bild außerdem auf 1080p, 720p oder 480p verkleinern. Ein Video in 720p sieht auf jedem Handy gut aus und ist viel kleiner als eines in 4K.',
             { tip: 'War das Video schon gut komprimiert und lässt sich nicht weiter verkleinern, lässt dir DocuSmart das Original, statt dir ein schlechteres in gleicher Größe zu geben.' },
@@ -116,7 +116,7 @@ export default {
       ],
       faq: [
         ['Wie groß darf ein Video in WhatsApp sein?', 'Als normales Video bis zu 100 MB bei schneller und 64 MB bei langsamer Verbindung; als Dokument bis zu 2 GB. Die Option verwendet 64 MB, damit es in beiden Fällen passt.'],
-        ['Sieht das Video schlechter aus?', 'Das hängt davon ab, wie stark es verkleinert werden muss. Mit Leicht oder Empfohlen merkt man es auf dem Handy kaum, mit Stark schon.'],
+        ['Sieht das Video schlechter aus?', 'Das hängt davon ab, wie stark es verkleinert werden muss. Mit Leicht oder Empfohlen merkt man es auf dem Handy kaum, mit Maximal schon.'],
         ['Was mache ich, wenn ein sehr langes Video nicht in 64 MB passt?', 'Kürze es oder teile es mit Audio oder Video schneiden in mehrere Teile; je kürzer, desto besser die Qualität bei gleicher Größe.'],
       ],
     },
@@ -140,7 +140,7 @@ export default {
           h2: 'Den genauen Punkt markieren',
           body: [
             'Wenn du nicht weißt, in welcher Sekunde der gewünschte Teil beginnt, spiel die Datei ab und halte genau dort an: Die Schaltfläche **Start hier setzen** übernimmt diesen Moment in das Feld Anfang. Mach dasselbe mit **Ende hier setzen**.',
-            'Du kannst die Zeit auch von Hand eingeben: **1:23** ist eine Minute und 23 Sekunden, und **1:23.5** fügt eine halbe Sekunde hinzu. Liegt das Ende vor dem Anfang oder hinter der Gesamtdauer, weist dich das Tool vor dem Schneiden darauf hin.',
+            'Du kannst die Zeit auch von Hand eingeben: **1:23** ist eine Minute und 23 Sekunden, und **1:23,5** fügt eine halbe Sekunde hinzu. Liegt das Ende vor dem Anfang oder hinter der Gesamtdauer, weist dich das Tool vor dem Schneiden darauf hin.',
             { tip: 'Der Schnitt ist genau: Vor dem Startpunkt bleibt nichts verborgen, anders als bei manchen Programmen, die am nächstgelegenen Keyframe schneiden.' },
           ],
         },

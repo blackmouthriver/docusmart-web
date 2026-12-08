@@ -1,0 +1,24 @@
+/* Página 404 (W-167): sobre el diseño de las páginas de texto (privacy.css). */
+/* Smarthy preocupado junto al título; en el celular queda arriba, más pequeño. */
+.nf-hero { display: flex; align-items: center; justify-content: space-between; gap: clamp(12px, 4vw, 48px); }
+.nf-hero-text { min-width: 0; }
+.nf-smarthy { flex: none; width: clamp(150px, 22vw, 240px); height: auto; filter: drop-shadow(0 18px 30px rgba(0, 0, 0, .35)); }
+@media (prefers-reduced-motion: no-preference) {
+  .nf-smarthy { animation: nf-sway 3.2s ease-in-out infinite; transform-origin: 50% 90%; }
+}
+@keyframes nf-sway { 0%, 100% { transform: rotate(-3deg); } 50% { transform: rotate(3deg); } }
+@media (max-width: 600px) {
+  .nf-hero { flex-direction: column-reverse; align-items: flex-start; }
+  .nf-smarthy { width: 130px; align-self: center; }
+}
+.nf-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 22px; }
+.nf-btn { display: inline-flex; align-items: center; min-height: 44px; padding: 10px 18px; border-radius: 999px; background: var(--blue-soft); color: var(--blue); font-weight: 700; text-decoration: none; }
+.nf-btn:hover { background: var(--blue); color: #fff; }
+.nf-primary { background: var(--blue); color: #fff; }
+.nf-primary:hover { background: var(--blue-deep); }
+.nf-btn:focus-visible, .nf-tool:focus-visible { outline: 3px solid var(--blue); outline-offset: 3px; }
+.nf-tools { list-style: none; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 200px), 1fr)); gap: 8px; margin: 12px 0 0; padding: 0; }
+.pv-card .nf-tools { padding: 0; }
+.pv-card .nf-tools li { margin: 0; }
+.nf-tool { display: flex; align-items: center; min-height: 44px; padding: 10px 14px; border-radius: 14px; box-shadow: 0 0 0 1px var(--line); color: var(--ink); font-weight: 600; text-decoration: none; }
+.nf-tool:hover { background: var(--blue-soft); color: var(--blue); }

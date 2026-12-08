@@ -762,7 +762,7 @@
 {"text":"the pdf looks black or gives an error","intent":"tool:reparar-pdf","source":"base","split":"train"}
 {"text":"fix a damaged pdf","intent":"tool:reparar-pdf","source":"base","split":"train"}
 {"text":"PDF to PDF/A","intent":"tool:pdf-a-pdfa","source":"base","split":"train"}
-{"text":"Long-term archival format","intent":"tool:pdf-a-pdfa","source":"base","split":"train"}
+{"text":"For long-term document archiving","intent":"tool:pdf-a-pdfa","source":"base","split":"train"}
 {"text":"How to convert a PDF to PDF/A in 3 steps","intent":"tool:pdf-a-pdfa","source":"base","split":"train"}
 {"text":"Convert a PDF to the PDF/A-2b archival format required by public bodies, courts and universities: fonts and colors included. Free, no sign-up and without uploading the file.","intent":"tool:pdf-a-pdfa","source":"base","split":"train"}
 {"text":"the court requires pdf/a","intent":"tool:pdf-a-pdfa","source":"base","split":"train"}
@@ -869,9 +869,9 @@
 {"text":"get all the text from a pdf","intent":"tool:pdf-a-texto","source":"base","split":"train"}
 {"text":"copy a pdf's text to a txt","intent":"tool:pdf-a-texto","source":"base","split":"train"}
 {"text":"Create and read QR codes","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
-{"text":"Generate and scan QR codes","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
+{"text":"Create and scan QR codes","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
 {"text":"How to create a QR code in 3 steps","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
-{"text":"Generate QR codes for links or text, protect them with a password and read them with the camera or from an image. Free and no sign-up.","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
+{"text":"Create QR codes for links, text, Wi-Fi, contacts, WhatsApp, events and more; protect them with a password and read them with the camera or from an image. Free and no sign-up.","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
 {"text":"make a qr for my business","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
 {"text":"qr code for a link or a menu","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
 {"text":"qr with the wifi password","intent":"tool:crear-codigo-qr","source":"base","split":"train"}
@@ -884,13 +884,13 @@
 {"text":"Add page numbers to PDF","intent":"tool:numerar-paginas-pdf","source":"base","split":"train"}
 {"text":"Add page numbers","intent":"tool:numerar-paginas-pdf","source":"base","split":"train"}
 {"text":"How to add page numbers to a PDF in 3 steps","intent":"tool:numerar-paginas-pdf","source":"base","split":"train"}
-{"text":"Add page numbers to a PDF, at the bottom center or right, as \"1, 2, 3\" or \"1 / 10\". Free, no sign-up and no uploads.","intent":"tool:numerar-paginas-pdf","source":"base","split":"train"}
+{"text":"Add page numbers to a PDF: at the top or bottom, on one side or in the center, as \"1\", \"1 / 10\" or \"Page 1 of 10\". Free, no sign-up and no uploads.","intent":"tool:numerar-paginas-pdf","source":"base","split":"train"}
 {"text":"put page numbers on a pdf","intent":"tool:numerar-paginas-pdf","source":"base","split":"train"}
 {"text":"number the pages of a document","intent":"tool:numerar-paginas-pdf","source":"base","split":"train"}
 {"text":"Watermark PDF","intent":"tool:marca-de-agua-pdf","source":"base","split":"train"}
-{"text":"Put a text on every page","intent":"tool:marca-de-agua-pdf","source":"base","split":"train"}
+{"text":"Put a text or logo on every page","intent":"tool:marca-de-agua-pdf","source":"base","split":"train"}
 {"text":"How to add a watermark to a PDF in 3 steps","intent":"tool:marca-de-agua-pdf","source":"base","split":"train"}
-{"text":"Put a text watermark on every page of a PDF, such as \"CONFIDENTIAL\" or \"COPY\". Free, no sign-up and no uploads.","intent":"tool:marca-de-agua-pdf","source":"base","split":"train"}
+{"text":"Put a text or your logo as a watermark on a PDF, such as \"CONFIDENTIAL\" or \"COPY\", in one position or tiled. Free, no sign-up and no uploads.","intent":"tool:marca-de-agua-pdf","source":"base","split":"train"}
 {"text":"stamp draft or copy on a pdf","intent":"tool:marca-de-agua-pdf","source":"base","split":"train"}
 {"text":"watermark on a pdf document","intent":"tool:marca-de-agua-pdf","source":"base","split":"train"}
 {"text":"JPG to PNG","intent":"tool:jpg-a-png","source":"base","split":"train"}

@@ -89,7 +89,7 @@ export default {
             { ul: [
               "**Arina**: jatorrizkoaren ia berdina, pisu txikiagoarekin.",
               "**Gomendatua**: oreka ona WhatsApp, posta elektroniko edo sare sozialetarako.",
-              "**Indartsua**: ahalik eta pisurik txikiena; kalitatea nabarmen jaisten da.",
+              "**Handiena**: ahalik eta pisurik txikiena; kalitatea nabarmen jaisten da.",
             ] },
             "**Gehienezko tamaina** atalean irudia 1080p, 720p edo 480p-ra ere jaits dezakezu. 720p-ko bideo bat ondo ikusten da edozein mugikorretan eta 4K-ko batek baino askoz gutxiago pisatzen du.",
             { tip: "Bideoa dagoeneko ondo konprimituta bazegoen eta gehiago murriztu ezin bada, DocuSmart-ek jatorrizkoa uzten dizu, okerragoa eta pisu berekoa den bat eman beharrean." },
@@ -116,7 +116,7 @@ export default {
       ],
       faq: [
         ["Zenbat pisa dezake bideo batek WhatsAppen?", 'Bideo arrunt gisa, gehienez 100 MB konexio onarekin eta 64 MB motelarekin; dokumentu gisa, gehienez 2 GB. Aukerak 64 MB erabiltzen ditu, bi kasuetan balio dezan.'],
-        ["Bideoa okerrago ikusten da?", "Zenbat murriztu behar den araberakoa da. Arina edo Gomendatua aukerarekin mugikorrean ia ez da nabaritzen; Indartsuarekin, bai."],
+        ["Bideoa okerrago ikusten da?", "Zenbat murriztu behar den araberakoa da. Arina edo Gomendatua aukerarekin mugikorrean ia ez da nabaritzen; Handienarekin, bai."],
         ["Zer egin bideo oso luze bat 64 MBtan sartzen ez bada?", "Moztu edo zatitu Audioa edo bideoa moztu tresnarekin; iraupen laburragoa, orduan eta kalitate hobea pisu berarekin."],
       ],
     },
@@ -140,7 +140,7 @@ export default {
           h2: "Puntu zehatza markatu",
           body: [
             "Interesatzen zaizun zatia zein segundotan hasten den ez badakizu, erreproduzitu fitxategia eta pausatu hantxe bertan: **Hasiera hemen markatu** botoiak une hori Hasiera eremuan kopiatzen du. Egin gauza bera **Amaiera hemen markatu** botoiarekin.",
-            "Denbora eskuz ere idatz dezakezu: **1:23** minutu bat eta 23 segundo dira, eta **1:23.5** idatziz gero segundo erdi gehitzen da. Amaiera hasieraren aurretik geratzen bada edo iraupena gainditzen badu, tresnak moztu aurretik ohartarazten zaitu.",
+            "Denbora eskuz ere idatz dezakezu: **1:23** minutu bat eta 23 segundo dira, eta **1:23,5** idatziz gero segundo erdi gehitzen da. Amaiera hasieraren aurretik geratzen bada edo iraupena gainditzen badu, tresnak moztu aurretik ohartarazten zaitu.",
             { tip: "Mozketa zehatza da: hasiera-puntuaren aurretik ez da ezer ezkutuan geratzen, gertueneko gako-fotograman mozten duten programa batzuekin gertatzen den bezala." },
           ],
         },

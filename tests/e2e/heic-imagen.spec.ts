@@ -23,7 +23,7 @@ async function size(page: Page, data: Buffer) {
 
 test('comprimir una foto HEIC devuelve un JPG (nunca la HEIC original)', async ({ page }) => {
   await page.goto('/comprimir-imagen')
-  await expect(page.locator('#tool').getByText('JPG, PNG, WebP, HEIC, GIF o BMP')).toBeVisible()
+  await expect(page.locator('#tool').getByText('JPG, PNG, WebP, HEIC, GIF, BMP, TIFF o SVG')).toBeVisible()
   await upload(page, [PHOTO])
   await page.locator('#tool').getByRole('button', { name: 'Comprimir', exact: true }).click()
   const r = await download(page)

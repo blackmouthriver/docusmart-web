@@ -66,7 +66,7 @@ test('comparar visualmente dos PDF iguales', async ({ page }) => {
   await page.getByRole('button', { name: 'Visual (página por página)' }).click()
   await page.getByRole('button', { name: 'Comparar', exact: true }).click()
   await expect(page.getByRole('heading', { name: 'Las páginas se ven iguales' })).toBeVisible({ timeout: 30_000 })
-  await expect(page.getByText('Se compararon 2 páginas pixel a pixel')).toBeVisible()
+  await expect(page.getByText('Se compararon 2 páginas píxel a píxel')).toBeVisible()
 })
 
 /** El número de parte en el XMP del resultado. */

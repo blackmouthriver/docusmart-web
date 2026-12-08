@@ -56,7 +56,7 @@ const W19_GUIDES = [
       {
         h2: 'Si el PDF final pesa demasiado',
         body: [
-          'Muchos portales de trámites y correos limitan el tamaño de los adjuntos (2 MB, 5 MB o 10 MB son límites comunes). Si te pasas, usa [Comprimir PDF](/comprimir-pdf): el nivel "Sin pérdida" no toca la calidad, y "Media" reduce mucho más los PDF que vienen de escaneos o fotos.',
+          'Muchos portales de trámites y correos limitan el tamaño de los adjuntos (2 MB, 5 MB o 10 MB son límites comunes). Si te pasas, usa [Comprimir PDF](/comprimir-pdf): el nivel "Sin pérdida" no toca la calidad, y "Recomendada" o "Fuerte" reducen mucho más los PDF que vienen de escaneos o fotos.',
         ],
       },
       {
@@ -120,7 +120,7 @@ const W19_GUIDES = [
       {
         h2: 'Que no pese demasiado',
         body: [
-          'Una foto de celular moderna puede pesar 3 o 4 MB; diez fotos ya son un PDF pesado para un correo. Si el resultado es grande, pásalo por [Comprimir PDF](/comprimir-pdf) con el nivel "Media", que reduce mucho las páginas que son fotos. También puedes comprimir las fotos antes con [Comprimir imagen](/comprimir-imagen).',
+          'Una foto de celular moderna puede pesar 3 o 4 MB; diez fotos ya son un PDF pesado para un correo. Si el resultado es grande, pásalo por [Comprimir PDF](/comprimir-pdf) con el nivel "Recomendada", que comprime las fotos y deja el texto intacto. También puedes comprimir las fotos antes con [Comprimir imagen](/comprimir-imagen).',
         ],
       },
       {
@@ -172,10 +172,11 @@ const W19_GUIDES = [
         body: [
           { ul: [
             '**Sin pérdida:** optimiza la estructura del archivo sin tocar la calidad. El texto sigue siendo seleccionable. Es la opción segura para contratos, facturas y documentos digitales.',
-            '**Media:** recomendado para escaneos y fotos. Reduce mucho el peso y se sigue leyendo bien.',
-            '**Alta:** para cuando el límite es muy estricto. Ojo: en los niveles Media y Alta el texto queda como imagen, así que ya no se puede seleccionar.',
+            '**Recomendada:** comprime solo las fotos y deja el texto como texto, que se puede seleccionar y buscar. Sirve para la mayoría de documentos con imágenes.',
+            '**Fuerte:** para escaneos y fotos. Reduce mucho el peso y se sigue leyendo bien.',
+            '**Máxima:** para cuando el límite es muy estricto. Ojo: en los niveles Fuerte y Máxima el texto queda como imagen, así que ya no se puede seleccionar.',
           ] },
-          { tip: 'Empieza con "Sin pérdida". Si no alcanza el tamaño que necesitas, prueba "Media". DocuSmart te muestra cuánto se redujo antes de que lo envíes.' },
+          { tip: 'Empieza con "Sin pérdida". Si no alcanza el tamaño que necesitas, prueba "Recomendada" y después "Fuerte". DocuSmart te muestra cuánto se redujo antes de que lo envíes.' },
         ],
       },
       {
@@ -205,11 +206,11 @@ const W19_GUIDES = [
     steps: [
       { name: 'Abre Comprimir PDF', text: 'Entra a docusmart.online/comprimir-pdf.' },
       { name: 'Elige el archivo', text: 'Selecciona el PDF que pesa demasiado.' },
-      { name: 'Escoge el nivel', text: '"Sin pérdida" para documentos digitales; "Media" o "Alta" para escaneos y fotos.' },
+      { name: 'Escoge el nivel', text: '"Sin pérdida" o "Recomendada" para documentos digitales; "Fuerte" o "Máxima" para escaneos y fotos.' },
       { name: 'Comprime', text: 'Toca "Comprimir PDF", revisa cuánto se redujo y descarga el resultado.' },
     ],
     faq: [
-      ['¿Comprimir daña el documento?', 'Con "Sin pérdida", no: el contenido queda idéntico. Con "Media" y "Alta" las páginas se convierten en imágenes más livianas, que se leen bien pero pierden el texto seleccionable.'],
+      ['¿Comprimir daña el documento?', 'Con "Sin pérdida", no: el contenido queda idéntico. Con "Recomendada" solo se comprimen las fotos. Con "Fuerte" y "Máxima" las páginas se convierten en imágenes más livianas, que se leen bien pero pierden el texto seleccionable.'],
       ['¿Mi PDF se sube a internet?', 'No. La compresión se hace dentro de tu navegador: el archivo nunca sale de tu equipo.'],
       ['¿Por qué mi PDF casi no se redujo?', 'Seguramente es un PDF de texto o ya venía optimizado. En esos casos el peso ya es bajo y hay poco que quitar.'],
     ],
@@ -270,7 +271,7 @@ const W19_GUIDES = [
       {
         h2: 'Tu firma no se guarda en ningún lado',
         body: [
-          'La firma y el documento se procesan dentro del navegador. No se suben a un servidor ni quedan guardados: al cerrar la página, la firma se borra. Si vas a enviar el documento por un canal poco confiable, puedes ponerle contraseña con [Proteger PDF](/proteger-pdf).',
+          'La firma y el documento se procesan dentro del navegador y no se suben a un servidor. Si marcas "Recordar mi firma en este equipo", la firma queda guardada solo en este navegador; si no, se borra al cerrar la página. Si vas a enviar el documento por un canal poco confiable, puedes ponerle contraseña con [Proteger PDF](/proteger-pdf).',
         ],
       },
     ],
@@ -353,7 +354,7 @@ const W19_GUIDES = [
     slug: 'proteger-pdf-con-contrasena',
     title: 'Cómo ponerle contraseña a un PDF (y cuándo conviene hacerlo) | DocuSmart',
     description:
-      'Protege un PDF con contraseña y cifrado AES-256, controla si se puede imprimir o copiar y aprende a compartir la clave de forma segura. Gratis y sin subir el archivo.',
+      'Protege un PDF con contraseña y cifrado AES-256, controla si se puede imprimir o copiar y aprende a compartir la contraseña de forma segura. Gratis y sin subir el archivo.',
     h1: 'Cómo ponerle contraseña a un PDF',
     lead: 'Un PDF con tus datos personales, financieros o médicos que viaja por correo o por chat puede terminar en cualquier parte. Ponerle contraseña toma un minuto y evita que lo abra quien no debe.',
     minutes: 4,
@@ -384,9 +385,9 @@ const W19_GUIDES = [
           { ul: [
             'Usa al menos 10 caracteres; una frase corta con números es fácil de recordar y difícil de adivinar.',
             'No uses tu número de documento ni tu fecha de nacimiento: es lo primero que alguien intentaría.',
-            '**Nunca envíes la contraseña por el mismo medio que el PDF.** Si el archivo va por correo, manda la clave por mensaje o dila por teléfono.',
+            '**Nunca envíes la contraseña por el mismo medio que el PDF.** Si el archivo va por correo, manda la contraseña por mensaje o dila por teléfono.',
           ] },
-          { tip: 'Guarda la contraseña en un lugar seguro. Si la olvidas, no se puede recuperar: ni DocuSmart puede abrir el PDF, porque la clave nunca sale de tu equipo.' },
+          { tip: 'Guarda la contraseña en un lugar seguro. Si la olvidas, no se puede recuperar: ni DocuSmart puede abrir el PDF, porque la contraseña nunca sale de tu equipo.' },
         ],
       },
       {

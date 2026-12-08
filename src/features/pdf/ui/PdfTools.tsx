@@ -1,24 +1,31 @@
-import { useCallback, useEffect, useRef, useState, type CSSProperties, type ComponentType } from 'react'
+import { Suspense, lazy, useCallback, useEffect, useRef, useState, type CSSProperties, type ComponentType } from 'react'
 import { go, useApp } from '../../../app/state'
 import { Icon, type IconName } from '../../../shared/ui/Icon'
 import { BackButton, BusyButton, DropZone, FileRow, HeroCard, Notice, Segmented, errorMessage } from '../../../shared/ui/ui'
+import { pageLocale } from '../../../shared/i18n/formatLocale'
 import { baseName, chunkPages, formatPageRanges, moveItem, parsePageRanges, parseRangeGroups } from '../../../shared/files/files'
 import { closePdf, openPdf, renderPage } from '../../../shared/pdf/pdf'
-import { bookmarkGroups, composePages, extractPages, fileSafe, mergePdfs, numberPages, pageCount, rotate, splitBySize, splitEach, splitGroups, topBookmarks, watermarkPdf, NUMBER_POSITIONS, DEFAULT_NUMBER_OPTIONS, type BookmarkGroup, type NumberPosition, type Sheet } from '../core/pdfTools'
+import type { BookmarkGroup, Sheet } from '../core/pdfTools'
+import { NUMBER_POSITIONS, DEFAULT_NUMBER_OPTIONS, type NumberPosition } from '../core/pdfOptions'
 import { useSortable } from '../../../shared/ui/useSortable'
 import { WatermarkOptionsPanel, toWatermarkOptions, watermarkReady, watermarkUiDefault, type WatermarkUi } from './WatermarkOptions'
 import { track } from '../../../shared/platform/analytics'
-import { CompressTool, ProtectTool, RepairTool, UnlockTool } from '../../security/ui/PdfSecurityTools'
-import { OcrTool } from '../../ocr/ui/OcrTool'
-import { CropTool } from './CropTool'
-import { SignTool } from './SignTool'
-import { RedactTool } from './RedactTool'
-import { CompareTool } from './CompareTool'
-import { ExtractImagesTool } from './ExtractImagesTool'
-import { EditTool } from './EditTool'
-import { FormTool } from './FormTool'
-import { ScanTool } from '../../scan/ui/ScanTool'
-import { PdfATool } from '../../pdfa/ui/PdfATool'
+// Cada herramienta propia es su propio fragmento: /unir-pdf no descarga firmar, OCR, escanear… (W-169).
+const security = () => import('../../security/ui/PdfSecurityTools')
+const CompressTool = lazy(() => security().then((m) => ({ default: m.CompressTool })))
+const ProtectTool = lazy(() => security().then((m) => ({ default: m.ProtectTool })))
+const UnlockTool = lazy(() => security().then((m) => ({ default: m.UnlockTool })))
+const RepairTool = lazy(() => security().then((m) => ({ default: m.RepairTool })))
+const OcrTool = lazy(() => import('../../ocr/ui/OcrTool').then((m) => ({ default: m.OcrTool })))
+const CropTool = lazy(() => import('./CropTool').then((m) => ({ default: m.CropTool })))
+const SignTool = lazy(() => import('./SignTool').then((m) => ({ default: m.SignTool })))
+const RedactTool = lazy(() => import('./RedactTool').then((m) => ({ default: m.RedactTool })))
+const CompareTool = lazy(() => import('./CompareTool').then((m) => ({ default: m.CompareTool })))
+const ExtractImagesTool = lazy(() => import('./ExtractImagesTool').then((m) => ({ default: m.ExtractImagesTool })))
+const EditTool = lazy(() => import('./EditTool').then((m) => ({ default: m.EditTool })))
+const FormTool = lazy(() => import('./FormTool').then((m) => ({ default: m.FormTool })))
+const ScanTool = lazy(() => import('../../scan/ui/ScanTool').then((m) => ({ default: m.ScanTool })))
+const PdfATool = lazy(() => import('../../pdfa/ui/PdfATool').then((m) => ({ default: m.PdfATool })))
 import { tr } from '../../../shared/i18n/translate'
 import type { MessageKey } from '../../../shared/i18n/messages/es'
 
@@ -57,6 +64,8 @@ const TOOLS: Array<{ id: string; icon: IconName; cls: string }> = [
 ]
 
 const PDF_TYPE = 'application/pdf'
+/** pdf-lib y las fuentes llegan al procesar, no al abrir la página (W-169). */
+const pdfCore = () => import('../core/pdfTools')
 
 /** Título del resultado, propio de cada herramienta. */
 const title = (toolId: string) => tr(`single.title.${toolId}` as MessageKey)
@@ -91,7 +100,7 @@ export function PdfTools({ sub }: { sub?: string }) {
           <BackButton label={tr('pdf.back')} onClick={() => go('pdf')} />
           <h2 style={{ fontSize: 26, margin: '6px 0 4px' }}>{toolName(tool.id)}</h2>
           <p className="muted" style={{ marginBottom: 16 }}>{toolDesc(tool.id)}</p>
-          {Own ? <Own /> : <SingleFileTool key={tool.id} toolId={tool.id} />}
+          {Own ? <Suspense fallback={<div className="card" aria-busy="true" style={{ minHeight: 220 }} />}><Own /></Suspense> : <SingleFileTool key={tool.id} toolId={tool.id} />}
         </>
       ) : (
         <>
@@ -156,7 +165,7 @@ export function MergeTool() {
     const items = list.map(withId)
     setFiles((p) => [...p, ...items])
     // Cuántas páginas tiene cada uno, para elegir y validar.
-    items.forEach((it) => void it.file.arrayBuffer().then(pageCount).then((count) => patch(it.id, { count }), () => patch(it.id, { count: 0 })))
+    items.forEach((it) => void it.file.arrayBuffer().then(async (b) => (await pdfCore()).pageCount(b)).then((count) => patch(it.id, { count }), () => patch(it.id, { count: 0 })))
   }
   return (
     <div className="card stack">
@@ -225,7 +234,7 @@ export function MergeTool() {
           onClick={() =>
             run(async () => {
               const inputs = await Promise.all(files.map(async ({ file }, i) => ({ bytes: await file.arrayBuffer(), name: file.name, pages: picked[i] ?? undefined })))
-              const out = await mergePdfs(inputs, { bookmarks })
+              const out = await (await pdfCore()).mergePdfs(inputs, { bookmarks })
               setOutput(resultFile(out, `${baseName(files[0].file.name)}-${tr('file.merged')}.pdf`, PDF_TYPE))
             }, tr('common.doneReview'))
           }
@@ -396,8 +405,12 @@ export function SingleFileTool({ toolId }: { toolId: string }) {
     let alive = true
     void file
       .arrayBuffer()
-      .then(topBookmarks)
-      .then(({ count: n, marks }) => alive && setChapters(bookmarkGroups(n, marks)), () => alive && setChapters([]))
+      .then(async (b) => {
+        const core = await pdfCore()
+        const { count: n, marks } = await core.topBookmarks(b)
+        return core.bookmarkGroups(n, marks)
+      })
+      .then((groups) => alive && setChapters(groups), () => alive && setChapters([]))
     return () => {
       alive = false
     }
@@ -419,7 +432,7 @@ export function SingleFileTool({ toolId }: { toolId: string }) {
   const wmPagesInvalid = wmPages === null
 
   const splitInto = async (list: number[][]) => {
-    const files = (await splitGroups(await bytes(), list)).map((d, i) => resultFile(d, partName(name, list[i]), PDF_TYPE))
+    const files = (await (await pdfCore()).splitGroups(await bytes(), list)).map((d, i) => resultFile(d, partName(name, list[i]), PDF_TYPE))
     setParts({ files, zip: await bundleFiles(files, `${name}-${tr('file.pages')}.zip`) })
   }
 
@@ -430,7 +443,7 @@ export function SingleFileTool({ toolId }: { toolId: string }) {
         label: tr('single.splitEach', { n: count }),
         disabled: count < 2,
         go: async () => {
-          const files = (await splitEach(await bytes())).map((d, i) => resultFile(d, `${name}-${tr('file.page')}-${i + 1}.pdf`, PDF_TYPE))
+          const files = (await (await pdfCore()).splitEach(await bytes())).map((d, i) => resultFile(d, `${name}-${tr('file.page')}-${i + 1}.pdf`, PDF_TYPE))
           setParts({ files, zip: await bundleFiles(files, `${name}-${tr('file.pages')}.zip`) })
         },
       }
@@ -440,9 +453,10 @@ export function SingleFileTool({ toolId }: { toolId: string }) {
         disabled: !chapters || chapters.length < 2,
         go: async () => {
           const list = chapters!
-          const data = await splitGroups(await bytes(), list.map((c) => c.pages))
+          const core = await pdfCore()
+          const data = await core.splitGroups(await bytes(), list.map((c) => c.pages))
           const files = data.map((d, i) => {
-            const title = list[i].title ? fileSafe(list[i].title!) : ''
+            const title = list[i].title ? core.fileSafe(list[i].title!) : ''
             return resultFile(d, `${name}-${String(i + 1).padStart(2, '0')}${title ? '-' + title : ''}.pdf`, PDF_TYPE)
           })
           setParts({ files, zip: await bundleFiles(files, `${name}-${tr('file.chapters')}.zip`) })
@@ -455,7 +469,7 @@ export function SingleFileTool({ toolId }: { toolId: string }) {
         go: async () => {
           setSizeProgress(tr('single.sizeProgress', { n: 0, total: count }))
           try {
-            const r = await splitBySize(await bytes(), Math.round(maxMb * 1024 * 1024), (done, total) => setSizeProgress(tr('single.sizeProgress', { n: done, total })))
+            const r = await (await pdfCore()).splitBySize(await bytes(), Math.round(maxMb * 1024 * 1024), (done, total) => setSizeProgress(tr('single.sizeProgress', { n: done, total })))
             const files = r.files.map((d, i) => resultFile(d, partName(name, r.groups[i]), PDF_TYPE))
             setParts({ files, zip: await bundleFiles(files, `${name}-${tr('file.pages')}.zip`), oversize: r.oversize.map((i) => r.groups[i][0] + 1) })
           } finally {
@@ -473,7 +487,7 @@ export function SingleFileTool({ toolId }: { toolId: string }) {
       action = {
         label: tr('single.extract'),
         disabled: !(ranges ?? pagesFromSelection).length,
-        go: async () => setOutput(resultFile(await extractPages(await bytes(), ranges ?? pagesFromSelection), `${name}-${tr('file.extract')}.pdf`, PDF_TYPE)),
+        go: async () => setOutput(resultFile(await (await pdfCore()).extractPages(await bytes(), ranges ?? pagesFromSelection), `${name}-${tr('file.extract')}.pdf`, PDF_TYPE)),
       }
   } else if (toolId === 'rotar') {
     const changed = rotations.some((r) => norm(r) !== 0)
@@ -484,7 +498,7 @@ export function SingleFileTool({ toolId }: { toolId: string }) {
         let data: ArrayBuffer | Uint8Array = await bytes()
         for (const angle of [90, 180, 270] as const) {
           const idx = rotations.map((r, i) => (norm(r) === angle ? i : -1)).filter((i) => i >= 0)
-          if (idx.length) data = await rotate(toArrayBuffer(data), idx, angle)
+          if (idx.length) data = await (await pdfCore()).rotate(toArrayBuffer(data), idx, angle)
         }
         setOutput(resultFile(data as Uint8Array, `${name}-${tr('file.rotated')}.pdf`, PDF_TYPE))
       },
@@ -494,20 +508,20 @@ export function SingleFileTool({ toolId }: { toolId: string }) {
     action = {
       label: tr('single.reorder'),
       disabled: same || order.length === 0,
-      go: async () => setOutput(resultFile(await composePages(await bytes(), order.map((o) => o.sheet)), `${name}-${tr('file.reordered')}.pdf`, PDF_TYPE)),
+      go: async () => setOutput(resultFile(await (await pdfCore()).composePages(await bytes(), order.map((o) => o.sheet)), `${name}-${tr('file.reordered')}.pdf`, PDF_TYPE)),
     }
   } else if (toolId === 'numerar') {
     action = {
       label: tr('single.number'),
       disabled: !count || !template.trim(),
       go: async () =>
-        setOutput(resultFile(await numberPages(await bytes(), { position, template, start, skip, size: Number(size), color }), `${name}-${tr('file.numbered')}.pdf`, PDF_TYPE)),
+        setOutput(resultFile(await (await pdfCore()).numberPages(await bytes(), { position, template, start, skip, size: Number(size), color }), `${name}-${tr('file.numbered')}.pdf`, PDF_TYPE)),
     }
   } else if (toolId === 'marca') {
     action = {
       label: tr('single.watermark'),
       disabled: !count || !watermarkReady(wm) || wmPagesInvalid,
-      go: async () => setOutput(resultFile(await watermarkPdf(await bytes(), await toWatermarkOptions(wm, wmPages ?? undefined)), `${name}-${tr('file.watermark')}.pdf`, PDF_TYPE)),
+      go: async () => setOutput(resultFile(await (await pdfCore()).watermarkPdf(await bytes(), await toWatermarkOptions(wm, wmPages ?? undefined)), `${name}-${tr('file.watermark')}.pdf`, PDF_TYPE)),
     }
   }
 
@@ -548,7 +562,7 @@ export function SingleFileTool({ toolId }: { toolId: string }) {
   if (!file) {
     return (
       <div className="card">
-        <DropZone accept="application/pdf" title={tr('common.pickPdf')} hint={tr('common.dragHere')} onFiles={([f]) => setFile(f)} />
+        <DropZone accept="application/pdf" title={tr('common.pickPdf')} onFiles={([f]) => setFile(f)} />
       </div>
     )
   }
@@ -650,7 +664,7 @@ export function SingleFileTool({ toolId }: { toolId: string }) {
             <label className="field" style={{ maxWidth: 260 }}>
               <span>{tr('single.maxSize')}</span>
               <input className="input" type="number" inputMode="decimal" min={0.1} step={0.5} value={maxMb} onChange={(e) => setMaxMb(Math.max(0, Number(e.target.value) || 0))} />
-              <small className="faint">{sizeProgress ?? tr('single.maxSizeHint', { size: file ? (file.size / 1024 / 1024).toFixed(1) : '0' })}</small>
+              <small className="faint">{sizeProgress ?? tr('single.maxSizeHint', { size: file ? new Intl.NumberFormat(pageLocale(), { minimumFractionDigits: 1, maximumFractionDigits: 1 }).format(file.size / 1024 / 1024) : '0' })}</small>
             </label>
           )}
         </>

@@ -86,7 +86,7 @@
         "name": "可以对比 PDF 或 Word 文件吗？",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "PDF 请使用 PDF 对比工具，它会读取两个文件的文本。Word 文件可以复制文本后粘贴到这里。"
+          "text": "可以：用“打开文件”在每一侧载入 Word（.docx）或含文字的 PDF。PDF 还可以使用“比较 PDF”，它会告诉你每处修改在哪一页。"
         }
       },
       {
@@ -129,6 +129,7 @@
 </script>
 </head>
 <body class="tool-page">
+<a class="skip-link" href="#tool">跳到主要内容</a>
 <header class="tp-nav">
   <div class="tp-wrap tp-nav-inner">
     <a class="tp-brand" href="/zh/"><img src="/img/icon.svg" alt="" width="30" height="30">DocuSmart</a>
@@ -188,7 +189,7 @@
   <section class="tp-wrap tp-section reveal">
     <h2>3 步对比两段文本</h2>
     <ol class="tp-steps" data-stagger="120">
-      <li class="reveal"><span class="tp-step-ico"><svg class="tp-step-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 16V4M7 9l5-5 5 5M4 16v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3"/></svg></span><span>将原始文本粘贴到左侧，修改后的文本粘贴到右侧（或打开两个 .txt 文件）。</span></li>
+      <li class="reveal"><span class="tp-step-ico"><svg class="tp-step-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 16V4M7 9l5-5 5 5M4 16v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3"/></svg></span><span>把原始文本粘贴在左边，修改后的文本粘贴在右边（或打开文件：.txt、Word 或含文字的 PDF）。</span></li>
       <li class="reveal"><span class="tp-step-ico"><svg class="tp-step-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4H5v16h4M15 4h4v16h-4M12 2v20"/></svg></span><span>选择按词或按行对比，还可以选择忽略大小写或空格。</span></li>
       <li class="reveal"><span class="tp-step-ico"><svg class="tp-step-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v12M7 11l5 5 5-5M4 20h16"/></svg></span><span>点击“对比文本”：删除的内容以红色删除线显示，新增的内容以绿色显示。</span></li>
     </ol>
@@ -212,7 +213,7 @@
       </details>
       <details>
         <summary>可以对比 PDF 或 Word 文件吗？</summary>
-        <p>PDF 请使用 PDF 对比工具，它会读取两个文件的文本。Word 文件可以复制文本后粘贴到这里。</p>
+        <p>可以：用“打开文件”在每一侧载入 Word（.docx）或含文字的 PDF。PDF 还可以使用“比较 PDF”，它会告诉你每处修改在哪一页。</p>
       </details>
       <details>
         <summary>可以保存差异吗？</summary>
@@ -229,6 +230,7 @@
     <h2>相关指南</h2>
     <ul class="tp-related">
       <li><a href="/zh/guides/count-words-in-text"><b>如何统计文本的词数</b><span>阅读约 3 分钟</span></a></li>
+      <li><a href="/zh/guides/compare-two-texts"><b>如何对比两段文本</b><span>阅读约 3 分钟</span></a></li>
     </ul>
   </section>
 
@@ -251,7 +253,7 @@
       <li><a href="/zh/unlock-pdf"><b>解锁 PDF</b><span>移除 PDF 密码</span></a></li>
       <li><a href="/zh/repair-pdf"><b>修复 PDF</b><span>恢复打不开的 PDF</span></a></li>
       <li><a href="/zh/file-hash-checker"><b>计算和校验哈希（SHA-256、MD5）</b><span>文件的数字指纹</span></a></li>
-      <li><a href="/zh/pdf-to-pdfa"><b>PDF 转 PDF/A</b><span>长期归档格式</span></a></li>
+      <li><a href="/zh/pdf-to-pdfa"><b>PDF 转 PDF/A</b><span>用于长期归档文档</span></a></li>
       <li><a href="/zh/compress-image"><b>压缩图片</b><span>更轻巧的照片</span></a></li>
       <li><a href="/zh/resize-image"><b>调整图片尺寸</b><span>更改照片尺寸</span></a></li>
       <li><a href="/zh/crop-image"><b>裁剪图片</b><span>自由或 1:1、4:3、16:9…</span></a></li>
@@ -287,10 +289,10 @@
       <li><a href="/zh/csv-to-excel"><b>CSV 转 Excel</b><span>CSV 数据转为 .xlsx 工作表</span></a></li>
       <li><a href="/zh/excel-to-csv"><b>Excel 转 CSV</b><span>.xlsx 工作表转 CSV</span></a></li>
       <li><a href="/zh/pdf-to-text"><b>PDF 转文字</b><span>提取 PDF 中的文字</span></a></li>
-      <li><a href="/zh/qr-code-generator"><b>生成和读取二维码</b><span>生成和扫描二维码</span></a></li>
+      <li><a href="/zh/qr-code-generator"><b>生成和读取二维码</b><span>创建和扫描二维码</span></a></li>
       <li><a href="/zh/reorder-pdf-pages"><b>调整 PDF 页面顺序</b><span>调整页面顺序</span></a></li>
       <li><a href="/zh/add-page-numbers-to-pdf"><b>为 PDF 添加页码</b><span>添加页码</span></a></li>
-      <li><a href="/zh/add-watermark-to-pdf"><b>PDF 添加水印</b><span>在每页加上文字</span></a></li>
+      <li><a href="/zh/add-watermark-to-pdf"><b>PDF 添加水印</b><span>在每页加上文字或标志</span></a></li>
       <li><a href="/zh/jpg-to-png"><b>JPG 转 PNG</b><span>将图片转为 PNG</span></a></li>
       <li><a href="/zh/heic-to-jpg"><b>HEIC 转 JPG</b><span>iPhone 照片转为 JPG</span></a></li>
       <li><a href="/zh/image-to-gif"><b>图片转 GIF</b><span>把图片转换为 GIF</span></a></li>
@@ -313,7 +315,7 @@
     <div class="tp-cta">
       <div>
         <h2>把 DocuSmart 装进手机</h2>
-        <p>Android 应用还提供边缘检测扫描、PIN 保护的安全文件夹、Word、Excel 和 PowerPoint，以及 OCR。可离线使用。</p>
+        <p>Android 应用还提供 PIN 保护的安全文件夹、带回收站的文档库，以及实时边缘检测扫描。可离线使用。</p>
       </div>
       <a class="btn btn-primary ds-press" href="https://play.google.com/store/apps/details?id=com.docsmart" target="_blank" rel="noopener" data-track="play_store_tool_cta">在 Google Play 下载</a>
     </div>

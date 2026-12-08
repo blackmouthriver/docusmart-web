@@ -87,7 +87,7 @@
         "@type": "HowToStep",
         "position": 3,
         "name": "Selecione o nível",
-        "text": "\"Sem perda\" para documentos digitais; \"Média\" ou \"Alta\" para digitalizações e fotos."
+        "text": "\"Sem perda\" ou \"Recomendada\" para documentos digitais; \"Forte\" ou \"Máxima\" para digitalizações e fotos."
       },
       {
         "@type": "HowToStep",
@@ -106,7 +106,7 @@
         "name": "Comprimir estraga o documento?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Com \"Sem perda\", não: o conteúdo fica idêntico. Com \"Média\" e \"Alta\", as páginas viram imagens mais leves, que se leem bem, mas perdem o texto selecionável."
+          "text": "Com \"Sem perda\", não: o conteúdo fica idêntico. Com \"Recomendada\", só as fotos são comprimidas. Com \"Forte\" e \"Máxima\", as páginas viram imagens mais leves, que se leem bem, mas perdem o texto selecionável."
         }
       },
       {
@@ -155,6 +155,7 @@
 </script>
 </head>
 <body class="tool-page guide-page">
+<a class="skip-link" href="#main">Pular para o conteúdo</a>
 <header class="tp-nav">
   <div class="tp-wrap tp-nav-inner">
     <a class="tp-brand" href="/pt/"><img src="/img/icon.svg" alt="" width="30" height="30">DocuSmart</a>
@@ -184,7 +185,7 @@
   </div>
 </header>
 
-<main>
+<main id="main" tabindex="-1">
   <section class="tp-hero gd-hero">
     <div class="tp-wrap tp-hero-grid">
       <div class="tp-hero-text">
@@ -212,10 +213,11 @@
       <h2>Qual nível escolher</h2>
       <ul>
         <li><strong>Sem perda:</strong> otimiza a estrutura do arquivo sem mexer na qualidade. O texto continua selecionável. É a opção segura para contratos, notas fiscais e documentos digitais.</li>
-        <li><strong>Média:</strong> recomendado para digitalizações e fotos. Reduz muito o tamanho e continua fácil de ler.</li>
-        <li><strong>Alta:</strong> para quando o limite é muito rígido. Atenção: nos níveis Média e Alta o texto vira imagem, então não dá mais para selecioná-lo.</li>
+        <li><strong>Recomendada:</strong> comprime só as fotos e deixa o texto como texto, que pode ser selecionado e pesquisado. Serve para a maioria dos documentos com imagens.</li>
+        <li><strong>Forte:</strong> para digitalizações e fotos. Reduz muito o tamanho e continua fácil de ler.</li>
+        <li><strong>Máxima:</strong> para quando o limite é muito rígido. Atenção: nos níveis Forte e Máxima o texto vira imagem, então não dá mais para selecioná-lo.</li>
       </ul>
-      <aside class="gd-tip"><svg class="gd-tip-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22a10 10 0 1 0 0-20 10 10 0 0 0 0 20M12 11v6M12 7h.01"/></svg><p>Comece pelo &quot;Sem perda&quot;. Se não chegar ao tamanho que você precisa, tente o &quot;Média&quot;. O DocuSmart mostra quanto o arquivo diminuiu antes de você enviá-lo.</p></aside>
+      <aside class="gd-tip"><svg class="gd-tip-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22a10 10 0 1 0 0-20 10 10 0 0 0 0 20M12 11v6M12 7h.01"/></svg><p>Comece pelo &quot;Sem perda&quot;. Se não chegar ao tamanho que você precisa, tente o &quot;Recomendada&quot; e depois o &quot;Forte&quot;. O DocuSmart mostra quanto o arquivo diminuiu antes de você enviá-lo.</p></aside>
     </section>
     <section class="gd-section reveal">
       <h2>Passo a passo</h2>
@@ -245,7 +247,7 @@
       <ol class="gd-steps">
         <li><b>Abra o Comprimir PDF.</b> Abra a ferramenta Comprimir PDF no docusmart.online.</li>
         <li><b>Escolha o arquivo.</b> Selecione o PDF que está pesado demais.</li>
-        <li><b>Selecione o nível.</b> &quot;Sem perda&quot; para documentos digitais; &quot;Média&quot; ou &quot;Alta&quot; para digitalizações e fotos.</li>
+        <li><b>Selecione o nível.</b> &quot;Sem perda&quot; ou &quot;Recomendada&quot; para documentos digitais; &quot;Forte&quot; ou &quot;Máxima&quot; para digitalizações e fotos.</li>
         <li><b>Comprima.</b> Toque em &quot;Comprimir PDF&quot;, veja quanto diminuiu e baixe o resultado.</li>
       </ol>
     </section>
@@ -265,7 +267,7 @@
     <div class="tp-faq">
       <details>
         <summary>Comprimir estraga o documento?</summary>
-        <p>Com &quot;Sem perda&quot;, não: o conteúdo fica idêntico. Com &quot;Média&quot; e &quot;Alta&quot;, as páginas viram imagens mais leves, que se leem bem, mas perdem o texto selecionável.</p>
+        <p>Com &quot;Sem perda&quot;, não: o conteúdo fica idêntico. Com &quot;Recomendada&quot;, só as fotos são comprimidas. Com &quot;Forte&quot; e &quot;Máxima&quot;, as páginas viram imagens mais leves, que se leem bem, mas perdem o texto selecionável.</p>
       </details>
       <details>
         <summary>Meu PDF é enviado para a internet?</summary>
@@ -327,6 +329,14 @@
       <li><a href="/pt/guias/extrair-as-imagens-de-um-pdf"><b>Como extrair as imagens de um PDF</b><span>3 min de leitura</span></a></li>
       <li><a href="/pt/guias/ler-um-codigo-qr"><b>Como ler um código QR</b><span>3 min de leitura</span></a></li>
       <li><a href="/pt/guias/abrir-um-arquivo-rar-ou-zip"><b>Como abrir um arquivo RAR ou ZIP</b><span>3 min de leitura</span></a></li>
+      <li><a href="/pt/guias/remover-a-senha-de-um-pdf"><b>Como remover a senha de um PDF</b><span>3 min de leitura</span></a></li>
+      <li><a href="/pt/guias/fazer-uma-foto-para-documento"><b>Como fazer uma foto para documento</b><span>4 min de leitura</span></a></li>
+      <li><a href="/pt/guias/resumir-um-pdf"><b>Como resumir um PDF</b><span>3 min de leitura</span></a></li>
+      <li><a href="/pt/guias/colocar-marca-dagua-em-uma-foto"><b>Como colocar marca d’água em uma foto</b><span>3 min de leitura</span></a></li>
+      <li><a href="/pt/guias/converter-pdf-em-powerpoint"><b>Como converter um PDF em PowerPoint</b><span>3 min de leitura</span></a></li>
+      <li><a href="/pt/guias/juntar-varios-videos-em-um"><b>Como juntar vários vídeos em um</b><span>3 min de leitura</span></a></li>
+      <li><a href="/pt/guias/converter-um-video-em-gif"><b>Como converter um vídeo em GIF</b><span>3 min de leitura</span></a></li>
+      <li><a href="/pt/guias/comparar-dois-textos"><b>Como comparar dois textos</b><span>3 min de leitura</span></a></li>
     </ul>
   </section>
 
@@ -334,7 +344,7 @@
     <div class="tp-cta">
       <div>
         <h2>Leve o DocuSmart no seu celular</h2>
-        <p>O app para Android traz scanner com detecção de bordas, pasta segura com PIN, Word, Excel e PowerPoint, e OCR. Funciona sem conexão.</p>
+        <p>O app para Android traz a pasta segura com PIN, uma biblioteca com lixeira para seus documentos e o scanner com detecção de bordas ao vivo. Funciona sem conexão.</p>
       </div>
       <a class="btn btn-primary ds-press" href="https://play.google.com/store/apps/details?id=com.docsmart" target="_blank" rel="noopener" data-track="play_store_guide_cta">Baixar no Google Play</a>
     </div>

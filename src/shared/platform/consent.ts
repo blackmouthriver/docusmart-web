@@ -13,11 +13,12 @@ import { privacyHref } from './privacyPath'
 const loadStyles = () => import('./consent.css').catch(() => undefined)
 
 
-function showBanner() {
-  void loadStyles().then(buildBanner)
+/** `fromUser`: lo abrió "Preferencias de cookies"; en la primera visita no se roba el foco (W-168). */
+function showBanner(fromUser = false) {
+  void loadStyles().then(() => buildBanner(fromUser))
 }
 
-function buildBanner() {
+function buildBanner(fromUser: boolean) {
   document.querySelector('.ds-consent')?.remove()
   const current = getConsent()
   // El idioma de la página: el de la portada o herramienta (/en/…) o el elegido en la app.
@@ -32,6 +33,7 @@ function buildBanner() {
   el.setAttribute('role', 'dialog')
   el.setAttribute('aria-live', 'polite')
   el.setAttribute('aria-label', title)
+  el.tabIndex = -1
 
   const p = document.createElement('p')
   p.append(ads ? t.adsBody : t.body)
@@ -68,7 +70,9 @@ function buildBanner() {
   })
   document.body.appendChild(el)
   requestAnimationFrame(() => el.classList.add('is-in'))
-  el.querySelector<HTMLButtonElement>(`button[data-v="${current ?? 'granted'}"]`)?.focus({ preventScroll: true })
+  // Ningún botón recibe el foco de entrada: aceptar no debe quedar a un solo Enter.
+  // Si lo abrió la persona, el foco va al aviso para que el lector de pantalla lo anuncie.
+  if (fromUser) el.focus({ preventScroll: true })
 }
 
 export function mountConsentBanner() {
@@ -80,7 +84,7 @@ export function mountConsentBanner() {
   document.addEventListener('click', (e) => {
     if (!(e.target as HTMLElement).closest('[data-consent-open]')) return
     e.preventDefault()
-    if (consentNeeded) showBanner()
+    if (consentNeeded) showBanner(true)
   })
   if (consentNeeded && getConsent() === null) showBanner()
 }

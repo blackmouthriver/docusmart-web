@@ -88,6 +88,14 @@ export default {
       ]],
     ],
   },
+  notFound: {
+    title: "Page not found | DocuSmart",
+    h1: "We couldn't find this page",
+    lead: "The link may be mistyped, or the page may have moved to a new address.",
+    home: "Go to home",
+    tools: "See all tools",
+    popular: "Most used",
+  },
   contact: {
     slug: 'contact',
     title: 'Contact — DocuSmart',
@@ -114,6 +122,56 @@ export default {
       ['Social media and help', [
         'You can also find us on <a href="{facebook}" target="_blank" rel="noopener">Facebook</a>, <a href="{instagram}" target="_blank" rel="noopener">Instagram</a> and <a href="{tiktok}" target="_blank" rel="noopener">TikTok</a>. Before writing, the answer may already be in the <a href="{guides}">step-by-step guides</a> or with the assistant, in the corner of the screen.',
       ]],
+    ],
+  },
+  verify: {
+    slug: "verify-privacy",
+    title: "How to check that your files aren't uploaded — DocuSmart",
+    description: "Check for yourself that DocuSmart doesn't upload your files: try it offline or watch your browser's Network tab. Plus what does connect to the internet.",
+    h1: "Check for yourself that your files aren't uploaded",
+    lead: "You don't have to take our word for it: in two minutes you can see it in your own browser.",
+    sections: [
+      [
+        "Why you can check it",
+        [
+          "DocuSmart processes files inside your browser, with code that is downloaded when you open the page. Once downloaded, the tool doesn't need the internet to work. That's why there are two simple ways to verify it: go offline, or look at what your browser sends.",
+        ],
+      ],
+      [
+        "Test 1: offline (the easiest)",
+        [
+          [
+            "Open the tool and tap «Test offline» at the bottom of the page. The tools are downloaded so they work without internet (about 5 MB, only once).",
+            "When it says it's ready, turn on airplane mode or disconnect Wi‑Fi and the network cable.",
+            "Choose your file and use the tool as usual. If you get the result while offline, your file couldn't have left your device.",
+            "When you're done, reconnect.",
+          ],
+          "Some tools download a large component the first time you use them (text recognition, background removal, audio transcription). Use them once while online before running the test.",
+        ],
+      ],
+      [
+        "Test 2: your browser's Network tab (on a computer)",
+        [
+          [
+            "In Chrome or Edge, press F12 (or Ctrl + Shift + I; on Mac, Cmd + Option + I). In Firefox, Ctrl + Shift + E.",
+            "Open the «Network» tab and leave it open.",
+            "Use the tool with your file.",
+            "Check the list: you'll only see downloads (code, fonts, images) and, if you accepted them, ads and analytics. To see what is sent, type <code>method:POST</code> in the filter: none of those requests carries your document.",
+          ],
+        ],
+      ],
+      [
+        "What does connect to the internet",
+        [
+          [
+            "Downloading the site and the tools, as with any web page.",
+            "Ads and usage analytics, only if you accept them in the cookie notice. They don't receive your files or their content.",
+            "Google Drive or Dropbox, only if you choose to save the result there: in that case the file goes from your browser to your own account.",
+            "The large components of some tools (text recognition, background removal, transcription), which are downloaded to your device; your files don't travel with them.",
+          ],
+          "More details in the <a href=\"{privacy}\">privacy policy</a>.",
+        ],
+      ],
     ],
   },
 }

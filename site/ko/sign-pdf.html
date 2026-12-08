@@ -78,7 +78,7 @@
         "name": "서명이 어딘가에 저장되나요?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "아니요. 서명과 PDF는 브라우저 안에서 처리되며 어떤 서버에도 올라가지 않습니다. 페이지를 닫으면 서명은 지워집니다."
+          "text": "어떤 서버에도 올라가지 않습니다. 서명과 PDF는 브라우저 안에서 처리됩니다. \"이 기기에 서명 기억하기\"를 선택하면 다음에 쓸 수 있도록 이 브라우저에만 저장되고, 선택하지 않으면 페이지를 닫을 때 서명이 지워집니다."
         }
       },
       {
@@ -86,7 +86,7 @@
         "name": "여러 페이지에 서명할 수 있나요?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "네. 원하는 페이지마다 서명을 추가하거나 \"모든 페이지에 반복\"으로 문서 전체에 이니셜을 넣을 수 있습니다."
+          "text": "네. 원하는 페이지마다 서명을 추가하거나 \"모든 페이지에 반복\"으로 모든 페이지에 넣을 수 있습니다. \"이니셜 추가\"로 이니셜도 넣을 수 있습니다."
         }
       },
       {
@@ -121,6 +121,7 @@
 </script>
 </head>
 <body class="tool-page">
+<a class="skip-link" href="#tool">본문으로 건너뛰기</a>
 <header class="tp-nav">
   <div class="tp-wrap tp-nav-inner">
     <a class="tp-brand" href="/ko/"><img src="/img/icon.svg" alt="" width="30" height="30">DocuSmart</a>
@@ -200,11 +201,11 @@
       </details>
       <details>
         <summary>서명이 어딘가에 저장되나요?</summary>
-        <p>아니요. 서명과 PDF는 브라우저 안에서 처리되며 어떤 서버에도 올라가지 않습니다. 페이지를 닫으면 서명은 지워집니다.</p>
+        <p>어떤 서버에도 올라가지 않습니다. 서명과 PDF는 브라우저 안에서 처리됩니다. &quot;이 기기에 서명 기억하기&quot;를 선택하면 다음에 쓸 수 있도록 이 브라우저에만 저장되고, 선택하지 않으면 페이지를 닫을 때 서명이 지워집니다.</p>
       </details>
       <details>
         <summary>여러 페이지에 서명할 수 있나요?</summary>
-        <p>네. 원하는 페이지마다 서명을 추가하거나 &quot;모든 페이지에 반복&quot;으로 문서 전체에 이니셜을 넣을 수 있습니다.</p>
+        <p>네. 원하는 페이지마다 서명을 추가하거나 &quot;모든 페이지에 반복&quot;으로 모든 페이지에 넣을 수 있습니다. &quot;이니셜 추가&quot;로 이니셜도 넣을 수 있습니다.</p>
       </details>
       <details>
         <summary>서명 사진을 잘 찍으려면?</summary>
@@ -279,10 +280,10 @@
       <li><a href="/ko/csv-to-excel"><b>CSV를 Excel로</b><span>CSV 데이터를 .xlsx 시트로</span></a></li>
       <li><a href="/ko/excel-to-csv"><b>Excel을 CSV로</b><span>.xlsx 시트를 CSV로</span></a></li>
       <li><a href="/ko/pdf-to-text"><b>PDF를 텍스트로</b><span>PDF에서 텍스트 추출</span></a></li>
-      <li><a href="/ko/qr-code-generator"><b>QR 코드 생성 및 읽기</b><span>QR 생성 및 스캔</span></a></li>
+      <li><a href="/ko/qr-code-generator"><b>QR 코드 생성 및 읽기</b><span>QR 만들기 및 스캔</span></a></li>
       <li><a href="/ko/reorder-pdf-pages"><b>PDF 페이지 순서 바꾸기</b><span>페이지 순서 바꾸기</span></a></li>
       <li><a href="/ko/add-page-numbers-to-pdf"><b>PDF 페이지 번호 매기기</b><span>페이지 번호 넣기</span></a></li>
-      <li><a href="/ko/add-watermark-to-pdf"><b>PDF 워터마크</b><span>모든 페이지에 텍스트 넣기</span></a></li>
+      <li><a href="/ko/add-watermark-to-pdf"><b>PDF 워터마크</b><span>모든 페이지에 텍스트나 로고 넣기</span></a></li>
       <li><a href="/ko/jpg-to-png"><b>JPG를 PNG로</b><span>이미지를 PNG로 변환</span></a></li>
       <li><a href="/ko/heic-to-jpg"><b>HEIC를 JPG로</b><span>아이폰 사진을 JPG로</span></a></li>
       <li><a href="/ko/image-to-gif"><b>이미지를 GIF로</b><span>이미지를 GIF로 변환</span></a></li>
@@ -305,7 +306,7 @@
     <div class="tp-cta">
       <div>
         <h2>휴대폰에서도 DocuSmart</h2>
-        <p>Android 앱에는 가장자리 자동 감지 스캐너, PIN으로 잠그는 보안 폴더, Word·Excel·PowerPoint, OCR까지 있습니다. 오프라인에서도 작동합니다.</p>
+        <p>Android 앱에는 PIN으로 잠그는 보안 폴더, 문서를 위한 휴지통이 있는 라이브러리, 가장자리를 실시간으로 감지하는 스캐너가 더해집니다. 오프라인에서도 작동합니다.</p>
       </div>
       <a class="btn btn-primary ds-press" href="https://play.google.com/store/apps/details?id=com.docsmart" target="_blank" rel="noopener" data-track="play_store_tool_cta">Google Play에서 받기</a>
     </div>
