@@ -5,7 +5,7 @@ export default {
       slug: 'remove-the-password-from-a-pdf',
       title: 'How to remove the password from a PDF, free and without uploading it | DocuSmart',
       description:
-        "Remove the password from a PDF whose password you know, or the restrictions that stop you from printing or copying. Free, no sign-up and without uploading the file to the internet.",
+        "Remove the password from a PDF when you know it, or the restrictions that block printing or copying. Free, no sign-up and without uploading the file.",
       h1: 'How to remove the password from a PDF',
       lead: "Statements, invoices and certificates often arrive with a password. If the PDF is yours and you already know the password, here you remove it once and stop typing it every time you open the file.",
       sections: [
@@ -379,7 +379,7 @@ export default {
       slug: 'convert-a-video-to-a-gif',
       title: 'How to convert a video into an animated GIF, free and without a watermark | DocuSmart',
       description:
-        'Make an animated GIF from a clip of up to 30 seconds of a video: choose the start, the end, the width and the smoothness. Free, without a watermark and without uploading the video.',
+        'Make an animated GIF from a clip of up to 30 seconds of a video: choose the start, end, width and smoothness. Free, without a watermark and without uploading the video.',
       h1: 'How to convert a video into a GIF',
       lead: 'A reaction for the chat, a short how-to for an email or an animation for a presentation: with Video to GIF you choose the moment in the video and turn it into a GIF that loops by itself.',
       sections: [

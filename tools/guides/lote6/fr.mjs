@@ -5,7 +5,7 @@ export default {
       slug: 'supprimer-le-mot-de-passe-d-un-pdf',
       title: "Comment supprimer le mot de passe d'un PDF, gratuit et sans l'envoyer | DocuSmart",
       description:
-        "Supprimez le mot de passe d'un PDF dont vous connaissez le code, ou les restrictions qui empêchent d'imprimer ou de copier. Gratuit, sans inscription et sans envoyer le fichier sur internet.",
+        "Supprimez le mot de passe d'un PDF dont vous connaissez le code, ou les restrictions qui bloquent l'impression ou la copie. Gratuit, sans inscription et sans envoi.",
       h1: "Comment supprimer le mot de passe d'un PDF",
       lead: "Les relevés, les factures et les attestations arrivent souvent protégés par un mot de passe. Si le PDF vous appartient et que vous connaissez déjà le mot de passe, vous le supprimez ici une fois pour toutes et vous n'avez plus à le saisir à chaque ouverture.",
       sections: [
@@ -66,7 +66,7 @@ export default {
       slug: 'faire-une-photo-d-identite',
       title: "Comment faire une photo d'identité ou de passeport, sur fond blanc | DocuSmart",
       description:
-        "Faites votre photo pour un passeport, un visa, une carte d'identité ou un badge : 3,5 × 4,5 cm, 2 × 2 po ou une autre taille, sur fond blanc, avec une planche 10 × 15 cm à imprimer. Gratuit et sans l'envoyer.",
+        "Faites votre photo de passeport, visa, carte d'identité ou badge : 3,5 × 4,5 cm, 2 × 2 po ou autre taille, fond blanc et planche 10 × 15 cm à imprimer. Gratuit, sans envoi.",
       h1: "Comment faire une photo d'identité",
       lead: "Pour un passeport, un visa, une carte d'identité ou un badge professionnel, on vous demande une photo d'une taille précise, presque toujours sur fond blanc. Ici, vous la faites à partir d'une photo prise au téléphone et elle est prête à envoyer ou à imprimer.",
       sections: [
@@ -134,7 +134,7 @@ export default {
       slug: 'resumer-un-pdf',
       title: 'Comment résumer un PDF : idées principales et mots-clés, gratuit | DocuSmart',
       description:
-        "Résumez un PDF, un Word ou un texte en quelques secondes : choisissez la longueur, voyez les mots-clés et téléchargez le résumé en .txt ou en Word. Gratuit et sans envoyer le document.",
+        "Résumez un PDF, un Word ou un texte en quelques secondes : choisissez la longueur, voyez les mots-clés et téléchargez le résumé (.txt ou Word). Gratuit, sans envoi.",
       h1: 'Comment résumer un PDF',
       lead: "Un rapport de 30 pages, un article pour un cours, un long compte rendu : avec Résumer un PDF, vous faites ressortir les phrases qui concentrent les idées principales et vous décidez ce qui mérite d'être lu en entier.",
       sections: [
@@ -200,7 +200,7 @@ export default {
       slug: 'ajouter-un-filigrane-a-une-photo',
       title: 'Comment ajouter un filigrane à une photo : texte ou logo, gratuit | DocuSmart',
       description:
-        "Mettez votre nom ou votre logo sur vos photos : dans un coin, au centre, en diagonale ou en mosaïque, avec la taille et l'opacité de votre choix, sur plusieurs à la fois. Sans les envoyer.",
+        "Mettez votre nom ou votre logo sur vos photos : coin, centre, diagonale ou mosaïque, avec la taille et l'opacité voulues, sur plusieurs à la fois. Sans les envoyer.",
       h1: 'Comment ajouter un filigrane à une photo',
       lead: "Les photos de vos produits, d'un logement que vous louez ou de votre travail circulent sur les réseaux sociaux et les messageries. Avec un filigrane, elles portent votre nom ou votre logo, et ici vous l'ajoutez à toutes d'un coup.",
       sections: [
@@ -379,7 +379,7 @@ export default {
       slug: 'convertir-une-video-en-gif',
       title: 'Comment convertir une vidéo en GIF animé, gratuit et sans filigrane | DocuSmart',
       description:
-        "Faites un GIF animé à partir d'un extrait de 30 secondes maximum d'une vidéo : choisissez le début, la fin, la largeur et la fluidité. Gratuit, sans filigrane et sans envoyer la vidéo.",
+        "Créez un GIF animé à partir d'un extrait vidéo de 30 secondes maximum : choisissez le début, la fin, la largeur et la fluidité. Gratuit, sans filigrane et sans envoi.",
       h1: 'Comment convertir une vidéo en GIF',
       lead: "Une réaction pour la messagerie, un court tutoriel pour un e-mail ou une animation pour une présentation : avec Vidéo en GIF, vous choisissez le moment de la vidéo et vous le transformez en GIF qui tourne en boucle tout seul.",
       sections: [

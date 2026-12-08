@@ -66,7 +66,7 @@ export default {
       slug: 'fer-una-foto-carnet',
       title: "Com fer una foto carnet o de passaport, amb fons blanc | DocuSmart",
       description:
-        "Fes la teva foto per al passaport, el visat, el DNI o el carnet: 3,5 × 4,5 cm, 2 × 2 in o una altra mida, amb fons blanc i un full de 10 × 15 cm per imprimir. Gratis i sense pujar-la.",
+        "Fes la foto per al passaport, el visat, el DNI o el carnet: 3,5 × 4,5 cm, 2 × 2 in o una altra mida, fons blanc i full de 10 × 15 cm per imprimir. Gratis i sense pujar-la.",
       h1: "Com fer una foto carnet",
       lead: "Per al passaport, un visat, el DNI o el carnet de la feina et demanen una foto de mida exacta, gairebé sempre amb fons blanc. Aquí la fas amb una foto del mòbil i la deixes a punt per enviar o imprimir.",
       sections: [
@@ -440,7 +440,7 @@ export default {
       slug: 'comparar-dos-textos',
       title: "Com comparar dos textos i trobar les diferències, gratis | DocuSmart",
       description:
-        "Enganxa dues versions d'un text i mira què s'ha afegit i què s'ha esborrat, paraula per paraula o línia per línia, junts o costat a costat. Gratis i sense enviar els teus textos.",
+        "Enganxa dues versions d'un text i mira què s'ha afegit i esborrat, paraula per paraula o línia per línia, junts o costat a costat. Gratis i sense enviar els teus textos.",
       h1: "Com comparar dos textos",
       lead: "Et tornen un contracte, un assaig o un correu «amb uns canvis» i no et diuen quins. Amb Comparar textos enganxes les dues versions i veus cada diferència marcada al seu lloc.",
       sections: [

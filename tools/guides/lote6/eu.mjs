@@ -66,7 +66,7 @@ export default {
       slug: 'dokumentu-argazki-bat-egin',
       title: "Nola egin dokumentu edo pasaporte-argazki bat, atzeko plano zuriarekin | DocuSmart",
       description:
-        "Egin zure pasaporte, bisatu, NAN edo karnet argazkia: 3,5 × 4,5 cm, 2 × 2 in edo beste neurri bat, atzeko plano zuriarekin eta inprimatzeko 10 × 15 cm-ko orri batekin. Doan eta igo gabe.",
+        "Egin pasaporte, bisatu, NAN edo karnet argazkia: 3,5 × 4,5 cm, 2 × 2 in edo beste neurri bat, atzeko plano zuriarekin eta 10 × 15 cm-ko orriarekin. Doan eta igo gabe.",
       h1: "Nola egin dokumentu-argazki bat",
       lead: "Pasaporterako, bisatu baterako, NANerako edo laneko karnetarako neurri zehatzeko argazki bat eskatzen dizute, ia beti atzeko plano zuriarekin. Hemen mugikorreko argazki batekin egiten duzu, eta bidaltzeko edo inprimatzeko prest uzten duzu.",
       sections: [

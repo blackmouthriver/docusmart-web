@@ -66,7 +66,7 @@ export default {
       slug: 'fare-una-foto-tessera',
       title: 'Come fare una foto tessera o per il passaporto, con sfondo bianco | DocuSmart',
       description:
-        'Fai la tua foto per passaporto, visto, carta d\'identità o tesserino: 3,5 × 4,5 cm, 2 × 2 in o altra misura, con sfondo bianco e un foglio 10 × 15 cm da stampare. Gratis e senza caricarla.',
+        'Fai la foto per passaporto, visto, carta d\'identità o tesserino: 3,5 × 4,5 cm, 2 × 2 in o altra misura, sfondo bianco e foglio 10 × 15 cm da stampare. Gratis, senza caricarla.',
       h1: 'Come fare una foto tessera',
       lead: "Per il passaporto, un visto, la carta d'identità o il tesserino di lavoro ti chiedono una foto di misura esatta, quasi sempre con sfondo bianco. Qui la fai con una foto del cellulare e la lasci pronta da inviare o stampare.",
       sections: [
@@ -440,7 +440,7 @@ export default {
       slug: 'confrontare-due-testi',
       title: 'Come confrontare due testi e trovare le differenze, gratis | DocuSmart',
       description:
-        "Incolla due versioni di un testo e guarda che cosa è stato aggiunto e che cosa cancellato, parola per parola o riga per riga, insieme o affiancati. Gratis e senza inviare i tuoi testi.",
+        "Incolla due versioni di un testo e guarda cosa è stato aggiunto e cancellato, parola per parola o riga per riga, insieme o affiancati. Gratis e senza inviare i tuoi testi.",
       h1: 'Come confrontare due testi',
       lead: "Ti restituiscono un contratto, un saggio o un'email «con qualche modifica» e non dicono quali. Con Confronta testi incolli le due versioni e vedi ogni differenza segnata al suo posto.",
       sections: [

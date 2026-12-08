@@ -5,7 +5,7 @@ export default {
       slug: 'passwort-aus-pdf-entfernen',
       title: 'Passwort aus einem PDF entfernen, kostenlos und ohne Upload | DocuSmart',
       description:
-        'Entferne das Passwort aus einem PDF, dessen Passwort du kennst, oder die Einschränkungen, die Drucken und Kopieren verhindern. Kostenlos, ohne Anmeldung und ohne die Datei hochzuladen.',
+        'Entferne das bekannte Passwort aus einem PDF oder die Sperren für Drucken und Kopieren. Kostenlos, ohne Anmeldung und ohne die Datei hochzuladen.',
       h1: 'Das Passwort aus einem PDF entfernen',
       lead: 'Kontoauszüge, Rechnungen und Bescheinigungen kommen oft mit Passwort. Wenn das PDF dir gehört und du das Passwort kennst, entfernst du es hier ein einziges Mal und musst es nicht mehr bei jedem Öffnen eingeben.',
       sections: [
@@ -66,7 +66,7 @@ export default {
       slug: 'passbild-selbst-erstellen',
       title: 'Passbild oder Bewerbungsfoto selbst erstellen, mit weißem Hintergrund | DocuSmart',
       description:
-        'Erstelle dein Foto für Reisepass, Visum, Ausweis oder Dienstausweis: 3,5 × 4,5 cm, 2 × 2 Zoll oder eine andere Größe, mit weißem Hintergrund und einem Bogen 10 × 15 cm zum Drucken. Kostenlos und ohne Upload.',
+        'Dein Foto für Reisepass, Visum oder Ausweis: 3,5 × 4,5 cm, 2 × 2 Zoll oder eine andere Größe, weißer Hintergrund und Druckbogen 10 × 15 cm. Kostenlos und ohne Upload.',
       h1: 'Ein Passbild erstellen',
       lead: 'Für den Reisepass, ein Visum, den Personalausweis oder den Dienstausweis wird ein Foto in genauer Größe verlangt, fast immer mit weißem Hintergrund. Hier machst du es aus einem Handyfoto und hast es fertig zum Verschicken oder Drucken.',
       sections: [
@@ -134,7 +134,7 @@ export default {
       slug: 'ein-pdf-zusammenfassen',
       title: 'Ein PDF zusammenfassen: Kernaussagen und Schlüsselwörter, kostenlos | DocuSmart',
       description:
-        'Fasse ein PDF, ein Word-Dokument oder einen Text in Sekunden zusammen: Wähle die Länge, sieh dir die Schlüsselwörter an und lade die Zusammenfassung als .txt oder Word herunter. Kostenlos und ohne Upload.',
+        'Fasse PDF, Word-Dokumente oder Texte in Sekunden zusammen: Länge wählen, Schlüsselwörter sehen und als .txt oder Word herunterladen. Kostenlos und ohne Upload.',
       h1: 'Ein PDF zusammenfassen',
       lead: 'Ein 30-seitiger Bericht, ein Artikel für den Unterricht, ein langes Protokoll: Mit PDF zusammenfassen holst du die Sätze heraus, die die Kernaussagen enthalten, und entscheidest, was sich ganz zu lesen lohnt.',
       sections: [
@@ -200,7 +200,7 @@ export default {
       slug: 'wasserzeichen-auf-foto-setzen',
       title: 'Wasserzeichen auf ein Foto setzen: Text oder Logo, kostenlos | DocuSmart',
       description:
-        'Setze deinen Namen oder dein Logo auf deine Fotos: in eine Ecke, in die Mitte, diagonal oder gekachelt, in der Größe und Deckkraft, die du willst, auf viele auf einmal. Ohne Upload.',
+        'Setze deinen Namen oder dein Logo auf deine Fotos: in eine Ecke, in die Mitte, diagonal oder gekachelt, mit Größe und Deckkraft nach Wahl, auf viele auf einmal. Ohne Upload.',
       h1: 'Ein Wasserzeichen auf ein Foto setzen',
       lead: 'Fotos deiner Produkte, einer Wohnung, die du vermietest, oder deiner Arbeit kursieren in sozialen Netzwerken und Chats. Mit einem Wasserzeichen tragen sie deinen Namen oder dein Logo, und hier setzt du es auf alle auf einmal.',
       sections: [
@@ -260,7 +260,7 @@ export default {
       slug: 'pdf-in-powerpoint-umwandeln',
       title: 'PDF in PowerPoint umwandeln, um es zu präsentieren, kostenlos | DocuSmart',
       description:
-        'Wandle ein PDF in PowerPoint (.pptx) um: Jede Seite wird zu einer Folie, die genauso aussieht wie das Original, bereit zum Präsentieren. Kostenlos und ohne die Datei hochzuladen.',
+        'Wandle ein PDF in PowerPoint (.pptx) um: Jede Seite wird zu einer Folie, die genauso aussieht wie das Original, bereit zum Präsentieren. Kostenlos und ohne Upload.',
       h1: 'Ein PDF in PowerPoint umwandeln',
       lead: 'Du hast einen Bericht oder eine Unterrichtseinheit als PDF bekommen und musst sie in einer Besprechung präsentieren. Hier wandelst du sie in eine PowerPoint-Präsentation um, mit einer Folie pro Seite.',
       sections: [
@@ -319,7 +319,7 @@ export default {
       slug: 'mehrere-videos-zusammenfuegen',
       title: 'Mehrere Videos zu einem zusammenfügen, kostenlos und ohne Wasserzeichen | DocuSmart',
       description:
-        'Füge bis zu 20 Videos zu einem einzigen MP4 zusammen, in der Reihenfolge, die du wählst, mit dem Ton jedes Videos an seiner Stelle. Kostenlos, ohne Wasserzeichen und ohne Upload.',
+        'Füge bis zu 20 Videos zu einem MP4 zusammen, in der Reihenfolge deiner Wahl und mit dem Ton jedes Videos an seiner Stelle. Kostenlos, ohne Wasserzeichen und ohne Upload.',
       h1: 'Mehrere Videos zu einem zusammenfügen',
       lead: 'Die Clips einer Reise, die Teile einer abgebrochenen Aufnahme oder mehrere Takes einer Präsentation: Mit Videos zusammenfügen setzt du sie hintereinander und hast am Ende eine einzige Datei.',
       sections: [
@@ -440,7 +440,7 @@ export default {
       slug: 'zwei-texte-vergleichen',
       title: 'Zwei Texte vergleichen und die Unterschiede finden, kostenlos | DocuSmart',
       description:
-        'Füge zwei Versionen eines Textes ein und sieh, was hinzugefügt und was gelöscht wurde, Wort für Wort oder Zeile für Zeile, zusammen oder nebeneinander. Kostenlos und ohne deine Texte zu senden.',
+        'Füge zwei Versionen eines Textes ein und sieh, was hinzugefügt und gelöscht wurde, Wort für Wort oder Zeile für Zeile, zusammen oder nebeneinander. Kostenlos, ohne Upload.',
       h1: 'Zwei Texte vergleichen',
       lead: 'Du bekommst einen Vertrag, einen Aufsatz oder eine E-Mail „mit ein paar Änderungen“ zurück, aber niemand sagt, welche. Mit Texte vergleichen fügst du beide Versionen ein und siehst jeden Unterschied an seiner Stelle markiert.',
       sections: [
