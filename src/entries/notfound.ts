@@ -3,5 +3,6 @@
 // Primero: en los dominios de Firebase la página salta a docusmart.online (W-173).
 import '../shared/platform/ownDomain'
 import '../shared/platform/trustedTypes'
+import '../shared/platform/cspReports'
 import './notfoundLang'
 import './privacy'

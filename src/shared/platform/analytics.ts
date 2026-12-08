@@ -12,6 +12,7 @@
  */
 import type { Analytics } from '@firebase/analytics'
 import { adsEnabled } from './adsConfig'
+import { isNative } from './native/platform'
 
 type Params = Record<string, string | number | boolean>
 
@@ -28,7 +29,9 @@ const config = {
   measurementId: import.meta.env.VITE_FIREBASE_MEASUREMENT_ID as string | undefined,
 }
 
-export const analyticsConfigured = Boolean(config.apiKey && config.appId && config.measurementId)
+// Dentro de la app de iPhone (W-149) no hay analítica web: su CSP no deja salir nada a Google ni admite la
+// política de Trusted Types de Firebase (W-173).
+export const analyticsConfigured = Boolean(config.apiKey && config.appId && config.measurementId) && !isNative()
 
 /** Hay algo que consentir: analítica configurada o anuncios activos (W-90). */
 export const consentNeeded = analyticsConfigured || adsEnabled()

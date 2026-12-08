@@ -1,6 +1,7 @@
 // Primero: en los dominios de Firebase la página salta a docusmart.online (W-173).
 import '../shared/platform/ownDomain'
 import '../shared/platform/trustedTypes'
+import '../shared/platform/cspReports'
 import { captureInstallPrompt, handleLaunches, registerServiceWorker } from '../shared/platform/pwa'
 import { setOpenedFiles } from '../shared/files/handoff'
 import { StrictMode } from 'react'

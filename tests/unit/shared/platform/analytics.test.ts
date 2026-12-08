@@ -56,6 +56,19 @@ afterEach(() => {
   vi.unstubAllEnvs()
 })
 
+describe('analytics dentro de la app de iPhone (W-173)', () => {
+  it('no carga la analítica web aunque haya configuración y consentimiento', async () => {
+    stubBrowser()
+    vi.stubGlobal('Capacitor', { isNativePlatform: () => true })
+    const a = await loadModule(true)
+    expect(a.analyticsConfigured).toBe(false)
+    a.setConsent('granted')
+    a.track('conversion_started', { conversion_type: 'IMAGE_TO_PDF' })
+    await flush()
+    expect(fa.logEvent).not.toHaveBeenCalled()
+  })
+})
+
 describe('analytics sin configuración de Firebase', () => {
   it('no carga Firebase aunque el visitante acepte', async () => {
     stubBrowser()
