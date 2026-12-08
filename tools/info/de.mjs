@@ -124,4 +124,54 @@ export default {
       ]],
     ],
   },
+  verify: {
+    slug: "datenschutz-pruefen",
+    title: "So prüfst du, dass deine Dateien nicht hochgeladen werden — DocuSmart",
+    description: "Prüfe selbst, dass DocuSmart deine Dateien nicht hochlädt: teste offline oder sieh dir den Netzwerk-Tab des Browsers an. Und was sich mit dem Internet verbindet.",
+    h1: "Prüfe selbst, dass deine Dateien nicht hochgeladen werden",
+    lead: "Du musst uns nicht glauben: In zwei Minuten siehst du es in deinem eigenen Browser.",
+    sections: [
+      [
+        "Warum du es prüfen kannst",
+        [
+          "DocuSmart verarbeitet Dateien in deinem Browser, mit Code, der beim Öffnen der Seite heruntergeladen wird. Danach braucht das Werkzeug kein Internet mehr. Deshalb gibt es zwei einfache Wege, es zu prüfen: die Verbindung trennen oder ansehen, was der Browser sendet.",
+        ],
+      ],
+      [
+        "Test 1: offline (am einfachsten)",
+        [
+          [
+            "Öffne das Werkzeug und tippe unten auf der Seite auf „Offline testen“. Die Werkzeuge werden heruntergeladen, damit sie ohne Internet funktionieren (etwa 5 MB, nur einmal).",
+            "Wenn es bereit ist, schalte den Flugmodus ein oder trenne WLAN und Netzwerkkabel.",
+            "Wähle deine Datei und nutze das Werkzeug wie gewohnt. Wenn du das Ergebnis offline erhältst, kann deine Datei dein Gerät nicht verlassen haben.",
+            "Verbinde dich danach wieder.",
+          ],
+          "Einige Werkzeuge laden beim ersten Mal eine große Komponente herunter (Texterkennung, Hintergrund entfernen, Audio transkribieren). Nutze sie einmal mit Verbindung, bevor du den Test machst.",
+        ],
+      ],
+      [
+        "Test 2: der Netzwerk-Tab des Browsers (am Computer)",
+        [
+          [
+            "Drücke in Chrome oder Edge F12 (oder Strg + Umschalt + I; auf dem Mac Cmd + Option + I). In Firefox Strg + Umschalt + E.",
+            "Öffne den Tab „Netzwerk“ (Network) und lass ihn offen.",
+            "Nutze das Werkzeug mit deiner Datei.",
+            "Sieh dir die Liste an: Du siehst nur Downloads (Code, Schriften, Bilder) und, falls du zugestimmt hast, Werbung und Statistiken. Um zu sehen, was gesendet wird, gib <code>method:POST</code> in den Filter ein: Keine dieser Anfragen enthält dein Dokument.",
+          ],
+        ],
+      ],
+      [
+        "Was sich mit dem Internet verbindet",
+        [
+          [
+            "Das Herunterladen der Website und der Werkzeuge, wie bei jeder Webseite.",
+            "Werbung und Nutzungsstatistiken, nur wenn du ihnen im Cookie-Hinweis zustimmst. Sie erhalten weder deine Dateien noch deren Inhalt.",
+            "Google Drive oder Dropbox, nur wenn du das Ergebnis dort speichern willst: Dann geht die Datei von deinem Browser in dein eigenes Konto.",
+            "Die großen Komponenten einiger Werkzeuge (Texterkennung, Hintergrund entfernen, Transkription), die auf dein Gerät heruntergeladen werden; deine Dateien reisen nicht mit.",
+          ],
+          "Mehr dazu in der <a href=\"{privacy}\">Datenschutzerklärung</a>.",
+        ],
+      ],
+    ],
+  },
 }

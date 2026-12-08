@@ -124,4 +124,54 @@ export default {
       ]],
     ],
   },
+  verify: {
+    slug: "verificar-privacidade",
+    title: "Como verificar que seus arquivos não são enviados — DocuSmart",
+    description: "Verifique você mesmo que o DocuSmart não envia seus arquivos: teste sem conexão ou olhe a aba Rede do navegador. E o que se conecta à internet.",
+    h1: "Verifique você mesmo que seus arquivos não são enviados",
+    lead: "Você não precisa acreditar em nós: em dois minutos pode ver isso no seu próprio navegador.",
+    sections: [
+      [
+        "Por que dá para verificar",
+        [
+          "O DocuSmart processa os arquivos dentro do seu navegador, com código que é baixado ao abrir a página. Depois de baixada, a ferramenta não precisa de internet para funcionar. Por isso há duas formas simples de verificar: tirar a conexão ou olhar o que o navegador envia.",
+        ],
+      ],
+      [
+        "Teste 1: sem conexão (o mais fácil)",
+        [
+          [
+            "Abra a ferramenta e toque em «Testar sem conexão», no final da página. As ferramentas são baixadas para funcionar sem internet (uns 5 MB, uma única vez).",
+            "Quando disser que está pronta, ative o modo avião ou desconecte o Wi‑Fi e o cabo de rede.",
+            "Escolha seu arquivo e use a ferramenta como sempre. Se você obtiver o resultado sem conexão, seu arquivo não pode ter saído do seu aparelho.",
+            "Ao terminar, conecte-se de novo.",
+          ],
+          "Algumas ferramentas baixam um componente grande na primeira vez que são usadas (reconhecer texto, remover o fundo, transcrever áudio). Use-as uma vez com conexão antes de fazer o teste.",
+        ],
+      ],
+      [
+        "Teste 2: a aba Rede do navegador (no computador)",
+        [
+          [
+            "No Chrome ou no Edge, pressione F12 (ou Ctrl + Shift + I; no Mac, Cmd + Option + I). No Firefox, Ctrl + Shift + E.",
+            "Abra a aba «Rede» (Network) e deixe-a aberta.",
+            "Use a ferramenta com seu arquivo.",
+            "Confira a lista: você verá só downloads (código, fontes, imagens) e, se os aceitou, anúncios e estatísticas. Para ver o que é enviado, digite <code>method:POST</code> no filtro: nenhuma dessas solicitações leva seu documento.",
+          ],
+        ],
+      ],
+      [
+        "O que se conecta à internet",
+        [
+          [
+            "O download do site e das ferramentas, como em qualquer página da web.",
+            "Os anúncios e as estatísticas de uso, só se você os aceitar no aviso de cookies. Eles não recebem seus arquivos nem o conteúdo deles.",
+            "Google Drive ou Dropbox, só se você escolher salvar o resultado lá: nesse caso o arquivo vai do seu navegador para a sua própria conta.",
+            "Os componentes grandes de algumas ferramentas (reconhecer texto, remover o fundo, transcrever), que são baixados para o seu aparelho; seus arquivos não viajam com eles.",
+          ],
+          "Mais detalhes na <a href=\"{privacy}\">política de privacidade</a>.",
+        ],
+      ],
+    ],
+  },
 }

@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<!-- Generado por scripts/generate-tool-pages.mjs desde tools/info/. No editar a mano. -->
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>如何确认你的文件没有被上传 — DocuSmart</title>
+<meta name="description" content="亲自确认 DocuSmart 不会上传你的文件：离线试用，或查看浏览器的“网络”面板。另外说明哪些内容确实会连接互联网。">
+<link rel="canonical" href="https://docusmart.online/zh/verify-privacy">
+<link rel="alternate" hreflang="es" href="https://docusmart.online/comprobar-privacidad">
+<link rel="alternate" hreflang="en" href="https://docusmart.online/en/verify-privacy">
+<link rel="alternate" hreflang="pt" href="https://docusmart.online/pt/verificar-privacidade">
+<link rel="alternate" hreflang="fr" href="https://docusmart.online/fr/verifier-confidentialite">
+<link rel="alternate" hreflang="it" href="https://docusmart.online/it/verificare-privacy">
+<link rel="alternate" hreflang="de" href="https://docusmart.online/de/datenschutz-pruefen">
+<link rel="alternate" hreflang="ca" href="https://docusmart.online/ca/comprovar-privadesa">
+<link rel="alternate" hreflang="eu" href="https://docusmart.online/eu/pribatutasuna-egiaztatu">
+<link rel="alternate" hreflang="ru" href="https://docusmart.online/ru/verify-privacy">
+<link rel="alternate" hreflang="ja" href="https://docusmart.online/ja/verify-privacy">
+<link rel="alternate" hreflang="ko" href="https://docusmart.online/ko/verify-privacy">
+<link rel="alternate" hreflang="zh" href="https://docusmart.online/zh/verify-privacy">
+<link rel="alternate" hreflang="x-default" href="https://docusmart.online/comprobar-privacidad">
+<link rel="icon" href="/img/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../src/shared/ui/motion.css">
+<link rel="stylesheet" href="../../src/entries/privacy.css">
+</head>
+<body>
+<header class="pv-hero">
+  <div class="pv-hero-inner">
+    <a class="pv-back" href="/zh/"><svg class="pv-svg pv-back-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg> 返回 DocuSmart</a>
+    <div class="pv-brand"><img src="/img/icon.svg" alt="" width="44" height="44"> DocuSmart</div>
+    <h1 class="pv-title">亲自确认你的文件没有被上传</h1>
+    <p class="pv-lead">你不必相信我们的话：两分钟内，就能在自己的浏览器里看到。</p>
+  </div>
+</header>
+
+<main class="pv-main pv-solo">
+  <section class="pv-card reveal" aria-labelledby="i1">
+    <div class="pv-card-head"><h2 id="i1">为什么可以验证</h2></div>
+    <p>DocuSmart 在你的浏览器内处理文件，使用的是打开页面时下载的代码。下载完成后，工具运行不需要互联网。因此有两种简单的验证方法：断开网络，或查看浏览器发送了什么。</p>
+  </section>
+
+  <section class="pv-card reveal" aria-labelledby="i2">
+    <div class="pv-card-head"><h2 id="i2">测试 1：离线（最简单）</h2></div>
+    <ul>
+      <li>打开工具，点按页面底部的“离线测试”。工具会被下载，以便不联网也能使用（约 5 MB，只需一次）。</li>
+      <li>提示已就绪后，开启飞行模式，或断开 Wi‑Fi 和网线。</li>
+      <li>选择你的文件，像平时一样使用工具。如果离线也能得到结果，你的文件就不可能离开你的设备。</li>
+      <li>完成后，重新连接网络。</li>
+    </ul>
+    <p>有些工具在第一次使用时会下载一个较大的组件（文字识别、去除背景、音频转文字）。测试前，请先在联网状态下使用一次。</p>
+  </section>
+
+  <section class="pv-card reveal" aria-labelledby="i3">
+    <div class="pv-card-head"><h2 id="i3">测试 2：浏览器的“网络”面板（电脑）</h2></div>
+    <ul>
+      <li>在 Chrome 或 Edge 中按 F12（或 Ctrl + Shift + I；Mac 上为 Cmd + Option + I）。在 Firefox 中按 Ctrl + Shift + E。</li>
+      <li>打开“网络”（Network）面板并保持打开。</li>
+      <li>用你的文件使用工具。</li>
+      <li>查看列表：你只会看到下载内容（代码、字体、图片），以及你同意过的广告和统计。要查看发送了什么，在筛选框中输入 <code>method:POST</code>：这些请求中没有一个包含你的文档。</li>
+    </ul>
+  </section>
+
+  <section class="pv-card reveal" aria-labelledby="i4">
+    <div class="pv-card-head"><h2 id="i4">哪些内容会连接互联网</h2></div>
+    <ul>
+      <li>下载网站和工具，和任何网页一样。</li>
+      <li>广告和使用统计，仅在你于 Cookie 提示中同意后才会加载。它们不会收到你的文件或文件内容。</li>
+      <li>Google 云端硬盘或 Dropbox，仅在你选择把结果保存到那里时：此时文件从你的浏览器直接发送到你自己的账户。</li>
+      <li>部分工具的大型组件（文字识别、去除背景、转文字），它们会下载到你的设备；你的文件不会随之传输。</li>
+    </ul>
+    <p>详情请参阅<a href="/zh/privacy">隐私政策</a>。</p>
+  </section>
+
+  <nav class="pv-langs" aria-label="语言">
+    <ul>
+      <li><a href="/comprobar-privacidad" hreflang="es" lang="es" data-set-lang="es">Español</a></li>
+      <li><a href="/en/verify-privacy" hreflang="en" lang="en" data-set-lang="en">English</a></li>
+      <li><a href="/pt/verificar-privacidade" hreflang="pt" lang="pt" data-set-lang="pt">Português</a></li>
+      <li><a href="/fr/verifier-confidentialite" hreflang="fr" lang="fr" data-set-lang="fr">Français</a></li>
+      <li><a href="/it/verificare-privacy" hreflang="it" lang="it" data-set-lang="it">Italiano</a></li>
+      <li><a href="/de/datenschutz-pruefen" hreflang="de" lang="de" data-set-lang="de">Deutsch</a></li>
+      <li><a href="/ca/comprovar-privadesa" hreflang="ca" lang="ca" data-set-lang="ca">Català</a></li>
+      <li><a href="/eu/pribatutasuna-egiaztatu" hreflang="eu" lang="eu" data-set-lang="eu">Euskara</a></li>
+      <li><a href="/ru/verify-privacy" hreflang="ru" lang="ru" data-set-lang="ru">Русский</a></li>
+      <li><a href="/ja/verify-privacy" hreflang="ja" lang="ja" data-set-lang="ja">日本語</a></li>
+      <li><a href="/ko/verify-privacy" hreflang="ko" lang="ko" data-set-lang="ko">한국어</a></li>
+      <li><a href="/zh/verify-privacy" hreflang="zh" lang="zh" data-set-lang="zh" aria-current="page">中文</a></li>
+    </ul>
+  </nav>
+</main>
+
+<!-- footer:start -->
+<footer class="site-foot">
+  <div class="sf-inner">
+    <div class="sf-brand">
+      <a class="sf-logo" href="/zh/"><img src="/img/icon.svg" alt="" width="32" height="32">DocuSmart</a>
+      <p>在浏览器中使用的文档工具，无需上传文件。</p>
+      <p class="sf-social">
+        <a href="https://www.facebook.com/profile.php?id=61596626852763" target="_blank" rel="noopener" data-track="facebook_footer">Facebook</a>
+        <a href="https://www.instagram.com/supportdocusmart/" target="_blank" rel="noopener" data-track="instagram_footer">Instagram</a>
+        <a href="https://www.tiktok.com/@docusmartsupport" target="_blank" rel="noopener" data-track="tiktok_footer">TikTok</a>
+      </p>
+    </div>
+    <nav class="sf-col" aria-label="工具">
+      <h2 class="sf-title">工具</h2>
+      <ul>
+        <li><a href="/zh/merge-pdf">合并 PDF</a></li>
+        <li><a href="/zh/compress-pdf">压缩 PDF</a></li>
+        <li><a href="/zh/pdf-to-word">PDF 转 Word</a></li>
+        <li><a href="/zh/image-to-pdf">图片转 PDF</a></li>
+        <li><a href="/zh/sign-pdf">签署 PDF</a></li>
+        <li><a href="/zh/tools">全部工具</a></li>
+      </ul>
+    </nav>
+    <nav class="sf-col" aria-label="资源">
+      <h2 class="sf-title">资源</h2>
+      <ul>
+        <li><a href="/zh/guides" data-track="guides_footer">指南</a></li>
+        <li><a href="/app/" data-track="web_app_footer">DocuSmart Web</a></li>
+        <li><a href="https://play.google.com/store/apps/details?id=com.docsmart" target="_blank" rel="noopener" data-track="play_store_footer">Android 应用</a></li>
+        <li><a href="/zh/about">关于 DocuSmart</a></li>
+      </ul>
+    </nav>
+    <nav class="sf-col" aria-label="法律与联系">
+      <h2 class="sf-title">法律与联系</h2>
+      <ul>
+        <li><a href="/zh/privacy">隐私政策</a></li>
+        <li><a href="/zh/terms">使用条款</a></li>
+        <li><a href="/zh/contact">联系我们</a></li>
+        <li><a href="mailto:supportdocusmart@docusmart.online">supportdocusmart@docusmart.online</a></li>
+        <li><button type="button" class="sf-link" data-consent-open hidden>Cookie 偏好设置</button></li>
+      </ul>
+    </nav>
+  </div>
+  <p class="sf-bottom">© DocuSmart · docusmart.online</p>
+</footer>
+<!-- footer:end -->
+<script type="module" src="../../src/entries/privacy.ts"></script>
+</body>
+</html>

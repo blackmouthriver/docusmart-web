@@ -1065,7 +1065,7 @@ ${siteFoot(loc)}
   }
 }
 // Rutas de la privacidad, los términos y el contacto para la app y el aviso de cookies.
-emit('src/shared/files/infoPaths.json', `${JSON.stringify(Object.fromEntries(['terms', 'contact'].map((id) => [id, Object.fromEntries(LANGS.map((l) => [l.lang, infoPath(id, l.lang)]))])), null, 2)}\n`)
+emit('src/shared/files/infoPaths.json', `${JSON.stringify(Object.fromEntries(['terms', 'contact', 'verify'].map((id) => [id, Object.fromEntries(LANGS.map((l) => [l.lang, infoPath(id, l.lang)]))])), null, 2)}\n`)
 emit('src/shared/files/privacyPaths.json', `${JSON.stringify(Object.fromEntries(LANGS.map((l) => [l.lang, privacyPath(l.lang)])), null, 2)}\n`)
 for (const id of INFO_PAGES) for (const loc of LANGS) emit(`${SITE_DIR}/${infoFile(id, loc.lang)}`, renderInfo(id, loc))
 
