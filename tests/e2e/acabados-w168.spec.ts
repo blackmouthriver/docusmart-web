@@ -22,9 +22,10 @@ test.describe('aviso de cookies', () => {
   })
 })
 
-test('«Saltar al contenido» es la primera parada del teclado y lleva a la herramienta', async ({ page }) => {
+test('«Saltar al contenido» es la primera parada del teclado y lleva a la herramienta', async ({ page, browserName }) => {
   await page.goto('/unir-pdf')
-  await page.keyboard.press('Tab')
+  // Safari en Mac solo se detiene en los enlaces con Opción+Tab (con Tab solo pasa por los campos de formulario).
+  await page.keyboard.press(browserName === 'webkit' ? 'Alt+Tab' : 'Tab')
   const skip = page.getByRole('link', { name: 'Saltar al contenido' })
   await expect(skip).toBeFocused()
   await expect(skip).toBeInViewport()
