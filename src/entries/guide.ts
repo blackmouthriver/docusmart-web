@@ -1,5 +1,7 @@
 // Guías (W-19): el texto viene en el HTML (para buscadores); aquí solo lo común
 // del sitio: tema, movimiento, aviso de cookies, asistente y modo sin conexión.
+// Primero: en los dominios de Firebase la página salta a docusmart.online (W-173).
+import '../shared/platform/ownDomain'
 import '../shared/platform/trustedTypes'
 import { registerServiceWorker } from '../shared/platform/pwa'
 import '../shared/platform/fonts'

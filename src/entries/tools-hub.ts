@@ -1,5 +1,7 @@
 // Página "Todas las herramientas" (W-78): el listado viene en el HTML (para buscadores);
 // aquí solo el buscador que filtra mientras se escribe y el movimiento común.
+// Primero: en los dominios de Firebase la página salta a docusmart.online (W-173).
+import '../shared/platform/ownDomain'
 import '../shared/platform/trustedTypes'
 import { registerServiceWorker } from '../shared/platform/pwa'
 import '../shared/platform/fonts'
