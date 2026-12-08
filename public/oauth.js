@@ -2,6 +2,9 @@
 // DocuSmart (mismo origen) y se cierra. El token o el código nunca salen de este sitio.
 ;(function () {
   var href = location.href
+  // El canal lleva el `state` del intento en el nombre (W-171), el mismo que arma cloudPopup.ts.
+  var params = new URLSearchParams(location.search.slice(1) + '&' + location.hash.slice(1))
+  var state = params.get('state') || ''
   // No dejar el token en el historial.
   history.replaceState(null, '', location.pathname)
   // Dos vías, la primera que llegue: el canal entre pestañas y la ventana que abrió esta (solo a nuestro origen).
@@ -17,9 +20,11 @@
   }
   var channel = null
   try {
-    channel = new BroadcastChannel('docusmart-oauth')
-    channel.postMessage({ href: href })
-    sent = true
+    if (/^[A-Za-z0-9_-]{8,}$/.test(state)) {
+      channel = new BroadcastChannel('docusmart-oauth-' + state)
+      channel.postMessage({ href: href })
+      sent = true
+    }
   } catch (e) {
     /* navegador sin BroadcastChannel */
   }

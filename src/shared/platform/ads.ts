@@ -5,11 +5,13 @@
  *  - Nunca encima de la herramienta, del resultado ni del visor: en las páginas
  *    de herramientas y en las guías va antes de las preguntas frecuentes; en
  *    /herramientas, después de la tercera categoría. En la app web no hay anuncios.
- *  - Carga diferida: el bloque se pide cuando está por entrar en pantalla.
+ *  - Carga diferida: el bloque se pide cuando está por entrar en pantalla y, en las páginas de herramientas,
+ *    solo mientras la persona no tenga nada suyo abierto en la herramienta (adsHold.ts, W-171).
  *  - Si el visitante retira el consentimiento, los espacios desaparecen.
  */
 import { AD_SLOTS, ADS_CLIENT, ADS_SCRIPT, type AdPlace } from './adsConfig'
 import { adAllowed, adLabel, CONSENT_EVENT } from './adsPolicy'
+import { adsHeld, HOLD_EVENT } from './adsHold'
 
 export { adAllowed, CONSENT_EVENT }
 
@@ -52,17 +54,31 @@ export function createAdSlot(place: AdPlace, lang = document.documentElement.lan
       /* un anuncio que falla nunca interrumpe al usuario */
     }
   }
-  if ('IntersectionObserver' in window) {
-    const io = new IntersectionObserver(
+  // Se pide cuando el espacio está cerca de la pantalla y no hay un documento de la persona abierto; si lo hay,
+  // espera a que la herramienta quede vacía (HOLD_EVENT) y a que el espacio siga a la vista.
+  let near = !('IntersectionObserver' in window)
+  let done = false
+  let io: IntersectionObserver | null = null
+  const tryRequest = () => {
+    if (done || !near || adsHeld()) return
+    done = true
+    io?.disconnect()
+    window.removeEventListener(HOLD_EVENT, tryRequest)
+    request()
+  }
+  window.addEventListener(HOLD_EVENT, tryRequest)
+  if (!near) {
+    io = new IntersectionObserver(
       (entries) => {
-        if (!entries.some((e) => e.isIntersecting)) return
-        io.disconnect()
-        request()
+        near = entries.some((e) => e.isIntersecting)
+        tryRequest()
       },
-      { rootMargin: '400px 0px' },
+      // En las páginas de herramientas, solo con el espacio ya en pantalla: con 400 px de margen, en una herramienta
+      // corta AdSense se descargaba al abrir la página, antes de que la persona eligiera su archivo (W-171).
+      { rootMargin: place === 'tool' ? '0px' : '400px 0px' },
     )
-    queueMicrotask(() => io.observe(box))
-  } else request()
+    queueMicrotask(() => io?.observe(box))
+  } else tryRequest()
   return box
 }
 
