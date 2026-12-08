@@ -25,6 +25,9 @@ export const driveEnabled = () => !!GOOGLE_CLIENT_ID
 export const dropboxEnabled = () => !!DROPBOX_APP_KEY
 const redirectUri = () => `${location.origin}/oauth`
 
+/** Nombre del canal entre pestañas de un intento de autorización; /oauth (public/oauth.js) lo arma igual. */
+export const oauthChannelName = (state: string) => `docusmart-oauth-${state}`
+
 /** El usuario cerró la ventana o no autorizó. */
 export class CloudCancelled extends Error {
   constructor() {
@@ -57,7 +60,9 @@ function openPopup(): Window {
  */
 function waitForCallback(state: string, signal?: AbortSignal): Promise<OAuthCallback> {
   return new Promise((resolve, reject) => {
-    const channel = new BroadcastChannel('docusmart-oauth')
+    // Un canal por intento, con el `state` aleatorio en el nombre (W-171): otro código de la página no puede
+    // adivinarlo de antemano para escuchar la vuelta de la autorización.
+    const channel = new BroadcastChannel(oauthChannelName(state))
     let finished = false
     const done = () => {
       finished = true

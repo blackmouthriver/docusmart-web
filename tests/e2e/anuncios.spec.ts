@@ -1,7 +1,7 @@
 // Publicidad (W-90): solo con consentimiento, en páginas con contenido propio (herramientas, guías y
 // /herramientas) y nunca en la portada, la política de privacidad ni la app web. El script de AdSense se simula: no sale nada a la red.
 import type { Page } from '@playwright/test'
-import { expect, test } from './helpers'
+import { expect, makePdf, test, upload } from './helpers'
 
 // Sin service worker: cuando controla la página, Playwright en WebKit deja de interceptar los pedidos y se
 // cargaba el AdSense real (con el ID de editor real) en vez del simulado. Eso rompía la prueba de las
@@ -131,3 +131,34 @@ for (const path of ['/privacidad', '/terminos', '/en/contact', '/en/privacy'])
     await expect(page.locator('.ds-consent')).toBeVisible()
     expect(requested).toEqual([])
   })
+
+test('con un documento abierto en la herramienta AdSense no se descarga; al quitarlo, sí (W-171) @movil', async ({ page }) => {
+  const requested = await fakeAdSense(page)
+  await decide(page, 'granted')
+  await page.goto('/unir-pdf')
+  await upload(page, [
+    { name: 'a.pdf', mimeType: 'application/pdf', buffer: makePdf(1) },
+    { name: 'b.pdf', mimeType: 'application/pdf', buffer: makePdf(1) },
+  ])
+  await expect(page.locator('.file-item')).toHaveCount(2)
+  const slot = page.locator('.ad-slot[data-ad="tool"]')
+  await slot.scrollIntoViewIfNeeded()
+  // Más que el margen de 5 s después de elegir: con los archivos a la vista, sigue sin pedirse nada.
+  await page.waitForTimeout(6000)
+  expect(requested).toEqual([])
+
+  for (const name of ['a.pdf', 'b.pdf']) await page.getByRole('button', { name: `Quitar ${name}` }).click()
+  await expect(page.locator('.file-item')).toHaveCount(0)
+  await slot.scrollIntoViewIfNeeded()
+  await expect.poll(() => requested.some((u) => u.includes('adsbygoogle.js')), { timeout: 15_000 }).toBe(true)
+})
+
+test('lo que se escribe en la herramienta también retiene el anuncio (W-171)', async ({ page }) => {
+  const requested = await fakeAdSense(page)
+  await decide(page, 'granted')
+  await page.goto('/contador-de-palabras')
+  await page.locator('#tool textarea').first().fill('Texto privado de prueba')
+  await page.locator('.ad-slot[data-ad="tool"]').scrollIntoViewIfNeeded()
+  await page.waitForTimeout(6000)
+  expect(requested).toEqual([])
+})

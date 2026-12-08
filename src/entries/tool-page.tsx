@@ -14,6 +14,7 @@ import { initAnalytics, setCurrentTool, track, trackScreen } from '../shared/pla
 import { toolKeyForPage } from '../features/tools/core/catalog'
 import { mountConsentBanner } from '../shared/platform/consent'
 import { mountPageAd } from '../shared/platform/ads'
+import { watchUserContent } from '../shared/platform/adsHold'
 import { rememberLangChoice } from '../shared/platform/langChoice'
 import '../shared/platform/fonts'
 import '../app/app.css'
@@ -147,6 +148,8 @@ if (host) {
   const { kind, id, slug } = host.dataset
   trackScreen(`Tool/${slug ?? kind}`)
   setCurrentTool(toolKeyForPage(kind, id))
+  // Antes de cualquier anuncio: AdSense espera mientras la persona tenga algo suyo abierto aquí (W-171).
+  watchUserContent(host)
   void loadMessages(lang).then((dict) =>
     createRoot(host).render(
       <StrictMode>
