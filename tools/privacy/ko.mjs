@@ -1,6 +1,6 @@
 // Privacy policy in Korean (W-156): same order as the segments of site/privacidad.html.
 export default {
-  source: '5d1b286a9f69',
+  source: '3a8ff792930a',
   slug: 'privacy',
   segments: [
     '개인정보 처리방침 — DocuSmart',
@@ -69,6 +69,7 @@ export default {
     '<strong>Google ML Kit</strong>(문서 및 QR 코드 스캔) — 처리는 사용자의 기기에서 이루어지며, 이 기능을 위해 이미지를 Google 서버로 보내지 않습니다.',
     '<strong>Google AdSense</strong> — docusmart.online 웹사이트의 광고. 동의한 경우에만 사용됩니다(10항 참조). <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener">Google의 광고 데이터 사용 방식</a>',
     '<strong>Firebase Hosting</strong> — docusmart.online 웹사이트를 호스팅합니다(10항 참조). <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google 개인정보처리방침</a>',
+    '<strong>Cloudflare Pages</strong> — 웹사이트의 인공지능 모델(배경 제거, 오디오의 텍스트 변환) 사본을 보관하며, 브라우저는 docusmart-modelos.pages.dev에서 이를 내려받습니다(10항 참조). <a href="https://www.cloudflare.com/privacypolicy/" target="_blank" rel="noopener">Cloudflare 개인정보처리방침</a>',
     '이들 서비스 중 어느 것도 문서, 노트, QR 코드의 내용을 받지 않습니다.',
     '6. 데이터 보안',
     '보안 폴더는 암호화와 Android 운영체제가 직접 관리하는 PIN 또는 생체 인증을 사용합니다. 보호하는 파일은 앱의 비공개 저장소(다른 앱이 접근할 수 없음)로 이동되고 원본은 이전 위치에서 삭제됩니다.',
@@ -84,7 +85,7 @@ export default {
     '10. 웹사이트와 DocuSmart Web',
     '<strong>docusmart.online</strong> 사이트는 안내 페이지와 <strong>DocuSmart Web</strong>(<code>docusmart.online/app</code>)으로 구성됩니다. DocuSmart Web은 뷰어, 변환기, PDF·이미지·오디오·동영상 도구, QR 코드, 학습 모드를 갖춘 브라우저 버전입니다. 이용 규칙은 <a href="/terminos">이용약관</a>에 있습니다.',
     '<strong>파일은 업로드되지 않습니다:</strong> 열거나 변환하거나 병합하거나 분할하는 모든 것은 브라우저 안에서 처리됩니다. 당사도 Google도 파일이나 그 내용을 받지 않습니다.',
-    '<strong>기기에서 작동하는 인공지능:</strong> 사진 배경 제거, 오디오의 텍스트 변환, 화자 구분에는 docusmart.online에서 한 번만 내려받는 모델(각 13~90MB)을 사용하며, 모델은 브라우저에 저장됩니다. 모델이 사용자의 기기로 전송될 뿐, 사진과 오디오는 기기를 벗어나지 않습니다.',
+    '<strong>기기에서 작동하는 인공지능:</strong> 사진 배경 제거, 오디오의 텍스트 변환, 화자 구분에는 Cloudflare Pages에 있는 사본(실패하면 docusmart.online)에서 한 번만 내려받는 모델(각 13~90MB)을 사용하며, 모델은 브라우저에 저장됩니다. 모델이 사용자의 기기로 전송될 뿐, 사진과 오디오는 기기를 벗어나지 않습니다.',
     '<strong>허락한 경우에만 분석과 광고:</strong> 사이트에 들어오면 분석과 광고에 동의하거나 거부할 수 있는 <em>개인정보 및 쿠키</em> 안내가 표시됩니다. 동의하면 Google Analytics for Firebase를 사용하여 방문 수와 사용된 기능(예: "이미지를 PDF로 변환함" 또는 "질문 섹션을 열었음")을 집계하며, IP를 익명화하고 Google Signals와 광고 개인 최적화는 사용하지 않습니다. 파일 이름이나 내용은 절대 전송되지 않습니다. 또한 사이트의 보안 규칙 때문에 사용자의 브라우저가 무언가를 차단하면 기술 알림이 전송됩니다. 어떤 규칙이었는지와 차단된 항목이 어느 도메인에서 왔는지만 보내며, 전체 주소는 보내지 않습니다. 오류를 찾는 데 사용합니다. 거부하면 Google Analytics 관련 항목은 아무것도 불러오지 않습니다.',
     '<strong>광고(Google AdSense):</strong> 도구 페이지, 도구 목록, 가이드에는 사이트를 무료로 유지해 주는 Google AdSense 광고가 표시됩니다. 첫 화면, 이 처리방침, 웹 앱(DocuSmart Web)에는 광고가 전혀 없으며, 광고가 도구나 결과를 가리는 일도 없습니다. 광고는 안내에서 <strong>동의한 경우에만 불러옵니다</strong>. 거부하면 Google AdSense 관련 항목은 아무것도 불러오지 않습니다. 유럽 경제 지역, 영국, 스위스에서는 Google이 자체 메시지로 추가 동의를 요청합니다. Google과 그 파트너는 광고를 표시하고, 성과를 측정하고, 사용자가 허용하는 경우 관심사에 맞게 개인 최적화하기 위해 쿠키와 식별자를 사용할 수 있습니다. 이는 <a href="https://adssettings.google.com" target="_blank" rel="noopener">Google 광고 설정</a>에서 설정할 수 있습니다. <strong>파일은 절대 광고와 공유되지 않습니다:</strong> Google도 DocuSmart도 사용자가 처리하는 문서를 보지 않습니다.',
     '<strong>쿠키와 브라우저 저장소:</strong>',
@@ -112,7 +113,7 @@ export default {
     '<strong>소리 내어 읽기:</strong> 학습 모드는 브라우저나 시스템에 포함된 음성으로 읽어 줍니다. <em>인터넷 필요</em>로 표시된 음성은 브라우저 제조사(예: Google 또는 Microsoft)가 제공하며, 오디오를 생성하기 위해 읽을 텍스트가 해당 제공업체의 자체 개인정보 처리방침에 따라 그 업체로 전송될 수 있습니다. 이 표시가 없는 음성을 선택하면 낭독은 사용자의 기기에서 이루어집니다.',
     '<strong>알림:</strong> 뽀모도로와 일정은 한 구간이 끝나거나 이벤트 시간이 되었을 때 알리기 위해 브라우저에 권한을 요청할 수 있습니다. 알림은 사용자의 브라우저가 직접 생성하며, 당사는 서버에서 알림을 보내지 않습니다.',
     '<strong>채팅 도우미:</strong> 도우미는 열 때 브라우저로 내려받는 질문과 답변 모음과 당사가 직접 학습시킨 작은 모델을 바탕으로 답합니다. 검색과 모델은 사용자의 기기에서 작동하므로 입력한 내용은 당사나 제3자에게 전송되지 않으며, 페이지를 닫으면 남지 않습니다. 도우미가 답을 모르는 경우 <em>이 질문 보내기</em>를 누를 수 있습니다. 그러면 질문과 보고 있던 페이지가 미리 입력된 상태로 이메일 앱이 열리며, 사용자가 이메일을 보내야만 당사에 전달됩니다. 분석에 동의한 경우 식별자만 기록됩니다. 어떤 답변이 표시되었고 어디에서 나왔는지(답변 모음, 모델 또는 바로 전에 나눈 대화), 도움이 되었는지(👍/👎), 두 가지 선택지 중에서 고르도록 제안했는지와 어느 것을 골랐는지, 그리고 도우미가 도구를 준비한 경우 어떤 도구였는지와 정상적으로 끝났는지 또는 어떤 종류의 오류로 끝났는지입니다. 입력한 텍스트나 파일은 절대 기록되지 않습니다. 브라우저에 자체 인공지능이 내장되어 있고 이미 다운로드되어 있다면(예: Chrome의 Gemini Nano), 도우미는 이를 사용하여 당사의 답변 모음을 바탕으로 답변을 더 자연스럽게 작성할 수 있습니다. 이 AI는 사용자의 기기에서 작동하므로 이 경우에도 입력한 내용은 기기를 벗어나지 않습니다. 이렇게 작성된 답변에는 "✨" 표시가 붙습니다.',
-    '<strong>호스팅:</strong> 사이트는 Firebase Hosting(Google)에서 호스팅됩니다. 다른 모든 웹 서버와 마찬가지로 페이지를 제공하고 서비스를 보호하기 위해 각 방문의 기술 데이터(IP 주소, 브라우저, 요청한 페이지)를 처리합니다. 이러한 방문은 Google Cloud 기술 로그에 제한된 기간(기본 30일) 동안 보관되며, 사이트를 관리하고 악용을 탐지하는 데 사용합니다.',
+    '<strong>호스팅:</strong> 사이트는 Firebase Hosting(Google)에서 호스팅됩니다. 다른 모든 웹 서버와 마찬가지로 페이지를 제공하고 서비스를 보호하기 위해 각 방문의 기술 데이터(IP 주소, 브라우저, 요청한 페이지)를 처리합니다. 이러한 방문은 Google Cloud 기술 로그에 제한된 기간(기본 30일) 동안 보관되며, 사이트를 관리하고 악용을 탐지하는 데 사용합니다. 인공지능 모델은 Cloudflare Pages(docusmart-modelos.pages.dev)에서도 내려받으며, Cloudflare는 자체 정책에 따라 해당 다운로드의 동일한 기술 데이터를 처리합니다. 사용자의 파일을 받지 않으며 도구로 무엇을 하는지도 알지 못합니다.',
     '11. 처리방침의 변경',
     '이 처리방침을 업데이트하면 상단의 "최종 업데이트" 날짜를 변경합니다. 중요한 변경은 사이트나 앱에서 알립니다.',
     '12. 문의',

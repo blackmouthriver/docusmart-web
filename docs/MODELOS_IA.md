@@ -37,6 +37,12 @@ campaña que traiga cientos de visitantes nuevos a esas herramientas apagaría e
 
 ## Plan: los modelos en Cloudflare Pages
 
+> **Activado (2026-12-09):** el CI publicó los modelos en `https://docusmart-modelos.pages.dev` (proyecto
+> `docusmart-modelos`, en el panel: Workers & Pages → docusmart-modelos → Deployments). Las 6 huellas SHA-256 coinciden con
+> las de Firebase y el CORS solo acepta docusmart.online. `MODELS_ORIGIN` apunta allí, pero solo se usa cuando la
+> página está en docusmart.online; la CSP lo suma a `connect-src` y la política de privacidad lo explica (texto
+> aprobado por el usuario en los 12 idiomas).
+>
 > **Estado (2026-12-08):** el usuario eligió Cloudflare Pages. Hechos los pasos 2 y 3 y preparado el 4:
 > - Quitar fondo va en 5 partes y el decodificador de Whisper en 3, todas de menos de 20 MiB (`.v2.partN.bin`).
 >   El encoder de Whisper (22,1 MiB) y los de «quién habla» ya cabían y no cambian. Las partes `.v1` se borran
