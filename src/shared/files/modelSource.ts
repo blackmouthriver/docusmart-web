@@ -3,18 +3,24 @@
  * mes y los modelos son lo más pesado del sitio, así que se publican también en Cloudflare Pages, que no cobra
  * ni limita las descargas (docs/MODELOS_IA.md).
  *
- *  - MODELS_ORIGIN: el sitio de Cloudflare Pages. Vacío mientras no esté publicado: entonces todo sale de
- *    docusmart.online, como siempre.
+ *  - MODELS_ORIGIN: el sitio de Cloudflare Pages. Solo se usa cuando la página está en docusmart.online (su CORS
+ *    solo acepta ese origen): en local, en las pruebas y dentro de la app de iPhone se usa la copia propia.
  *  - Si la descarga desde allí falla (red, CORS, error HTTP o corte a mitad), se intenta la copia del propio
  *    sitio (`/models/...`), que se sigue publicando en Firebase.
  *  - La caché del navegador usa siempre la ruta propia como clave, así que cambiar de servidor no obliga a
  *    descargar de nuevo. Y quien llama verifica el SHA-256 del modelo entero: un servidor externo no puede
  *    colar un modelo distinto.
  */
-export const MODELS_ORIGIN = ''
+export const MODELS_ORIGIN = 'https://docusmart-modelos.pages.dev'
+const SITE_ORIGIN = 'https://docusmart.online'
+
+/** El servidor externo de modelos que corresponde a esta página, o '' si hay que usar la copia propia. */
+export function activeModelsOrigin(loc: Pick<Location, 'origin'> | undefined = globalThis.location): string {
+  return loc?.origin === SITE_ORIGIN ? MODELS_ORIGIN : ''
+}
 
 /** Direcciones a probar en orden para un archivo del modelo (`path` empieza con `/models/`). */
-export function modelUrls(path: string, origin: string = MODELS_ORIGIN): string[] {
+export function modelUrls(path: string, origin: string = activeModelsOrigin()): string[] {
   return origin ? [origin.replace(/\/+$/, '') + path, path] : [path]
 }
 
@@ -55,7 +61,7 @@ async function readAll(res: Response, onBytes: (n: number) => void): Promise<Uin
 export async function fetchModelFile(
   path: string,
   onBytes: (n: number) => void,
-  origin: string = MODELS_ORIGIN,
+  origin: string = activeModelsOrigin(),
   fetchImpl: typeof fetch = fetch,
 ): Promise<Uint8Array> {
   let lastError: unknown = new Error('Sin direcciones')

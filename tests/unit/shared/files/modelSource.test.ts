@@ -1,6 +1,6 @@
 // Origen de los modelos de IA (W-159): Cloudflare Pages primero, la copia propia de respaldo.
 import { describe, expect, it, vi } from 'vitest'
-import { concatBytes, fetchModelFile, modelUrls, MODELS_ORIGIN, pruneModelCache } from '../../../../src/shared/files/modelSource'
+import { activeModelsOrigin, concatBytes, fetchModelFile, modelUrls, MODELS_ORIGIN, pruneModelCache } from '../../../../src/shared/files/modelSource'
 
 const CF = 'https://docusmart-modelos.pages.dev'
 const body = (...chunks: number[][]) =>
@@ -20,9 +20,23 @@ const broken = () =>
   })
 
 describe('direcciones de un modelo', () => {
-  it('sin servidor externo, solo la copia propia', () => {
-    expect(MODELS_ORIGIN).toBe('')
+  it('el servidor externo solo se usa en docusmart.online', () => {
+    expect(MODELS_ORIGIN).toBe('https://docusmart-modelos.pages.dev')
+    expect(activeModelsOrigin({ origin: 'https://docusmart.online' })).toBe(MODELS_ORIGIN)
+    for (const origin of ['http://localhost:5173', 'capacitor://localhost', 'https://docusmart-8904e.web.app']) expect(activeModelsOrigin({ origin }), origin).toBe('')
+    expect(activeModelsOrigin(undefined)).toBe('')
+  })
+  it('sin servidor externo (en las pruebas no hay location), solo la copia propia', () => {
     expect(modelUrls('/models/isnet/a.bin')).toEqual(['/models/isnet/a.bin'])
+  })
+  it('la CSP deja descargar del servidor externo', async () => {
+    const { readFileSync } = await import('node:fs')
+    const { resolve } = await import('node:path')
+    const fb = JSON.parse(readFileSync(resolve(__dirname, '../../../../firebase.json'), 'utf8'))
+    const csp: string = fb.hosting.headers.find((h: { source: string }) => h.source === '**').headers.find((x: { key: string }) => x.key === 'Content-Security-Policy').value
+    const connect = csp.split('; ').find((d) => d.startsWith('connect-src '))!
+    expect(connect.split(' ')).toContain(MODELS_ORIGIN)
+    expect(csp.split('; ').find((d) => d.startsWith('script-src '))).not.toContain('pages.dev')
   })
   it('con servidor externo, primero ese y después la copia propia', () => {
     expect(modelUrls('/models/isnet/a.bin', CF + '/')).toEqual([CF + '/models/isnet/a.bin', '/models/isnet/a.bin'])
