@@ -146,6 +146,17 @@ export const GUIDE_IMAGES = {
       },
     },
   ],
+  // Guía de los documentos para una solicitud de visa (W-129), solo en español: Escanear documento, en el paso 1.
+  'documentos-para-una-solicitud-de-visa-en-pdf': [
+    {
+      section: 1,
+      after: 0,
+      shot: 'escanear-documento/bordes',
+      alt: {
+        es: 'Escanear documento: foto de una hoja sobre una mesa con las cuatro esquinas detectadas y los filtros Documento, B/N, Gris y Color.',
+      },
+    },
+  ],
   'reducir-tamano-pdf': [
     {
       section: 2,

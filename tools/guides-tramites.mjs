@@ -442,4 +442,67 @@ export const TRAMITE_GUIDES = [
       ['¿Mis certificados se suben a internet?', 'No. Todo se procesa en tu navegador y no sale de tu equipo hasta que tú lo envías.'],
     ],
   },
+  {
+    slug: 'documentos-para-una-solicitud-de-visa-en-pdf',
+    updated: UPDATED,
+    title: 'Documentos para la visa en PDF | DocuSmart',
+    description:
+      'Escanea y prepara el pasaporte, los extractos y las cartas para una solicitud de visa: un PDF claro por documento, liviano y listo para cargar. Gratis, sin subir tus archivos.',
+    h1: 'Cómo preparar en PDF los documentos para una solicitud de visa',
+    lead: 'Para pedir una visa casi siempre hay que cargar o enviar documentos: la hoja de datos del pasaporte, extractos bancarios, una carta laboral, reservas o cartas de invitación. Si un archivo no se lee o pesa demasiado, la solicitud se demora. Así los dejas listos antes de empezar el formulario.',
+    minutes: 4,
+    icon: 'camera',
+    tools: ['escanear-documento', 'comprimir-pdf', 'dividir-pdf'],
+    sections: [
+      {
+        h2: 'Primero, la lista oficial',
+        body: [
+          'Cada país, consulado y tipo de visa pide cosas distintas, y los requisitos cambian. Antes de escanear nada, revisa la página oficial de la embajada o del consulado y anota qué documentos piden, en qué formato (PDF o imagen) y si ponen un peso máximo por archivo.',
+          { tip: 'Desconfía de páginas que cobran por "agilizar" la visa: la información y el formulario oficiales siempre están en el sitio del gobierno del país que la otorga.' },
+        ],
+      },
+      {
+        h2: 'Paso 1: escanea el pasaporte y los papeles',
+        body: [
+          'Con [Escanear documento](/escanear-documento) toma la foto de la hoja de datos del pasaporte y de cada documento en papel, y ajusta las esquinas. El filtro **Documento** deja el texto nítido. Revisa que se lean bien el número del pasaporte y las fechas. Escanea cada documento completo, con todas sus páginas y sin cortar los bordes, sellos ni firmas. Si un extracto bancario tiene varias hojas, escanéalas todas en el mismo PDF y en orden: un documento incompleto es una de las razones más comunes para que pidan enviarlo de nuevo.',
+        ],
+      },
+      {
+        h2: 'Paso 2: separa o une según lo que pidan',
+        body: [
+          'Si el formulario tiene un espacio para cada documento, carga un PDF por cada uno; si escaneaste varios juntos, sepáralos con [Dividir PDF](/dividir-pdf). Si piden un solo archivo con todo, únelos con [Unir PDF](/unir-pdf) en el orden de la lista oficial.',
+        ],
+      },
+      {
+        h2: 'Paso 3: ajusta el peso o el formato',
+        body: [
+          'Si un archivo pasa del límite, redúcelo con [Comprimir PDF](/comprimir-pdf) y ábrelo para confirmar que todo se sigue leyendo. Si el formulario pide una imagen en vez de un PDF, conviértelo con [PDF a JPG](/pdf-a-jpg).',
+        ],
+      },
+      {
+        h2: 'Paso 4: ponles nombres claros',
+        body: [
+          'Con [Renombrar archivos](/renombrar-archivos) dales nombres como "Pasaporte - hoja de datos.pdf" o "Extracto bancario - marzo.pdf". Así no cargas uno en el lugar equivocado.',
+          { tip: 'Guarda una carpeta con todo lo que enviaste: te sirve si te piden algo más o para la próxima solicitud.' },
+        ],
+      },
+      {
+        h2: 'Tus documentos no se suben',
+        body: [
+          'Escanear, dividir, comprimir y renombrar se hace en tu navegador: tu pasaporte y tus extractos no se suben a ningún servidor y DocuSmart no los ve ni los guarda.',
+        ],
+      },
+    ],
+    steps: [
+      { name: 'Escanea', text: 'Toma la foto del pasaporte y de cada documento.' },
+      { name: 'Separa o une', text: 'Un PDF por documento, o uno solo si así lo piden.' },
+      { name: 'Ajusta', text: 'Comprime o convierte a imagen si el formulario lo exige.' },
+      { name: 'Renombra', text: 'Ponle a cada archivo un nombre claro.' },
+    ],
+    faq: [
+      ['¿DocuSmart dice qué documentos necesito para la visa?', 'No. Eso lo define cada consulado; revisa siempre su página oficial. DocuSmart te ayuda a dejar los archivos listos.'],
+      ['¿Qué hago si el formulario solo acepta JPG?', 'Convierte el PDF con PDF a JPG; cada página queda como una imagen.'],
+      ['¿Mi pasaporte se sube a internet?', 'No. Todo se procesa en tu navegador y no sale de tu equipo hasta que tú lo cargas en el formulario oficial.'],
+    ],
+  },
 ]
