@@ -2507,6 +2507,7 @@ const it: Messages = {
   'stt.err.noAudio': "Questo file non ha audio.",
   'stt.err.unsupported': "Impossibile leggere questo file, oppure il tuo browser non supporta il suo formato.",
   'stt.err.model': "Impossibile scaricare il modello di riconoscimento vocale. Controlla la connessione e riprova.",
+  'stt.err.preciseModel': "Non è stato possibile scaricare il modello di «Più precisa». Controlla la connessione e riprova, oppure togli la spunta da «Più precisa» per usare il modello di sempre.",
   'stt.err.failed': "Impossibile trascrivere l'audio. Prova con un altro file o un altro browser.",
   'stt.err.mic': "Impossibile usare il microfono. Controlla il permesso nel tuo browser.",
   'file.dictation': "dettatura",

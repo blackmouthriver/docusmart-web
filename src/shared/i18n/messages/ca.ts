@@ -2507,6 +2507,7 @@ const ca: Messages = {
   'stt.err.noAudio': "Aquest fitxer no té so.",
   'stt.err.unsupported': "No s'ha pogut llegir aquest fitxer, o el teu navegador no és compatible amb el seu format.",
   'stt.err.model': "No s'ha pogut baixar el model de reconeixement de veu. Revisa la connexió i torna-ho a provar.",
+  'stt.err.preciseModel': "No s’ha pogut baixar el model de «Més precisa». Revisa la connexió i torna-ho a provar, o desmarca «Més precisa» per fer servir el model de sempre.",
   'stt.err.failed': "No s'ha pogut transcriure l'àudio. Prova-ho amb un altre fitxer o amb un altre navegador.",
   'stt.err.mic': "No s'ha pogut fer servir el micròfon. Revisa el permís al teu navegador.",
   'file.dictation': "dictat",

@@ -2507,6 +2507,7 @@ const zh: Messages = {
   'stt.err.noAudio': "此文件没有声音。",
   'stt.err.unsupported': "无法读取此文件，或你的浏览器不支持其格式。",
   'stt.err.model': "无法下载语音识别模型。请检查网络连接后重试。",
+  'stt.err.preciseModel': "无法下载“更准确”选项的模型。请检查网络连接后重试，或取消勾选“更准确”以使用常规模型。",
   'stt.err.failed': "无法转写该音频。请尝试其他文件或其他浏览器。",
   'stt.err.mic': "无法使用麦克风。请检查浏览器中的权限设置。",
   'file.dictation': "dictation",
