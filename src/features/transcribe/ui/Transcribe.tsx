@@ -9,7 +9,8 @@ import { download, formatBytes } from '../../../shared/files/files'
 import { track } from '../../../shared/platform/analytics'
 import { tr } from '../../../shared/i18n/translate'
 import { MEDIA_ACCEPT } from '../../media/core/media'
-import { LANGUAGE_IDS, WHISPER_BYTES, formatTimestamp, segmentsToText, toSrt, toVtt, type LanguageCode, type Segment } from '../core/whisper'
+import { LANGUAGE_IDS, WHISPER_BYTES, WHISPER_SMALL_BYTES, formatTimestamp, segmentsToText, toSrt, toVtt, type LanguageCode, type Segment } from '../core/whisper'
+import { preciseAvailable } from '../infra/precise'
 import { DIARIZE_BYTES, assignSpeakers, renumber, speakerCount, speakerSrt, speakerText, speakerVtt } from '../core/diarize'
 import { useAssistantOptions } from '../../../shared/files/toolOptions'
 
@@ -69,6 +70,10 @@ export function TranscribeTool() {
   const [error, setError] = useState<string | null>(null)
   const [cached, setCached] = useState<boolean | null>(null)
   const [withSpeakers, setWithSpeakers] = useState(false)
+  // «Más precisa» (W-158): Whisper small, solo donde se puede descargar.
+  const [canPrecise] = useState(() => preciseAvailable())
+  const [precise, setPrecise] = useState(false)
+  const variant = precise ? 'small' : 'base'
   const [count, setCount] = useState(0)
   const [speakersCached, setSpeakersCached] = useState<boolean | null>(null)
   // Hablante de cada segmento (vacío si no se pidió) y el nombre de cada uno.
@@ -78,10 +83,14 @@ export function TranscribeTool() {
   const recorder = useRecorder((f) => pick(f))
 
   useEffect(() => {
-    void import('../infra/whisperModel').then((m) => m.isWhisperCached()).then(setCached, () => setCached(false))
     void import('../infra/diarizeModel').then((m) => m.isDiarizeCached()).then(setSpeakersCached, () => setSpeakersCached(false))
     return () => abort.current?.abort()
   }, [])
+
+  useEffect(() => {
+    setCached(null)
+    void import('../infra/whisperModel').then((m) => m.isWhisperCached(variant)).then(setCached, () => setCached(false))
+  }, [variant])
 
   const pick = (f: File) => {
     setFile(f)
@@ -114,7 +123,7 @@ export function TranscribeTool() {
       if (ctrl.signal.aborted) return
       setStage('model')
       setProgress(0)
-      await prepareTranscriber(setProgress)
+      await prepareTranscriber(setProgress, variant)
       setCached(true)
       if (ctrl.signal.aborted) return
       if (withSpeakers) {
@@ -156,7 +165,7 @@ export function TranscribeTool() {
       setText(people ? speakerText(r.segments, who, defaults) : segmentsToText(r.segments))
       setStage('done')
       if (!r.segments.length) setError(tr('stt.noSpeech'))
-      track('transcription_done', { seconds: Math.round(duration), language: r.language, translate, ms: Math.round(performance.now() - started), speakers: people })
+      track('transcription_done', { seconds: Math.round(duration), language: r.language, translate, precise, ms: Math.round(performance.now() - started), speakers: people })
     } catch (e) {
       setStage('idle')
       const name = e instanceof Error ? e.name : ''
@@ -193,7 +202,7 @@ export function TranscribeTool() {
   }
   const status: Record<Stage, string> = {
     idle: '',
-    model: cached ? tr('stt.loadingModel') : tr('stt.downloading', { size: formatBytes(WHISPER_BYTES), pct: Math.round(progress * 100) }),
+    model: cached ? tr('stt.loadingModel') : tr('stt.downloading', { size: formatBytes(precise ? WHISPER_SMALL_BYTES : WHISPER_BYTES), pct: Math.round(progress * 100) }),
     speakerModel: speakersCached ? tr('stt.loadingModel') : tr('stt.speakerModel', { size: formatBytes(DIARIZE_BYTES), pct: Math.round(progress * 100) }),
     audio: tr('stt.readingAudio'),
     transcribing: tr('stt.transcribing', { pct: Math.round(progress * 100) }),
@@ -238,6 +247,12 @@ export function TranscribeTool() {
             <input type="checkbox" checked={translate} disabled={busy} onChange={(e) => setTranslate(e.target.checked)} />
             <span>{tr('stt.translate')}</span>
           </label>
+          {canPrecise && (
+            <label className="check">
+              <input type="checkbox" checked={precise} disabled={busy} onChange={(e) => setPrecise(e.target.checked)} />
+              <span>{tr('stt.precise')}</span>
+            </label>
+          )}
           <label className="check">
             <input type="checkbox" checked={withSpeakers} disabled={busy} onChange={(e) => setWithSpeakers(e.target.checked)} />
             <span>{tr('stt.speakers')}</span>
@@ -254,7 +269,8 @@ export function TranscribeTool() {
             </label>
           )}
         </div>
-        {cached === false && !busy && <small className="faint">{tr('stt.modelNote', { size: formatBytes(WHISPER_BYTES) })}</small>}
+        {cached === false && !busy && !precise && <small className="faint">{tr('stt.modelNote', { size: formatBytes(WHISPER_BYTES) })}</small>}
+        {precise && !busy && <small className="faint">{tr('stt.preciseNote', { size: formatBytes(WHISPER_SMALL_BYTES) })}</small>}
         {withSpeakers && !busy && <small className="faint">{tr('stt.speakersNote', { size: formatBytes(DIARIZE_BYTES) })}</small>}
         <small className="faint">{tr('stt.privacy')}</small>
         {busy && (

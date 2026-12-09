@@ -2478,6 +2478,8 @@ const ko: Messages = {
   'stt.language': "오디오 언어",
   'stt.auto': "자동 감지",
   'stt.translate': "영어로 번역",
+  'stt.precise': "더 정확하게(빠르거나 일상적인 말투)",
+  'stt.preciseNote': "더 큰 모델을 사용합니다. 처음에 {size}를 추가로 내려받으며, 변환 시간이 2~3배 더 걸립니다. 또렷한 스페인어 음성에서는 결과가 거의 같습니다.",
   'stt.speakers': "화자 구분하기",
   'stt.speakersCount': "말하는 사람 수",
   'stt.speakersAuto': "자동으로 감지",

@@ -37,6 +37,13 @@ campaña que traiga cientos de visitantes nuevos a esas herramientas apagaría e
 
 ## Plan: los modelos en Cloudflare Pages
 
+> **Whisper small, «Más precisa» (W-158, 2026-12-09):** 238 MB, solo en Cloudflare Pages (`/models/whisper-small/`, 5 + 8
+> partes `.v1.partN.bin`). No está en el repositorio ni en Firebase: el job `modelos` lo baja de
+> `onnx-community/whisper-small` fijado a la revisión `36050c4`, comprueba el SHA-256 y lo parte con `split -b 20971520`.
+> La casilla solo aparece en docusmart.online y fuera de la app de iPhone; si Cloudflare falla, no hay respaldo
+> (aviso `stt.err.model`). Usa los tokens del modelo base (mismo vocabulario). Medir con
+> `SMALL_DIR=<carpeta> AUDIO_DIR=<carpeta> npx vitest run --config tests/calidad-audio/vitest.config.ts`.
+>
 > **Activado (2026-12-09):** el CI publicó los modelos en `https://docusmart-modelos.pages.dev` (proyecto
 > `docusmart-modelos`, en el panel: Workers & Pages → docusmart-modelos → Deployments). Las 6 huellas SHA-256 coinciden con
 > las de Firebase y el CORS solo acepta docusmart.online. `MODELS_ORIGIN` apunta allí, pero solo se usa cuando la

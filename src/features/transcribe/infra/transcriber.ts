@@ -1,7 +1,7 @@
 // Cliente del worker de "Audio a texto" (W-133): descarga el modelo una vez, lo entrega al worker
 // y transcribe un audio a la vez, con progreso y cancelación; si se pide, también separa a los
 // hablantes (W-147.4) con sus propios modelos. Excluido de la cobertura.
-import type { LanguageCode, Segment } from '../core/whisper'
+import type { LanguageCode, Segment, WhisperVariant } from '../core/whisper'
 import type { Turn } from '../core/diarize'
 import type { TranscribeOptions } from './whisperEngine'
 import type { WorkerRequest, WorkerResponse } from './transcribe.worker'
@@ -10,6 +10,8 @@ import { loadDiarize } from './diarizeModel'
 
 let worker: Worker | null = null
 let ready: Promise<void> | null = null
+/** El modelo cargado en el worker; si se pide el otro, se descarta el worker para liberar memoria. */
+let readyVariant: WhisperVariant | null = null
 let speakersReady: Promise<void> | null = null
 let nextId = 0
 
@@ -20,15 +22,18 @@ function getWorker(): Worker {
 
 function reset() {
   ready = null
+  readyVariant = null
   speakersReady = null
   worker?.terminate()
   worker = null
 }
 
-/** Prepara el modelo (descarga con progreso la primera vez) y el motor. */
-export function prepareTranscriber(onProgress: (fraction: number) => void): Promise<void> {
+/** Prepara el modelo (descarga con progreso la primera vez) y el motor. `variant`: 'small' para «Más precisa» (W-158). */
+export function prepareTranscriber(onProgress: (fraction: number) => void, variant: WhisperVariant = 'base'): Promise<void> {
+  if (ready && readyVariant !== variant) reset()
+  readyVariant = variant
   ready ??= (async () => {
-    const files = await loadWhisper(onProgress)
+    const files = await loadWhisper(onProgress, variant)
     const w = getWorker()
     await new Promise<void>((resolve, reject) => {
       const onMsg = (e: MessageEvent<WorkerResponse>) => {
@@ -40,7 +45,7 @@ export function prepareTranscriber(onProgress: (fraction: number) => void): Prom
       w.addEventListener('message', onMsg)
       const encoder = files.encoder.buffer as ArrayBuffer
       const decoder = files.decoder.buffer as ArrayBuffer
-      w.postMessage({ type: 'load', encoder, decoder, vocab: files.vocab } satisfies WorkerRequest, [encoder, decoder])
+      w.postMessage({ type: 'load', encoder, decoder, vocab: files.vocab, layers: files.layers, heads: files.heads } satisfies WorkerRequest, [encoder, decoder])
     })
   })().catch((e: unknown) => {
     // Si falla (sin conexión, sin memoria…), el próximo intento vuelve a empezar.

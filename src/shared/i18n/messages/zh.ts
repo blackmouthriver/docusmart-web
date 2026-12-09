@@ -2478,6 +2478,8 @@ const zh: Messages = {
   'stt.language': "音频语言",
   'stt.auto': "自动检测",
   'stt.translate': "翻译成英语",
+  'stt.precise': "更准确（语速快或口语化）",
+  'stt.preciseNote': "使用更大的模型：首次需额外下载 {size}，转写时间约为原来的 2 到 3 倍。对于清晰的西班牙语语音，结果几乎相同。",
   'stt.speakers': "区分说话人",
   'stt.speakersCount': "说话人数",
   'stt.speakersAuto': "自动检测",

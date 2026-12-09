@@ -1,6 +1,6 @@
 // Privacy policy in Korean (W-156): same order as the segments of site/privacidad.html.
 export default {
-  source: '3a8ff792930a',
+  source: '2fcefa7c30df',
   slug: 'privacy',
   segments: [
     '개인정보 처리방침 — DocuSmart',
@@ -85,7 +85,7 @@ export default {
     '10. 웹사이트와 DocuSmart Web',
     '<strong>docusmart.online</strong> 사이트는 안내 페이지와 <strong>DocuSmart Web</strong>(<code>docusmart.online/app</code>)으로 구성됩니다. DocuSmart Web은 뷰어, 변환기, PDF·이미지·오디오·동영상 도구, QR 코드, 학습 모드를 갖춘 브라우저 버전입니다. 이용 규칙은 <a href="/terminos">이용약관</a>에 있습니다.',
     '<strong>파일은 업로드되지 않습니다:</strong> 열거나 변환하거나 병합하거나 분할하는 모든 것은 브라우저 안에서 처리됩니다. 당사도 Google도 파일이나 그 내용을 받지 않습니다.',
-    '<strong>기기에서 작동하는 인공지능:</strong> 사진 배경 제거, 오디오의 텍스트 변환, 화자 구분에는 Cloudflare Pages에 있는 사본(실패하면 docusmart.online)에서 한 번만 내려받는 모델(각 13~90MB)을 사용하며, 모델은 브라우저에 저장됩니다. 모델이 사용자의 기기로 전송될 뿐, 사진과 오디오는 기기를 벗어나지 않습니다.',
+    '<strong>기기에서 작동하는 인공지능:</strong> 사진 배경 제거, 오디오의 텍스트 변환, 화자 구분에는 Cloudflare Pages에 있는 사본(실패하면 docusmart.online, ‘오디오를 텍스트로’의 ‘더 정확하게’ 옵션 모델은 Cloudflare에서만)에서 한 번만 내려받는 모델(각 13~250MB)을 사용하며, 모델은 브라우저에 저장됩니다. 모델이 사용자의 기기로 전송될 뿐, 사진과 오디오는 기기를 벗어나지 않습니다.',
     '<strong>허락한 경우에만 분석과 광고:</strong> 사이트에 들어오면 분석과 광고에 동의하거나 거부할 수 있는 <em>개인정보 및 쿠키</em> 안내가 표시됩니다. 동의하면 Google Analytics for Firebase를 사용하여 방문 수와 사용된 기능(예: "이미지를 PDF로 변환함" 또는 "질문 섹션을 열었음")을 집계하며, IP를 익명화하고 Google Signals와 광고 개인 최적화는 사용하지 않습니다. 파일 이름이나 내용은 절대 전송되지 않습니다. 또한 사이트의 보안 규칙 때문에 사용자의 브라우저가 무언가를 차단하면 기술 알림이 전송됩니다. 어떤 규칙이었는지와 차단된 항목이 어느 도메인에서 왔는지만 보내며, 전체 주소는 보내지 않습니다. 오류를 찾는 데 사용합니다. 거부하면 Google Analytics 관련 항목은 아무것도 불러오지 않습니다.',
     '<strong>광고(Google AdSense):</strong> 도구 페이지, 도구 목록, 가이드에는 사이트를 무료로 유지해 주는 Google AdSense 광고가 표시됩니다. 첫 화면, 이 처리방침, 웹 앱(DocuSmart Web)에는 광고가 전혀 없으며, 광고가 도구나 결과를 가리는 일도 없습니다. 광고는 안내에서 <strong>동의한 경우에만 불러옵니다</strong>. 거부하면 Google AdSense 관련 항목은 아무것도 불러오지 않습니다. 유럽 경제 지역, 영국, 스위스에서는 Google이 자체 메시지로 추가 동의를 요청합니다. Google과 그 파트너는 광고를 표시하고, 성과를 측정하고, 사용자가 허용하는 경우 관심사에 맞게 개인 최적화하기 위해 쿠키와 식별자를 사용할 수 있습니다. 이는 <a href="https://adssettings.google.com" target="_blank" rel="noopener">Google 광고 설정</a>에서 설정할 수 있습니다. <strong>파일은 절대 광고와 공유되지 않습니다:</strong> Google도 DocuSmart도 사용자가 처리하는 문서를 보지 않습니다.',
     '<strong>쿠키와 브라우저 저장소:</strong>',
