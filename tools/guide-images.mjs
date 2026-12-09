@@ -113,6 +113,28 @@ export const GUIDE_IMAGES = {
       },
     },
   ],
+  // Guía de legalizar gastos (W-176), solo en español: la captura de Escanear documento, en el paso 1.
+  'legalizar-gastos-con-recibos-en-un-pdf': [
+    {
+      section: 1,
+      after: 0,
+      shot: 'escanear-documento/bordes',
+      alt: {
+        es: 'Escanear documento: foto de una hoja sobre una mesa con las cuatro esquinas detectadas y los filtros Documento, B/N, Gris y Color.',
+      },
+    },
+  ],
+  // Guía de los soportes de la hoja de vida (W-176), solo en español: Dividir PDF, en el paso 2.
+  'soportes-de-la-hoja-de-vida-para-una-convocatoria': [
+    {
+      section: 2,
+      after: 0,
+      shot: 'dividir-pdf/elegir',
+      alt: {
+        es: 'Dividir PDF con el modo Elegir páginas: las páginas 2 y 3 marcadas en azul entre las miniaturas y el botón Extraer páginas.',
+      },
+    },
+  ],
   'reducir-tamano-pdf': [
     {
       section: 2,
