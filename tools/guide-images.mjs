@@ -168,6 +168,17 @@ export const GUIDE_IMAGES = {
       },
     },
   ],
+  // Guía de los documentos para una matrícula (W-129), solo en español: Imagen a PDF, en el paso 2.
+  'documentos-para-la-matricula-en-pdf': [
+    {
+      section: 2,
+      after: 0,
+      shot: 'imagen-a-pdf/fotos',
+      alt: {
+        es: 'Imagen a PDF con dos fotos de documentos en la lista y las opciones de tamaño de página, orientación y márgenes.',
+      },
+    },
+  ],
   'reducir-tamano-pdf': [
     {
       section: 2,
