@@ -67,6 +67,17 @@ describe('analytics dentro de la app de iPhone (W-173)', () => {
     await flush()
     expect(fa.logEvent).not.toHaveBeenCalled()
   })
+  it('no pide consentimiento: ni analítica web ni AdSense dentro de la app', async () => {
+    stubBrowser()
+    vi.stubGlobal('Capacitor', { isNativePlatform: () => true })
+    const a = await loadModule(true)
+    expect(a.consentNeeded).toBe(false)
+  })
+  it('en el navegador sí lo pide', async () => {
+    stubBrowser()
+    const a = await loadModule(true)
+    expect(a.consentNeeded).toBe(true)
+  })
 })
 
 describe('analytics sin configuración de Firebase', () => {

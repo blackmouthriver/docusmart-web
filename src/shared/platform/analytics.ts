@@ -33,8 +33,12 @@ const config = {
 // política de Trusted Types de Firebase (W-173).
 export const analyticsConfigured = Boolean(config.apiKey && config.appId && config.measurementId) && !isNative()
 
-/** Hay algo que consentir: analítica configurada o anuncios activos (W-90). */
-export const consentNeeded = analyticsConfigured || adsEnabled()
+/**
+ * Hay algo que consentir: analítica configurada o anuncios activos (W-90). Dentro de la app de iPhone no hay
+ * ni lo uno ni lo otro (AdSense no se permite en una app; serían anuncios de AdMob, W-149.16), así que ni el
+ * aviso de cookies ni «Preferencias de cookies» aparecen allí (W-173).
+ */
+export const consentNeeded = analyticsConfigured || (adsEnabled() && !isNative())
 
 let analytics: Analytics | null = null
 let loading: Promise<void> | null = null
