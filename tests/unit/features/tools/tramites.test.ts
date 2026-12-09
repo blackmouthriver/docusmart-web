@@ -1,0 +1,34 @@
+// Página de trámites (W-176): solo en español, generada desde la portada sin cambiarla.
+import { readFileSync } from 'node:fs'
+import { describe, expect, it } from 'vitest'
+import { TRAMITES } from '../../../../tools/tramites.mjs'
+
+const page = readFileSync('site/tramites.html', 'utf8')
+const home = readFileSync('site/index.html', 'utf8')
+
+describe('página de trámites', () => {
+  it('tiene sus textos, su dirección y sin alternativas por idioma', () => {
+    expect(page).toContain(`<title>${TRAMITES.title}</title>`)
+    expect(page).toContain('<link rel="canonical" href="https://docusmart.online/tramites">')
+    expect(page).not.toContain('hreflang="en" href')
+    expect(page).toContain(TRAMITES.lead)
+  })
+  it('las 6 tareas enlazan a su herramienta y luego van todas las categorías', () => {
+    for (const t of TRAMITES.tasks) expect(page).toContain(`href="/${t.slug}" data-track="tramites_task"`)
+    expect(page.indexOf('id="tramites"')).toBeLessThan(page.indexOf('id="herramientas"'))
+    expect(page).toContain('href="/herramientas#cat-organizar"')
+    expect(page).not.toContain('id="planes"')
+  })
+  it('el menú lleva a las secciones de la portada', () => {
+    expect(page).toContain('href="/#funciones"')
+    expect(page).not.toContain('href="#funciones"')
+  })
+  it('la portada no cambia: solo suma el enlace del pie, y solo en español', () => {
+    expect(home).toContain('<h1 aria-label="Tus documentos, en un solo lugar.">')
+    expect(home).toContain('<a href="/tramites" data-track="tramites_footer">Trámites</a>')
+    expect(readFileSync('site/en/index.html', 'utf8')).not.toContain('/tramites')
+  })
+  it('está en el sitemap', () => {
+    expect(readFileSync('public/sitemap.xml', 'utf8')).toContain('<loc>https://docusmart.online/tramites</loc>')
+  })
+})

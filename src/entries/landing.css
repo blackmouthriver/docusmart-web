@@ -446,6 +446,12 @@ section { position: relative; }
 .wt-news-grid .wt-text span { line-height: 1.5; }
 @media (max-width: 1080px) { .wt-news-grid { grid-template-columns: repeat(2, 1fr); } }
 @media (max-width: 560px) { .wt-news-grid { grid-template-columns: 1fr; } }
+/* Tareas de la página de trámites (W-176): tarjetas con nombre y una línea de qué resuelven. */
+.wt-tasks { grid-template-columns: repeat(3, 1fr); }
+.wt-tasks a { align-items: flex-start; }
+.wt-tasks .wt-text span { line-height: 1.5; }
+@media (max-width: 860px) { .wt-tasks { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 560px) { .wt-tasks { grid-template-columns: 1fr; } }
 @media (prefers-reduced-motion: reduce) {
   .wt-desktop::before, .wt-desktop::after, .wd-glow, .wd-monitor, .wd-t, .wd-badge, .wd-arrow, .wd-offline::after, .wd-spark { animation: none; }
   .wt-desktop::after { display: none; }

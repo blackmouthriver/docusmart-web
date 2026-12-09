@@ -145,4 +145,6 @@ export const generatedHtml = () => [
   ...privacyHtmlFiles(),
   // Página 404 de todo el sitio (W-167).
   '404.html',
+  // Trámites (W-176), solo en español.
+  'tramites.html',
 ]

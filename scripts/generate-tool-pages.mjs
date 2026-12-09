@@ -20,6 +20,7 @@ import { GUIDE_LANGS, guideFile, guideLangs, guidePath, guideUi, guides, guidesI
 import { PRIVACY_SOURCE, privacyFile, privacyPath, privacySegments } from '../tools/privacy/index.mjs'
 import { mapSegments } from '../tools/privacy/segments.mjs'
 import { INFO_PAGES, INFO_UPDATED, infoFile, infoIn, infoPath } from '../tools/info/index.mjs'
+import { TRAMITES, TRAMITES_FILE, TRAMITES_PATH } from '../tools/tramites.mjs'
 import { ES, LANGS, LOCALES, filePath, homePath, hubFile, hubPath, localized, pagePath, toolCount } from '../tools/locales/index.mjs'
 
 const root = join(import.meta.dirname, '..')
@@ -155,7 +156,7 @@ ${tools}
     <nav class="sf-col" aria-label="${esc(ui.footResources)}">
       <h2 class="sf-title">${esc(ui.footResources)}</h2>
       <ul>
-${guides}        <li><a href="/app/" data-track="web_app_footer">DocuSmart Web</a></li>
+${guides}${loc.lang === 'es' ? `        <li><a href="${TRAMITES_PATH}" data-track="tramites_footer">${esc(TRAMITES.footLink)}</a></li>\n` : ''}        <li><a href="/app/" data-track="web_app_footer">DocuSmart Web</a></li>
         <li><a href="${PLAY_URL}" target="_blank" rel="noopener" data-track="play_store_footer">${esc(ui.footAndroid)}</a></li>
         <li><a href="${infoPath('about', loc.lang)}">${esc(ui.footAbout)}</a></li>
       </ul>
@@ -1133,6 +1134,7 @@ emit(`${SITE_DIR}/404.html`, render404())
 
 const landingEs = landingBlocks(readFileSync(join(root, SITE_DIR, 'index.html'), 'utf-8'), ES, `${SITE_DIR}/index.html`)
 emit(`${SITE_DIR}/index.html`, landingEs)
+emit(`${SITE_DIR}/${TRAMITES_FILE}`, tramitesPage(landingEs))
 
 for (const loc of LOCALES) {
   // Guías (W-19): la portada traducida enlaza a las de su idioma, o no las enlaza si no hay.
@@ -1166,6 +1168,76 @@ for (const loc of LOCALES) {
   emit(`${SITE_DIR}/${loc.lang}/index.html`, landingBlocks(html, loc, `${SITE_DIR}/${loc.lang}/index.html`))
 }
 
+// ── Página de trámites (W-176), solo en español ─────────────────────────────
+/** Recorta `html` entre dos marcas (incluida la primera, sin la segunda). */
+function between(html, from, to, file) {
+  const a = html.indexOf(from)
+  const b = html.indexOf(to, a + 1)
+  if (a < 0 || b < 0) throw new Error(`${file}: no se encontró ${JSON.stringify(a < 0 ? from : to)}`)
+  return html.slice(a, b)
+}
+function swap(html, from, to, file) {
+  if (!html.includes(from)) throw new Error(`${file}: no se encontró ${JSON.stringify(from)}`)
+  return html.replace(from, to)
+}
+function tramitesPage(landing) {
+  const t = TRAMITES
+  const file = `${SITE_DIR}/${TRAMITES_FILE}`
+  const url = `${SITE}${TRAMITES_PATH}`
+  let head = landing.slice(0, landing.indexOf('<main id="top">'))
+  head = swap(head, /<title>[^<]*<\/title>/.exec(head)[0], `<title>${esc(t.title)}</title>`, file)
+  head = head.replace(/<meta name="description" content="[^"]*">/, `<meta name="description" content="${esc(t.description)}">`)
+  head = head.replace(/<meta property="og:title" content="[^"]*">/, `<meta property="og:title" content="${esc(t.title)}">`)
+  head = head.replace(/<meta property="og:description" content="[^"]*">/, `<meta property="og:description" content="${esc(t.description)}">`)
+  head = head.replace(/<meta property="og:url" content="[^"]*">/, `<meta property="og:url" content="${url}">`)
+  head = head.replace(/<link rel="canonical" href="[^"]*">/, `<link rel="canonical" href="${url}">`)
+  // Solo existe en español: sin alternativas por idioma ni los datos estructurados de la portada.
+  head = head.replace(/<!-- ldjson:start -->[\s\S]*?<!-- ldjson:end -->\n/, '').replace(/<!-- hreflang:start -->[\s\S]*?<!-- hreflang:end -->\n/, '')
+  // Los enlaces del menú llevan a las secciones de la portada; «Herramientas» está también en esta página.
+  head = head.replace('href="#top" aria-label="DocuSmart, inicio"', 'href="/" aria-label="DocuSmart, inicio"')
+  for (const id of ['funciones', 'privacidad', 'planes', 'preguntas']) head = swap(head, `href="#${id}"`, `href="/#${id}"`, file)
+  head = head.replace('<!doctype html>', '<!doctype html>\n<!-- Generado por scripts/generate-tool-pages.mjs desde site/index.html y tools/tramites.mjs. No editar a mano. -->')
+
+  let hero = between(landing, '  <!-- ── Hero ── -->', '  <!-- ── Formatos ── -->', 'site/index.html')
+  hero = hero.replace(/<span class="pill reveal">[\s\S]*?<\/span>\n/, `<span class="pill reveal">${t.pill}</span>\n`)
+  const words = t.h1Words
+    .map((w) => (typeof w === 'string' ? `          <span class="word">${esc(w)}</span>` : w.br ? '          <br class="h1-break">' : `          <span class="word"><em>${esc(w.em)}</em></span>`))
+    .join('\n')
+  hero = hero.replace(/<h1 aria-label="[^"]*">[\s\S]*?<\/h1>/, `<h1 aria-label="${esc(t.h1)}">\n${words}\n        </h1>`)
+  hero = hero.replace(/<p class="hero-lead reveal d-420">[^<]*<\/p>/, `<p class="hero-lead reveal d-420">${esc(t.lead)}</p>`)
+  if (!hero.includes(t.lead)) throw new Error(`${file}: no se pudo poner el texto del héroe`)
+
+  const cards = t.tasks
+    .map((task) => {
+      const page = pages.find((p) => p.slug === task.slug)
+      if (!page) throw new Error(`tools/tramites.mjs: herramienta desconocida ${task.slug}`)
+      return `          <li class="reveal"><a href="${pagePath(page, ES)}" data-track="tramites_task"><span class="wt-ico">${svg(toolIcon(page.tool), 'wt-svg')}</span><span class="wt-text"><b>${esc(task.name)}</b><span>${esc(task.text)}</span></span></a></li>`
+    })
+    .join('\n')
+  const tasks = `  <!-- ── Tareas de trámite ── -->
+  <section class="section" id="tramites">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="reveal">
+          <span class="eyebrow">${esc(t.tasksEyebrow)}</span>
+          <h2>${esc(t.tasksTitle)}</h2>
+        </div>
+      </div>
+      <ul class="web-tools wt-cats wt-tasks" data-stagger="80">
+${cards}
+      </ul>
+      <div class="wt-more reveal"><a class="btn btn-primary" href="${hubPath(ES)}">${esc(t.allTools)} <span aria-hidden="true">→</span></a></div>
+    </div>
+  </section>
+
+`
+  let tools = between(landing, '  <section class="section section-flush" id="herramientas">', '<!-- tools:end -->', 'site/index.html')
+  tools = swap(tools, '<span class="eyebrow">En el navegador</span>', `<span class="eyebrow">${esc(t.toolsEyebrow)}</span>`, file)
+  tools += '<!-- tools:end -->\n    </div>\n  </section>\n'
+  const foot = landing.slice(landing.indexOf('</main>'))
+  return `${head}<main id="top">\n${hero}${tasks}${tools}${foot}`
+}
+
 // ── sitemap.xml con las versiones de cada página ─────────────────────────────
 const entry = (pathFor, freq, prio, lastmod = PAGES_UPDATED) => {
   const links = [...LANGS.map((l) => [l.lang, pathFor(l)]), ['x-default', pathFor(ES)]]
@@ -1190,6 +1262,7 @@ const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
 ${entry(homePath, 'monthly', '1.0')}
 ${entry(hubPath, 'monthly', '0.9')}
+  <url><loc>${SITE}${TRAMITES_PATH}</loc><lastmod>${PAGES_UPDATED}</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
 ${pages.map((p) => entry((l) => pagePath(p, l), 'monthly', '0.9')).join('\n')}
 ${guideEntries()}
   <url><loc>${SITE}/app/</loc><lastmod>${PAGES_UPDATED}</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
