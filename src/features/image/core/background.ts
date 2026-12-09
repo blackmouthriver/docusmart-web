@@ -1,7 +1,7 @@
 /**
  * Quitar fondo (W-121): partes puras (sin canvas ni red) del recorte con IA.
  * El modelo es IS-Net "isnet-general-use" (Apache-2.0), servido desde docusmart.online
- * en dos partes y ejecutado con onnxruntime-web dentro del navegador.
+ * (o Cloudflare Pages, W-159) en cinco partes y ejecutado con onnxruntime-web dentro del navegador.
  */
 
 /** El modelo trabaja con imágenes cuadradas de 1024 × 1024. */
@@ -10,8 +10,12 @@ export const MODEL_SIZE = 1024
 export const MODEL = {
   base: '/models/isnet/',
   parts: [
-    { file: 'isnet-general-use-h16.v1.part0.bin', bytes: 45326629 },
-    { file: 'isnet-general-use-h16.v1.part1.bin', bytes: 45326628 },
+    // Partes de menos de 20 MiB: Cloudflare Pages no acepta archivos de más de 25 MiB (W-159).
+    { file: 'isnet-general-use-h16.v2.part0.bin', bytes: 18130652 },
+    { file: 'isnet-general-use-h16.v2.part1.bin', bytes: 18130652 },
+    { file: 'isnet-general-use-h16.v2.part2.bin', bytes: 18130652 },
+    { file: 'isnet-general-use-h16.v2.part3.bin', bytes: 18130652 },
+    { file: 'isnet-general-use-h16.v2.part4.bin', bytes: 18130649 },
   ],
   bytes: 90653257,
   sha256: '3ade1e51e6923c025f03545cd1dafb765841f1a8a7fc25f2452dde64b857695f',

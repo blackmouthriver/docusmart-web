@@ -56,8 +56,10 @@ export const WHISPER_MODEL = {
   encoder: { parts: [{ file: 'encoder.v1.bin', bytes: 23201314 }], bytes: 23201314, sha256: '5862993336bf33acd23736071aae2b32261d3b1b2f37780194460d4ef974dd46' },
   decoder: {
     parts: [
-      { file: 'decoder.v1.part0.bin', bytes: 26846658 },
-      { file: 'decoder.v1.part1.bin', bytes: 26846657 },
+      // Partes de menos de 20 MiB para Cloudflare Pages (W-159).
+      { file: 'decoder.v2.part0.bin', bytes: 17897772 },
+      { file: 'decoder.v2.part1.bin', bytes: 17897772 },
+      { file: 'decoder.v2.part2.bin', bytes: 17897771 },
     ],
     bytes: 53693315,
     sha256: 'fa3ef9902734ce5ae6f9ef2bdb2ba9a6c4b5785b09f4f420ce036573dc9d090b',
