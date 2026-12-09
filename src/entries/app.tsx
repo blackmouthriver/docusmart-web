@@ -14,6 +14,7 @@ import { initAnalytics } from '../shared/platform/analytics'
 import { mountConsentBanner } from '../shared/platform/consent'
 import '../shared/platform/fonts'
 import { quietPageTransitions } from '../shared/platform/motion'
+import { followThemeInStatusBar, watchKeyboard } from '../shared/platform/nativeFeel'
 import '../shared/ui/motion.css'
 import '../app/app.css'
 
@@ -30,6 +31,9 @@ handleLaunches(window, (files) => {
 // Apariencia e idioma antes de pintar: sin destellos de otro tema u otro idioma.
 applyAppearance(loadAppearance())
 watchSystemTheme(loadAppearance)
+// Detalles de app instalada (W-149.15): barra de estado del color del tema y barra inferior oculta con el teclado.
+followThemeInStatusBar()
+watchKeyboard()
 const lang = initialLanguage()
 document.documentElement.lang = lang
 

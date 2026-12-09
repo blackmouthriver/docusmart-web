@@ -13,6 +13,7 @@
 import type { Analytics } from '@firebase/analytics'
 import { adsEnabled } from './adsConfig'
 import { isNative } from './native/platform'
+import { hapticDone } from './nativeFeel'
 
 type Params = Record<string, string | number | boolean>
 
@@ -163,9 +164,11 @@ export function toolOutcome(name: string, params: Params | undefined, now = Date
 }
 
 export function track(name: string, params?: Params) {
+  const outcome = toolOutcome(name, params)
+  // Vibración corta al terminar una herramienta (W-149.15): no envía nada, así que va con o sin consentimiento.
+  if (outcome?.[0] === 'tool_done') hapticDone()
   if (!analyticsConfigured || getConsent() !== 'granted') return
   send(name, params)
-  const outcome = toolOutcome(name, params)
   if (outcome) send(...outcome)
 }
 

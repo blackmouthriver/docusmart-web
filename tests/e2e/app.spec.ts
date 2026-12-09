@@ -119,6 +119,43 @@ test('la barra lateral muestra las herramientas por categoría, busca y cambia d
   await expect(page.locator('.screen').getByRole('heading', { level: 1 })).toHaveText('Seguridad')
 })
 
+test('detalles de app (W-149.15): la barra de estado sigue el tema y «atrás» cierra Ajustes sin salir de la pantalla', async ({ page }) => {
+  await page.goto('/app/')
+  await page.evaluate(() => (location.hash = '#/herramientas'))
+  await expect(page).toHaveURL(/#\/herramientas$/)
+  const statusBar = page.locator('meta[name="theme-color"]')
+  // Claro: un color claro en #rrggbb (el fondo puede llevar un toque del acento).
+  await expect(statusBar).toHaveAttribute('content', /^#[e-f][0-9a-f][e-f][0-9a-f][e-f][0-9a-f]$/)
+  await page.locator('.side-settings:not(.side-install)').click()
+  const panel = page.getByRole('dialog', { name: 'Ajustes' })
+  await expect(panel).toBeVisible()
+  await panel.getByRole('button', { name: 'Oscuro' }).click()
+  await expect(statusBar).toHaveAttribute('content', /^#[0-2][0-9a-f][0-2][0-9a-f][0-2][0-9a-f]$/)
+  await page.goBack()
+  await expect(panel).toBeHidden()
+  await expect(page).toHaveURL(/#\/herramientas$/)
+  // Cerrada con su botón, no deja una entrada de más: «atrás» vuelve a la pantalla anterior de verdad.
+  await page.locator('.side-settings:not(.side-install)').click()
+  await expect(panel).toBeVisible()
+  await page.keyboard.press('Escape')
+  await expect(panel).toBeHidden()
+  await page.goBack()
+  await expect(page).not.toHaveURL(/#\/herramientas$/)
+  await expect(page).toHaveURL(/\/app\/(#\/?)?$/)
+})
+
+test('con el teclado abierto se oculta la barra inferior, y vuelve al cerrarlo (W-149.15) @movil', async ({ page, isMobile }) => {
+  test.skip(!isMobile, 'La barra inferior solo existe en el celular')
+  await page.goto('/app/')
+  const nav = page.locator('.bottom-nav')
+  await expect(nav).toBeVisible()
+  // El teclado no se puede abrir en la prueba: se marca como lo hace watchKeyboard al achicarse la pantalla.
+  await page.evaluate(() => (document.documentElement.dataset.keyboard = 'open'))
+  await expect(nav).toBeHidden()
+  await page.evaluate(() => delete document.documentElement.dataset.keyboard)
+  await expect(nav).toBeVisible()
+})
+
 test('la vista de una categoría: solo sus herramientas, buscar dentro y volver a todas @movil', async ({ page }) => {
   await page.goto('/app/')
   // Desde el inicio, la tarjeta de la categoría lleva a su vista.
