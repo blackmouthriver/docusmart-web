@@ -35,6 +35,7 @@ export const TRAMITES = {
     { slug: 'soportes-de-la-hoja-de-vida-para-una-convocatoria', label: 'Guía: cómo preparar los soportes de la hoja de vida para una convocatoria' },
     { slug: 'certificados-para-la-declaracion-de-renta-en-un-pdf', label: 'Guía: cómo reunir los certificados para la declaración de renta en un solo PDF' },
     { slug: 'documentos-para-una-solicitud-de-visa-en-pdf', label: 'Guía: cómo preparar en PDF los documentos para una solicitud de visa' },
+    { slug: 'enviar-una-incapacidad-medica-en-pdf', label: 'Guía: cómo enviar una incapacidad médica en PDF a tu empresa o a tu EPS' },
   ],
   toolsEyebrow: 'Y además',
   footLink: 'Trámites',

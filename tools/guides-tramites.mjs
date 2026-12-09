@@ -505,4 +505,67 @@ export const TRAMITE_GUIDES = [
       ['¿Mi pasaporte se sube a internet?', 'No. Todo se procesa en tu navegador y no sale de tu equipo hasta que tú lo cargas en el formulario oficial.'],
     ],
   },
+  {
+    slug: 'enviar-una-incapacidad-medica-en-pdf',
+    updated: UPDATED,
+    title: 'Enviar una incapacidad médica en PDF | DocuSmart',
+    description:
+      'Escanea la incapacidad y sus soportes, únelos en un PDF legible y envíalo a tu empresa o a tu EPS sin que se pierda nada. Gratis y sin subir tus archivos.',
+    h1: 'Cómo enviar una incapacidad médica en PDF a tu empresa o a tu EPS',
+    lead: 'Cuando te dan una incapacidad, lo último que quieres es hacer filas. Muchas empresas y EPS reciben la incapacidad y sus soportes por correo o en una plataforma, pero si la foto sale torcida o falta una hoja, te la devuelven. Así la envías bien desde la primera vez, aunque estés en casa.',
+    minutes: 4,
+    icon: 'mail',
+    tools: ['escanear-documento', 'unir-pdf', 'censurar-pdf'],
+    sections: [
+      {
+        h2: 'Qué se suele enviar',
+        body: [
+          'Normalmente es el certificado de incapacidad que te dio el médico y, según el caso, la epicrisis o el resumen de la atención, la orden médica o los resultados que la respaldan. Cada empresa y cada EPS tiene su propio procedimiento y sus plazos: pregúntale a recursos humanos o revisa la página de tu EPS para saber qué piden, a dónde se envía y hasta cuándo.',
+          { tip: 'Envíala apenas puedas: si esperas a volver al trabajo, puede que ya haya pasado el plazo para tramitarla.' },
+        ],
+      },
+      {
+        h2: 'Paso 1: escanea la incapacidad y los soportes',
+        body: [
+          'Con [Escanear documento](/escanear-documento) toma la foto de cada hoja y ajusta las esquinas. El filtro **Documento** deja el papel blanco y el texto nítido. Revisa que se lean tu nombre, tu número de identificación, las fechas de inicio y fin, el diagnóstico o su código, y la firma y el registro del médico.',
+        ],
+      },
+      {
+        h2: 'Paso 2: únelo todo en un solo PDF',
+        body: [
+          'Con [Unir PDF](/unir-pdf) junta la incapacidad y sus soportes en un solo archivo, con la incapacidad primero. Así quien la recibe tiene todo junto y no se pierde ninguna hoja. Si el archivo quedó pesado para el correo, redúcelo con [Comprimir PDF](/comprimir-pdf).',
+          { tip: 'Ponle un nombre claro, por ejemplo "Incapacidad - tu nombre - fechas.pdf".' },
+        ],
+      },
+      {
+        h2: 'Paso 3: cuida lo que no necesitan ver',
+        body: [
+          'Una historia clínica puede tener información de salud que tu jefe no necesita conocer. Si te piden solo la incapacidad, envía solo eso. Si tienes que mandar un soporte con datos que no vienen al caso, tápalos de verdad con [Censurar PDF](/censurar-pdf) antes de enviarlo, solo si la empresa o la EPS acepta el documento así.',
+        ],
+      },
+      {
+        h2: 'Paso 4: envíalo y guarda la constancia',
+        body: [
+          'Envíalo por el medio que te indicaron y guarda el correo enviado o la constancia de la plataforma, junto con una copia del PDF. Si más adelante hay alguna duda con el pago de la incapacidad, tendrás cómo demostrar cuándo la enviaste.',
+        ],
+      },
+      {
+        h2: 'Tus documentos no se suben',
+        body: [
+          'Escanear, unir, comprimir y censurar se hace en tu navegador: tu incapacidad y tu historia clínica no se suben a ningún servidor y DocuSmart no los ve ni los guarda.',
+        ],
+      },
+    ],
+    steps: [
+      { name: 'Escanea', text: 'Toma la foto de la incapacidad y de cada soporte.' },
+      { name: 'Une', text: 'Júntalos en un solo PDF, con la incapacidad primero.' },
+      { name: 'Cuida tus datos', text: 'Envía solo lo que piden y censura lo que no viene al caso.' },
+      { name: 'Envía y guarda', text: 'Guarda la constancia del envío y una copia.' },
+    ],
+    faq: [
+      ['¿A quién le envío la incapacidad, a la empresa o a la EPS?', 'Depende de tu caso y del procedimiento de tu empresa. Pregúntale a recursos humanos; muchas veces la empresa hace el trámite con la EPS.'],
+      ['¿Tengo que enviar la historia clínica completa?', 'Solo si te la piden. Lo usual es la incapacidad y, si hace falta, un resumen de la atención.'],
+      ['¿Mi incapacidad se sube a internet?', 'No. Todo se procesa en tu navegador y no sale de tu equipo hasta que tú la envías.'],
+    ],
+  },
 ]

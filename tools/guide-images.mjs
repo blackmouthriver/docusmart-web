@@ -157,6 +157,17 @@ export const GUIDE_IMAGES = {
       },
     },
   ],
+  // Guía para enviar una incapacidad médica (W-129), solo en español: Unir PDF, en el paso 2.
+  'enviar-una-incapacidad-medica-en-pdf': [
+    {
+      section: 2,
+      after: 0,
+      shot: 'unir-pdf/lista',
+      alt: {
+        es: 'Unir PDF con tres archivos en la lista (contrato, recibo y formulario), flechas para cambiar el orden y el botón Unir 3 PDFs.',
+      },
+    },
+  ],
   'reducir-tamano-pdf': [
     {
       section: 2,
