@@ -25,9 +25,9 @@ export function toHexColor(css: string): string | null {
   const srgb = /^color\(srgb\s+([\d.]+)\s+([\d.]+)\s+([\d.]+)(?:\s*\/\s*([\d.]+%?))?\s*\)$/.exec(css.trim())
   const m = rgb ?? srgb
   if (!m) return null
-  if (m[4] !== undefined && parseFloat(m[4]) === 0) return null
+  if (m[4] !== undefined && Number.parseFloat(m[4]) === 0) return null
   const scale = srgb ? 255 : 1
-  return `#${[m[1], m[2], m[3]].map((v) => hex2(parseFloat(v) * scale)).join('')}`
+  return `#${[m[1], m[2], m[3]].map((v) => hex2(Number.parseFloat(v) * scale)).join('')}`
 }
 
 /**

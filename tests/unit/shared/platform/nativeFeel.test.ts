@@ -92,3 +92,46 @@ describe('teclado', () => {
     expect(root.dataset.keyboard).toBeUndefined()
   })
 })
+
+describe('la barra de estado sigue los cambios de tema', () => {
+  it('se actualiza al cambiar data-theme y deja de hacerlo al terminar', async () => {
+    const { followThemeInStatusBar } = await import('../../../../src/shared/platform/nativeFeel')
+    const meta = { content: '' }
+    let bg = 'rgb(247, 247, 245)'
+    let notify = () => {}
+    const disconnect = vi.fn()
+    vi.stubGlobal('document', { querySelector: () => meta, body: {} })
+    vi.stubGlobal('getComputedStyle', () => ({ backgroundColor: bg }))
+    vi.stubGlobal(
+      'MutationObserver',
+      class {
+        constructor(cb: () => void) {
+          notify = cb
+        }
+        observe(_el: unknown, opts: MutationObserverInit) {
+          expect(opts.attributeFilter).toContain('data-theme')
+        }
+        disconnect = disconnect
+      },
+    )
+    const stop = followThemeInStatusBar({} as HTMLElement)
+    expect(meta.content).toBe('#f7f7f5')
+    bg = 'rgb(14, 17, 22)'
+    notify()
+    expect(meta.content).toBe('#0e1116')
+    stop()
+    expect(disconnect).toHaveBeenCalled()
+  })
+})
+
+describe('el teclado deja de vigilarse al terminar', () => {
+  it('quita los oyentes; sin visualViewport no hace nada', () => {
+    const vvRemove = vi.fn()
+    const winRemove = vi.fn()
+    const win = { innerHeight: 800, visualViewport: { height: 800, addEventListener: vi.fn(), removeEventListener: vvRemove }, document: { activeElement: null }, addEventListener: vi.fn(), removeEventListener: winRemove }
+    watchKeyboard({ dataset: {} } as unknown as HTMLElement, win as unknown as Window)()
+    expect(vvRemove).toHaveBeenCalledWith('resize', expect.any(Function))
+    expect(winRemove).toHaveBeenCalledTimes(2)
+    expect(() => watchKeyboard({ dataset: {} } as unknown as HTMLElement, { visualViewport: null } as unknown as Window)()).not.toThrow()
+  })
+})
