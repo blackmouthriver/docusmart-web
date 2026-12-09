@@ -124,6 +124,17 @@ export const GUIDE_IMAGES = {
       },
     },
   ],
+  // Guía de los soportes de la hoja de vida (W-176), solo en español: Dividir PDF, en el paso 2.
+  'soportes-de-la-hoja-de-vida-para-una-convocatoria': [
+    {
+      section: 2,
+      after: 0,
+      shot: 'dividir-pdf/elegir',
+      alt: {
+        es: 'Dividir PDF con el modo Elegir páginas: las páginas 2 y 3 marcadas en azul entre las miniaturas y el botón Extraer páginas.',
+      },
+    },
+  ],
   'reducir-tamano-pdf': [
     {
       section: 2,

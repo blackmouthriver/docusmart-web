@@ -316,4 +316,67 @@ export const TRAMITE_GUIDES = [
       ['¿Mis recibos se suben a internet?', 'No. Todo se procesa en tu navegador y no sale de tu equipo hasta que lo envías.'],
     ],
   },
+  {
+    slug: 'soportes-de-la-hoja-de-vida-para-una-convocatoria',
+    updated: UPDATED,
+    title: 'Soportes de la hoja de vida en PDF | DocuSmart',
+    description:
+      'Escanea y organiza los certificados de estudio y laborales que respaldan tu hoja de vida para una convocatoria: un PDF por soporte, con buen nombre y liviano. Gratis.',
+    h1: 'Cómo preparar los soportes de la hoja de vida para una convocatoria',
+    lead: 'En las convocatorias de empleo, sobre todo las públicas, no basta con la hoja de vida: cada estudio y cada experiencia que pones ahí debe tener su soporte. Si falta uno o no se lee, ese punto no te cuenta. Así los dejas listos, ordenados y fáciles de cargar.',
+    minutes: 4,
+    icon: 'split',
+    tools: ['escanear-documento', 'dividir-pdf', 'renombrar-archivos'],
+    sections: [
+      {
+        h2: 'Qué es un soporte',
+        body: [
+          'Es el documento que prueba algo que escribiste en la hoja de vida: el diploma o el acta de grado de cada estudio, y el certificado laboral de cada trabajo, con las fechas de inicio y fin y las funciones. Casi siempre se pide también la cédula por ambas caras.',
+          { tip: 'Lee bien la convocatoria: muchas dicen exactamente qué debe tener un certificado laboral para que cuente, por ejemplo las fechas exactas o la jornada.' },
+        ],
+      },
+      {
+        h2: 'Paso 1: escanea lo que está en papel',
+        body: [
+          'Con [Escanear documento](/escanear-documento) toma la foto de cada diploma, acta o certificado y ajusta las esquinas. El filtro **Documento** deja el papel blanco y el texto nítido. Para la cédula, sigue la guía [Cómo poner la cédula por ambas caras en una sola hoja](/guias/cedula-por-ambas-caras-en-una-hoja).',
+        ],
+      },
+      {
+        h2: 'Paso 2: un PDF por soporte',
+        body: [
+          'Muchas plataformas piden cargar cada soporte por separado, en el lugar del estudio o del trabajo que respalda. Si escaneaste varios en un mismo PDF, sepáralos con [Dividir PDF](/dividir-pdf). Si la convocatoria pide un solo archivo con todo, haz lo contrario: júntalos con [Unir PDF](/unir-pdf) en el mismo orden de la hoja de vida.',
+        ],
+      },
+      {
+        h2: 'Paso 3: ponles un nombre claro',
+        body: [
+          'Un archivo llamado "IMG_2034.pdf" no dice nada. Con [Renombrar archivos](/renombrar-archivos) cámbiales el nombre a todos de una vez, por ejemplo "02 Certificado laboral - Empresa ABC.pdf". Así no subes uno en el lugar equivocado.',
+          { tip: 'Pon un número al principio del nombre: los archivos quedan en el mismo orden de tu hoja de vida.' },
+        ],
+      },
+      {
+        h2: 'Paso 4: revisa el peso de cada archivo',
+        body: [
+          'Las plataformas de convocatorias suelen tener un peso máximo por archivo. Si un soporte pasa del límite, redúcelo con [Comprimir PDF](/comprimir-pdf) y ábrelo para confirmar que las fechas y los sellos se siguen leyendo. Guarda también una copia de todos los soportes en una carpeta de tu equipo: te servirán para la próxima convocatoria y para la verificación de requisitos si pasas a la siguiente etapa.',
+        ],
+      },
+      {
+        h2: 'Tus documentos no se suben',
+        body: [
+          'Escanear, dividir, renombrar y comprimir se hace en tu navegador: tus certificados no se suben a ningún servidor y DocuSmart no los ve ni los guarda.',
+        ],
+      },
+    ],
+    steps: [
+      { name: 'Escanea', text: 'Toma la foto de cada diploma, acta y certificado.' },
+      { name: 'Separa o une', text: 'Un PDF por soporte con Dividir PDF, o uno solo con Unir PDF si así lo piden.' },
+      { name: 'Renombra', text: 'Ponle a cada archivo un nombre claro y numerado.' },
+      { name: 'Revisa el peso', text: 'Comprime los que pasen del límite de la plataforma.' },
+    ],
+    faq: [
+      ['¿Qué pasa si un soporte no se lee bien?', 'Ese estudio o esa experiencia puede no contarte. Escanéalo de nuevo con buena luz y el filtro Documento antes de cargarlo.'],
+      ['¿Cargo los soportes juntos o separados?', 'Como diga la convocatoria. Muchas plataformas piden uno por cada estudio o experiencia; otras, un solo PDF con todo.'],
+      ['¿Mis documentos se suben a internet?', 'No. Todo se procesa en tu navegador y no sale de tu equipo hasta que lo cargas en la convocatoria.'],
+    ],
+  },
 ]

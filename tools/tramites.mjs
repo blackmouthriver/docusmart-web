@@ -32,6 +32,7 @@ export const TRAMITES = {
     { slug: 'enviar-documentos-por-correo-sin-que-reboten', label: 'Guía: cómo enviar los documentos de un trámite por correo sin que reboten' },
     { slug: 'documentos-para-arriendo-en-un-solo-pdf', label: 'Guía: cómo armar en un solo PDF los documentos para un arriendo o un crédito' },
     { slug: 'legalizar-gastos-con-recibos-en-un-pdf', label: 'Guía: cómo legalizar gastos con tus recibos y facturas en un solo PDF' },
+    { slug: 'soportes-de-la-hoja-de-vida-para-una-convocatoria', label: 'Guía: cómo preparar los soportes de la hoja de vida para una convocatoria' },
   ],
   toolsEyebrow: 'Y además',
   footLink: 'Trámites',
