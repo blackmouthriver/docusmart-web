@@ -2509,6 +2509,7 @@ const eu: Messages = {
   'stt.err.noAudio': "Fitxategi honek ez du soinurik.",
   'stt.err.unsupported': "Ezin izan da fitxategi hau irakurri, edo zure nabigatzaileak ez du bere formatua onartzen.",
   'stt.err.model': "Ezin izan da ahots-ezagutzako eredua deskargatu. Egiaztatu konexioa eta saiatu berriro.",
+  'stt.err.preciseModel': "Ezin izan da «Zehatzagoa» aukeraren eredua deskargatu. Egiaztatu konexioa eta saiatu berriro, edo kendu «Zehatzagoa» marka ohiko eredua erabiltzeko.",
   'stt.err.failed': "Ezin izan da audioa transkribatu. Probatu beste fitxategi batekin edo beste nabigatzaile batekin.",
   'stt.err.mic': "Ezin izan da mikrofonoa erabili. Egiaztatu baimena zure nabigatzailean.",
   'file.dictation': "diktaketa",

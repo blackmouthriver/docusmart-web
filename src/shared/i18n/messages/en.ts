@@ -2509,6 +2509,7 @@ const en: Messages = {
   'stt.err.noAudio': "This file has no sound.",
   'stt.err.unsupported': "This file couldn't be read, or your browser doesn't support its format.",
   'stt.err.model': "The speech recognition model couldn't be downloaded. Check your connection and try again.",
+  'stt.err.preciseModel': "The model for “More accurate” couldn't be downloaded. Check your connection and try again, or untick “More accurate” to use the usual model.",
   'stt.err.failed': "The audio couldn't be transcribed. Try another file or another browser.",
   'stt.err.mic': "The microphone couldn't be used. Check the permission in your browser.",
   'file.dictation': "dictation",

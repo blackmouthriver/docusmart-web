@@ -2509,6 +2509,7 @@ const ko: Messages = {
   'stt.err.noAudio': "이 파일에는 소리가 없습니다.",
   'stt.err.unsupported': "이 파일을 읽을 수 없거나 브라우저가 해당 형식을 지원하지 않습니다.",
   'stt.err.model': "음성 인식 모델을 다운로드할 수 없습니다. 연결을 확인하고 다시 시도하세요.",
+  'stt.err.preciseModel': "‘더 정확하게’ 모델을 내려받지 못했습니다. 연결을 확인하고 다시 시도하거나, ‘더 정확하게’ 선택을 해제해 기본 모델을 사용하세요.",
   'stt.err.failed': "오디오를 받아쓸 수 없습니다. 다른 파일이나 다른 브라우저로 시도해 보세요.",
   'stt.err.mic': "마이크를 사용할 수 없습니다. 브라우저의 권한을 확인하세요.",
   'file.dictation': "dictation",

@@ -2513,6 +2513,7 @@ export const es = {
   'stt.err.noAudio': "Este archivo no tiene sonido.",
   'stt.err.unsupported': "No se pudo leer este archivo, o tu navegador no es compatible con su formato.",
   'stt.err.model': "No se pudo descargar el modelo de reconocimiento de voz. Revisa tu conexión e inténtalo de nuevo.",
+  'stt.err.preciseModel': "No se pudo descargar el modelo de «Más precisa». Revisa tu conexión e inténtalo de nuevo, o quita la casilla «Más precisa» para usar el modelo de siempre.",
   'stt.err.failed': "No se pudo transcribir el audio. Prueba con otro archivo o con otro navegador.",
   'stt.err.mic': "No se pudo usar el micrófono. Revisa el permiso en tu navegador.",
   'file.dictation': "dictado",

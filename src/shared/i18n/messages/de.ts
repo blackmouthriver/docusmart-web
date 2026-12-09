@@ -2509,6 +2509,7 @@ const de: Messages = {
   'stt.err.noAudio': "Diese Datei hat keinen Ton.",
   'stt.err.unsupported': "Diese Datei konnte nicht gelesen werden, oder dein Browser unterstützt ihr Format nicht.",
   'stt.err.model': "Das Spracherkennungsmodell konnte nicht heruntergeladen werden. Prüfe deine Verbindung und versuche es erneut.",
+  'stt.err.preciseModel': "Das Modell für „Genauer“ konnte nicht heruntergeladen werden. Prüfe deine Verbindung und versuche es erneut, oder entferne das Häkchen bei „Genauer“, um das übliche Modell zu verwenden.",
   'stt.err.failed': "Das Audio konnte nicht transkribiert werden. Versuche es mit einer anderen Datei oder einem anderen Browser.",
   'stt.err.mic': "Das Mikrofon konnte nicht verwendet werden. Prüfe die Berechtigung in deinem Browser.",
   'file.dictation': "diktat",

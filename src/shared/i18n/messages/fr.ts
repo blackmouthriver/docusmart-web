@@ -2509,6 +2509,7 @@ const fr: Messages = {
   'stt.err.noAudio': "Ce fichier n'a pas de son.",
   'stt.err.unsupported': "Impossible de lire ce fichier, ou votre navigateur ne prend pas en charge son format.",
   'stt.err.model': "Impossible de télécharger le modèle de reconnaissance vocale. Vérifiez votre connexion et réessayez.",
+  'stt.err.preciseModel': "Le modèle de « Plus précise » n’a pas pu être téléchargé. Vérifiez votre connexion et réessayez, ou décochez « Plus précise » pour utiliser le modèle habituel.",
   'stt.err.failed': "Impossible de transcrire l'audio. Essayez avec un autre fichier ou un autre navigateur.",
   'stt.err.mic': "Impossible d'utiliser le micro. Vérifiez l'autorisation dans votre navigateur.",
   'file.dictation': "dictee",
