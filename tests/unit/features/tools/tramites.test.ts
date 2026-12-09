@@ -32,6 +32,10 @@ describe('página de trámites', () => {
     expect(page).toContain('href="/guias/preparar-un-pdf-para-secop-ii" data-track="tramites_guide"')
     expect(readFileSync('site/guias/preparar-un-pdf-para-secop-ii.html', 'utf8')).toContain('Cómo preparar un PDF para cargarlo en SECOP II')
   })
+  it('enlaza la guía de la cédula en una hoja', () => {
+    expect(page).toContain('href="/guias/cedula-por-ambas-caras-en-una-hoja" data-track="tramites_guide"')
+    expect(readFileSync('site/guias/cedula-por-ambas-caras-en-una-hoja.html', 'utf8')).toContain('Cómo poner la cédula por ambas caras en una sola hoja')
+  })
   it('está en el sitemap', () => {
     expect(readFileSync('public/sitemap.xml', 'utf8')).toContain('<loc>https://docusmart.online/tramites</loc>')
   })

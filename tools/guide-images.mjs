@@ -80,6 +80,17 @@ export const GUIDE_IMAGES = {
       },
     },
   ],
+  // Guía de la cédula (W-176), solo en español: la captura de Escanear documento, en el paso 1.
+  'cedula-por-ambas-caras-en-una-hoja': [
+    {
+      section: 1,
+      after: 1,
+      shot: 'escanear-documento/bordes',
+      alt: {
+        es: 'Escanear documento: foto de una hoja sobre una mesa con las cuatro esquinas detectadas y los filtros Documento, B/N, Gris y Color.',
+      },
+    },
+  ],
   'reducir-tamano-pdf': [
     {
       section: 2,

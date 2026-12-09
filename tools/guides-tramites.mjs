@@ -68,4 +68,63 @@ export const TRAMITE_GUIDES = [
       ['¿Mis documentos se suben a DocuSmart?', 'No. Todo se procesa en tu navegador y nada sale de tu equipo.'],
     ],
   },
+  {
+    slug: 'cedula-por-ambas-caras-en-una-hoja',
+    updated: UPDATED,
+    title: 'Cédula por ambas caras en una sola hoja | DocuSmart',
+    description:
+      'Escanea tu cédula por las dos caras y ponlas en una sola hoja carta o A4, a tamaño real y lista para imprimir o enviar. Gratis y sin subir tu documento.',
+    h1: 'Cómo poner la cédula por ambas caras en una sola hoja',
+    lead: 'Para muchos trámites te piden la cédula por ambas caras en una sola hoja. Con el celular o el computador puedes hacerlo en un par de minutos, sin fotocopiadora y sin subir tu documento a ningún lado.',
+    minutes: 3,
+    icon: 'camera',
+    tools: ['escanear-documento', 'comprimir-pdf', 'unir-pdf'],
+    sections: [
+      {
+        h2: 'Qué te van a pedir',
+        body: [
+          'Cuando una entidad, un banco o una empresa te pide la "cédula por ambas caras", casi siempre espera una hoja con la cara de adelante arriba y la de atrás abajo, del tamaño real del documento, como una fotocopia ampliada al 100 %. Así se lee bien y se puede imprimir sin que la cédula quede gigante o diminuta.',
+          { tip: 'Si el trámite pide otra cosa, por ejemplo dos archivos separados o una cédula ampliada, sigue esa instrucción.' },
+        ],
+      },
+      {
+        h2: 'Paso 1: toma las fotos',
+        body: [
+          'Abre [Escanear documento](/escanear-documento) y pulsa **Tomar foto**, o **Elegir imágenes** si ya tienes las fotos. Primero la cara de adelante y después la de atrás.',
+          'Pon la cédula sobre una superficie oscura y con buena luz, sin reflejos. DocuSmart encuentra los bordes y endereza la imagen; si no los encuentra bien, arrastra las esquinas hasta las puntas de la cédula y pulsa **Listo** en cada cara.',
+          { tip: 'Si quedaron al revés, cámbialas de orden con las flechas: la primera página es la que va arriba en la hoja.' },
+        ],
+      },
+      {
+        h2: 'Paso 2: ponlas en una sola hoja',
+        body: [
+          'En **Tamaño de página** elige **Carta** o **A4**, la que use tu impresora o la que pida el trámite. Marca **Las dos caras en una sola hoja, a tamaño real** y pulsa **Crear PDF**.',
+          'El resultado es una sola hoja con las dos caras centradas, una debajo de la otra, cada una de 85,6 × 54 mm, el tamaño estándar de las tarjetas de identidad.',
+        ],
+      },
+      {
+        h2: 'Paso 3: imprímela o envíala',
+        body: [
+          'Para imprimirla del tamaño real, en la ventana de impresión elige **Tamaño real** o **100 %**, no "Ajustar a la página". Si la vas a enviar por correo o a un portal que pide un peso máximo, pásala antes por [Comprimir PDF](/comprimir-pdf).',
+        ],
+      },
+      {
+        h2: 'Tu cédula no sale de tu equipo',
+        body: [
+          'Las fotos y el PDF se hacen en tu navegador: tu cédula no se sube a ningún servidor y DocuSmart no la ve ni la guarda. Es importante, porque es uno de los documentos más sensibles que tienes.',
+        ],
+      },
+    ],
+    steps: [
+      { name: 'Escanea las dos caras', text: 'En docusmart.online/escanear-documento, toma la foto de adelante y después la de atrás.' },
+      { name: 'Revisa los bordes', text: 'Ajusta las esquinas si hace falta y pulsa Listo en cada cara.' },
+      { name: 'Únelas en una hoja', text: 'Elige Carta o A4, marca Las dos caras en una sola hoja y pulsa Crear PDF.' },
+      { name: 'Imprime al 100 %', text: 'En la impresión elige Tamaño real para que salga del tamaño de la cédula.' },
+    ],
+    faq: [
+      ['¿Sale del tamaño real de la cédula?', 'Sí. Cada cara mide 85,6 × 54 mm, el tamaño estándar de las tarjetas de identidad. Al imprimir, elige Tamaño real o 100 %.'],
+      ['¿Sirve para otros documentos?', 'Sí, para cualquier tarjeta de ese tamaño: la tarjeta de identidad, el pase de conducción o una tarjeta profesional, entre otras.'],
+      ['¿Mi cédula se sube a internet?', 'No. Todo se procesa en tu navegador y nada sale de tu equipo.'],
+    ],
+  },
 ]

@@ -25,7 +25,10 @@ export const TRAMITES = {
   ],
   allTools: 'Todas las herramientas',
   // Guías de trámites enlazadas debajo de las tareas.
-  guides: [{ slug: 'preparar-un-pdf-para-secop-ii', label: 'Guía: cómo preparar un PDF para SECOP II' }],
+  guides: [
+    { slug: 'preparar-un-pdf-para-secop-ii', label: 'Guía: cómo preparar un PDF para SECOP II' },
+    { slug: 'cedula-por-ambas-caras-en-una-hoja', label: 'Guía: cómo poner la cédula por ambas caras en una sola hoja' },
+  ],
   toolsEyebrow: 'Y además',
   footLink: 'Trámites',
 }
