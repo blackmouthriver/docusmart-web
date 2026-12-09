@@ -29,9 +29,10 @@ describe('seguridad dentro de la app (W-149.9)', () => {
     expect(directive('object-src')).toBe("object-src 'none'")
   })
 
-  it('mantiene Trusted Types igual que la web', () => {
+  it('exige Trusted Types como la web, solo con la política propia (sin Firebase ni AdSense, W-173)', () => {
     expect(directive('require-trusted-types-for')).toBe("require-trusted-types-for 'script'")
-    expect(csp).toContain(web.split('; ').find((d: string) => d.startsWith('trusted-types ')))
+    expect(directive('trusted-types')).toBe('trusted-types default')
+    expect(web).toContain('firebase-js-sdk-policy')
   })
 
   it('no lleva directivas que un <meta> no admite', () => {

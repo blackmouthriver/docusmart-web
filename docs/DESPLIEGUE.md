@@ -6,6 +6,7 @@
 - **Caché**: `/assets/**` (con hash en el nombre) se guarda un año; el HTML (`/`, `/app/`, las URL limpias como `/unir-pdf` y cualquier `*.html`) va con `no-cache`, para que tras cada despliegue el navegador pida la versión nueva y nunca quede un HTML viejo apuntando a archivos JS que ya no existen. Ojo: Firebase aplica por defecto `max-age=3600` a lo que ninguna regla cubre.
 - **Sin recursos de terceros**: las fuentes y los recursos de pdf.js (fuentes estándar, cmaps, wasm) se sirven desde el propio dominio. El motor de JavaScript de PDFs (quickjs) no se incluye.
 - `npm run preview` aplica las mismas cabeceras que producción, para detectar en local cualquier bloqueo de la CSP.
+- **Violaciones de la CSP en producción** (W-173): `src/shared/platform/cspReports.ts` manda a Analytics el evento `csp_violation` (`directive` y `blocked`, solo el origen) cuando un navegador real bloquea algo, solo con consentimiento. Se ven en Analytics → Informes → Eventos; si aparece uno con un origen propio o de Google, algo del sitio choca con la CSP o con Trusted Types.
 - `/.well-known/security.txt` (RFC 9116) con el contacto para reportar vulnerabilidades. Vence el 2027-10-16: renuévalo antes.
 - CI: auditoría de dependencias (`npm run audit`), escaneo de secretos con Gitleaks y acciones de GitHub fijadas por SHA. Dependabot actualiza npm (semanal) y las acciones (mensual).
 

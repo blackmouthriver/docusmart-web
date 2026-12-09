@@ -31,7 +31,7 @@
     <a class="pv-back" href="/"><svg class="pv-svg pv-back-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg> Volver a DocuSmart</a>
     <div class="pv-brand"><img src="/img/icon.svg" alt="" width="44" height="44"> DocuSmart</div>
     <h1 class="pv-title">Política de Privacidad de DocuSmart</h1>
-    <p class="pv-updated">Última actualización: 2 de diciembre de 2026</p>
+    <p class="pv-updated">Última actualización: 9 de diciembre de 2026</p>
     <p class="pv-lead">Tus documentos se quedan contigo. Aquí está, en claro, qué datos usamos y para qué.</p>
   </div>
 </header>
@@ -176,6 +176,9 @@
       <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener">Cómo usa Google los datos de publicidad</a></li>
     <li><strong>Firebase Hosting</strong> — aloja el sitio web docusmart.online (ver sección 10).
       <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Política de privacidad de Google</a></li>
+    <li><strong>Cloudflare Pages</strong> — guarda una copia de los modelos de inteligencia artificial del sitio web (quitar
+      fondo, audio a texto), que tu navegador descarga desde docusmart-modelos.pages.dev (ver sección 10).
+      <a href="https://www.cloudflare.com/privacypolicy/" target="_blank" rel="noopener">Política de privacidad de Cloudflare</a></li>
   </ul>
   <p>Ninguno de estos servicios recibe el contenido de tus documentos, notas o códigos QR.</p>
     </section>
@@ -224,13 +227,15 @@
     <li><strong>Tus archivos no se suben:</strong> todo lo que abres, conviertes, unes o divides se procesa
     dentro de tu navegador. Ni nosotros ni Google recibimos el archivo ni su contenido.</li>
     <li><strong>Inteligencia artificial en tu equipo:</strong> quitar el fondo de una foto, pasar un audio a texto o
-    distinguir a quienes hablan usan modelos que se descargan una sola vez desde docusmart.online (entre 13 y 90 MB
-    cada uno) y quedan guardados en tu navegador. El modelo viaja hacia tu equipo; tus fotos y audios no salen de él.</li>
+    distinguir a quienes hablan usan modelos que se descargan una sola vez (entre 13 y 90 MB cada uno) desde nuestra
+    copia en Cloudflare Pages o, si esa falla, desde docusmart.online, y quedan guardados en tu navegador. El modelo viaja hacia tu equipo; tus fotos y audios no salen de él.</li>
     <li><strong>Analítica y publicidad solo con tu permiso:</strong> al entrar verás un aviso
     <em>Privacidad y cookies</em> para aceptar o rechazar la analítica y la publicidad. Si aceptas, usamos Google Analytics para Firebase para contar visitas y qué funciones
     se usan (por ejemplo, "se convirtió una imagen a PDF" o "se abrió la sección de preguntas"), con la IP
     anonimizada, sin Google Signals y sin personalización de anuncios. Nunca se envían nombres ni
-    contenido de archivos. Si rechazas, no se carga nada de Google Analytics.</li>
+    contenido de archivos. También se envía un aviso técnico cuando tu navegador bloquea algo por las reglas de
+    seguridad del sitio: solo qué regla fue y de qué dominio venía lo bloqueado, nunca la dirección completa. Nos sirve
+    para detectar fallas. Si rechazas, no se carga nada de Google Analytics.</li>
     <li><strong>Publicidad (Google AdSense):</strong> las páginas de herramientas, el listado de herramientas y
     las guías muestran anuncios de Google AdSense, que mantienen el sitio gratis. Nunca hay anuncios en la
     portada, en esta política ni en la app web (DocuSmart Web), y nunca tapan una herramienta ni su resultado. Los anuncios <strong>solo se
@@ -319,7 +324,10 @@
     <li><strong>Alojamiento:</strong> el sitio está alojado en Firebase Hosting (Google). Como cualquier
     servidor web, procesa datos técnicos de cada visita (dirección IP, navegador, página pedida) para
     entregar las páginas y proteger el servicio. Esas visitas quedan en registros técnicos de Google Cloud por un
-    tiempo limitado (30 días de forma predeterminada), que usamos para cuidar el sitio y detectar abusos.</li>
+    tiempo limitado (30 días de forma predeterminada), que usamos para cuidar el sitio y detectar abusos. Los modelos
+    de inteligencia artificial se descargan además desde Cloudflare Pages (docusmart-modelos.pages.dev), que procesa
+    los mismos datos técnicos de esa descarga según su propia política; no recibe tus archivos ni sabe qué haces con
+    la herramienta.</li>
   </ul>
     </section>
     <section class="pv-card reveal" aria-labelledby="s11">

@@ -37,6 +37,26 @@ campaña que traiga cientos de visitantes nuevos a esas herramientas apagaría e
 
 ## Plan: los modelos en Cloudflare Pages
 
+> **Activado (2026-12-09):** el CI publicó los modelos en `https://docusmart-modelos.pages.dev` (proyecto
+> `docusmart-modelos`, en el panel: Workers & Pages → docusmart-modelos → Deployments). Las 6 huellas SHA-256 coinciden con
+> las de Firebase y el CORS solo acepta docusmart.online. `MODELS_ORIGIN` apunta allí, pero solo se usa cuando la
+> página está en docusmart.online; la CSP lo suma a `connect-src` y la política de privacidad lo explica (texto
+> aprobado por el usuario en los 12 idiomas).
+>
+> **Estado (2026-12-08):** el usuario eligió Cloudflare Pages. Hechos los pasos 2 y 3 y preparado el 4:
+> - Quitar fondo va en 5 partes y el decodificador de Whisper en 3, todas de menos de 20 MiB (`.v2.partN.bin`).
+>   El encoder de Whisper (22,1 MiB) y los de «quién habla» ya cabían y no cambian. Las partes `.v1` se borran
+>   de la caché del navegador al cargar las nuevas (`pruneModelCache`).
+> - El job `modelos` del CI publica `public/models` en el proyecto `docusmart-modelos` de Pages en cada push a
+>   `preproduccion` o `main`, con el `_headers` de abajo. Sin los secretos `CLOUDFLARE_API_TOKEN` y `CLOUDFLARE_ACCOUNT_ID`, solo avisa.
+> - `src/shared/files/modelSource.ts`: `MODELS_ORIGIN` vacío (todo sigue saliendo de Firebase). Al ponerle
+>   `https://docusmart-modelos.pages.dev`, la app baja de allí y, si falla, de la copia de Firebase. La caché usa
+>   la ruta propia como clave y el SHA-256 se sigue verificando.
+> - ORT (`/ort/`, 11,4 MiB) se queda en Firebase: es pequeño, y moverlo obligaría a abrir `script-src` además de
+>   `connect-src`.
+> - Falta: la cuenta y los secretos (👤), comprobar el primer despliegue, poner `MODELS_ORIGIN` y el origen en
+>   `connect-src` de la CSP, y el texto de privacidad (👤 lo revisa).
+
 Cloudflare Pages en el plan gratuito sirve archivos estáticos **sin cobrar ni limitar las descargas**
 (las peticiones a recursos estáticos son gratis e ilimitadas). Límites que importan: **25 MiB por
 archivo** y 20 000 archivos por sitio

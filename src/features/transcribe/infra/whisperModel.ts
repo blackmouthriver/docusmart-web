@@ -4,6 +4,7 @@
 import { WHISPER_BYTES, WHISPER_MODEL } from '../core/whisper'
 import { hashBytes } from '../../integrity/core/hash'
 import { allCached, fetchCached, joinBytes, openModelCache } from './modelCache'
+import { pruneModelCache } from '../../../shared/files/modelSource'
 
 type Part = { file: string; bytes: number }
 
@@ -21,7 +22,7 @@ export async function loadWhisper(onProgress: (fraction: number) => void): Promi
   const fetchPart = (p: Part) =>
     fetchCached(cache, WHISPER_MODEL.base + p.file, p.bytes, (n) => {
       loaded += n
-      onProgress(Math.min(1, loaded / WHISPER_BYTES))
+      onProgress(Math.max(0, Math.min(1, loaded / WHISPER_BYTES)))
     })
   const encoder = joinBytes(await Promise.all(WHISPER_MODEL.encoder.parts.map(fetchPart)))
   const decoder = joinBytes(await Promise.all(WHISPER_MODEL.decoder.parts.map(fetchPart)))
@@ -32,5 +33,7 @@ export async function loadWhisper(onProgress: (fraction: number) => void): Promi
     await Promise.all(allParts().map((p) => cache?.delete(WHISPER_MODEL.base + p.file)))
     throw new Error('El modelo descargado está incompleto')
   }
+  // Las partes de versiones anteriores (decoder.v1) ya no sirven: se liberan del navegador.
+  await pruneModelCache(cache, WHISPER_MODEL.base, allParts().map((p) => p.file))
   return { encoder, decoder, vocab: JSON.parse(new TextDecoder().decode(tokens)) as string[] }
 }

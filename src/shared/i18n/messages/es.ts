@@ -217,6 +217,7 @@ export const es = {
   'err.invalidPdf': "El archivo no parece un PDF válido.",
   'err.tooBig': "Este archivo es demasiado grande para abrirlo en el navegador, o está dañado.",
   'err.memory': "El navegador se quedó sin memoria. Cierra otras pestañas o prueba con un archivo más pequeño.",
+  'err.tooBigDevice': "Este archivo pesa más de {max}, el máximo que el iPhone puede procesar sin que la app se cierre. Prueba con un archivo más pequeño o usa docusmart.online en un computador.",
   'err.tooManyPixels': "La imagen tiene demasiados píxeles para abrirla en el navegador (el máximo es de unos 268 megapíxeles).",
   'files.bigWarning': "{name} pesa {size}: puede tardar bastante y, en un celular, cerrar la pestaña.",
   'err.emptyFile': "El archivo está vacío (0 bytes). Revisa que se haya descargado o guardado completo.",

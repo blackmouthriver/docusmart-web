@@ -213,6 +213,7 @@ const eu: Messages = {
   'err.invalidPdf': "Fitxategia ez dirudi PDF baliozkoa.",
   'err.tooBig': "Fitxategi hau handiegia da nabigatzailean irekitzeko, edo hondatuta dago.",
   'err.memory': "Nabigatzaileak memoriarik gabe geratu da. Itxi beste fitxa batzuk edo probatu fitxategi txikiago batekin.",
+  'err.tooBigDevice': "Fitxategi honek {max} baino gehiago ditu, iPhoneak aplikazioa itxi gabe prozesa dezakeen gehienekoa. Saiatu fitxategi txikiago batekin edo erabili docusmart.online ordenagailu batean.",
   'err.tooManyPixels': "Irudiak pixel gehiegi ditu nabigatzailean irekitzeko (gehienez 268 megapixel inguru).",
   'files.bigWarning': "{name} fitxategiak {size} ditu: luze jo dezake eta, mugikorrean, fitxa itxi.",
   'err.emptyFile': "Fitxategia hutsik dago (0 byte). Egiaztatu osorik deskargatu edo gorde dela.",

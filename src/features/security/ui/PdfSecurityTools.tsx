@@ -12,11 +12,13 @@ import type { MessageKey } from '../../../shared/i18n/messages/es'
 import { BeforeAfter } from '../../../shared/ui/DocPreview'
 import { useAssistantOptions } from '../../../shared/files/toolOptions'
 import { bundleFiles, resultFile } from '../../../shared/files/share'
+import { DeviceLimitError, checkDeviceLimit, limitLabel } from '../../../shared/platform/native/deviceLimits'
 
 const PDF = 'application/pdf'
 
 function friendly(e: unknown): string {
   if (e instanceof WrongPasswordError) return tr('sec.wrongKey')
+  if (e instanceof DeviceLimitError) return tr('err.tooBigDevice', { max: limitLabel(e.max) })
   const msg = e instanceof Error ? e.message : ''
   if (/encrypt|password/i.test(msg)) return tr('err.lockedPdf')
   if (e instanceof QpdfError) return e.message
@@ -118,6 +120,8 @@ export function CompressTool() {
 
   /** Comprime un PDF según el nivel elegido o, con tamaño máximo, con el primer nivel que entre. */
   const compressOne = async (f: File, onProgress: (done: number) => void): Promise<CompressResult> => {
+    // En iPhone, un PDF muy grande cerraría la app sin aviso (W-149.10): se corta antes de leerlo.
+    checkDeviceLimit('pdfCompressBytes', f.size)
     const raw = new Uint8Array(await f.arrayBuffer())
     // Con solo restricciones (se abre sin contraseña) se comprime igual; con contraseña, se avisa.
     const bytes = (await isEncrypted(raw)) ? await withoutRestrictions(raw) : raw
