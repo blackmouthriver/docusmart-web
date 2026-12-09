@@ -1,17 +1,21 @@
 // Guías (W-19): índice, una guía y sus enlaces a las herramientas.
 import { expect, makePdf, test } from './helpers'
+import { guidesIn } from '../../tools/guides/index.mjs'
 
-test('el índice de guías muestra las 55 guías en español (6 + 49 por herramienta) @movil', async ({ page }) => {
+// Las guías en español: las por herramienta y las de trámites (W-176) crecen con el tiempo.
+const ES_GUIDES = guidesIn('es').length
+
+test('el índice de guías muestra todas las guías en español @movil', async ({ page }) => {
   await page.goto('/guias')
   await expect(page.getByRole('heading', { level: 1 })).toHaveText('Guías paso a paso')
-  await expect(page.locator('.gd-cards > li')).toHaveCount(55)
+  await expect(page.locator('.gd-cards > li')).toHaveCount(ES_GUIDES)
 })
 
 test('una guía lleva a su herramienta y a otras guías', async ({ page }) => {
   await page.goto('/guias/unir-pdf-en-el-celular')
   await expect(page.getByRole('heading', { level: 1 })).toHaveText('Cómo unir PDF en el celular sin subir tus archivos')
   expect(await page.locator('script[type="application/ld+json"]').textContent()).toContain('"@type": "HowTo"')
-  await expect(page.locator('.tp-related a[href^="/guias/"]')).toHaveCount(54)
+  await expect(page.locator('.tp-related a[href^="/guias/"]')).toHaveCount(ES_GUIDES - 1)
   const toTool = page.locator('.gd-article').getByRole('link', { name: 'Unir PDF', exact: true }).first()
   await expect(toTool).toHaveAttribute('href', '/unir-pdf')
   await page.goto('/unir-pdf')
