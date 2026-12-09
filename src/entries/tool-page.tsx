@@ -1,6 +1,7 @@
 // Primero: en los dominios de Firebase la página salta a docusmart.online (W-173).
 import '../shared/platform/ownDomain'
 import '../shared/platform/trustedTypes'
+import '../shared/platform/cspReports'
 import { registerServiceWorker } from '../shared/platform/pwa'
 // Monta la herramienta de una página propia (/unir-pdf, /imagen-a-pdf…) dentro
 // de #tool. El texto de la página ya viene en el HTML generado; aquí solo se

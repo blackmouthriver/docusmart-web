@@ -31,7 +31,9 @@ export function shipsInApp(rel) {
  *  - Sin las directivas que un <meta> no admite (frame-ancestors, report-uri, sandbox) ni
  *    upgrade-insecure-requests (la app no se sirve por http).
  *  - Sin iframes de terceros: frame-src 'none'.
- * Trusted Types sigue igual que en la web (require-trusted-types-for 'script' y las mismas políticas).
+ *  - Trusted Types se exige igual que en la web, pero solo con la política propia `default`: las de Firebase
+ *    (`firebase-js-sdk-policy`) y AdSense (`goog#html`) no hacen falta, porque la analítica web y AdSense no
+ *    corren dentro de la app (W-173).
  */
 const META_FORBIDDEN = new Set(['frame-ancestors', 'report-uri', 'report-to', 'sandbox', 'upgrade-insecure-requests'])
 const KEEP_TOKENS = /^('[^']*'|data:|blob:|\*)$/
@@ -41,8 +43,12 @@ export function appCsp(webCsp) {
   for (const part of webCsp.split(';')) {
     const [name, ...values] = part.trim().split(/\s+/)
     if (!name || META_FORBIDDEN.has(name)) continue
-    if (name === 'trusted-types' || name === 'require-trusted-types-for') {
+    if (name === 'require-trusted-types-for') {
       out.push([name, ...values].join(' '))
+      continue
+    }
+    if (name === 'trusted-types') {
+      out.push('trusted-types default')
       continue
     }
     if (name === 'frame-src') {

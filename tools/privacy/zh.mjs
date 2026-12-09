@@ -1,6 +1,6 @@
 // Privacy policy in Simplified Chinese (W-156): same order as the segments of site/privacidad.html.
 export default {
-  source: 'fd7a6fb59a79',
+  source: '5d1b286a9f69',
   slug: 'privacy',
   segments: [
     '隐私政策 — DocuSmart',
@@ -85,7 +85,7 @@ export default {
     '<strong>docusmart.online</strong> 网站包括一个介绍页面和 <strong>DocuSmart Web</strong>（<code>docusmart.online/app</code>），后者是浏览器版本，提供查看器、转换器、PDF、图片、音频和视频工具、二维码以及学习模式。使用规则见<a href="/terminos">使用条款</a>。',
     '<strong>你的文件不会被上传：</strong>你打开、转换、合并或拆分的所有内容都在你的浏览器内处理。我们和 Google 都不会收到文件或其内容。',
     '<strong>在你的设备上运行的人工智能：</strong>去除照片背景、将音频转为文字或区分说话人所使用的模型只需从 docusmart.online 下载一次（每个 13 至 90 MB），并保存在你的浏览器中。是模型传到你的设备；你的照片和音频不会离开设备。',
-    '<strong>只有经你许可才进行分析和展示广告：</strong>进入网站时，你会看到<em>隐私与 Cookie</em>提示，可接受或拒绝分析和广告。如果你接受，我们会使用 Google Analytics for Firebase 统计访问次数和所用功能（例如“将一张图片转换为 PDF”或“打开了问题部分”），IP 经过匿名化处理，不使用 Google Signals，也不进行广告个性化。绝不会发送文件名或文件内容。如果你拒绝，则不会加载任何 Google Analytics 内容。',
+    '<strong>只有经你许可才进行分析和展示广告：</strong>进入网站时，你会看到<em>隐私与 Cookie</em>提示，可接受或拒绝分析和广告。如果你接受，我们会使用 Google Analytics for Firebase 统计访问次数和所用功能（例如“将一张图片转换为 PDF”或“打开了问题部分”），IP 经过匿名化处理，不使用 Google Signals，也不进行广告个性化。绝不会发送文件名或文件内容。当您的浏览器因本网站的安全规则拦截某些内容时，也会发送一条技术通知：只包含是哪条规则，以及被拦截的内容来自哪个域名，绝不包含完整地址。这有助于我们发现故障。如果你拒绝，则不会加载任何 Google Analytics 内容。',
     '<strong>广告（Google AdSense）：</strong>工具页面、工具列表和指南会展示 Google AdSense 广告，这些广告让网站保持免费。首页、本政策和网页应用（DocuSmart Web）中绝不会有广告，广告也绝不会遮挡工具或其结果。<strong>只有你在提示中接受后才会加载</strong>广告；如果你拒绝，则不会加载任何 Google AdSense 内容。在欧洲经济区、英国和瑞士，Google 还会用自己的消息征求你的同意。Google 及其合作伙伴可能会使用 Cookie 和标识符来展示广告、衡量广告效果，并在你允许的情况下根据你的兴趣对广告进行个性化；你可以在 <a href="https://adssettings.google.com" target="_blank" rel="noopener">Google 广告设置</a>中进行设置。<strong>你的文件绝不会与广告共享：</strong>Google 和 DocuSmart 都看不到你处理的文档。',
     '<strong>Cookie 和浏览器存储：</strong>',
     '<code>ds-consent</code> 和 <code>ds-consent-scope</code>（本地存储）：记住你接受还是拒绝了分析和广告，以及你是在提及广告的提示中作出的决定。',
