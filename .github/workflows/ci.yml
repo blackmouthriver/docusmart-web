@@ -191,7 +191,9 @@ jobs:
   modelos:
     name: Publicar los modelos en Cloudflare Pages
     needs: [build, secrets, e2e]
-    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    # También desde preproduccion: así se comprueba antes de producción. Son los mismos archivos con nombres
+    # versionados, y la app solo los usa cuando MODELS_ORIGIN apunta allí.
+    if: github.event_name == 'push' && (github.ref == 'refs/heads/main' || github.ref == 'refs/heads/preproduccion')
     runs-on: ubuntu-latest
     permissions:
       contents: read

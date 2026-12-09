@@ -42,7 +42,7 @@ campaña que traiga cientos de visitantes nuevos a esas herramientas apagaría e
 >   El encoder de Whisper (22,1 MiB) y los de «quién habla» ya cabían y no cambian. Las partes `.v1` se borran
 >   de la caché del navegador al cargar las nuevas (`pruneModelCache`).
 > - El job `modelos` del CI publica `public/models` en el proyecto `docusmart-modelos` de Pages en cada push a
->   `main`, con el `_headers` de abajo. Sin los secretos `CLOUDFLARE_API_TOKEN` y `CLOUDFLARE_ACCOUNT_ID`, solo avisa.
+>   `preproduccion` o `main`, con el `_headers` de abajo. Sin los secretos `CLOUDFLARE_API_TOKEN` y `CLOUDFLARE_ACCOUNT_ID`, solo avisa.
 > - `src/shared/files/modelSource.ts`: `MODELS_ORIGIN` vacío (todo sigue saliendo de Firebase). Al ponerle
 >   `https://docusmart-modelos.pages.dev`, la app baja de allí y, si falla, de la copia de Firebase. La caché usa
 >   la ruta propia como clave y el SHA-256 se sigue verificando.
