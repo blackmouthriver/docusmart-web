@@ -51,6 +51,15 @@ describe('página de trámites', () => {
   it('enlaza la guía de los soportes de la hoja de vida', () => {
     expect(page).toContain('href="/guias/soportes-de-la-hoja-de-vida-para-una-convocatoria" data-track="tramites_guide"')
   })
+  it('enlaza la guía de los certificados para la declaración de renta', () => {
+    expect(page).toContain('href="/guias/certificados-para-la-declaracion-de-renta-en-un-pdf" data-track="tramites_guide"')
+  })
+  it('enlaza la guía de los documentos para una solicitud de visa', () => {
+    expect(page).toContain('href="/guias/documentos-para-una-solicitud-de-visa-en-pdf" data-track="tramites_guide"')
+  })
+  it('enlaza la guía para enviar una incapacidad médica', () => {
+    expect(page).toContain('href="/guias/enviar-una-incapacidad-medica-en-pdf" data-track="tramites_guide"')
+  })
   it('está en el sitemap', () => {
     expect(readFileSync('public/sitemap.xml', 'utf8')).toContain('<loc>https://docusmart.online/tramites</loc>')
   })

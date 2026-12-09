@@ -379,4 +379,193 @@ export const TRAMITE_GUIDES = [
       ['¿Mis documentos se suben a internet?', 'No. Todo se procesa en tu navegador y no sale de tu equipo hasta que lo cargas en la convocatoria.'],
     ],
   },
+  {
+    slug: 'certificados-para-la-declaracion-de-renta-en-un-pdf',
+    updated: UPDATED,
+    title: 'Certificados para la declaración de renta en PDF | DocuSmart',
+    description:
+      'Reúne en un solo PDF los certificados de ingresos y retenciones, los bancarios y tus facturas electrónicas para hacer la declaración de renta o enviarlos al contador. Gratis.',
+    h1: 'Cómo reunir los certificados para la declaración de renta en un solo PDF',
+    lead: 'Para hacer la declaración de renta, tú o tu contador necesitan los certificados del año: el de ingresos y retenciones, los de los bancos y, muchas veces, facturas y otros soportes. Llegan por correo, se descargan de varias páginas y algunos están en papel. Así los juntas en un archivo ordenado, liviano y protegido.',
+    minutes: 4,
+    icon: 'merge',
+    tools: ['unir-pdf', 'descomprimir-archivos', 'proteger-pdf'],
+    sections: [
+      {
+        h2: 'Qué certificados suelen pedirse',
+        body: [
+          'Los más comunes son el certificado de ingresos y retenciones que entrega tu empleador, los certificados de los bancos con los saldos y los rendimientos del año, y los de los aportes a pensión voluntaria o a las cuentas AFC si los tienes. También pueden servir las facturas de gastos médicos o de intereses de vivienda. Cada caso es distinto: si tienes dudas sobre qué te sirve, pregúntale a tu contador o revisa la información oficial de la DIAN.',
+          { tip: 'Empieza a pedirlos con tiempo: algunos bancos y empresas tardan unos días en entregarlos.' },
+        ],
+      },
+      {
+        h2: 'Paso 1: abre las facturas que llegan en ZIP',
+        body: [
+          'Las facturas electrónicas suelen llegar por correo en un archivo ZIP que trae el PDF y un archivo XML. Con [Descomprimir archivos](/descomprimir-archivos) lo abres en el navegador y sacas el PDF. Guarda también el XML por si te lo piden.',
+        ],
+      },
+      {
+        h2: 'Paso 2: escanea lo que está en papel',
+        body: [
+          'Si algún certificado te lo entregaron impreso, tómale la foto con [Escanear documento](/escanear-documento). El filtro **Documento** deja el papel blanco y los valores legibles.',
+        ],
+      },
+      {
+        h2: 'Paso 3: únelos en un solo PDF',
+        body: [
+          'Con [Unir PDF](/unir-pdf) junta todos los certificados en el orden que prefieras, por ejemplo primero el de ingresos y retenciones, luego los bancarios y al final las facturas. Así tu contador lo revisa de una sola vez. Si el archivo quedó pesado para el correo, redúcelo con [Comprimir PDF](/comprimir-pdf).',
+          { tip: 'Ponle un nombre claro, por ejemplo "Certificados renta 2026 - tu nombre.pdf".' },
+        ],
+      },
+      {
+        h2: 'Paso 4: protégelo con contraseña antes de enviarlo',
+        body: [
+          'Estos documentos tienen tu número de identificación, tus ingresos y tus cuentas. Con [Proteger PDF](/proteger-pdf) le pones una contraseña y se la das a tu contador por otro medio, por ejemplo por llamada, no en el mismo correo. Guarda también una copia del PDF y de los archivos originales en una carpeta de tu equipo: si la DIAN o tu contador te piden un soporte más adelante, lo tendrás a la mano sin volver a pedirlo al banco o a la empresa.',
+        ],
+      },
+      {
+        h2: 'Tus documentos no se suben',
+        body: [
+          'Descomprimir, escanear, unir, comprimir y proteger se hace en tu navegador: tus certificados no se suben a ningún servidor y DocuSmart no los ve ni los guarda.',
+        ],
+      },
+    ],
+    steps: [
+      { name: 'Abre los ZIP', text: 'Saca el PDF de las facturas electrónicas.' },
+      { name: 'Escanea', text: 'Toma la foto de los certificados en papel.' },
+      { name: 'Une', text: 'Junta todo en un solo PDF, en orden.' },
+      { name: 'Protege', text: 'Ponle contraseña antes de enviarlo.' },
+    ],
+    faq: [
+      ['¿DocuSmart hace la declaración de renta?', 'No. DocuSmart te ayuda a reunir y ordenar los documentos; la declaración la haces tú en los servicios de la DIAN o con tu contador.'],
+      ['¿Qué hago con el archivo XML de la factura?', 'Guárdalo junto al PDF. El PDF es para leerla; el XML es la factura electrónica en sí y a veces te lo pueden pedir.'],
+      ['¿Mis certificados se suben a internet?', 'No. Todo se procesa en tu navegador y no sale de tu equipo hasta que tú lo envías.'],
+    ],
+  },
+  {
+    slug: 'documentos-para-una-solicitud-de-visa-en-pdf',
+    updated: UPDATED,
+    title: 'Documentos para la visa en PDF | DocuSmart',
+    description:
+      'Escanea y prepara el pasaporte, los extractos y las cartas para una solicitud de visa: un PDF claro por documento, liviano y listo para cargar. Gratis, sin subir tus archivos.',
+    h1: 'Cómo preparar en PDF los documentos para una solicitud de visa',
+    lead: 'Para pedir una visa casi siempre hay que cargar o enviar documentos: la hoja de datos del pasaporte, extractos bancarios, una carta laboral, reservas o cartas de invitación. Si un archivo no se lee o pesa demasiado, la solicitud se demora. Así los dejas listos antes de empezar el formulario.',
+    minutes: 4,
+    icon: 'camera',
+    tools: ['escanear-documento', 'comprimir-pdf', 'dividir-pdf'],
+    sections: [
+      {
+        h2: 'Primero, la lista oficial',
+        body: [
+          'Cada país, consulado y tipo de visa pide cosas distintas, y los requisitos cambian. Antes de escanear nada, revisa la página oficial de la embajada o del consulado y anota qué documentos piden, en qué formato (PDF o imagen) y si ponen un peso máximo por archivo.',
+          { tip: 'Desconfía de páginas que cobran por "agilizar" la visa: la información y el formulario oficiales siempre están en el sitio del gobierno del país que la otorga.' },
+        ],
+      },
+      {
+        h2: 'Paso 1: escanea el pasaporte y los papeles',
+        body: [
+          'Con [Escanear documento](/escanear-documento) toma la foto de la hoja de datos del pasaporte y de cada documento en papel, y ajusta las esquinas. El filtro **Documento** deja el texto nítido. Revisa que se lean bien el número del pasaporte y las fechas. Escanea cada documento completo, con todas sus páginas y sin cortar los bordes, sellos ni firmas. Si un extracto bancario tiene varias hojas, escanéalas todas en el mismo PDF y en orden: un documento incompleto es una de las razones más comunes para que pidan enviarlo de nuevo.',
+        ],
+      },
+      {
+        h2: 'Paso 2: separa o une según lo que pidan',
+        body: [
+          'Si el formulario tiene un espacio para cada documento, carga un PDF por cada uno; si escaneaste varios juntos, sepáralos con [Dividir PDF](/dividir-pdf). Si piden un solo archivo con todo, únelos con [Unir PDF](/unir-pdf) en el orden de la lista oficial.',
+        ],
+      },
+      {
+        h2: 'Paso 3: ajusta el peso o el formato',
+        body: [
+          'Si un archivo pasa del límite, redúcelo con [Comprimir PDF](/comprimir-pdf) y ábrelo para confirmar que todo se sigue leyendo. Si el formulario pide una imagen en vez de un PDF, conviértelo con [PDF a JPG](/pdf-a-jpg).',
+        ],
+      },
+      {
+        h2: 'Paso 4: ponles nombres claros',
+        body: [
+          'Con [Renombrar archivos](/renombrar-archivos) dales nombres como "Pasaporte - hoja de datos.pdf" o "Extracto bancario - marzo.pdf". Así no cargas uno en el lugar equivocado.',
+          { tip: 'Guarda una carpeta con todo lo que enviaste: te sirve si te piden algo más o para la próxima solicitud.' },
+        ],
+      },
+      {
+        h2: 'Tus documentos no se suben',
+        body: [
+          'Escanear, dividir, comprimir y renombrar se hace en tu navegador: tu pasaporte y tus extractos no se suben a ningún servidor y DocuSmart no los ve ni los guarda.',
+        ],
+      },
+    ],
+    steps: [
+      { name: 'Escanea', text: 'Toma la foto del pasaporte y de cada documento.' },
+      { name: 'Separa o une', text: 'Un PDF por documento, o uno solo si así lo piden.' },
+      { name: 'Ajusta', text: 'Comprime o convierte a imagen si el formulario lo exige.' },
+      { name: 'Renombra', text: 'Ponle a cada archivo un nombre claro.' },
+    ],
+    faq: [
+      ['¿DocuSmart dice qué documentos necesito para la visa?', 'No. Eso lo define cada consulado; revisa siempre su página oficial. DocuSmart te ayuda a dejar los archivos listos.'],
+      ['¿Qué hago si el formulario solo acepta JPG?', 'Convierte el PDF con PDF a JPG; cada página queda como una imagen.'],
+      ['¿Mi pasaporte se sube a internet?', 'No. Todo se procesa en tu navegador y no sale de tu equipo hasta que tú lo cargas en el formulario oficial.'],
+    ],
+  },
+  {
+    slug: 'enviar-una-incapacidad-medica-en-pdf',
+    updated: UPDATED,
+    title: 'Enviar una incapacidad médica en PDF | DocuSmart',
+    description:
+      'Escanea la incapacidad y sus soportes, únelos en un PDF legible y envíalo a tu empresa o a tu EPS sin que se pierda nada. Gratis y sin subir tus archivos.',
+    h1: 'Cómo enviar una incapacidad médica en PDF a tu empresa o a tu EPS',
+    lead: 'Cuando te dan una incapacidad, lo último que quieres es hacer filas. Muchas empresas y EPS reciben la incapacidad y sus soportes por correo o en una plataforma, pero si la foto sale torcida o falta una hoja, te la devuelven. Así la envías bien desde la primera vez, aunque estés en casa.',
+    minutes: 4,
+    icon: 'mail',
+    tools: ['escanear-documento', 'unir-pdf', 'censurar-pdf'],
+    sections: [
+      {
+        h2: 'Qué se suele enviar',
+        body: [
+          'Normalmente es el certificado de incapacidad que te dio el médico y, según el caso, la epicrisis o el resumen de la atención, la orden médica o los resultados que la respaldan. Cada empresa y cada EPS tiene su propio procedimiento y sus plazos: pregúntale a recursos humanos o revisa la página de tu EPS para saber qué piden, a dónde se envía y hasta cuándo.',
+          { tip: 'Envíala apenas puedas: si esperas a volver al trabajo, puede que ya haya pasado el plazo para tramitarla.' },
+        ],
+      },
+      {
+        h2: 'Paso 1: escanea la incapacidad y los soportes',
+        body: [
+          'Con [Escanear documento](/escanear-documento) toma la foto de cada hoja y ajusta las esquinas. El filtro **Documento** deja el papel blanco y el texto nítido. Revisa que se lean tu nombre, tu número de identificación, las fechas de inicio y fin, el diagnóstico o su código, y la firma y el registro del médico.',
+        ],
+      },
+      {
+        h2: 'Paso 2: únelo todo en un solo PDF',
+        body: [
+          'Con [Unir PDF](/unir-pdf) junta la incapacidad y sus soportes en un solo archivo, con la incapacidad primero. Así quien la recibe tiene todo junto y no se pierde ninguna hoja. Si el archivo quedó pesado para el correo, redúcelo con [Comprimir PDF](/comprimir-pdf).',
+          { tip: 'Ponle un nombre claro, por ejemplo "Incapacidad - tu nombre - fechas.pdf".' },
+        ],
+      },
+      {
+        h2: 'Paso 3: cuida lo que no necesitan ver',
+        body: [
+          'Una historia clínica puede tener información de salud que tu jefe no necesita conocer. Si te piden solo la incapacidad, envía solo eso. Si tienes que mandar un soporte con datos que no vienen al caso, tápalos de verdad con [Censurar PDF](/censurar-pdf) antes de enviarlo, solo si la empresa o la EPS acepta el documento así.',
+        ],
+      },
+      {
+        h2: 'Paso 4: envíalo y guarda la constancia',
+        body: [
+          'Envíalo por el medio que te indicaron y guarda el correo enviado o la constancia de la plataforma, junto con una copia del PDF. Si más adelante hay alguna duda con el pago de la incapacidad, tendrás cómo demostrar cuándo la enviaste.',
+        ],
+      },
+      {
+        h2: 'Tus documentos no se suben',
+        body: [
+          'Escanear, unir, comprimir y censurar se hace en tu navegador: tu incapacidad y tu historia clínica no se suben a ningún servidor y DocuSmart no los ve ni los guarda.',
+        ],
+      },
+    ],
+    steps: [
+      { name: 'Escanea', text: 'Toma la foto de la incapacidad y de cada soporte.' },
+      { name: 'Une', text: 'Júntalos en un solo PDF, con la incapacidad primero.' },
+      { name: 'Cuida tus datos', text: 'Envía solo lo que piden y censura lo que no viene al caso.' },
+      { name: 'Envía y guarda', text: 'Guarda la constancia del envío y una copia.' },
+    ],
+    faq: [
+      ['¿A quién le envío la incapacidad, a la empresa o a la EPS?', 'Depende de tu caso y del procedimiento de tu empresa. Pregúntale a recursos humanos; muchas veces la empresa hace el trámite con la EPS.'],
+      ['¿Tengo que enviar la historia clínica completa?', 'Solo si te la piden. Lo usual es la incapacidad y, si hace falta, un resumen de la atención.'],
+      ['¿Mi incapacidad se sube a internet?', 'No. Todo se procesa en tu navegador y no sale de tu equipo hasta que tú la envías.'],
+    ],
+  },
 ]

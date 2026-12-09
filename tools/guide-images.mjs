@@ -135,6 +135,39 @@ export const GUIDE_IMAGES = {
       },
     },
   ],
+  // Guía de los certificados para la declaración de renta (W-129), solo en español: Descomprimir archivos, en el paso 1.
+  'certificados-para-la-declaracion-de-renta-en-un-pdf': [
+    {
+      section: 1,
+      after: 0,
+      shot: 'descomprimir-archivos/contenido',
+      alt: {
+        es: 'Descomprimir archivos con documentos.zip abierto: 5 de 5 archivos elegidos, entre ellos una carpeta de fotos y dos PDF, los botones Todos y Ninguno, y el botón Extraer archivos.',
+      },
+    },
+  ],
+  // Guía de los documentos para una solicitud de visa (W-129), solo en español: Escanear documento, en el paso 1.
+  'documentos-para-una-solicitud-de-visa-en-pdf': [
+    {
+      section: 1,
+      after: 0,
+      shot: 'escanear-documento/bordes',
+      alt: {
+        es: 'Escanear documento: foto de una hoja sobre una mesa con las cuatro esquinas detectadas y los filtros Documento, B/N, Gris y Color.',
+      },
+    },
+  ],
+  // Guía para enviar una incapacidad médica (W-129), solo en español: Unir PDF, en el paso 2.
+  'enviar-una-incapacidad-medica-en-pdf': [
+    {
+      section: 2,
+      after: 0,
+      shot: 'unir-pdf/lista',
+      alt: {
+        es: 'Unir PDF con tres archivos en la lista (contrato, recibo y formulario), flechas para cambiar el orden y el botón Unir 3 PDFs.',
+      },
+    },
+  ],
   'reducir-tamano-pdf': [
     {
       section: 2,
