@@ -45,6 +45,9 @@ describe('página de trámites', () => {
   it('enlaza la guía del arriendo', () => {
     expect(page).toContain('href="/guias/documentos-para-arriendo-en-un-solo-pdf" data-track="tramites_guide"')
   })
+  it('enlaza la guía de legalizar gastos', () => {
+    expect(page).toContain('href="/guias/legalizar-gastos-con-recibos-en-un-pdf" data-track="tramites_guide"')
+  })
   it('está en el sitemap', () => {
     expect(readFileSync('public/sitemap.xml', 'utf8')).toContain('<loc>https://docusmart.online/tramites</loc>')
   })

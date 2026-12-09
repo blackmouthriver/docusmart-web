@@ -113,6 +113,17 @@ export const GUIDE_IMAGES = {
       },
     },
   ],
+  // Guía de legalizar gastos (W-176), solo en español: la captura de Escanear documento, en el paso 1.
+  'legalizar-gastos-con-recibos-en-un-pdf': [
+    {
+      section: 1,
+      after: 0,
+      shot: 'escanear-documento/bordes',
+      alt: {
+        es: 'Escanear documento: foto de una hoja sobre una mesa con las cuatro esquinas detectadas y los filtros Documento, B/N, Gris y Color.',
+      },
+    },
+  ],
   'reducir-tamano-pdf': [
     {
       section: 2,

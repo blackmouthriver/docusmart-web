@@ -253,4 +253,67 @@ export const TRAMITE_GUIDES = [
       ['¿Mis documentos se suben a internet?', 'No. Todo se procesa en tu navegador y no sale de tu equipo hasta que lo envías.'],
     ],
   },
+  {
+    slug: 'legalizar-gastos-con-recibos-en-un-pdf',
+    updated: UPDATED,
+    title: 'Legalizar gastos: recibos en un solo PDF | DocuSmart',
+    description:
+      'Pasa las fotos de tus recibos y facturas a un solo PDF ordenado y numerado para legalizar gastos o pedir un reembolso. Gratis y sin subir tus documentos.',
+    h1: 'Cómo legalizar gastos: tus recibos y facturas en un solo PDF',
+    lead: 'Después de un viaje de trabajo o de una compra con dinero de la empresa, te piden legalizar los gastos con sus soportes: recibos, facturas, tiquetes. Si los tienes en papel o como fotos sueltas en el celular, así los conviertes en un solo PDF ordenado, listo para entregar.',
+    minutes: 4,
+    icon: 'images',
+    tools: ['escanear-documento', 'imagen-a-pdf', 'numerar-paginas-pdf'],
+    sections: [
+      {
+        h2: 'Qué suele pedir la empresa',
+        body: [
+          'Cada empresa tiene su formato, pero casi siempre piden un soporte por cada gasto, legible y con la fecha, el valor y el nombre de quien vendió. Muchas piden además que los soportes vayan en el mismo orden de la relación de gastos que llenas, para poder revisarlos uno por uno.',
+          { tip: 'Los recibos de papel térmico, los de los datáfonos y muchos tiquetes, se borran con el tiempo. Escanéalos el mismo día y guarda el PDF.' },
+        ],
+      },
+      {
+        h2: 'Paso 1: pasa los recibos a imagen',
+        body: [
+          'Si los tienes en papel, usa [Escanear documento](/escanear-documento): pon cada recibo sobre una superficie oscura, toma la foto y ajusta las esquinas. El filtro **Documento** blanquea el papel y hace que se lea mejor. Si ya tienes fotos en el celular o facturas que te llegaron como imagen, pásalas a PDF con [Imagen a PDF](/imagen-a-pdf).',
+        ],
+      },
+      {
+        h2: 'Paso 2: ordénalos como en tu relación',
+        body: [
+          'Abre [Unir PDF](/unir-pdf) y agrega todo: los recibos escaneados y las facturas electrónicas que ya te llegaron en PDF. Ordénalos con las flechas en el mismo orden de tu relación de gastos: el primer gasto de la lista, primero.',
+        ],
+      },
+      {
+        h2: 'Paso 3: numera las páginas',
+        body: [
+          'Con [Numerar páginas](/numerar-paginas-pdf) cada hoja lleva su número. Así, en la relación de gastos puedes escribir al lado de cada gasto en qué página está su soporte, y quien revisa lo encuentra sin buscar.',
+          { tip: 'Si un gasto no tiene recibo, no lo inventes: la mayoría de las empresas tiene un formato aparte para gastos sin soporte.' },
+        ],
+      },
+      {
+        h2: 'Paso 4: revisa el peso y entrégalo',
+        body: [
+          'Si el PDF pesa mucho para el correo o la plataforma de la empresa, pásalo por [Comprimir PDF](/comprimir-pdf) y revisa que los valores se sigan leyendo. Si lo mandas por correo, la guía [Cómo enviar los documentos de un trámite por correo sin que reboten](/guias/enviar-documentos-por-correo-sin-que-reboten) te ayuda con los límites.',
+        ],
+      },
+      {
+        h2: 'Tus recibos no se suben',
+        body: [
+          'Escanear, unir, numerar y comprimir se hace en tu navegador: tus recibos y facturas no se suben a ningún servidor y DocuSmart no los ve ni los guarda.',
+        ],
+      },
+    ],
+    steps: [
+      { name: 'Escanea los recibos', text: 'Toma la foto de cada recibo o pasa a PDF las imágenes que ya tienes.' },
+      { name: 'Ordénalos', text: 'Con Unir PDF, ponlos en el orden de tu relación de gastos.' },
+      { name: 'Numera', text: 'Agrega el número de página para referenciar cada soporte.' },
+      { name: 'Entrega', text: 'Comprime si hace falta y envíalo.' },
+    ],
+    faq: [
+      ['¿Sirve una foto del recibo como soporte?', 'Depende de la empresa, pero casi siempre sí, si se lee bien la fecha, el valor y quién vendió. Escanearlo con el filtro Documento ayuda a que se lea mejor.'],
+      ['¿Qué hago con un recibo que se está borrando?', 'Escanéalo cuanto antes con el filtro Documento o B/N, que aumentan el contraste. Si ya no se lee, avisa a la empresa.'],
+      ['¿Mis recibos se suben a internet?', 'No. Todo se procesa en tu navegador y no sale de tu equipo hasta que lo envías.'],
+    ],
+  },
 ]
