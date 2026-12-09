@@ -29,6 +29,7 @@ export const TRAMITES = {
     { slug: 'preparar-un-pdf-para-secop-ii', label: 'Guía: cómo preparar un PDF para SECOP II' },
     { slug: 'cedula-por-ambas-caras-en-una-hoja', label: 'Guía: cómo poner la cédula por ambas caras en una sola hoja' },
     { slug: 'hacer-una-cuenta-de-cobro', label: 'Guía: cómo hacer una cuenta de cobro en PDF' },
+    { slug: 'enviar-documentos-por-correo-sin-que-reboten', label: 'Guía: cómo enviar los documentos de un trámite por correo sin que reboten' },
   ],
   toolsEyebrow: 'Y además',
   footLink: 'Trámites',

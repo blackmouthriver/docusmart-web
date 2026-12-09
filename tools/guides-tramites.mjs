@@ -127,4 +127,67 @@ export const TRAMITE_GUIDES = [
       ['¿Mi cédula se sube a internet?', 'No. Todo se procesa en tu navegador y nada sale de tu equipo.'],
     ],
   },
+  {
+    slug: 'enviar-documentos-por-correo-sin-que-reboten',
+    updated: UPDATED,
+    title: 'Enviar documentos por correo sin que reboten | DocuSmart',
+    description:
+      'Si tu correo con documentos no sale o rebota por pesado, reduce el peso de tus PDF y fotos, únelos en un solo archivo y envíalos. Gratis y sin subir tus archivos.',
+    h1: 'Cómo enviar los documentos de un trámite por correo sin que reboten',
+    lead: 'Armaste los documentos del trámite y el correo no sale, o te llega un aviso de que rebotó. Casi siempre es por el peso de los adjuntos. Con unos pocos pasos lo dejas listo para enviar, sin instalar nada.',
+    minutes: 4,
+    icon: 'mail',
+    tools: ['comprimir-pdf', 'unir-pdf', 'comprimir-imagen'],
+    sections: [
+      {
+        h2: 'Por qué rebota el correo',
+        body: [
+          'Cada servicio de correo tiene un peso máximo por mensaje: en Gmail son 25 MB y en Outlook unos 20 MB, sumando todos los adjuntos, no cada uno por separado. Además, muchas entidades tienen un límite menor en el buzón que recibe, y ese límite no siempre se anuncia. Si el correo pasa de ahí, no sale o te devuelven un aviso de rebote.',
+          { tip: 'Si el trámite dice cuánto puede pesar el correo o cada archivo, ese es el número que manda. Si no lo dice, apunta a menos de 10 MB en total: casi todos los buzones lo aceptan.' },
+        ],
+      },
+      {
+        h2: 'Paso 1: mira cuánto pesa todo',
+        body: [
+          'Antes de adjuntar, revisa el peso de cada archivo: en el celular aparece en los detalles del archivo y en el computador, en la carpeta. Súmalos. Si ya estás por debajo del límite y aun así rebota, puede ser otra cosa, como un archivo con contraseña o un tipo de archivo que el buzón bloquea.',
+        ],
+      },
+      {
+        h2: 'Paso 2: reduce el peso',
+        body: [
+          'Los PDF escaneados suelen ser los más pesados. Pásalos por [Comprimir PDF](/comprimir-pdf): elige el nivel y revisa que el texto se siga leyendo bien. Si mandas fotos sueltas, redúcelas con [Comprimir imagen](/comprimir-imagen); una foto del celular puede pesar más de 3 MB y casi nunca necesita tanto.',
+          { tip: 'No sirve meter los archivos en un ZIP para que pesen menos: los PDF y las fotos ya vienen comprimidos y casi no bajan. El ZIP sirve para ordenar muchos archivos en uno, no para reducir el peso.' },
+        ],
+      },
+      {
+        h2: 'Paso 3: únelos en un solo PDF',
+        body: [
+          'Si el trámite lo permite, junta todo en un solo archivo con [Unir PDF](/unir-pdf), en el orden que pide la entidad. Es más fácil de revisar para quien lo recibe y evitas que se pierda un adjunto. Después vuelve a mirar el peso: si pasó del límite, comprímelo otra vez.',
+        ],
+      },
+      {
+        h2: 'Paso 4: si aun así pesa demasiado',
+        body: [
+          'Divide el envío en dos o tres correos y numéralos en el asunto, por ejemplo "Documentos (1 de 2)". Otra opción es compartir un enlace de tu nube, pero muchas entidades no lo aceptan: úsalo solo si el trámite lo permite.',
+        ],
+      },
+      {
+        h2: 'Tus documentos no se suben',
+        body: [
+          'Comprimir y unir se hace en tu navegador: tus archivos no se suben a ningún servidor y DocuSmart no los ve ni los guarda. Solo salen de tu equipo cuando tú los envías.',
+        ],
+      },
+    ],
+    steps: [
+      { name: 'Mira el peso', text: 'Suma el peso de todos los adjuntos y compáralo con el límite del correo o del trámite.' },
+      { name: 'Comprime', text: 'Reduce los PDF con Comprimir PDF y las fotos con Comprimir imagen.' },
+      { name: 'Une', text: 'Junta todo en un solo PDF con Unir PDF, en el orden que pide la entidad.' },
+      { name: 'Envía o divide', text: 'Si sigue pesando demasiado, mándalo en varios correos numerados.' },
+    ],
+    faq: [
+      ['¿Cuánto puede pesar un correo?', 'En Gmail, 25 MB; en Outlook, unos 20 MB, contando todos los adjuntos. El buzón de la entidad puede aceptar menos.'],
+      ['¿Comprimir el PDF le quita calidad?', 'Un poco, según el nivel que elijas. Revisa el resultado antes de enviarlo: si el texto se lee bien, sirve.'],
+      ['¿Mis documentos se suben a internet?', 'No. Se procesan en tu navegador y no salen de tu equipo hasta que los envías.'],
+    ],
+  },
 ]

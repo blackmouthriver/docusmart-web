@@ -91,6 +91,17 @@ export const GUIDE_IMAGES = {
       },
     },
   ],
+  // Guía del correo (W-176), solo en español: el PDF unido, en el paso 3.
+  'enviar-documentos-por-correo-sin-que-reboten': [
+    {
+      section: 3,
+      after: 0,
+      shot: 'unir-pdf/resultado',
+      alt: {
+        es: 'Resultado de Unir PDF: a la izquierda los tres PDF elegidos y a la derecha el PDF unido de 6 páginas, con el nombre del archivo y el botón Descargar.',
+      },
+    },
+  ],
   'reducir-tamano-pdf': [
     {
       section: 2,

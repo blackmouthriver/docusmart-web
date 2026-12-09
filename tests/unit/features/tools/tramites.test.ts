@@ -39,6 +39,9 @@ describe('página de trámites', () => {
   it('enlaza la guía de cuenta de cobro que ya existía', () => {
     expect(page).toContain('href="/guias/hacer-una-cuenta-de-cobro" data-track="tramites_guide"')
   })
+  it('enlaza la guía del correo', () => {
+    expect(page).toContain('href="/guias/enviar-documentos-por-correo-sin-que-reboten" data-track="tramites_guide"')
+  })
   it('está en el sitemap', () => {
     expect(readFileSync('public/sitemap.xml', 'utf8')).toContain('<loc>https://docusmart.online/tramites</loc>')
   })
