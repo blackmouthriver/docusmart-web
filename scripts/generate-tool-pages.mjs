@@ -1214,6 +1214,13 @@ function tramitesPage(landing) {
       return `          <li class="reveal"><a href="${pagePath(page, ES)}" data-track="tramites_task"><span class="wt-ico">${svg(toolIcon(page.tool), 'wt-svg')}</span><span class="wt-text"><b>${esc(task.name)}</b><span>${esc(task.text)}</span></span></a></li>`
     })
     .join('\n')
+  const guideLinks = t.guides
+    .map((g) => {
+      const guide = guides.find((x) => x.slug === g.slug)
+      if (!guide) throw new Error(`tools/tramites.mjs: guía desconocida ${g.slug}`)
+      return `      <p class="tr-guide reveal"><a href="${guidePath(guide, 'es')}" data-track="tramites_guide">${esc(g.label)} <span aria-hidden="true">→</span></a></p>\n`
+    })
+    .join('')
   const tasks = `  <!-- ── Tareas de trámite ── -->
   <section class="section" id="tramites">
     <div class="wrap">
@@ -1227,7 +1234,7 @@ function tramitesPage(landing) {
 ${cards}
       </ul>
       <div class="wt-more reveal"><a class="btn btn-primary" href="${hubPath(ES)}">${esc(t.allTools)} <span aria-hidden="true">→</span></a></div>
-    </div>
+${guideLinks}    </div>
   </section>
 
 `

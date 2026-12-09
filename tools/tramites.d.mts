@@ -11,6 +11,7 @@ export declare const TRAMITES: {
   tasksTitle: string
   tasks: Array<{ slug: string; name: string; text: string }>
   allTools: string
+  guides: Array<{ slug: string; label: string }>
   toolsEyebrow: string
   footLink: string
 }

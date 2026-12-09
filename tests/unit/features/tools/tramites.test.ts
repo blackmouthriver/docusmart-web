@@ -28,6 +28,10 @@ describe('página de trámites', () => {
     expect(home).toContain('<a href="/tramites" data-track="tramites_footer">Trámites</a>')
     expect(readFileSync('site/en/index.html', 'utf8')).not.toContain('/tramites')
   })
+  it('enlaza la guía de SECOP II, que existe solo en español', () => {
+    expect(page).toContain('href="/guias/preparar-un-pdf-para-secop-ii" data-track="tramites_guide"')
+    expect(readFileSync('site/guias/preparar-un-pdf-para-secop-ii.html', 'utf8')).toContain('Cómo preparar un PDF para cargarlo en SECOP II')
+  })
   it('está en el sitemap', () => {
     expect(readFileSync('public/sitemap.xml', 'utf8')).toContain('<loc>https://docusmart.online/tramites</loc>')
   })

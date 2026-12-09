@@ -29414,6 +29414,14 @@
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
+  <url>
+    <loc>https://docusmart.online/guias/preparar-un-pdf-para-secop-ii</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://docusmart.online/guias/preparar-un-pdf-para-secop-ii"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://docusmart.online/guias/preparar-un-pdf-para-secop-ii"/>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
   <url><loc>https://docusmart.online/app/</loc><lastmod>2026-11-20</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url>
     <loc>https://docusmart.online/privacidad</loc>

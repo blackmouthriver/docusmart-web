@@ -6,6 +6,7 @@ import { TOOL_GUIDES_3 } from './guides-herramientas-3.mjs'
 import { TOOL_GUIDES_4 } from './guides-herramientas-4.mjs'
 import { TOOL_GUIDES_5 } from './guides-herramientas-5.mjs'
 import { TOOL_GUIDES_6 } from './guides-herramientas-6.mjs'
+import { TRAMITE_GUIDES } from './guides-tramites.mjs'
 
 const UPDATED = '2026-11-25'
 
@@ -535,3 +536,5 @@ TOOL_GUIDES.push(...TOOL_GUIDES_3)
 TOOL_GUIDES.push(...TOOL_GUIDES_4)
 TOOL_GUIDES.push(...TOOL_GUIDES_5)
 TOOL_GUIDES.push(...TOOL_GUIDES_6)
+// Guías de trámites (W-176), solo en español.
+TOOL_GUIDES.push(...TRAMITE_GUIDES)

@@ -24,6 +24,8 @@ export const TRAMITES = {
     { slug: 'firmar-pdf', name: 'Firmar PDF', text: 'Dibuja tu firma o sube una foto de ella, sin imprimir ni escanear.' },
   ],
   allTools: 'Todas las herramientas',
+  // Guías de trámites enlazadas debajo de las tareas.
+  guides: [{ slug: 'preparar-un-pdf-para-secop-ii', label: 'Guía: cómo preparar un PDF para SECOP II' }],
   toolsEyebrow: 'Y además',
   footLink: 'Trámites',
 }
