@@ -102,6 +102,17 @@ export const GUIDE_IMAGES = {
       },
     },
   ],
+  // Guía del arriendo (W-176), solo en español: la marca de agua, en el paso 3.
+  'documentos-para-arriendo-en-un-solo-pdf': [
+    {
+      section: 3,
+      after: 0,
+      shot: 'marca-de-agua-pdf/resultado',
+      alt: {
+        es: 'Antes y después de la marca de agua: la página con la palabra CONFIDENCIAL en diagonal, en azul claro, sobre el texto.',
+      },
+    },
+  ],
   'reducir-tamano-pdf': [
     {
       section: 2,

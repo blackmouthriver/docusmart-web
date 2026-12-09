@@ -30,6 +30,7 @@ export const TRAMITES = {
     { slug: 'cedula-por-ambas-caras-en-una-hoja', label: 'Guía: cómo poner la cédula por ambas caras en una sola hoja' },
     { slug: 'hacer-una-cuenta-de-cobro', label: 'Guía: cómo hacer una cuenta de cobro en PDF' },
     { slug: 'enviar-documentos-por-correo-sin-que-reboten', label: 'Guía: cómo enviar los documentos de un trámite por correo sin que reboten' },
+    { slug: 'documentos-para-arriendo-en-un-solo-pdf', label: 'Guía: cómo armar en un solo PDF los documentos para un arriendo o un crédito' },
   ],
   toolsEyebrow: 'Y además',
   footLink: 'Trámites',

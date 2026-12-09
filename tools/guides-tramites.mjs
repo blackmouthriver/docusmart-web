@@ -190,4 +190,67 @@ export const TRAMITE_GUIDES = [
       ['¿Mis documentos se suben a internet?', 'No. Se procesan en tu navegador y no salen de tu equipo hasta que los envías.'],
     ],
   },
+  {
+    slug: 'documentos-para-arriendo-en-un-solo-pdf',
+    updated: UPDATED,
+    title: 'Documentos para arriendo en un solo PDF | DocuSmart',
+    description:
+      'Arma en un solo PDF los papeles que piden para arrendar o pedir un crédito: cédula, certificados y extractos, con marca de agua y liviano para enviar. Gratis.',
+    h1: 'Cómo armar en un solo PDF los documentos para un arriendo o un crédito',
+    lead: 'Para arrendar un apartamento o pedir un crédito te piden varios papeles: la cédula, un certificado laboral, extractos, desprendibles de pago. Si los mandas sueltos y pesados, es fácil que falte uno o que el correo rebote. Así los juntas en un solo PDF ordenado, sin subirlos a ningún lado.',
+    minutes: 4,
+    icon: 'merge',
+    tools: ['escanear-documento', 'unir-pdf', 'marca-de-agua-pdf'],
+    sections: [
+      {
+        h2: 'Qué suelen pedir',
+        body: [
+          'Cada inmobiliaria, banco o cooperativa tiene su propia lista, pero casi siempre aparecen la cédula por ambas caras, un certificado laboral o de ingresos, los últimos extractos bancarios o desprendibles de pago y, a veces, los datos de un codeudor. Revisa la lista que te dieron y anota el orden en que la piden.',
+          { tip: 'Si te piden los documentos del codeudor, ármalos en un PDF aparte con su nombre: así es más fácil de revisar.' },
+        ],
+      },
+      {
+        h2: 'Paso 1: reúne y escanea lo que está en papel',
+        body: [
+          'Los certificados y extractos que descargaste ya están en PDF. Lo que tengas en papel, escanéalo con [Escanear documento](/escanear-documento). Para la cédula, sigue la guía [Cómo poner la cédula por ambas caras en una sola hoja](/guias/cedula-por-ambas-caras-en-una-hoja): queda a tamaño real, como la piden casi siempre.',
+        ],
+      },
+      {
+        h2: 'Paso 2: únelos en el orden que piden',
+        body: [
+          'Abre [Unir PDF](/unir-pdf), agrega todos los archivos y ordénalos con las flechas según la lista. Así quien revisa encuentra cada papel sin buscar y no se pierde ningún adjunto. Ponle al archivo un nombre claro, por ejemplo "Documentos arriendo - tu nombre.pdf", para que no se confunda con los de otras personas.',
+        ],
+      },
+      {
+        h2: 'Paso 3: ponle una marca de agua',
+        body: [
+          'Tus documentos tienen datos que alguien podría usar para otra cosa. Con [Poner marca de agua](/marca-de-agua-pdf) agrega un texto como **"Solo para estudio de arriendo — diciembre 2026"**: el documento se sigue leyendo bien, pero es más difícil reutilizarlo en otro trámite.',
+          { tip: 'Pon el nombre de la inmobiliaria o del banco en la marca. Si alguien reenvía el archivo, se sabe para qué era.' },
+        ],
+      },
+      {
+        h2: 'Paso 4: revisa el peso y envíalo',
+        body: [
+          'Si el PDF unido pesa mucho, pásalo por [Comprimir PDF](/comprimir-pdf) y revisa que se siga leyendo. Si lo vas a mandar por correo, la guía [Cómo enviar los documentos de un trámite por correo sin que reboten](/guias/enviar-documentos-por-correo-sin-que-reboten) explica los límites y qué hacer si aun así pesa demasiado.',
+        ],
+      },
+      {
+        h2: 'Tus papeles no se suben',
+        body: [
+          'Escanear, unir, poner la marca de agua y comprimir se hace en tu navegador: tus documentos no se suben a ningún servidor y DocuSmart no los ve ni los guarda.',
+        ],
+      },
+    ],
+    steps: [
+      { name: 'Reúne los papeles', text: 'Junta los PDF que descargaste y escanea los que tengas en papel.' },
+      { name: 'Únelos en orden', text: 'Con Unir PDF, ponlos en el orden de la lista que te dieron.' },
+      { name: 'Marca de agua', text: 'Agrega un texto que diga para qué es el documento.' },
+      { name: 'Revisa el peso', text: 'Comprime si hace falta y envíalo.' },
+    ],
+    faq: [
+      ['¿Qué documentos piden para arrendar?', 'Depende de quién arrienda, pero lo usual es la cédula, un certificado laboral o de ingresos y extractos o desprendibles recientes. Pide siempre la lista exacta.'],
+      ['¿Por qué ponerle marca de agua?', 'Porque el documento lleva datos personales: con una marca que diga para qué es, cuesta más usarlo en otro trámite.'],
+      ['¿Mis documentos se suben a internet?', 'No. Todo se procesa en tu navegador y no sale de tu equipo hasta que lo envías.'],
+    ],
+  },
 ]
