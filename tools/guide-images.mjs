@@ -135,6 +135,17 @@ export const GUIDE_IMAGES = {
       },
     },
   ],
+  // Guía de los certificados para la declaración de renta (W-129), solo en español: Descomprimir archivos, en el paso 1.
+  'certificados-para-la-declaracion-de-renta-en-un-pdf': [
+    {
+      section: 1,
+      after: 0,
+      shot: 'descomprimir-archivos/contenido',
+      alt: {
+        es: 'Descomprimir archivos con documentos.zip abierto: 5 de 5 archivos elegidos, entre ellos una carpeta de fotos y dos PDF, los botones Todos y Ninguno, y el botón Extraer archivos.',
+      },
+    },
+  ],
   'reducir-tamano-pdf': [
     {
       section: 2,

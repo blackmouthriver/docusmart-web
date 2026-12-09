@@ -379,4 +379,67 @@ export const TRAMITE_GUIDES = [
       ['¿Mis documentos se suben a internet?', 'No. Todo se procesa en tu navegador y no sale de tu equipo hasta que lo cargas en la convocatoria.'],
     ],
   },
+  {
+    slug: 'certificados-para-la-declaracion-de-renta-en-un-pdf',
+    updated: UPDATED,
+    title: 'Certificados para la declaración de renta en PDF | DocuSmart',
+    description:
+      'Reúne en un solo PDF los certificados de ingresos y retenciones, los bancarios y tus facturas electrónicas para hacer la declaración de renta o enviarlos al contador. Gratis.',
+    h1: 'Cómo reunir los certificados para la declaración de renta en un solo PDF',
+    lead: 'Para hacer la declaración de renta, tú o tu contador necesitan los certificados del año: el de ingresos y retenciones, los de los bancos y, muchas veces, facturas y otros soportes. Llegan por correo, se descargan de varias páginas y algunos están en papel. Así los juntas en un archivo ordenado, liviano y protegido.',
+    minutes: 4,
+    icon: 'merge',
+    tools: ['unir-pdf', 'descomprimir-archivos', 'proteger-pdf'],
+    sections: [
+      {
+        h2: 'Qué certificados suelen pedirse',
+        body: [
+          'Los más comunes son el certificado de ingresos y retenciones que entrega tu empleador, los certificados de los bancos con los saldos y los rendimientos del año, y los de los aportes a pensión voluntaria o a las cuentas AFC si los tienes. También pueden servir las facturas de gastos médicos o de intereses de vivienda. Cada caso es distinto: si tienes dudas sobre qué te sirve, pregúntale a tu contador o revisa la información oficial de la DIAN.',
+          { tip: 'Empieza a pedirlos con tiempo: algunos bancos y empresas tardan unos días en entregarlos.' },
+        ],
+      },
+      {
+        h2: 'Paso 1: abre las facturas que llegan en ZIP',
+        body: [
+          'Las facturas electrónicas suelen llegar por correo en un archivo ZIP que trae el PDF y un archivo XML. Con [Descomprimir archivos](/descomprimir-archivos) lo abres en el navegador y sacas el PDF. Guarda también el XML por si te lo piden.',
+        ],
+      },
+      {
+        h2: 'Paso 2: escanea lo que está en papel',
+        body: [
+          'Si algún certificado te lo entregaron impreso, tómale la foto con [Escanear documento](/escanear-documento). El filtro **Documento** deja el papel blanco y los valores legibles.',
+        ],
+      },
+      {
+        h2: 'Paso 3: únelos en un solo PDF',
+        body: [
+          'Con [Unir PDF](/unir-pdf) junta todos los certificados en el orden que prefieras, por ejemplo primero el de ingresos y retenciones, luego los bancarios y al final las facturas. Así tu contador lo revisa de una sola vez. Si el archivo quedó pesado para el correo, redúcelo con [Comprimir PDF](/comprimir-pdf).',
+          { tip: 'Ponle un nombre claro, por ejemplo "Certificados renta 2026 - tu nombre.pdf".' },
+        ],
+      },
+      {
+        h2: 'Paso 4: protégelo con contraseña antes de enviarlo',
+        body: [
+          'Estos documentos tienen tu número de identificación, tus ingresos y tus cuentas. Con [Proteger PDF](/proteger-pdf) le pones una contraseña y se la das a tu contador por otro medio, por ejemplo por llamada, no en el mismo correo. Guarda también una copia del PDF y de los archivos originales en una carpeta de tu equipo: si la DIAN o tu contador te piden un soporte más adelante, lo tendrás a la mano sin volver a pedirlo al banco o a la empresa.',
+        ],
+      },
+      {
+        h2: 'Tus documentos no se suben',
+        body: [
+          'Descomprimir, escanear, unir, comprimir y proteger se hace en tu navegador: tus certificados no se suben a ningún servidor y DocuSmart no los ve ni los guarda.',
+        ],
+      },
+    ],
+    steps: [
+      { name: 'Abre los ZIP', text: 'Saca el PDF de las facturas electrónicas.' },
+      { name: 'Escanea', text: 'Toma la foto de los certificados en papel.' },
+      { name: 'Une', text: 'Junta todo en un solo PDF, en orden.' },
+      { name: 'Protege', text: 'Ponle contraseña antes de enviarlo.' },
+    ],
+    faq: [
+      ['¿DocuSmart hace la declaración de renta?', 'No. DocuSmart te ayuda a reunir y ordenar los documentos; la declaración la haces tú en los servicios de la DIAN o con tu contador.'],
+      ['¿Qué hago con el archivo XML de la factura?', 'Guárdalo junto al PDF. El PDF es para leerla; el XML es la factura electrónica en sí y a veces te lo pueden pedir.'],
+      ['¿Mis certificados se suben a internet?', 'No. Todo se procesa en tu navegador y no sale de tu equipo hasta que tú lo envías.'],
+    ],
+  },
 ]
