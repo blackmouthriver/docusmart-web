@@ -36,6 +36,9 @@ describe('página de trámites', () => {
     expect(page).toContain('href="/guias/cedula-por-ambas-caras-en-una-hoja" data-track="tramites_guide"')
     expect(readFileSync('site/guias/cedula-por-ambas-caras-en-una-hoja.html', 'utf8')).toContain('Cómo poner la cédula por ambas caras en una sola hoja')
   })
+  it('enlaza la guía de cuenta de cobro que ya existía', () => {
+    expect(page).toContain('href="/guias/hacer-una-cuenta-de-cobro" data-track="tramites_guide"')
+  })
   it('está en el sitemap', () => {
     expect(readFileSync('public/sitemap.xml', 'utf8')).toContain('<loc>https://docusmart.online/tramites</loc>')
   })
