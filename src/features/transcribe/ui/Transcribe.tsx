@@ -172,7 +172,7 @@ export function TranscribeTool() {
       if (name === 'TranscribeCanceled') return
       const reason = e instanceof Error && 'reason' in e ? String((e as { reason: string }).reason) : ''
       const network = /HTTP|fetch|incompleto/i.test(e instanceof Error ? e.message : '')
-      setError(tr(reason === 'too-long' ? 'stt.err.tooLong' : reason === 'no-audio' ? 'stt.err.noAudio' : reason === 'unsupported' ? 'stt.err.unsupported' : network && step === 'speakers' ? 'stt.err.speakers' : network ? 'stt.err.model' : 'stt.err.failed'))
+      setError(tr(reason === 'too-long' ? 'stt.err.tooLong' : reason === 'no-audio' ? 'stt.err.noAudio' : reason === 'unsupported' ? 'stt.err.unsupported' : network && step === 'speakers' ? 'stt.err.speakers' : network && precise ? 'stt.err.preciseModel' : network ? 'stt.err.model' : 'stt.err.failed'))
       track('app_error', { error_context: 'transcribe', error_message: name || 'error' })
     } finally {
       abort.current = null

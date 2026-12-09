@@ -2507,6 +2507,7 @@ const pt: Messages = {
   'stt.err.noAudio': "Este arquivo não tem som.",
   'stt.err.unsupported': "Não foi possível ler este arquivo, ou o seu navegador não é compatível com o formato dele.",
   'stt.err.model': "Não foi possível baixar o modelo de reconhecimento de voz. Verifique sua conexão e tente novamente.",
+  'stt.err.preciseModel': "Não foi possível baixar o modelo de “Mais precisa”. Verifique sua conexão e tente de novo, ou desmarque “Mais precisa” para usar o modelo de sempre.",
   'stt.err.failed': "Não foi possível transcrever o áudio. Tente com outro arquivo ou outro navegador.",
   'stt.err.mic': "Não foi possível usar o microfone. Verifique a permissão no seu navegador.",
   'file.dictation': "ditado",

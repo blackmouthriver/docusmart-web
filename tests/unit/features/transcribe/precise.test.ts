@@ -53,3 +53,14 @@ describe('descarga solo desde Cloudflare', () => {
     expect(fetchImpl.mock.calls[0][0]).toBe(MODELS_ORIGIN + '/models/whisper-small/encoder.v1.part0.bin')
   })
 })
+
+describe('aviso si falla la descarga de «Más precisa»', () => {
+  it('existe en los 12 idiomas y nombra la opción como se ve en pantalla', async () => {
+    for (const l of ['es', 'en', 'pt', 'fr', 'it', 'de', 'ca', 'eu', 'ru', 'ja', 'ko', 'zh']) {
+      const mod = await import(`../../../../src/shared/i18n/messages/${l}.ts`)
+      const msgs = (mod.default ?? Object.values(mod).find((v) => v && typeof v === 'object' && 'stt.precise' in (v as object))) as Record<string, string>
+      const name = msgs['stt.precise'].split(/ ?[（(]/)[0]
+      expect(msgs['stt.err.preciseModel'], l).toContain(name)
+    }
+  })
+})
