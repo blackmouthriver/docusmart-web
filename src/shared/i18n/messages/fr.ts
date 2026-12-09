@@ -213,6 +213,7 @@ const fr: Messages = {
   'err.invalidPdf': "Le fichier ne semble pas être un PDF valide.",
   'err.tooBig': "Ce fichier est trop volumineux pour être ouvert dans le navigateur, ou il est endommagé.",
   'err.memory': "Le navigateur manque de mémoire. Fermez d'autres onglets ou essayez un fichier plus petit.",
+  'err.tooBigDevice': "Ce fichier dépasse {max}, le maximum qu’un iPhone peut traiter sans que l’app se ferme. Essayez un fichier plus petit ou utilisez docusmart.online sur un ordinateur.",
   'err.tooManyPixels': "L'image a trop de pixels pour être ouverte dans le navigateur (le maximum est d'environ 268 mégapixels).",
   'files.bigWarning': "{name} pèse {size} : cela peut prendre du temps et, sur un téléphone, fermer l'onglet.",
   'err.emptyFile': "Le fichier est vide (0 octet). Vérifiez qu'il a bien été téléchargé ou enregistré en entier.",

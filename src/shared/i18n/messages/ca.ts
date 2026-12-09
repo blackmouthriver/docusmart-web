@@ -213,6 +213,7 @@ const ca: Messages = {
   'err.invalidPdf': "El fitxer no sembla un PDF vàlid.",
   'err.tooBig': "Aquest fitxer és massa gran per obrir-lo al navegador, o està malmès.",
   'err.memory': "El navegador s'ha quedat sense memòria. Tanca altres pestanyes o prova amb un fitxer més petit.",
+  'err.tooBigDevice': "Aquest fitxer pesa més de {max}, el màxim que l’iPhone pot processar sense que l’app es tanqui. Prova amb un fitxer més petit o fes servir docusmart.online en un ordinador.",
   'err.tooManyPixels': "La imatge té massa píxels per obrir-la al navegador (el màxim és d'uns 268 megapíxels).",
   'files.bigWarning': "{name} pesa {size}: pot trigar força i, en un mòbil, tancar la pestanya.",
   'err.emptyFile': "El fitxer és buit (0 bytes). Comprova que s'hagi baixat o desat sencer.",

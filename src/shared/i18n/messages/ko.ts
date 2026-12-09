@@ -213,6 +213,7 @@ const ko: Messages = {
   'err.invalidPdf': "올바른 PDF 파일이 아닌 것 같습니다.",
   'err.tooBig': "이 파일은 브라우저에서 열기에 너무 크거나 손상되었습니다.",
   'err.memory': "브라우저의 메모리가 부족합니다. 다른 탭을 닫거나 더 작은 파일로 시도해 보세요.",
+  'err.tooBigDevice': "이 파일은 {max}를 넘습니다. 앱이 닫히지 않고 iPhone에서 처리할 수 있는 최대 크기입니다. 더 작은 파일을 사용하거나 컴퓨터에서 docusmart.online을 이용하세요.",
   'err.tooManyPixels': "이미지의 픽셀이 너무 많아 브라우저에서 열 수 없습니다(최대 약 2억 6,800만 픽셀).",
   'files.bigWarning': "{name}의 크기는 {size}입니다. 시간이 오래 걸릴 수 있으며, 휴대폰에서는 탭이 닫힐 수 있습니다.",
   'err.emptyFile': "파일이 비어 있습니다(0바이트). 완전히 내려받았거나 저장했는지 확인하세요.",

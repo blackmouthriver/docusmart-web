@@ -11,6 +11,7 @@
  * Cada operación usa una instancia nueva del módulo (un programa de
  * Emscripten no puede ejecutar `main` dos veces); el .wasm queda en caché.
  */
+import { deviceLimit } from '../../../shared/platform/native/deviceLimits'
 import { unzipSync } from 'fflate'
 import { tr } from '../../../shared/i18n/translate'
 
@@ -241,6 +242,9 @@ export async function listArchive(name: string, data: Uint8Array, password = '',
 export const MAX_EXTRACT_BYTES = 1536 * 1024 * 1024
 export const MAX_EXTRACT_FILES = 20_000
 
+/** El tope de bytes descomprimidos de este dispositivo: más bajo en la app de iPhone (W-149.10). */
+export const maxExtractBytes = (): number => deviceLimit('extractBytes') ?? MAX_EXTRACT_BYTES
+
 export class ArchiveTooBigError extends ArchiveError {
   constructor(
     readonly bytes: number,
@@ -252,7 +256,7 @@ export class ArchiveTooBigError extends ArchiveError {
 }
 
 /** Falla si lo listado (tamaños declarados) no entra en los topes. */
-export function checkExtractLimits(entries: readonly Pick<ArchiveEntry, 'size' | 'isDir'>[], maxBytes = MAX_EXTRACT_BYTES, maxFiles = MAX_EXTRACT_FILES) {
+export function checkExtractLimits(entries: readonly Pick<ArchiveEntry, 'size' | 'isDir'>[], maxBytes = maxExtractBytes(), maxFiles = MAX_EXTRACT_FILES) {
   const files = entries.filter((e) => !e.isDir)
   const bytes = files.reduce((t, e) => t + (Number.isFinite(e.size) && e.size > 0 ? e.size : 0), 0)
   if (bytes > maxBytes || files.length > maxFiles) throw new ArchiveTooBigError(bytes, files.length)
@@ -261,21 +265,21 @@ export function checkExtractLimits(entries: readonly Pick<ArchiveEntry, 'size' |
 /** Una carpeta vacía va como una entrada con "/" al final y sin datos (W-146.10). */
 export const isFolderEntry = (f: ArchiveInput) => f.path.endsWith('/') && f.data.length === 0
 
-function collect(fs: SevenZipFS, dir: string, prefix = '', acc = { bytes: 0, files: 0 }): ArchiveInput[] {
+function collect(fs: SevenZipFS, dir: string, prefix = '', acc = { bytes: 0, files: 0 }, maxBytes = maxExtractBytes()): ArchiveInput[] {
   const out: ArchiveInput[] = []
   for (const name of fs.readdir(dir)) {
     if (name === '.' || name === '..') continue
     const full = `${dir}/${name}`
     const rel = prefix ? `${prefix}/${name}` : name
     if (fs.isDir(fs.stat(full).mode)) {
-      const inside = collect(fs, full, rel, acc)
+      const inside = collect(fs, full, rel, acc, maxBytes)
       out.push(...(inside.length ? inside : [{ path: rel + '/', data: new Uint8Array() }]))
     }
     else {
       const data = fs.readFile(full)
       acc.bytes += data.length
       acc.files++
-      if (acc.bytes > MAX_EXTRACT_BYTES || acc.files > MAX_EXTRACT_FILES) throw new ArchiveTooBigError(acc.bytes, acc.files)
+      if (acc.bytes > maxBytes || acc.files > MAX_EXTRACT_FILES) throw new ArchiveTooBigError(acc.bytes, acc.files)
       out.push({ path: rel, data })
     }
   }

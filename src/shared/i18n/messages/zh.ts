@@ -213,6 +213,7 @@ const zh: Messages = {
   'err.invalidPdf': "该文件似乎不是有效的 PDF。",
   'err.tooBig': "此文件太大，无法在浏览器中打开，或者文件已损坏。",
   'err.memory': "浏览器内存不足。请关闭其他标签页，或换一个较小的文件。",
+  'err.tooBigDevice': "此文件超过 {max}，这是 iPhone 在不关闭应用的情况下能处理的上限。请换一个更小的文件，或在电脑上使用 docusmart.online。",
   'err.tooManyPixels': "图片像素过多，无法在浏览器中打开（上限约为 2.68 亿像素）。",
   'files.bigWarning': "{name} 大小为 {size}：处理可能需要较长时间，在手机上可能会关闭标签页。",
   'err.emptyFile': "文件是空的（0 字节）。请检查它是否已完整下载或保存。",
