@@ -1020,6 +1020,8 @@ const en: Messages = {
   'scan.pendingOne': "One page is unfinished: tap it and press \"Done\" to include it.",
   'scan.pendingMany': "{n} pages are unfinished: tap them and press \"Done\" to include them.",
   'scan.searchable': "Make the PDF searchable: recognizes the text (OCR) so you can select and search it",
+  'scan.idCard': "Both sides on a single sheet, at actual size (ID card)",
+  'scan.idCardNote': "Put the front side first. They go one below the other, at card size (85.6 × 54 mm), ready to print.",
   'scan.ocrHint': "Recognizing the text… the first time, the language is downloaded.",
   'scan.imagesZip': "Images (ZIP)",
   'scan.imageJpg': "JPG image",

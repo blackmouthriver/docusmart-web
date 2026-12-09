@@ -1020,6 +1020,8 @@ const pt: Messages = {
   'scan.pendingOne': "Uma página está pendente: toque nela e em \"Pronto\" para incluí-la.",
   'scan.pendingMany': "{n} páginas estão pendentes: toque nelas e em \"Pronto\" para incluí-las.",
   'scan.searchable': "Tornar o PDF pesquisável: reconhece o texto (OCR) para você poder selecioná-lo e pesquisá-lo",
+  'scan.idCard': "Os dois lados em uma única folha, em tamanho real (documento de identidade)",
+  'scan.idCardNote': "Coloque primeiro a frente. Ficam uma embaixo da outra, no tamanho do cartão (85,6 × 54 mm), prontas para imprimir.",
   'scan.ocrHint': "Reconhecendo o texto… na primeira vez o idioma é baixado.",
   'scan.imagesZip': "Imagens (ZIP)",
   'scan.imageJpg': "Imagem JPG",

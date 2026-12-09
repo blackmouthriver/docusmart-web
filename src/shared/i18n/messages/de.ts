@@ -1020,6 +1020,8 @@ const de: Messages = {
   'scan.pendingOne': "Eine Seite ist nicht fertig: Tippe sie an und dann auf „Fertig“, um sie aufzunehmen.",
   'scan.pendingMany': "{n} Seiten sind nicht fertig: Tippe sie an und dann auf „Fertig“, um sie aufzunehmen.",
   'scan.searchable': "PDF durchsuchbar machen: erkennt den Text (OCR), damit du ihn markieren und durchsuchen kannst",
+  'scan.idCard': "Beide Seiten auf einem Blatt, in Originalgröße (Ausweis)",
+  'scan.idCardNote': "Lege zuerst die Vorderseite an. Sie stehen untereinander, in Kartengröße (85,6 × 54 mm), bereit zum Drucken.",
   'scan.ocrHint': "Text wird erkannt… Beim ersten Mal wird die Sprache geladen.",
   'scan.imagesZip': "Bilder (ZIP)",
   'scan.imageJpg': "JPG-Bild",

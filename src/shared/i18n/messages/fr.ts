@@ -1020,6 +1020,8 @@ const fr: Messages = {
   'scan.pendingOne': "Une page reste à terminer : touchez-la et appuyez sur « Terminé » pour l'inclure.",
   'scan.pendingMany': "{n} pages restent à terminer : touchez-les et appuyez sur « Terminé » pour les inclure.",
   'scan.searchable': "Rendre le PDF consultable : reconnaît le texte (OCR) pour pouvoir le sélectionner et le rechercher",
+  'scan.idCard': "Les deux faces sur une seule feuille, en taille réelle (carte d’identité)",
+  'scan.idCardNote': "Mettez d’abord le recto. Elles se placent l’une sous l’autre, à la taille de la carte (85,6 × 54 mm), prêtes à imprimer.",
   'scan.ocrHint': "Reconnaissance du texte… la première fois, la langue est téléchargée.",
   'scan.imagesZip': "Images (ZIP)",
   'scan.imageJpg': "Image JPG",

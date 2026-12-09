@@ -1020,6 +1020,8 @@ const it: Messages = {
   'scan.pendingOne': "Una pagina è da finire: toccala e premi «Fatto» per includerla.",
   'scan.pendingMany': "{n} pagine sono da finire: toccale e premi «Fatto» per includerle.",
   'scan.searchable': "Rendi il PDF ricercabile: riconosce il testo (OCR) per poterlo selezionare e cercare",
+  'scan.idCard': "Entrambi i lati su un solo foglio, a grandezza reale (carta d’identità)",
+  'scan.idCardNote': "Metti prima il fronte. Si dispongono una sotto l’altra, alle dimensioni della tessera (85,6 × 54 mm), pronte da stampare.",
   'scan.ocrHint': "Riconoscimento del testo… la prima volta viene scaricata la lingua.",
   'scan.imagesZip': "Immagini (ZIP)",
   'scan.imageJpg': "Immagine JPG",

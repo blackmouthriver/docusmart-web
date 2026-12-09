@@ -29422,6 +29422,30 @@
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
+  <url>
+    <loc>https://docusmart.online/guias/cedula-por-ambas-caras-en-una-hoja</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://docusmart.online/guias/cedula-por-ambas-caras-en-una-hoja"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://docusmart.online/guias/cedula-por-ambas-caras-en-una-hoja"/>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://docusmart.online/guias/enviar-documentos-por-correo-sin-que-reboten</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://docusmart.online/guias/enviar-documentos-por-correo-sin-que-reboten"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://docusmart.online/guias/enviar-documentos-por-correo-sin-que-reboten"/>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://docusmart.online/guias/documentos-para-arriendo-en-un-solo-pdf</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://docusmart.online/guias/documentos-para-arriendo-en-un-solo-pdf"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://docusmart.online/guias/documentos-para-arriendo-en-un-solo-pdf"/>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
   <url><loc>https://docusmart.online/app/</loc><lastmod>2026-11-20</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url>
     <loc>https://docusmart.online/privacidad</loc>

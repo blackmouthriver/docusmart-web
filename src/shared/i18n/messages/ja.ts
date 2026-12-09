@@ -1020,6 +1020,8 @@ const ja: Messages = {
   'scan.pendingOne': "未完了のページが1枚あります。タップして「完了」を押すと含められます。",
   'scan.pendingMany': "未完了のページが{n}枚あります。タップして「完了」を押すと含められます。",
   'scan.searchable': "検索可能なPDFにする：文字を認識（OCR）して選択・検索できるようにします",
+  'scan.idCard': "両面を 1 枚の用紙に実物大で（身分証明書）",
+  'scan.idCardNote': "先に表面を入れてください。カードの大きさ（85.6 × 54 mm）で上下に並び、そのまま印刷できます。",
   'scan.ocrHint': "文字を認識中…初回は言語データをダウンロードします。",
   'scan.imagesZip': "画像（ZIP）",
   'scan.imageJpg': "JPG画像",
