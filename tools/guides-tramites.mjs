@@ -568,4 +568,66 @@ export const TRAMITE_GUIDES = [
       ['¿Mi incapacidad se sube a internet?', 'No. Todo se procesa en tu navegador y no sale de tu equipo hasta que tú la envías.'],
     ],
   },
+  {
+    slug: 'documentos-para-la-matricula-en-pdf',
+    updated: UPDATED,
+    title: 'Documentos para la matrícula en PDF | DocuSmart',
+    description:
+      'Escanea y organiza los documentos para matricularte o matricular a tus hijos en el colegio o la universidad: PDF legibles, livianos y con buen nombre. Gratis.',
+    h1: 'Cómo preparar en PDF los documentos para una matrícula escolar o universitaria',
+    lead: 'Cada año, colegios y universidades piden documentos para la matrícula: el documento de identidad, el certificado de notas o el diploma del grado anterior, el carné de vacunas o el de salud, y a veces el comprobante de pago. Cada vez más se cargan en una plataforma o se envían por correo. Así los dejas listos sin ir a una papelería.',
+    minutes: 4,
+    icon: 'images',
+    tools: ['escanear-documento', 'imagen-a-pdf', 'comprimir-pdf'],
+    sections: [
+      {
+        h2: 'Primero, la lista de la institución',
+        body: [
+          'Cada colegio y cada universidad pide cosas distintas, y a veces cambian de un año a otro. Antes de escanear, revisa la circular, el correo o la página de admisiones y anota qué documentos piden, en qué formato y si hay un peso máximo por archivo.',
+          { tip: 'Si matriculas a varios hijos, prepara una carpeta por cada uno para no mezclar los documentos.' },
+        ],
+      },
+      {
+        h2: 'Paso 1: escanea los documentos en papel',
+        body: [
+          'Con [Escanear documento](/escanear-documento) toma la foto de cada documento y ajusta las esquinas. El filtro **Documento** deja el papel blanco y el texto nítido. En los certificados de notas y en el carné de vacunas, revisa que se lean bien los nombres, las fechas y los sellos. Si un documento tiene varias hojas, escanéalas todas en el mismo PDF y en orden.',
+        ],
+      },
+      {
+        h2: 'Paso 2: convierte las fotos que ya tienes',
+        body: [
+          'Si ya tomaste fotos con el celular, conviértelas con [Imagen a PDF](/imagen-a-pdf). Puedes poner varias fotos en un solo PDF, por ejemplo las dos caras del documento de identidad. Para la cédula, sigue la guía [Cómo poner la cédula por ambas caras en una sola hoja](/guias/cedula-por-ambas-caras-en-una-hoja).',
+        ],
+      },
+      {
+        h2: 'Paso 3: revisa el peso y une si lo piden',
+        body: [
+          'Si un archivo pasa del límite de la plataforma, redúcelo con [Comprimir PDF](/comprimir-pdf) y ábrelo para confirmar que todo se sigue leyendo. Si piden un solo archivo con todo, júntalos con [Unir PDF](/unir-pdf) en el orden de la lista.',
+        ],
+      },
+      {
+        h2: 'Paso 4: ponles nombres claros',
+        body: [
+          'Con [Renombrar archivos](/renombrar-archivos) dales nombres como "Certificado de notas - nombre del estudiante.pdf". Así quien los recibe sabe de quién es cada uno, y tú no cargas uno en el lugar equivocado. Guarda también una copia de todo en una carpeta de tu equipo con el año, por ejemplo "Matrícula 2027": muchos de estos documentos se vuelven a pedir el año siguiente o al cambiar de institución, y así no tendrás que buscarlos ni escanearlos otra vez.',
+        ],
+      },
+      {
+        h2: 'Tus documentos no se suben',
+        body: [
+          'Escanear, convertir, comprimir y renombrar se hace en tu navegador: los documentos de tu familia no se suben a ningún servidor y DocuSmart no los ve ni los guarda.',
+        ],
+      },
+    ],
+    steps: [
+      { name: 'Escanea', text: 'Toma la foto de cada documento en papel.' },
+      { name: 'Convierte', text: 'Pasa a PDF las fotos que ya tienes.' },
+      { name: 'Ajusta', text: 'Comprime los que pesen mucho y únelos si así lo piden.' },
+      { name: 'Renombra', text: 'Ponle a cada archivo el nombre del documento y del estudiante.' },
+    ],
+    faq: [
+      ['¿Qué documentos necesito para la matrícula?', 'Los define cada colegio o universidad; revisa su circular o su página de admisiones. DocuSmart te ayuda a dejar los archivos listos.'],
+      ['¿Puedo usar las fotos del celular?', 'Sí. Conviértelas en PDF con Imagen a PDF y revisa que se lean bien antes de enviarlas.'],
+      ['¿Los documentos de mis hijos se suben a internet?', 'No. Todo se procesa en tu navegador y no sale de tu equipo hasta que tú los envías.'],
+    ],
+  },
 ]
