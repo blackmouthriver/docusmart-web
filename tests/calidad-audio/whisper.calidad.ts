@@ -52,7 +52,7 @@ it('calidad de Audio a texto', async () => {
   ort.env.wasm.numThreads = 1
   ort.env.logLevel = 'error'
   const opts = { executionProviders: ['wasm'], graphOptimizationLevel: 'all' as const }
-  const decoder = Buffer.concat([readFileSync(M + 'decoder.v1.part0.bin'), readFileSync(M + 'decoder.v1.part1.bin')])
+  const decoder = Buffer.concat([0, 1, 2].map((i) => readFileSync(M + `decoder.v2.part${i}.bin`)))
   const e: Engine = {
     ort: ort as never,
     encoder: await ort.InferenceSession.create(new Uint8Array(readFileSync(M + 'encoder.v1.bin')), opts),

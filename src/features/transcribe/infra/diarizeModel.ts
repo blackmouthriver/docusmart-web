@@ -18,7 +18,7 @@ export async function loadDiarize(onProgress: (fraction: number) => void): Promi
     files.map((f) =>
       fetchCached(cache, DIARIZE_MODEL.base + f.file, f.bytes, (n) => {
         loaded += n
-        onProgress(Math.min(1, loaded / DIARIZE_BYTES))
+        onProgress(Math.max(0, Math.min(1, loaded / DIARIZE_BYTES)))
       }),
     ),
   )
