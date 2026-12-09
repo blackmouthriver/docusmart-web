@@ -1,0 +1,63 @@
+name: Lo más usado
+
+# W-162: cada lunes lee de Google Analytics las herramientas más usadas de los últimos 30 días
+# (evento tool_done; solo la lista ordenada de ids, nunca cifras) y, si la lista cambió, abre un PR
+# a preproduccion con tools/top-tools.json y las páginas regeneradas. Nunca publica nada solo: el PR
+# pasa por la revisión y el paquete de producción de siempre.
+#
+# Necesita dos secretos del repositorio que crea el dueño (nunca se imprimen):
+#   GA_PROPERTY_ID  número de la propiedad de Analytics
+#   GA_SA_KEY       clave JSON de una cuenta de servicio con rol «Lector» en esa propiedad
+# Sin ellos, o con pocos datos, termina sin cambiar nada.
+on:
+  schedule:
+    - cron: '0 11 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: top-herramientas
+  cancel-in-progress: false
+
+jobs:
+  actualizar:
+    name: Actualizar la lista
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: preproduccion
+
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 24
+
+      - name: Leer Analytics
+        env:
+          GA_PROPERTY_ID: ${{ secrets.GA_PROPERTY_ID }}
+          GA_SA_KEY: ${{ secrets.GA_SA_KEY }}
+        run: node scripts/top-tools.mjs
+
+      - name: Abrir el PR si la lista cambió
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if git diff --quiet -- tools/top-tools.json; then
+            echo "Sin cambios."
+            exit 0
+          fi
+          node scripts/generate-tool-pages.mjs
+          branch="claude/top-herramientas-$(date +%Y-%m-%d)"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git switch -c "$branch"
+          git add -A tools/top-tools.json site public
+          git commit -m "Lo más usado: lista semanal de herramientas (W-162)"
+          git push origin "$branch"
+          gh pr create --base preproduccion --head "$branch" \
+            --title "Lo más usado: lista semanal (W-162)" \
+            --body "Lista actualizada desde Google Analytics (evento tool_done, últimos 30 días). Solo cambia el orden de las herramientas en /herramientas; no incluye cifras."

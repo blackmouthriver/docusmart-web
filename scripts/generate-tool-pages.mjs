@@ -21,6 +21,7 @@ import { PRIVACY_SOURCE, privacyFile, privacyPath, privacySegments } from '../to
 import { mapSegments } from '../tools/privacy/segments.mjs'
 import { INFO_PAGES, INFO_UPDATED, infoFile, infoIn, infoPath } from '../tools/info/index.mjs'
 import { TRAMITES, TRAMITES_FILE, TRAMITES_PATH } from '../tools/tramites.mjs'
+import { readTop, topPages } from '../tools/top-tools.mjs'
 import { ES, LANGS, LOCALES, filePath, homePath, hubFile, hubPath, localized, pagePath, toolCount } from '../tools/locales/index.mjs'
 
 const root = join(import.meta.dirname, '..')
@@ -380,6 +381,21 @@ function renderHub(loc) {
       itemListElement: CATEGORIES.flatMap((c) => toolsIn(c, loc).filter((t) => t.page.category === c.id)).map((t, i) => ({ '@type': 'ListItem', position: i + 1, name: t.l.h1, url: `${SITE}${pagePath(t.page, loc)}` })),
     },
   }
+  // «Lo más usado» (W-162): solo con una lista real de 10, nunca inventada.
+  const top = topPages(readTop(root).ids)
+  const topSection = top.length
+    ? `    <section class="th-cat th-top reveal" data-top aria-labelledby="h-top">
+      <div class="th-cat-head"><span class="th-cat-ico">${svg('chart', 'th-svg')}</span><div><p class="th-top-eyebrow">${esc(ui.hubTopEyebrow)}</p><h2 id="h-top">${esc(ui.hubTopTitle)}</h2></div></div>
+      <ol class="th-grid th-top-grid">
+${top.map((p, i) => {
+  const l = localized(p, loc)
+  return `        <li><a href="${pagePath(p, loc)}" data-track="hub_top"><span class="th-top-rank" aria-hidden="true">${i + 1}</span><span class="th-tool-ico">${svg(toolIcon(p.tool), 'th-svg')}</span><span class="th-tool-text"><b>${esc(l.h1)}</b><span>${esc(l.short)}</span></span></a></li>`
+}).join('\n')}
+      </ol>
+      <p class="th-top-note">${esc(ui.hubTopNote)}</p>
+    </section>
+`
+    : ''
   const sections = CATEGORIES.map((c) => {
     const items = toolsIn(c, loc)
     return `    <section class="th-cat reveal" id="cat-${c.id}" data-cat aria-labelledby="h-${c.id}">
@@ -458,7 +474,7 @@ ${CATEGORIES.map((c) => `          <a href="#cat-${c.id}" data-jump="${c.id}" ta
       </div>
     </nav>
     <div id="th-results" aria-live="polite">
-${sections}
+${topSection}${sections}
       <p class="th-empty" hidden>${esc(ui.hubEmpty)}</p>
     </div>
   </div>
