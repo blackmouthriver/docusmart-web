@@ -63,9 +63,12 @@ export async function fetchModelFile(
   onBytes: (n: number) => void,
   origin: string = activeModelsOrigin(),
   fetchImpl: typeof fetch = fetch,
+  /** Solo desde este origen, sin respaldo (el modelo de «Más precisa», W-158, no está en docusmart.online). */
+  onlyFrom?: string,
 ): Promise<Uint8Array> {
   let lastError: unknown = new Error('Sin direcciones')
-  for (const url of modelUrls(path, origin)) {
+  const urls = onlyFrom ? [onlyFrom.replace(/\/+$/, '') + path] : modelUrls(path, origin)
+  for (const url of urls) {
     let counted = 0
     try {
       const external = !url.startsWith('/')

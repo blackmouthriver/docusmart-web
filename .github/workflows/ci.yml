@@ -213,6 +213,20 @@ jobs:
         run: |
           mkdir -p "$RUNNER_TEMP/pages"
           cp -r public/models "$RUNNER_TEMP/pages/models"
+          # Whisper small (W-158): no está en el repositorio. Se baja fijado a una revisión, se comprueba su SHA-256 y se
+          # parte en trozos de 20 MiB (los mismos que declara WHISPER_SMALL_MODEL en src/features/transcribe/core/whisper.ts).
+          rev=36050c46d777d46dc4b5f43f6d90574fc38f8732
+          small="$RUNNER_TEMP/pages/models/whisper-small"
+          mkdir -p "$small" "$RUNNER_TEMP/hf"
+          while read -r name file sum; do
+            curl -sfL --retry 3 -o "$RUNNER_TEMP/hf/$file" "https://huggingface.co/onnx-community/whisper-small/resolve/$rev/onnx/$file"
+            echo "$sum  $RUNNER_TEMP/hf/$file" | sha256sum -c -
+            split -b 20971520 -d -a 1 --additional-suffix=.bin "$RUNNER_TEMP/hf/$file" "$small/$name.v1.part"
+          done <<'LIST'
+          encoder encoder_model_quantized.onnx a43a83f3c5361cd591cfa7c36f14b43cf7cb22f47a415cc14a8d557be800fa92
+          decoder decoder_model_merged_quantized.onnx ec07c3cbb64172c39791e26ee870a65ac22b458c36722bfe2776b3dbf741e0c9
+          LIST
+          ls -l "$small"
           big=$(find "$RUNNER_TEMP/pages" -type f -size +24M)
           if [ -n "$big" ]; then echo "::error::Cloudflare Pages no acepta archivos de más de 25 MiB: $big"; exit 1; fi
           cat > "$RUNNER_TEMP/pages/_headers" <<'EOF'

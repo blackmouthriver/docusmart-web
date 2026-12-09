@@ -2478,6 +2478,8 @@ const eu: Messages = {
   'stt.language': "Audioaren hizkuntza",
   'stt.auto': "Automatikoki hauteman",
   'stt.translate': "Ingelesera itzuli",
+  'stt.precise': "Zehatzagoa (hizketa azkarra edo lagunartekoa)",
+  'stt.preciseNote': "Eredu handiago bat erabiltzen du: lehen aldian {size} gehiago deskargatzen dira, eta transkripzioak 2 edo 3 aldiz gehiago irauten du. Gaztelaniaz argi hitz eginez gero, emaitza ia berdina da.",
   'stt.speakers': "Nor ari den hizketan bereizi",
   'stt.speakersCount': "Zenbat pertsona ari diren hizketan",
   'stt.speakersAuto': "Automatikoki hauteman",

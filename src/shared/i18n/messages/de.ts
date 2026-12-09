@@ -2478,6 +2478,8 @@ const de: Messages = {
   'stt.language': "Sprache des Audios",
   'stt.auto': "Automatisch erkennen",
   'stt.translate': "Ins Englische übersetzen",
+  'stt.precise': "Genauer (schnelle oder umgangssprachliche Sprache)",
+  'stt.preciseNote': "Nutzt ein größeres Modell: Beim ersten Mal werden zusätzlich {size} heruntergeladen, und die Transkription dauert 2- bis 3-mal so lange. Bei deutlicher Sprache auf Spanisch ist das Ergebnis fast gleich.",
   'stt.speakers': "Erkennen, wer spricht",
   'stt.speakersCount': "Wie viele Personen sprechen",
   'stt.speakersAuto': "Automatisch erkennen",

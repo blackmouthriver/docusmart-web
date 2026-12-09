@@ -2478,6 +2478,8 @@ const ja: Messages = {
   'stt.language': "音声の言語",
   'stt.auto': "自動検出",
   'stt.translate': "英語に翻訳",
+  'stt.precise': "より正確（早口やくだけた話し方）",
+  'stt.preciseNote': "より大きなモデルを使います。初回は追加で {size} をダウンロードし、文字起こしには 2～3 倍の時間がかかります。はっきりしたスペイン語の音声では、結果はほとんど変わりません。",
   'stt.speakers': "話者を区別する",
   'stt.speakersCount': "話している人数",
   'stt.speakersAuto': "自動で検出",

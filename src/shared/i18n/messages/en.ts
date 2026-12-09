@@ -2478,6 +2478,8 @@ const en: Messages = {
   'stt.language': "Audio language",
   'stt.auto': "Detect automatically",
   'stt.translate': "Translate to English",
+  'stt.precise': "More accurate (fast or casual speech)",
+  'stt.preciseNote': "Uses a larger model: {size} more is downloaded the first time and transcription takes 2 to 3 times longer. With clear speech in Spanish the result is almost the same.",
   'stt.speakers': "Identify who is speaking",
   'stt.speakersCount': "How many people speak",
   'stt.speakersAuto': "Detect automatically",

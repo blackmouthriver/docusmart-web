@@ -65,8 +65,40 @@ export const WHISPER_MODEL = {
     sha256: 'fa3ef9902734ce5ae6f9ef2bdb2ba9a6c4b5785b09f4f420ce036573dc9d090b',
   },
   tokens: { file: 'tokens.v1.json', bytes: 545096, sha256: 'c3793c6eeb9d72bb5908f0341af745e8dc2d462848ecbc1d97d2f3f6aa7a57a2' },
+  layers: 6,
+  heads: 8,
 } as const
 export const WHISPER_BYTES = WHISPER_MODEL.encoder.bytes + WHISPER_MODEL.decoder.bytes + WHISPER_MODEL.tokens.bytes
+
+/** Tamaño de cada parte en Cloudflare Pages (W-159): el CI parte el modelo con `split -b` de este tamaño. */
+export const MODEL_PART_BYTES = 20 * 1024 * 1024
+
+/** Las partes `<prefijo>.partN.bin` en que `split -b MODEL_PART_BYTES` corta un archivo de `total` bytes. */
+export function splitParts(prefix: string, total: number, size = MODEL_PART_BYTES): Array<{ file: string; bytes: number }> {
+  const parts: Array<{ file: string; bytes: number }> = []
+  for (let at = 0, i = 0; at < total; at += size, i++) parts.push({ file: `${prefix}.part${i}.bin`, bytes: Math.min(size, total - at) })
+  return parts
+}
+
+/**
+ * Modelo de la opción «Más precisa» (W-158): Whisper small cuantizado de onnx-community/whisper-small, revisión
+ * 36050c46d777d46dc4b5f43f6d90574fc38f8732. No está en el repositorio ni en Firebase (pesa demasiado para el plan
+ * gratuito): el CI lo descarga fijado a esa revisión, comprueba el SHA-256 y lo publica solo en Cloudflare Pages.
+ * Tiene el mismo vocabulario que el modelo base, así que usa sus tokens.
+ */
+export const WHISPER_SMALL_MODEL = {
+  base: '/models/whisper-small/',
+  encoder: { parts: splitParts('encoder.v1', 92326160), bytes: 92326160, sha256: 'a43a83f3c5361cd591cfa7c36f14b43cf7cb22f47a415cc14a8d557be800fa92' },
+  decoder: { parts: splitParts('decoder.v1', 156750845), bytes: 156750845, sha256: 'ec07c3cbb64172c39791e26ee870a65ac22b458c36722bfe2776b3dbf741e0c9' },
+  tokens: WHISPER_MODEL.tokens,
+  layers: 12,
+  heads: 12,
+} as const
+export const WHISPER_SMALL_BYTES = WHISPER_SMALL_MODEL.encoder.bytes + WHISPER_SMALL_MODEL.decoder.bytes
+
+export type WhisperVariant = 'base' | 'small'
+export type WhisperModel = typeof WHISPER_MODEL | typeof WHISPER_SMALL_MODEL
+export const whisperModel = (v: WhisperVariant): WhisperModel => (v === 'small' ? WHISPER_SMALL_MODEL : WHISPER_MODEL)
 
 /* ───────────── Audio ───────────── */
 

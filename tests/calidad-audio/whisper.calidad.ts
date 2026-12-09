@@ -52,12 +52,17 @@ it('calidad de Audio a texto', async () => {
   ort.env.wasm.numThreads = 1
   ort.env.logLevel = 'error'
   const opts = { executionProviders: ['wasm'], graphOptimizationLevel: 'all' as const }
-  const decoder = Buffer.concat([0, 1, 2].map((i) => readFileSync(M + `decoder.v2.part${i}.bin`)))
+  // Con SMALL_DIR (carpeta con encoder_model_quantized.onnx y decoder_model_merged_quantized.onnx de
+  // onnx-community/whisper-small) se mide el modelo de «Más precisa» (W-158).
+  const SMALL = process.env.SMALL_DIR
+  const decoder = SMALL ? readFileSync(join(SMALL, 'decoder_model_merged_quantized.onnx')) : Buffer.concat([0, 1, 2].map((i) => readFileSync(M + `decoder.v2.part${i}.bin`)))
+  const encoder = SMALL ? readFileSync(join(SMALL, 'encoder_model_quantized.onnx')) : readFileSync(M + 'encoder.v1.bin')
   const e: Engine = {
     ort: ort as never,
-    encoder: await ort.InferenceSession.create(new Uint8Array(readFileSync(M + 'encoder.v1.bin')), opts),
+    encoder: await ort.InferenceSession.create(new Uint8Array(encoder), opts),
     decoder: await ort.InferenceSession.create(new Uint8Array(decoder), opts),
     vocab: JSON.parse(readFileSync(M + 'tokens.v1.json', 'utf8')),
+    ...(SMALL ? { layers: 12, heads: 12 } : {}),
   }
   const t = JSON.parse(readFileSync(join(DIR, 'textos.json'), 'utf8')) as Record<string, string>
   const ref = (k: string) => t[k].replace(/\[PAUSA\]/g, ' ')

@@ -14,7 +14,7 @@ ort.env.wasm.proxy = false
 ort.env.logLevel = 'error'
 
 export type WorkerRequest =
-  | { type: 'load'; encoder: ArrayBuffer; decoder: ArrayBuffer; vocab: string[] }
+  | { type: 'load'; encoder: ArrayBuffer; decoder: ArrayBuffer; vocab: string[]; layers: number; heads: number }
   // Con `speakers`, después de transcribir separa a los hablantes del mismo audio (sin copiarlo).
   | { type: 'run'; id: number; audio: Float32Array; options: TranscribeOptions; speakers?: { count?: number } }
   | { type: 'cancel'; id: number }
@@ -40,7 +40,7 @@ self.onmessage = async (e: MessageEvent<WorkerRequest>) => {
   try {
     if (m.type === 'load') {
       const [encoder, decoder] = await Promise.all([ort.InferenceSession.create(new Uint8Array(m.encoder), opts), ort.InferenceSession.create(new Uint8Array(m.decoder), opts)])
-      engine = { ort: ort as unknown as typeof Ort, encoder, decoder, vocab: m.vocab }
+      engine = { ort: ort as unknown as typeof Ort, encoder, decoder, vocab: m.vocab, layers: m.layers, heads: m.heads }
       post({ type: 'loaded' })
     } else if (m.type === 'run') {
       if (!engine) throw new Error('Modelo no cargado')

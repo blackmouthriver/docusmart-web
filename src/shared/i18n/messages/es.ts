@@ -2482,6 +2482,8 @@ export const es = {
   'stt.language': "Idioma del audio",
   'stt.auto': "Detectar automáticamente",
   'stt.translate': "Traducir al inglés",
+  'stt.precise': "Más precisa (habla rápida o coloquial)",
+  'stt.preciseNote': "Usa un modelo más grande: la primera vez se descargan {size} más y la transcripción tarda de 2 a 3 veces más. Con habla clara en español el resultado es casi igual.",
   'stt.speakers': "Distinguir quién habla",
   'stt.speakersCount': "Cuántas personas hablan",
   'stt.speakersAuto': "Detectar automáticamente",
