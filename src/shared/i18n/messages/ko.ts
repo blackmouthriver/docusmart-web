@@ -1020,6 +1020,8 @@ const ko: Messages = {
   'scan.pendingOne': "완료되지 않은 페이지가 1장 있습니다. 탭한 뒤 \"완료\"를 누르면 포함됩니다.",
   'scan.pendingMany': "완료되지 않은 페이지가 {n}장 있습니다. 탭한 뒤 \"완료\"를 누르면 포함됩니다.",
   'scan.searchable': "검색 가능한 PDF 만들기: 텍스트를 인식(OCR)해 선택하고 검색할 수 있게 합니다",
+  'scan.idCard': "양면을 한 장에 실제 크기로(신분증)",
+  'scan.idCardNote': "앞면을 먼저 넣으세요. 카드 크기(85.6 × 54mm)로 위아래에 배치되어 바로 인쇄할 수 있습니다.",
   'scan.ocrHint': "텍스트 인식 중… 처음에는 언어 데이터를 내려받습니다.",
   'scan.imagesZip': "이미지(ZIP)",
   'scan.imageJpg': "JPG 이미지",

@@ -1020,6 +1020,8 @@ const ca: Messages = {
   'scan.pendingOne': "Queda una pàgina per acabar: toca-la i prem «Fet» per incloure-la.",
   'scan.pendingMany': "Queden {n} pàgines per acabar: toca-les i prem «Fet» per incloure-les.",
   'scan.searchable': "Fer el PDF cercable: reconeix el text (OCR) per poder seleccionar-lo i cercar-lo",
+  'scan.idCard': "Les dues cares en un sol full, a mida real (document d’identitat)",
+  'scan.idCardNote': "Posa primer la cara del davant. Queden l’una sota l’altra, a la mida de la targeta (85,6 × 54 mm), a punt per imprimir.",
   'scan.ocrHint': "Reconeixent el text… la primera vegada es baixa l'idioma.",
   'scan.imagesZip': "Imatges (ZIP)",
   'scan.imageJpg': "Imatge JPG",

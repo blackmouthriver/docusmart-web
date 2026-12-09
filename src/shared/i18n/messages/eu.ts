@@ -1020,6 +1020,8 @@ const eu: Messages = {
   'scan.pendingOne': "Orri bat amaitzeko dago: ukitu eta sakatu «Eginda» sartzeko.",
   'scan.pendingMany': "{n} orri amaitzeko daude: ukitu eta sakatu «Eginda» sartzeko.",
   'scan.searchable': "Egin PDF bilagarria: testua ezagutzen du (OCR) hautatu eta bilatu ahal izateko",
+  'scan.idCard': "Bi aldeak orri bakarrean, benetako tamainan (nortasun agiria)",
+  'scan.idCardNote': "Jarri lehenik aurreko aldea. Bata bestearen azpian geratzen dira, txartelaren tamainan (85,6 × 54 mm), inprimatzeko prest.",
   'scan.ocrHint': "Testua ezagutzen… lehen aldian hizkuntza deskargatzen da.",
   'scan.imagesZip': "Irudiak (ZIP)",
   'scan.imageJpg': "JPG irudia",

@@ -1024,6 +1024,8 @@ export const es = {
   'scan.pendingOne': "Una página está sin terminar: tócala y pulsa «Listo» para incluirla.",
   'scan.pendingMany': "{n} páginas están sin terminar: tócalas y pulsa «Listo» para incluirlas.",
   'scan.searchable': "Hacer el PDF buscable: reconoce el texto (OCR) para poder seleccionarlo y buscarlo",
+  'scan.idCard': "Las dos caras en una sola hoja, a tamaño real (cédula u otro documento de identidad)",
+  'scan.idCardNote': "Pon primero la cara de adelante. Quedan una debajo de la otra, del tamaño de la tarjeta (85,6 × 54 mm), listas para imprimir.",
   'scan.ocrHint': "Reconociendo el texto… la primera vez se descarga el idioma.",
   'scan.imagesZip': "Imágenes (ZIP)",
   'scan.imageJpg': "Imagen JPG",

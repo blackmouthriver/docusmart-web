@@ -1020,6 +1020,8 @@ const zh: Messages = {
   'scan.pendingOne': "有 1 页尚未完成：点按它并点“完成”即可加入。",
   'scan.pendingMany': "有 {n} 页尚未完成：点按它们并点“完成”即可加入。",
   'scan.searchable': "生成可搜索的 PDF：识别文字（OCR），以便选择和搜索",
+  'scan.idCard': "正反两面放在同一页上，按实际尺寸（身份证件）",
+  'scan.idCardNote': "请先放正面。两面按卡片尺寸（85.6 × 54 毫米）上下排列，可直接打印。",
   'scan.ocrHint': "正在识别文字…首次需要下载语言数据。",
   'scan.imagesZip': "图片（ZIP）",
   'scan.imageJpg': "JPG 图片",
