@@ -69,6 +69,17 @@ export const GUIDE_IMAGES = {
       },
     },
   ],
+  // Guía de SECOP II (W-176), solo en español: la misma captura de Comprimir PDF, en el paso 2.
+  'preparar-un-pdf-para-secop-ii': [
+    {
+      section: 2,
+      after: 0,
+      shot: 'comprimir-pdf/resultado',
+      alt: {
+        es: 'Comprimir PDF terminado: un escaneo pasa de 180 KB a 62 KB (66 % menos), con la vista previa de las dos versiones lado a lado.',
+      },
+    },
+  ],
   'reducir-tamano-pdf': [
     {
       section: 2,
