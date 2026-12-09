@@ -185,6 +185,52 @@ jobs:
           retention-days: 7
           if-no-files-found: error
 
+  # W-159: los modelos de IA (public/models) también se publican en Cloudflare Pages, que no cobra ni limita las
+  # descargas. La app los baja de allí cuando MODELS_ORIGIN (src/shared/files/modelSource.ts) apunta a ese sitio, y
+  # si falla usa la copia de Firebase. Sin los secretos de Cloudflare, el job avisa y no hace nada.
+  modelos:
+    name: Publicar los modelos en Cloudflare Pages
+    needs: [build, secrets, e2e]
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    env:
+      HAS_CLOUDFLARE: ${{ secrets.CLOUDFLARE_API_TOKEN != '' && secrets.CLOUDFLARE_ACCOUNT_ID != '' }}
+    steps:
+      - name: Aviso si faltan los secretos de Cloudflare
+        if: env.HAS_CLOUDFLARE != 'true'
+        run: echo "::warning::Faltan CLOUDFLARE_API_TOKEN o CLOUDFLARE_ACCOUNT_ID; los modelos siguen solo en Firebase."
+
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        if: env.HAS_CLOUDFLARE == 'true'
+
+      # Solo los modelos y un _headers: CORS solo para docusmart.online y caché de un año (los nombres llevan versión).
+      - name: Armar el sitio de los modelos
+        if: env.HAS_CLOUDFLARE == 'true'
+        run: |
+          mkdir -p "$RUNNER_TEMP/pages"
+          cp -r public/models "$RUNNER_TEMP/pages/models"
+          big=$(find "$RUNNER_TEMP/pages" -type f -size +24M)
+          if [ -n "$big" ]; then echo "::error::Cloudflare Pages no acepta archivos de más de 25 MiB: $big"; exit 1; fi
+          cat > "$RUNNER_TEMP/pages/_headers" <<'EOF'
+          /models/*
+            Access-Control-Allow-Origin: https://docusmart.online
+            Cross-Origin-Resource-Policy: cross-origin
+            Cache-Control: public, max-age=31536000, immutable
+            X-Content-Type-Options: nosniff
+          EOF
+          cat "$RUNNER_TEMP/pages/_headers"
+
+      - uses: cloudflare/wrangler-action@953926a2e2182532811c01a25e53647d93bf07c0 # v4.1.3
+        if: env.HAS_CLOUDFLARE == 'true'
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          # La primera vez crea el proyecto; las siguientes, ese paso falla sin importar.
+          preCommands: npx wrangler pages project create docusmart-modelos --production-branch=main || true
+          command: pages deploy ${{ runner.temp }}/pages --project-name=docusmart-modelos --branch=main --commit-dirty=true
+
   deploy:
     name: Desplegar en Firebase Hosting
     needs: [build-prod]

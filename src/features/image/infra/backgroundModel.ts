@@ -1,8 +1,9 @@
-// Descarga del modelo de "Quitar fondo" (W-121): ~90 MB desde docusmart.online la primera
+// Descarga del modelo de "Quitar fondo" (W-121): ~90 MB desde docusmart.online (o Cloudflare Pages, W-159) la primera
 // vez, con progreso; se guarda en el navegador (Cache Storage) y se verifica su SHA-256.
 // Excluido de la cobertura como los demás adaptadores que usan red y APIs del navegador.
 import { MODEL, joinParts } from '../core/background'
 import { hashBytes } from '../../integrity/core/hash'
+import { fetchModelFile, pruneModelCache } from '../../../shared/files/modelSource'
 
 const CACHE = 'ds-models-v1'
 
@@ -23,23 +24,6 @@ export async function isModelCached(): Promise<boolean> {
   return hits.every(Boolean)
 }
 
-async function readWithProgress(res: Response, onBytes: (n: number) => void): Promise<Uint8Array> {
-  if (!res.body) {
-    const buf = new Uint8Array(await res.arrayBuffer())
-    onBytes(buf.length)
-    return buf
-  }
-  const reader = res.body.getReader()
-  const chunks: Uint8Array[] = []
-  for (;;) {
-    const { done, value } = await reader.read()
-    if (done) break
-    chunks.push(value)
-    onBytes(value.length)
-  }
-  return joinParts(chunks)
-}
-
 /** El modelo completo, verificado. `onProgress` recibe de 0 a 1 mientras descarga. */
 export async function loadBackgroundModel(onProgress: (fraction: number) => void): Promise<Uint8Array> {
   const cache = await openCache()
@@ -54,11 +38,9 @@ export async function loadBackgroundModel(onProgress: (fraction: number) => void
       onProgress(loaded / MODEL.bytes)
       continue
     }
-    const res = await fetch(url)
-    if (!res.ok) throw new Error(`HTTP ${res.status}`)
-    const bytes = await readWithProgress(res, (n) => {
+    const bytes = await fetchModelFile(url, (n) => {
       loaded += n
-      onProgress(Math.min(1, loaded / MODEL.bytes))
+      onProgress(Math.max(0, Math.min(1, loaded / MODEL.bytes)))
     })
     parts.push(bytes)
     await cache?.put(url, new Response(bytes as Uint8Array<ArrayBuffer>, { headers: { 'Content-Type': 'application/octet-stream' } })).catch(() => undefined)
@@ -69,5 +51,7 @@ export async function loadBackgroundModel(onProgress: (fraction: number) => void
     await caches.delete(CACHE).catch(() => undefined)
     throw new Error('El modelo descargado está incompleto')
   }
+  // Las partes de versiones anteriores ya no sirven: se liberan del navegador.
+  await pruneModelCache(cache, MODEL.base, MODEL.parts.map((p) => p.file))
   return model
 }
