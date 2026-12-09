@@ -27,7 +27,8 @@ describe('guías (W-19)', () => {
   })
 
   it('recomienda herramientas que existen y enlaza solo a rutas internas conocidas', () => {
-    const known = new Set([...toolSlugs].map((s) => `/${s}`))
+    // Herramientas y, desde W-176, otras guías en español que existen.
+    const known = new Set([...[...toolSlugs].map((s) => `/${s}`), ...guides.map((x) => `/guias/${x.slug}`)])
     for (const g of guides) {
       expect(g.tools.length, g.slug).toBeGreaterThan(0)
       for (const t of g.tools) expect(toolSlugs.has(t), `${g.slug} → ${t}`).toBe(true)

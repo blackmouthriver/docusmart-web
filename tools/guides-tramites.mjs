@@ -1,0 +1,256 @@
+// Guías de trámites (W-176, W-118): solo en español, enlazadas desde /tramites. Mismo formato que tools/guides.mjs.
+// Textos aprobados por el usuario el 2026-12-09. El peso máximo de SECOP II no se afirma como norma: el único
+// dato encontrado (50 MB por documento) viene de un material de formación de Colombia Compra Eficiente.
+
+const UPDATED = '2026-12-09'
+
+export const TRAMITE_GUIDES = [
+  {
+    slug: 'preparar-un-pdf-para-secop-ii',
+    updated: UPDATED,
+    title: 'Cómo preparar un PDF para SECOP II | DocuSmart',
+    description:
+      'Une los soportes, deja el PDF por debajo del peso que acepta SECOP II y nómbralo sin caracteres especiales. Gratis y sin subir tus documentos.',
+    h1: 'Cómo preparar un PDF para cargarlo en SECOP II',
+    lead: 'Vas a presentar una oferta o cargar los documentos de un contrato en SECOP II y la plataforma rechaza el archivo. Casi siempre es por el peso, el formato o el nombre. Así lo dejas listo.',
+    minutes: 4,
+    icon: 'compress',
+    tools: ['unir-pdf', 'comprimir-pdf', 'escanear-documento'],
+    sections: [
+      {
+        h2: 'Qué revisa SECOP II al cargar un documento',
+        body: [
+          'SECOP II muestra un error cuando un documento no cumple sus condiciones. Las tres causas más comunes son:',
+          { ul: [
+            '**El peso:** cada documento tiene un peso máximo. En el material de formación de Colombia Compra Eficiente aparece 50 MB por documento, pero puede cambiar: revísalo en la ventana de cargue o en el pliego del proceso, que puede pedir otro.',
+            '**El formato:** Colombia Compra recomienda cargar los documentos en PDF.',
+            '**El nombre:** evita tildes, la ñ, los signos y los caracteres especiales en el nombre del archivo.',
+          ] },
+          { tip: 'Cada proceso puede fijar sus propias reglas en el pliego de condiciones. Si el pliego dice algo distinto de esta guía, sigue el pliego.' },
+        ],
+      },
+      {
+        h2: 'Paso 1: reúne los soportes en un solo PDF',
+        body: [
+          'Si te piden un solo documento con varios soportes, por ejemplo el RUT, la cédula y los certificados, ábrelos en [Unir PDF](/unir-pdf), ordénalos con las flechas en el orden que pide el pliego y pulsa **Unir**.',
+          'Si algún soporte está en papel, primero pásalo a PDF con [Escanear documento](/escanear-documento): endereza la hoja y blanquea el papel para que se lea bien y pese menos.',
+        ],
+      },
+      {
+        h2: 'Paso 2: déjalo por debajo del peso máximo',
+        body: [
+          'Abre [Comprimir PDF](/comprimir-pdf), elige el archivo y, en **Tamaño máximo**, escoge un tamaño por debajo del límite que viste en SECOP II o en el pliego. DocuSmart prueba de menos a más compresión hasta que el archivo entra, y te dice con qué nivel lo logró.',
+          { tip: 'Si el PDF tiene texto, como un formato o una propuesta, «Recomendada» comprime solo las fotos y deja el texto seleccionable. Los escaneos son los que más pesan y los que más se reducen.' },
+        ],
+      },
+      {
+        h2: 'Paso 3: ponle un nombre que SECOP II acepte',
+        body: [
+          'Antes de descargar el resultado puedes cambiarle el nombre. Usa letras sin tildes, números y guiones, por ejemplo **oferta-tecnica-proceso-123.pdf**.',
+        ],
+      },
+      {
+        h2: 'Tus documentos no salen de tu equipo',
+        body: [
+          'Todo se hace en tu navegador: tu cédula, el RUT y tu propuesta no se suben a ningún servidor. DocuSmart no ve ni guarda tus documentos. Así puedes preparar tu cédula y tus certificados sin dejar copias en ningún otro lado.',
+        ],
+      },
+    ],
+    steps: [
+      { name: 'Une los soportes', text: 'En docusmart.online/unir-pdf, ordena los PDF como pide el pliego y únelos.' },
+      { name: 'Comprime al peso máximo', text: 'En docusmart.online/comprimir-pdf, elige un tamaño máximo por debajo del límite de SECOP II.' },
+      { name: 'Ponle un buen nombre', text: 'Sin tildes, ñ ni caracteres especiales.' },
+      { name: 'Cárgalo en SECOP II', text: 'Súbelo en la sección de documentos del proceso o de la oferta.' },
+    ],
+    faq: [
+      ['¿Cuánto puede pesar un documento en SECOP II?', 'En el material de formación de Colombia Compra Eficiente aparece 50 MB por documento. El límite puede cambiar y cada pliego puede pedir otro, así que confírmalo en la ventana de cargue de la plataforma.'],
+      ['¿Y si no logro bajar el peso lo suficiente?', 'Si ni el nivel más fuerte alcanza, DocuSmart te avisa y te da el resultado más liviano. Puedes dividir el documento en partes con [Dividir PDF](/dividir-pdf) y cargarlas por separado, si el pliego lo permite.'],
+      ['¿Mis documentos se suben a DocuSmart?', 'No. Todo se procesa en tu navegador y nada sale de tu equipo.'],
+    ],
+  },
+  {
+    slug: 'cedula-por-ambas-caras-en-una-hoja',
+    updated: UPDATED,
+    title: 'Cédula por ambas caras en una sola hoja | DocuSmart',
+    description:
+      'Escanea tu cédula por las dos caras y ponlas en una sola hoja carta o A4, a tamaño real y lista para imprimir o enviar. Gratis y sin subir tu documento.',
+    h1: 'Cómo poner la cédula por ambas caras en una sola hoja',
+    lead: 'Para muchos trámites te piden la cédula por ambas caras en una sola hoja. Con el celular o el computador puedes hacerlo en un par de minutos, sin fotocopiadora y sin subir tu documento a ningún lado.',
+    minutes: 3,
+    icon: 'camera',
+    tools: ['escanear-documento', 'comprimir-pdf', 'unir-pdf'],
+    sections: [
+      {
+        h2: 'Qué te van a pedir',
+        body: [
+          'Cuando una entidad, un banco o una empresa te pide la "cédula por ambas caras", casi siempre espera una hoja con la cara de adelante arriba y la de atrás abajo, del tamaño real del documento, como una fotocopia ampliada al 100 %. Así se lee bien y se puede imprimir sin que la cédula quede gigante o diminuta.',
+          { tip: 'Si el trámite pide otra cosa, por ejemplo dos archivos separados o una cédula ampliada, sigue esa instrucción.' },
+        ],
+      },
+      {
+        h2: 'Paso 1: toma las fotos',
+        body: [
+          'Abre [Escanear documento](/escanear-documento) y pulsa **Tomar foto**, o **Elegir imágenes** si ya tienes las fotos. Primero la cara de adelante y después la de atrás.',
+          'Pon la cédula sobre una superficie oscura y con buena luz, sin reflejos. DocuSmart encuentra los bordes y endereza la imagen; si no los encuentra bien, arrastra las esquinas hasta las puntas de la cédula y pulsa **Listo** en cada cara.',
+          { tip: 'Si quedaron al revés, cámbialas de orden con las flechas: la primera página es la que va arriba en la hoja.' },
+        ],
+      },
+      {
+        h2: 'Paso 2: ponlas en una sola hoja',
+        body: [
+          'En **Tamaño de página** elige **Carta** o **A4**, la que use tu impresora o la que pida el trámite. Marca **Las dos caras en una sola hoja, a tamaño real** y pulsa **Crear PDF**.',
+          'El resultado es una sola hoja con las dos caras centradas, una debajo de la otra, cada una de 85,6 × 54 mm, el tamaño estándar de las tarjetas de identidad.',
+        ],
+      },
+      {
+        h2: 'Paso 3: imprímela o envíala',
+        body: [
+          'Para imprimirla del tamaño real, en la ventana de impresión elige **Tamaño real** o **100 %**, no "Ajustar a la página". Si la vas a enviar por correo o a un portal que pide un peso máximo, pásala antes por [Comprimir PDF](/comprimir-pdf).',
+        ],
+      },
+      {
+        h2: 'Tu cédula no sale de tu equipo',
+        body: [
+          'Las fotos y el PDF se hacen en tu navegador: tu cédula no se sube a ningún servidor y DocuSmart no la ve ni la guarda. Es importante, porque es uno de los documentos más sensibles que tienes.',
+        ],
+      },
+    ],
+    steps: [
+      { name: 'Escanea las dos caras', text: 'En docusmart.online/escanear-documento, toma la foto de adelante y después la de atrás.' },
+      { name: 'Revisa los bordes', text: 'Ajusta las esquinas si hace falta y pulsa Listo en cada cara.' },
+      { name: 'Únelas en una hoja', text: 'Elige Carta o A4, marca Las dos caras en una sola hoja y pulsa Crear PDF.' },
+      { name: 'Imprime al 100 %', text: 'En la impresión elige Tamaño real para que salga del tamaño de la cédula.' },
+    ],
+    faq: [
+      ['¿Sale del tamaño real de la cédula?', 'Sí. Cada cara mide 85,6 × 54 mm, el tamaño estándar de las tarjetas de identidad. Al imprimir, elige Tamaño real o 100 %.'],
+      ['¿Sirve para otros documentos?', 'Sí, para cualquier tarjeta de ese tamaño: la tarjeta de identidad, el pase de conducción o una tarjeta profesional, entre otras.'],
+      ['¿Mi cédula se sube a internet?', 'No. Todo se procesa en tu navegador y nada sale de tu equipo.'],
+    ],
+  },
+  {
+    slug: 'enviar-documentos-por-correo-sin-que-reboten',
+    updated: UPDATED,
+    title: 'Enviar documentos por correo sin que reboten | DocuSmart',
+    description:
+      'Si tu correo con documentos no sale o rebota por pesado, reduce el peso de tus PDF y fotos, únelos en un solo archivo y envíalos. Gratis y sin subir tus archivos.',
+    h1: 'Cómo enviar los documentos de un trámite por correo sin que reboten',
+    lead: 'Armaste los documentos del trámite y el correo no sale, o te llega un aviso de que rebotó. Casi siempre es por el peso de los adjuntos. Con unos pocos pasos lo dejas listo para enviar, sin instalar nada.',
+    minutes: 4,
+    icon: 'mail',
+    tools: ['comprimir-pdf', 'unir-pdf', 'comprimir-imagen'],
+    sections: [
+      {
+        h2: 'Por qué rebota el correo',
+        body: [
+          'Cada servicio de correo tiene un peso máximo por mensaje: en Gmail son 25 MB y en Outlook unos 20 MB, sumando todos los adjuntos, no cada uno por separado. Además, muchas entidades tienen un límite menor en el buzón que recibe, y ese límite no siempre se anuncia. Si el correo pasa de ahí, no sale o te devuelven un aviso de rebote.',
+          { tip: 'Si el trámite dice cuánto puede pesar el correo o cada archivo, ese es el número que manda. Si no lo dice, apunta a menos de 10 MB en total: casi todos los buzones lo aceptan.' },
+        ],
+      },
+      {
+        h2: 'Paso 1: mira cuánto pesa todo',
+        body: [
+          'Antes de adjuntar, revisa el peso de cada archivo: en el celular aparece en los detalles del archivo y en el computador, en la carpeta. Súmalos. Si ya estás por debajo del límite y aun así rebota, puede ser otra cosa, como un archivo con contraseña o un tipo de archivo que el buzón bloquea.',
+        ],
+      },
+      {
+        h2: 'Paso 2: reduce el peso',
+        body: [
+          'Los PDF escaneados suelen ser los más pesados. Pásalos por [Comprimir PDF](/comprimir-pdf): elige el nivel y revisa que el texto se siga leyendo bien. Si mandas fotos sueltas, redúcelas con [Comprimir imagen](/comprimir-imagen); una foto del celular puede pesar más de 3 MB y casi nunca necesita tanto.',
+          { tip: 'No sirve meter los archivos en un ZIP para que pesen menos: los PDF y las fotos ya vienen comprimidos y casi no bajan. El ZIP sirve para ordenar muchos archivos en uno, no para reducir el peso.' },
+        ],
+      },
+      {
+        h2: 'Paso 3: únelos en un solo PDF',
+        body: [
+          'Si el trámite lo permite, junta todo en un solo archivo con [Unir PDF](/unir-pdf), en el orden que pide la entidad. Es más fácil de revisar para quien lo recibe y evitas que se pierda un adjunto. Después vuelve a mirar el peso: si pasó del límite, comprímelo otra vez.',
+        ],
+      },
+      {
+        h2: 'Paso 4: si aun así pesa demasiado',
+        body: [
+          'Divide el envío en dos o tres correos y numéralos en el asunto, por ejemplo "Documentos (1 de 2)". Otra opción es compartir un enlace de tu nube, pero muchas entidades no lo aceptan: úsalo solo si el trámite lo permite.',
+        ],
+      },
+      {
+        h2: 'Tus documentos no se suben',
+        body: [
+          'Comprimir y unir se hace en tu navegador: tus archivos no se suben a ningún servidor y DocuSmart no los ve ni los guarda. Solo salen de tu equipo cuando tú los envías.',
+        ],
+      },
+    ],
+    steps: [
+      { name: 'Mira el peso', text: 'Suma el peso de todos los adjuntos y compáralo con el límite del correo o del trámite.' },
+      { name: 'Comprime', text: 'Reduce los PDF con Comprimir PDF y las fotos con Comprimir imagen.' },
+      { name: 'Une', text: 'Junta todo en un solo PDF con Unir PDF, en el orden que pide la entidad.' },
+      { name: 'Envía o divide', text: 'Si sigue pesando demasiado, mándalo en varios correos numerados.' },
+    ],
+    faq: [
+      ['¿Cuánto puede pesar un correo?', 'En Gmail, 25 MB; en Outlook, unos 20 MB, contando todos los adjuntos. El buzón de la entidad puede aceptar menos.'],
+      ['¿Comprimir el PDF le quita calidad?', 'Un poco, según el nivel que elijas. Revisa el resultado antes de enviarlo: si el texto se lee bien, sirve.'],
+      ['¿Mis documentos se suben a internet?', 'No. Se procesan en tu navegador y no salen de tu equipo hasta que los envías.'],
+    ],
+  },
+  {
+    slug: 'documentos-para-arriendo-en-un-solo-pdf',
+    updated: UPDATED,
+    title: 'Documentos para arriendo en un solo PDF | DocuSmart',
+    description:
+      'Arma en un solo PDF los papeles que piden para arrendar o pedir un crédito: cédula, certificados y extractos, con marca de agua y liviano para enviar. Gratis.',
+    h1: 'Cómo armar en un solo PDF los documentos para un arriendo o un crédito',
+    lead: 'Para arrendar un apartamento o pedir un crédito te piden varios papeles: la cédula, un certificado laboral, extractos, desprendibles de pago. Si los mandas sueltos y pesados, es fácil que falte uno o que el correo rebote. Así los juntas en un solo PDF ordenado, sin subirlos a ningún lado.',
+    minutes: 4,
+    icon: 'merge',
+    tools: ['escanear-documento', 'unir-pdf', 'marca-de-agua-pdf'],
+    sections: [
+      {
+        h2: 'Qué suelen pedir',
+        body: [
+          'Cada inmobiliaria, banco o cooperativa tiene su propia lista, pero casi siempre aparecen la cédula por ambas caras, un certificado laboral o de ingresos, los últimos extractos bancarios o desprendibles de pago y, a veces, los datos de un codeudor. Revisa la lista que te dieron y anota el orden en que la piden.',
+          { tip: 'Si te piden los documentos del codeudor, ármalos en un PDF aparte con su nombre: así es más fácil de revisar.' },
+        ],
+      },
+      {
+        h2: 'Paso 1: reúne y escanea lo que está en papel',
+        body: [
+          'Los certificados y extractos que descargaste ya están en PDF. Lo que tengas en papel, escanéalo con [Escanear documento](/escanear-documento). Para la cédula, sigue la guía [Cómo poner la cédula por ambas caras en una sola hoja](/guias/cedula-por-ambas-caras-en-una-hoja): queda a tamaño real, como la piden casi siempre.',
+        ],
+      },
+      {
+        h2: 'Paso 2: únelos en el orden que piden',
+        body: [
+          'Abre [Unir PDF](/unir-pdf), agrega todos los archivos y ordénalos con las flechas según la lista. Así quien revisa encuentra cada papel sin buscar y no se pierde ningún adjunto. Ponle al archivo un nombre claro, por ejemplo "Documentos arriendo - tu nombre.pdf", para que no se confunda con los de otras personas.',
+        ],
+      },
+      {
+        h2: 'Paso 3: ponle una marca de agua',
+        body: [
+          'Tus documentos tienen datos que alguien podría usar para otra cosa. Con [Poner marca de agua](/marca-de-agua-pdf) agrega un texto como **"Solo para estudio de arriendo — diciembre 2026"**: el documento se sigue leyendo bien, pero es más difícil reutilizarlo en otro trámite.',
+          { tip: 'Pon el nombre de la inmobiliaria o del banco en la marca. Si alguien reenvía el archivo, se sabe para qué era.' },
+        ],
+      },
+      {
+        h2: 'Paso 4: revisa el peso y envíalo',
+        body: [
+          'Si el PDF unido pesa mucho, pásalo por [Comprimir PDF](/comprimir-pdf) y revisa que se siga leyendo. Si lo vas a mandar por correo, la guía [Cómo enviar los documentos de un trámite por correo sin que reboten](/guias/enviar-documentos-por-correo-sin-que-reboten) explica los límites y qué hacer si aun así pesa demasiado.',
+        ],
+      },
+      {
+        h2: 'Tus papeles no se suben',
+        body: [
+          'Escanear, unir, poner la marca de agua y comprimir se hace en tu navegador: tus documentos no se suben a ningún servidor y DocuSmart no los ve ni los guarda.',
+        ],
+      },
+    ],
+    steps: [
+      { name: 'Reúne los papeles', text: 'Junta los PDF que descargaste y escanea los que tengas en papel.' },
+      { name: 'Únelos en orden', text: 'Con Unir PDF, ponlos en el orden de la lista que te dieron.' },
+      { name: 'Marca de agua', text: 'Agrega un texto que diga para qué es el documento.' },
+      { name: 'Revisa el peso', text: 'Comprime si hace falta y envíalo.' },
+    ],
+    faq: [
+      ['¿Qué documentos piden para arrendar?', 'Depende de quién arrienda, pero lo usual es la cédula, un certificado laboral o de ingresos y extractos o desprendibles recientes. Pide siempre la lista exacta.'],
+      ['¿Por qué ponerle marca de agua?', 'Porque el documento lleva datos personales: con una marca que diga para qué es, cuesta más usarlo en otro trámite.'],
+      ['¿Mis documentos se suben a internet?', 'No. Todo se procesa en tu navegador y no sale de tu equipo hasta que lo envías.'],
+    ],
+  },
+]

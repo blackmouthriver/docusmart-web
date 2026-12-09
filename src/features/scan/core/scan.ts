@@ -3,7 +3,7 @@
  * enderezar la perspectiva y mejorar la imagen. Todo trabaja sobre pixeles
  * RGBA (como ImageData) para poder probarlo sin canvas.
  */
-import { PDFDocument } from 'pdf-lib'
+import { PDFDocument, degrees } from 'pdf-lib'
 import { tr } from '../../../shared/i18n/translate'
 
 export type Pixels = { data: Uint8ClampedArray; width: number; height: number }
@@ -300,6 +300,45 @@ export async function scansToPdf(pages: ScannedPage[], paper: ScanPaper = 'fit')
     const width = p.width * k
     const height = p.height * k
     doc.addPage([W, H]).drawImage(img, { x: (W - width) / 2, y: (H - height) / 2, width, height })
+  }
+  return doc.save()
+}
+
+/* ───────────── Documento de identidad en una hoja ───────────── */
+
+/** Tamaño de una tarjeta de identidad (ISO/IEC 7810 ID-1), en puntos de PDF: 85,6 × 54 mm. */
+const MM = 72 / 25.4
+export const ID_CARD: [number, number] = [85.6 * MM, 54 * MM]
+
+/** Dónde va cada cara en la hoja: centradas, una debajo de la otra, con espacio entre las dos. */
+export function idCardLayout(paper: ScanPaper): { page: [number, number]; slots: Array<{ x: number; y: number; width: number; height: number }> } {
+  const [W, H] = paper === 'fit' ? PAPER.a4 : PAPER[paper]
+  const [w, h] = ID_CARD
+  const gap = 20 * MM
+  const top = H - 30 * MM - h
+  const x = (W - w) / 2
+  return { page: [W, H], slots: [{ x, y: top, width: w, height: h }, { x, y: top - gap - h, width: w, height: h }] }
+}
+
+/**
+ * Un PDF de una sola hoja con las dos caras de un documento de identidad (W-176), cada una al tamaño real de la
+ * tarjeta para que al imprimir al 100 % salga del tamaño de la cédula. Si una foto quedó vertical, se gira.
+ */
+export async function idCardToPdf(pages: ScannedPage[], paper: ScanPaper = 'a4'): Promise<Uint8Array> {
+  if (pages.length !== 2) throw new Error(tr('libErr.scanAddPage'))
+  const doc = await PDFDocument.create()
+  doc.setTitle(tr('out.scanTitle'))
+  const { page: size, slots } = idCardLayout(paper)
+  const page = doc.addPage(size)
+  for (const [i, p] of pages.entries()) {
+    const img = await doc.embedJpg(p.jpg)
+    const s = slots[i]
+    if (p.height > p.width) {
+      // Vertical: se dibuja girada 90° para que la tarjeta quede horizontal en su hueco.
+      page.drawImage(img, { x: s.x + s.width, y: s.y, width: s.height, height: s.width, rotate: degrees(90) })
+    } else {
+      page.drawImage(img, s)
+    }
   }
   return doc.save()
 }

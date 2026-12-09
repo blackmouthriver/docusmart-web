@@ -43,6 +43,8 @@ export function ScanTool() {
   const [busy, setBusy] = useState(false)
   const [error, setError] = useState<string | null>(null)
   const [searchable, setSearchable] = useState(false)
+  // Las dos caras de un documento de identidad en una hoja (W-176): solo con exactamente 2 páginas.
+  const [idCard, setIdCard] = useState(false)
   /** Tamaño de las páginas: A4 o Carta según el país, o como la foto (W-146.6). */
   const [paper, setPaper] = useState<ScanPaper>(() => defaultPaper(typeof navigator === 'undefined' ? [] : (navigator.languages ?? [navigator.language])))
   const [ocrProgress, setOcrProgress] = useState<number | null>(null)
@@ -144,6 +146,7 @@ export function ScanTool() {
   const [output, setOutput] = useState<{ result: File | null; results?: File[]; saveAs?: File | null } | null>(null)
   useEffect(() => setOutput(null), [pages])
   const pending = pages.length - ready.length
+  const asIdCard = idCard && ready.length === 2
 
   const savePdf = async () => {
     setBusy(true)
@@ -151,8 +154,10 @@ export function ScanTool() {
     try {
       const items = await Promise.all(ready.map(async (p) => ({ jpg: new Uint8Array(await p.result!.blob.arrayBuffer()), width: p.result!.width, height: p.result!.height })))
       let pdf: Uint8Array
-      const { scansToPdf, scanPageSize } = await import('../core/scan')
-      if (searchable) {
+      const { scansToPdf, scanPageSize, idCardToPdf } = await import('../core/scan')
+      if (asIdCard) {
+        pdf = await idCardToPdf(items, paper)
+      } else if (searchable) {
         const [{ runOcr }, { rotateImage }] = await Promise.all([import('../../ocr/core/ocr'), import('../../ocr/infra/ocrSources')])
         setOcrProgress(0)
         const r = await runOcr(
@@ -164,7 +169,7 @@ export function ScanTool() {
         pdf = await scansToPdf(items, paper)
       }
       setOutput({ result: resultFile(pdf, `${tr('file.scan')}-${today()}.pdf`, 'application/pdf') })
-      track('scan_saved', { pages: ready.length, format: 'pdf', searchable })
+      track('scan_saved', { pages: ready.length, format: 'pdf', searchable: searchable && !asIdCard, id_card: asIdCard })
       toast(tr('common.doneReview'))
     } catch (e) {
       setError(errorMessage(e))
@@ -292,10 +297,19 @@ export function ScanTool() {
               ]}
             />
           </div>
-          <label className="check">
-            <input type="checkbox" checked={searchable} onChange={(e) => setSearchable(e.target.checked)} />
-            <span>{tr('scan.searchable')}</span>
-          </label>
+          {ready.length === 2 && (
+            <label className="check">
+              <input type="checkbox" checked={idCard} onChange={(e) => { setIdCard(e.target.checked); setOutput(null) }} />
+              <span>{tr('scan.idCard')}</span>
+            </label>
+          )}
+          {asIdCard && <small className="faint">{tr('scan.idCardNote')}</small>}
+          {!asIdCard && (
+            <label className="check">
+              <input type="checkbox" checked={searchable} onChange={(e) => setSearchable(e.target.checked)} />
+              <span>{tr('scan.searchable')}</span>
+            </label>
+          )}
           {ocrProgress !== null && (
             <>
               <Progress value={ocrProgress} />

@@ -69,6 +69,50 @@ export const GUIDE_IMAGES = {
       },
     },
   ],
+  // Guía de SECOP II (W-176), solo en español: la misma captura de Comprimir PDF, en el paso 2.
+  'preparar-un-pdf-para-secop-ii': [
+    {
+      section: 2,
+      after: 0,
+      shot: 'comprimir-pdf/resultado',
+      alt: {
+        es: 'Comprimir PDF terminado: un escaneo pasa de 180 KB a 62 KB (66 % menos), con la vista previa de las dos versiones lado a lado.',
+      },
+    },
+  ],
+  // Guía de la cédula (W-176), solo en español: la captura de Escanear documento, en el paso 1.
+  'cedula-por-ambas-caras-en-una-hoja': [
+    {
+      section: 1,
+      after: 1,
+      shot: 'escanear-documento/bordes',
+      alt: {
+        es: 'Escanear documento: foto de una hoja sobre una mesa con las cuatro esquinas detectadas y los filtros Documento, B/N, Gris y Color.',
+      },
+    },
+  ],
+  // Guía del correo (W-176), solo en español: el PDF unido, en el paso 3.
+  'enviar-documentos-por-correo-sin-que-reboten': [
+    {
+      section: 3,
+      after: 0,
+      shot: 'unir-pdf/resultado',
+      alt: {
+        es: 'Resultado de Unir PDF: a la izquierda los tres PDF elegidos y a la derecha el PDF unido de 6 páginas, con el nombre del archivo y el botón Descargar.',
+      },
+    },
+  ],
+  // Guía del arriendo (W-176), solo en español: la marca de agua, en el paso 3.
+  'documentos-para-arriendo-en-un-solo-pdf': [
+    {
+      section: 3,
+      after: 0,
+      shot: 'marca-de-agua-pdf/resultado',
+      alt: {
+        es: 'Antes y después de la marca de agua: la página con la palabra CONFIDENCIAL en diagonal, en azul claro, sobre el texto.',
+      },
+    },
+  ],
   'reducir-tamano-pdf': [
     {
       section: 2,

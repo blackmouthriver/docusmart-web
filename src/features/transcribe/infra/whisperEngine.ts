@@ -36,7 +36,8 @@ import {
   type Segment,
 } from '../core/whisper'
 
-export type Engine = { ort: typeof Ort; encoder: Ort.InferenceSession; decoder: Ort.InferenceSession; vocab: readonly string[] }
+/** `layers` y `heads`: del decoder de cada modelo (base: 6 y 8; small: 12 y 12). Si faltan, los del modelo base. */
+export type Engine = { ort: typeof Ort; encoder: Ort.InferenceSession; decoder: Ort.InferenceSession; vocab: readonly string[]; layers?: number; heads?: number }
 /** `preferred`: idioma de la página, que se prueba siempre en el modo automático. */
 export type TranscribeOptions = { language: LanguageCode | 'auto'; translate: boolean; preferred?: LanguageCode }
 export type Progress = { fraction: number; segments: Segment[]; language: LanguageCode }
@@ -69,9 +70,9 @@ type Cache = Record<string, Ort.Tensor>
 
 function emptyCache(e: Engine): Cache {
   const c: Cache = {}
-  for (let i = 0; i < LAYERS; i++)
+  for (let i = 0; i < (e.layers ?? LAYERS); i++)
     for (const kind of ['decoder', 'encoder'])
-      for (const kv of ['key', 'value']) c[`past_key_values.${i}.${kind}.${kv}`] = new e.ort.Tensor('float32', new Float32Array(0), [1, HEADS, 0, HEAD_DIM])
+      for (const kv of ['key', 'value']) c[`past_key_values.${i}.${kind}.${kv}`] = new e.ort.Tensor('float32', new Float32Array(0), [1, e.heads ?? HEADS, 0, HEAD_DIM])
   return c
 }
 
@@ -86,9 +87,9 @@ async function step(e: Engine, ids: number[], hidden: Ort.Tensor, cache: Cache, 
 }
 
 /** Caché para el siguiente paso: la del decoder es la nueva; la del encoder se calcula en el primer paso. */
-function nextCache(out: Record<string, Ort.Tensor>, prev: Cache | null): Cache {
+function nextCache(out: Record<string, Ort.Tensor>, prev: Cache | null, layers = LAYERS): Cache {
   const c: Cache = {}
-  for (let i = 0; i < LAYERS; i++)
+  for (let i = 0; i < layers; i++)
     for (const kv of ['key', 'value']) {
       c[`past_key_values.${i}.decoder.${kv}`] = out[`present.${i}.decoder.${kv}`]
       c[`past_key_values.${i}.encoder.${kv}`] = prev ? prev[`past_key_values.${i}.encoder.${kv}`] : out[`present.${i}.encoder.${kv}`]
@@ -115,7 +116,7 @@ async function decodeWindow(e: Engine, hidden: Ort.Tensor, language: LanguageCod
   let out = await step(e, ids, hidden, emptyCache(e), false)
   const noSpeech = softmaxAt(logitsAt(out.logits, 0), NO_SPEECH)
   let logits = logitsAt(out.logits, ids.length - 1)
-  let cache = nextCache(out, null)
+  let cache = nextCache(out, null, e.layers)
   const generated: number[] = []
   let logProb = 0
   for (;;) {
@@ -127,7 +128,7 @@ async function decodeWindow(e: Engine, hidden: Ort.Tensor, language: LanguageCod
     generated.push(tok)
     out = await step(e, [tok], hidden, cache, true)
     logits = logitsAt(out.logits, 0)
-    cache = nextCache(out, cache)
+    cache = nextCache(out, cache, e.layers)
   }
   const text = decodeTokens(generated, e.vocab).trim()
   return { tokens: generated, noSpeech, avgLogProb: logProb / Math.max(1, generated.length + 1), compression: compressionRatio(text, deflateSync), text }
@@ -140,7 +141,7 @@ async function decodeBeams(e: Engine, hidden: Ort.Tensor, language: LanguageCode
   const ids = prompt(language, translate)
   const first = await step(e, ids, hidden, emptyCache(e), false)
   const noSpeech = softmaxAt(logitsAt(first.logits, 0), NO_SPEECH)
-  let beams: Beam[] = [{ tokens: [], logProb: 0, logits: logitsAt(first.logits, ids.length - 1), cache: nextCache(first, null) }]
+  let beams: Beam[] = [{ tokens: [], logProb: 0, logits: logitsAt(first.logits, ids.length - 1), cache: nextCache(first, null, e.layers) }]
   const finished: Array<{ tokens: number[]; logProb: number }> = []
   for (let n = 0; n < MAX_NEW_TOKENS && finished.length < BEAM_SIZE; n++) {
     const options = beams.flatMap((beam) => {
@@ -157,7 +158,7 @@ async function decodeBeams(e: Engine, hidden: Ort.Tensor, language: LanguageCode
         continue
       }
       const out = await step(e, [o.id], hidden, o.beam.cache, true)
-      next.push({ tokens: [...o.beam.tokens, o.id], logProb: o.logProb, logits: logitsAt(out.logits, 0), cache: nextCache(out, o.beam.cache) })
+      next.push({ tokens: [...o.beam.tokens, o.id], logProb: o.logProb, logits: logitsAt(out.logits, 0), cache: nextCache(out, o.beam.cache, e.layers) })
     }
     if (!next.length) break
     beams = next

@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
 import { PDFDocument } from 'pdf-lib'
-import { applyFilter, boxBlur, detectDocument, homography, insetQuad, otsu, outputSize, rotate90, scanPageSize, scansToPdf, toGray, warpPerspective, type Pixels, type Quad } from '../../../../../src/features/scan/core/scan'
+import { applyFilter, boxBlur, detectDocument, homography, insetQuad, otsu, outputSize, rotate90, scanPageSize, scansToPdf, idCardLayout, idCardToPdf, toGray, warpPerspective, type Pixels, type Quad } from '../../../../../src/features/scan/core/scan'
 
 /** Imagen de w×h con fondo oscuro y un cuadrilátero claro (prueba de punto en polígono convexo). */
 function photo(w: number, h: number, quad: Quad, bg = 40, paper = 230): Pixels {
@@ -191,5 +191,31 @@ describe('scansToPdf', () => {
     expect(scanPageSize('fit', 0, 10)).toEqual([595, 5950])
     expect(scanPageSize('letter', 800, 600)).toEqual([792, 612])
     expect(scanPageSize('a4', 600, 600)).toEqual([595.28, 841.89])
+  })
+})
+
+describe('las dos caras de un documento de identidad en una hoja (W-176)', () => {
+  const JPG = Uint8Array.from(atob('/9j/4AAQSkZJRgABAQEASABIAAD/2wBDAAMCAgICAgMCAgIDAwMDBAYEBAQEBAgGBgUGCQgKCgkICQkKDA8MCgsOCwkJDRENDg8QEBEQCgwSExIQEw8QEBD/yQALCAABAAEBAREA/8wABgAQEAX/2gAIAQEAAD8A0s8g/9k='), (c) => c.charCodeAt(0))
+  const mm = (pt: number) => (pt * 25.4) / 72
+  it('cada cara mide 85,6 × 54 mm y van centradas, una debajo de la otra', () => {
+    const { page, slots } = idCardLayout('letter')
+    expect(page).toEqual([612, 792])
+    for (const s of slots) {
+      expect(mm(s.width)).toBeCloseTo(85.6, 5)
+      expect(mm(s.height)).toBeCloseTo(54, 5)
+      expect(s.x + s.width / 2).toBeCloseTo(612 / 2, 5)
+    }
+    expect(slots[0].y).toBeGreaterThan(slots[1].y + slots[1].height)
+    expect(slots[1].y).toBeGreaterThan(0)
+    expect(idCardLayout('fit').page).toEqual(idCardLayout('a4').page)
+  })
+  it('arma un PDF de una sola hoja, también con una foto vertical', async () => {
+    const pdf = await PDFDocument.load(await idCardToPdf([{ jpg: JPG, width: 1600, height: 1000 }, { jpg: JPG, width: 1000, height: 1600 }], 'a4'))
+    expect(pdf.getPageCount()).toBe(1)
+    const { width, height } = pdf.getPage(0).getSize()
+    expect([Math.round(width), Math.round(height)]).toEqual([595, 842])
+  })
+  it('pide exactamente dos caras', async () => {
+    await expect(idCardToPdf([{ jpg: JPG, width: 1600, height: 1000 }])).rejects.toThrow()
   })
 })
