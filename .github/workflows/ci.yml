@@ -61,6 +61,8 @@ jobs:
         with:
           name: dist
           path: dist
+          # Sin esto el artefacto deja afuera las carpetas ocultas, como .well-known (W-18).
+          include-hidden-files: true
           retention-days: 7
 
   secrets:
@@ -178,10 +180,17 @@ jobs:
           VITE_FIREBASE_APP_ID: ${{ secrets.VITE_FIREBASE_APP_ID }}
           VITE_FIREBASE_MEASUREMENT_ID: ${{ secrets.VITE_FIREBASE_MEASUREMENT_ID }}
 
+      # .well-known/assetlinks.json deja que la app Android abra los enlaces de docusmart.online (W-18), y
+      # security.txt es el contacto de seguridad. Si faltan, Firebase sirve un assetlinks.json vacío.
+      - name: Comprobar los archivos de .well-known
+        run: test -s dist/.well-known/assetlinks.json && test -s dist/.well-known/security.txt
+
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: dist-produccion
           path: dist
+          # Sin esto el artefacto deja afuera las carpetas ocultas, como .well-known (W-18).
+          include-hidden-files: true
           retention-days: 7
           if-no-files-found: error
 
@@ -273,6 +282,10 @@ jobs:
           name: dist-produccion
           path: dist
 
+      - name: Comprobar que el artefacto trae .well-known
+        if: env.HAS_FIREBASE_SA == 'true'
+        run: test -s dist/.well-known/assetlinks.json && test -s dist/.well-known/security.txt
+
       # IndexNow (W-152): se guarda el sitemap publicado antes de desplegar, para avisar solo lo que cambió.
       # Si la clave aún no estaba publicada (primer despliegue con IndexNow), no se guarda y se avisan todas.
       - name: Sitemap publicado antes del despliegue
@@ -292,6 +305,15 @@ jobs:
           firebaseServiceAccount: ${{ secrets.FIREBASE_SERVICE_ACCOUNT_DOCUSMART_8904E }}
           projectId: docusmart-8904e
           channelId: live
+
+      # W-18: si docusmart.online no sirve el assetlinks.json publicado, la app Android deja de abrir los
+      # enlaces (Firebase pone uno vacío en su lugar). Falla el job para que se note de inmediato.
+      - name: Comprobar en producción los archivos de .well-known
+        if: env.HAS_FIREBASE_SA == 'true'
+        run: |
+          curl -fsS --max-time 20 https://docusmart.online/.well-known/assetlinks.json -o "$RUNNER_TEMP/assetlinks.json"
+          node -e "const fs=require('fs');const a=JSON.parse(fs.readFileSync('dist/.well-known/assetlinks.json'));const b=JSON.parse(fs.readFileSync(process.argv[1]));if(JSON.stringify(a)!==JSON.stringify(b)){console.error('::error::docusmart.online sirve un assetlinks.json distinto del publicado');process.exit(1)}" "$RUNNER_TEMP/assetlinks.json"
+          curl -fsS --max-time 20 -o /dev/null https://docusmart.online/.well-known/security.txt
 
       # Bing, Yandex y los demás buscadores de IndexNow se enteran al momento de lo nuevo. Nunca hace fallar el despliegue.
       - name: Avisar a IndexNow las páginas nuevas o cambiadas
