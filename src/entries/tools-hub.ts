@@ -36,6 +36,8 @@ mountAssistantLauncher({ lang: document.documentElement.lang })
 const input = document.querySelector<HTMLInputElement>('#th-q')
 const sections = [...document.querySelectorAll<HTMLElement>('[data-cat]')]
 const empty = document.querySelector<HTMLElement>('.th-empty')
+/** «Lo más usado» (W-162): se oculta al buscar, para no repetir herramientas en los resultados. */
+const top = document.querySelector<HTMLElement>('[data-top]')
 /** Accesos de cada categoría (el carrusel tiene dos copias de cada uno). */
 const jumps = new Map<string, HTMLAnchorElement[]>()
 document.querySelectorAll<HTMLAnchorElement>('[data-jump]').forEach((a) => {
@@ -60,6 +62,7 @@ function filter(query: string) {
     total += shown
   }
   if (empty) empty.hidden = total > 0
+  if (top) top.hidden = query.trim() !== ''
 }
 
 input?.addEventListener('input', () => filter(input.value))

@@ -6,6 +6,7 @@ import { Icon } from '../../../shared/ui/Icon'
 import { tr } from '../../../shared/i18n/translate'
 import type { Quad } from '../core/scan'
 import { afterManual, initialLive, stepLive, type LiveStatus } from '../core/liveCapture'
+import { useBackToClose } from '../../../shared/platform/nativeFeel'
 
 /** Cada cuánto se analiza un cuadro. */
 const ANALYZE_MS = 120
@@ -23,6 +24,8 @@ export function LiveScanner({ onCapture, onClose, onSystemCamera }: {
   /** Usar la cámara del sistema en vez de la del navegador. */
   onSystemCamera: () => void
 }) {
+  // «Atrás» en el celular cierra la cámara en vez de salir de la pantalla (W-149.15).
+  useBackToClose(onClose)
   const video = useRef<HTMLVideoElement>(null)
   const stream = useRef<MediaStream | null>(null)
   const live = useRef(initialLive())

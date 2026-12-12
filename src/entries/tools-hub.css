@@ -52,6 +52,11 @@ html { scroll-padding-top: 76px; scroll-behavior: smooth; }
 @media (max-width: 860px) { .th-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 520px) { .th-grid { grid-template-columns: minmax(0, 1fr); } }
 
+/* «Lo más usado» (W-162): las mismas tarjetas, con el puesto en una esquina. */
+.th-top-eyebrow { margin: 0 0 2px; color: var(--blue); font-size: 13px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; }
+.th-top-grid a { position: relative; }
+.th-top-rank { position: absolute; top: 8px; right: 12px; color: var(--ink-faint); font-size: 13px; font-weight: 700; font-variant-numeric: tabular-nums; }
+.th-top-note { margin: 10px 2px 0; color: var(--ink-faint); font-size: 13px; }
 .th-empty { margin: 40px 0; padding: 28px; border-radius: 20px; background: var(--card); box-shadow: 0 0 0 1px var(--line) inset; color: var(--ink-soft); text-align: center; animation: tp-rise 300ms var(--ease-out); }
 
 @media (prefers-reduced-motion: reduce) {

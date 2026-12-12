@@ -178,6 +178,8 @@ p { margin: 0; }
     text-decoration: none; font-size: 11px; font-weight: 600; color: var(--ink-faint);
   }
   .bottom-nav a svg { width: 22px; height: 22px; }
+  /* Con el teclado abierto no tapa los campos (W-149.15). */
+  [data-keyboard="open"] .bottom-nav { display: none; }
   .bottom-nav a[aria-current="page"] { color: var(--blue); }
   .bottom-nav a[aria-current="page"] .bn-pill { background: var(--blue-soft); }
   .bn-pill { display: grid; place-items: center; width: 52px; height: 30px; border-radius: 999px; transition: background-color 200ms var(--ease-out); }

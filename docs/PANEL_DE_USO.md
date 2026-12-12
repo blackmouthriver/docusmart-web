@@ -59,6 +59,64 @@ Para la tasa de error de una herramienta, compara la tabla 6 con la 2 (errores �
 ## Qué esperar
 
 - **Retraso**: Analytics tarda hasta 24–48 horas en procesar los eventos. El panel no es en tiempo real.
-- **Pocos datos al principio**: con el tráfico actual, las primeras semanas van a mostrar números pequeños. El top 10 de la portada (W-162) espera a tener varias semanas.
+- **Pocos datos al principio**: con el tráfico actual, las primeras semanas van a mostrar números pequeños. La sección «Lo más usado» de `/herramientas` (W-162) no aparece hasta que haya 10 herramientas con al menos 3 usos en 30 días (paso 5).
 - **Desde cuándo**: `tool_done` existe desde el despliegue de W-161.1 en producción, y la dimensión **Herramienta** solo tiene datos desde que se registró (paso 1). Antes de eso, el uso solo se ve en los eventos viejos (`pdf_tool_used`, `ocr_done`…).
 - **App Android**: mientras la app no mande el mismo `tool_done`, la plataforma Android no aparece en estas gráficas.
+
+## Paso 5 — Activar «Lo más usado» en `/herramientas` (W-162)
+
+La sección ya está programada, pero queda oculta hasta que haya datos reales. Cada lunes, el trabajo **Lo más usado** (`.github/workflows/top-herramientas.yml`) lee de Analytics los `tool_done` de los últimos 30 días y, si la lista cambió, abre un PR a `preproduccion` con **solo el orden** de las herramientas, sin cifras. Para que pueda leer Analytics necesita una cuenta de servicio de **solo lectura**. Requiere el paso 1 hecho.
+
+> Seguridad: la clave de la cuenta de servicio es un secreto. Solo se pega en GitHub (paso 5.4), nunca en un chat, un correo ni un archivo del repositorio. Después de pegarla, borra el archivo `.json` descargado. Si alguna vez se filtra, bórrala en Google Cloud y crea otra.
+
+### 5.1 — Activar la API de datos de Analytics
+
+1. Entra a [console.cloud.google.com](https://console.cloud.google.com) con la cuenta dueña y elige el proyecto de Firebase de DocuSmart (arriba, selector de proyectos).
+2. **APIs y servicios → Biblioteca**, busca **Google Analytics Data API** y pulsa **Habilitar**. Es gratis para este uso: una consulta por semana.
+
+### 5.2 — Crear la cuenta de servicio y su clave
+
+1. **IAM y administración → Cuentas de servicio → Crear cuenta de servicio**.
+2. Nombre: `lector-analytics`. **No le des ningún rol** en el proyecto (pulsa Continuar y Listo sin elegir roles): solo va a leer Analytics, y ese permiso se da en el paso 5.3.
+3. Abre la cuenta creada, copia su correo (termina en `.iam.gserviceaccount.com`) y ve a **Claves → Agregar clave → Crear clave nueva → JSON**. Se descarga un archivo `.json`.
+
+### 5.3 — Darle permiso de «Lector» en Analytics
+
+1. En [analytics.google.com](https://analytics.google.com): **Administrar → (columna de la propiedad) Administración del acceso a la propiedad**.
+2. **+ → Agregar usuarios**, pega el correo de la cuenta de servicio, quita la casilla de notificar por correo y elige el rol **Lector**. **Agregar**.
+3. Anota el **ID de la propiedad**: está en **Administrar → Detalles de la propiedad** (un número, por ejemplo `123456789`).
+
+### 5.4 — Guardar los dos secretos en GitHub
+
+En el repositorio `docusmart-web` de GitHub: **Settings → Secrets and variables → Actions → New repository secret**.
+
+| Nombre | Valor |
+|---|---|
+| `GA_PROPERTY_ID` | El número del paso 5.3 |
+| `GA_SA_KEY` | Todo el contenido del archivo `.json` del paso 5.2 (ábrelo con el Bloc de notas, copia todo y pégalo) |
+
+Luego borra el archivo `.json` de tu equipo.
+
+### 5.5 — Permitir que el trabajo abra el PR
+
+En el mismo repositorio: **Settings → Actions → General → Workflow permissions** y marca **Allow GitHub Actions to create and approve pull requests**. **Save**.
+
+Los PR que abre el trabajo no disparan el CI solos. Para que corra, ciérralo y vuelve a abrirlo, o pídele a Claude que lo revise antes de fusionarlo, como cualquier otro PR.
+
+### 5.6 — Probarlo sin esperar al lunes
+
+**Actions → Lo más usado → Run workflow** (rama `main`). El trabajo aparece en la lista cuando el paquete que lo trae (W-162) llega a `main`. En el registro del paso «Leer Analytics» verás una de estas líneas:
+
+- `Sin GA_PROPERTY_ID o GA_SA_KEY…`: falta un secreto o tiene otro nombre.
+- `No se pudo actualizar la lista: Analytics respondió HTTP 403`: la cuenta de servicio no tiene acceso a la propiedad (paso 5.3) o la API no está habilitada (paso 5.1).
+- `Todavía no hay 10 herramientas con al menos 3 usos…`: todo funciona, pero aún faltan datos. Se vuelve a intentar cada lunes.
+- `Lista actualizada: 10 herramientas.`: abrió el PR con la lista. Al fusionarlo y pasar a producción, aparece la sección.
+
+## Paso 6 — Conversiones (W-15)
+
+Para ver en Analytics cuántas visitas terminan en algo útil, marca dos eventos como **eventos clave**: **Administrar → Visualización de datos → Eventos**, y activa la estrella de **Marcar como evento clave** en:
+
+- `tool_done`: alguien terminó de usar una herramienta.
+- `landing_cta_click`: alguien pulsó un botón de la portada o del menú lateral: Google Play, la app web o las redes. Su parámetro `destination` dice a dónde iba; para separar las descargas de la app, registra `destination` como dimensión personalizada igual que en el paso 1.
+
+Si un evento todavía no aparece en la lista (pasa con los que se envían poco), créalo en **Eventos clave → Nuevo evento clave** con el nombre exacto. Igual que la dimensión del paso 1, solo cuenta desde ese día.

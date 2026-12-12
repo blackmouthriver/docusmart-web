@@ -253,4 +253,381 @@ export const TRAMITE_GUIDES = [
       ['¿Mis documentos se suben a internet?', 'No. Todo se procesa en tu navegador y no sale de tu equipo hasta que lo envías.'],
     ],
   },
+  {
+    slug: 'legalizar-gastos-con-recibos-en-un-pdf',
+    updated: UPDATED,
+    title: 'Legalizar gastos: recibos en un solo PDF | DocuSmart',
+    description:
+      'Pasa las fotos de tus recibos y facturas a un solo PDF ordenado y numerado para legalizar gastos o pedir un reembolso. Gratis y sin subir tus documentos.',
+    h1: 'Cómo legalizar gastos: tus recibos y facturas en un solo PDF',
+    lead: 'Después de un viaje de trabajo o de una compra con dinero de la empresa, te piden legalizar los gastos con sus soportes: recibos, facturas, tiquetes. Si los tienes en papel o como fotos sueltas en el celular, así los conviertes en un solo PDF ordenado, listo para entregar.',
+    minutes: 4,
+    icon: 'images',
+    tools: ['escanear-documento', 'imagen-a-pdf', 'numerar-paginas-pdf'],
+    sections: [
+      {
+        h2: 'Qué suele pedir la empresa',
+        body: [
+          'Cada empresa tiene su formato, pero casi siempre piden un soporte por cada gasto, legible y con la fecha, el valor y el nombre de quien vendió. Muchas piden además que los soportes vayan en el mismo orden de la relación de gastos que llenas, para poder revisarlos uno por uno.',
+          { tip: 'Los recibos de papel térmico, los de los datáfonos y muchos tiquetes, se borran con el tiempo. Escanéalos el mismo día y guarda el PDF.' },
+        ],
+      },
+      {
+        h2: 'Paso 1: pasa los recibos a imagen',
+        body: [
+          'Si los tienes en papel, usa [Escanear documento](/escanear-documento): pon cada recibo sobre una superficie oscura, toma la foto y ajusta las esquinas. El filtro **Documento** blanquea el papel y hace que se lea mejor. Si ya tienes fotos en el celular o facturas que te llegaron como imagen, pásalas a PDF con [Imagen a PDF](/imagen-a-pdf).',
+        ],
+      },
+      {
+        h2: 'Paso 2: ordénalos como en tu relación',
+        body: [
+          'Abre [Unir PDF](/unir-pdf) y agrega todo: los recibos escaneados y las facturas electrónicas que ya te llegaron en PDF. Ordénalos con las flechas en el mismo orden de tu relación de gastos: el primer gasto de la lista, primero.',
+        ],
+      },
+      {
+        h2: 'Paso 3: numera las páginas',
+        body: [
+          'Con [Numerar páginas](/numerar-paginas-pdf) cada hoja lleva su número. Así, en la relación de gastos puedes escribir al lado de cada gasto en qué página está su soporte, y quien revisa lo encuentra sin buscar.',
+          { tip: 'Si un gasto no tiene recibo, no lo inventes: la mayoría de las empresas tiene un formato aparte para gastos sin soporte.' },
+        ],
+      },
+      {
+        h2: 'Paso 4: revisa el peso y entrégalo',
+        body: [
+          'Si el PDF pesa mucho para el correo o la plataforma de la empresa, pásalo por [Comprimir PDF](/comprimir-pdf) y revisa que los valores se sigan leyendo. Si lo mandas por correo, la guía [Cómo enviar los documentos de un trámite por correo sin que reboten](/guias/enviar-documentos-por-correo-sin-que-reboten) te ayuda con los límites.',
+        ],
+      },
+      {
+        h2: 'Tus recibos no se suben',
+        body: [
+          'Escanear, unir, numerar y comprimir se hace en tu navegador: tus recibos y facturas no se suben a ningún servidor y DocuSmart no los ve ni los guarda.',
+        ],
+      },
+    ],
+    steps: [
+      { name: 'Escanea los recibos', text: 'Toma la foto de cada recibo o pasa a PDF las imágenes que ya tienes.' },
+      { name: 'Ordénalos', text: 'Con Unir PDF, ponlos en el orden de tu relación de gastos.' },
+      { name: 'Numera', text: 'Agrega el número de página para referenciar cada soporte.' },
+      { name: 'Entrega', text: 'Comprime si hace falta y envíalo.' },
+    ],
+    faq: [
+      ['¿Sirve una foto del recibo como soporte?', 'Depende de la empresa, pero casi siempre sí, si se lee bien la fecha, el valor y quién vendió. Escanearlo con el filtro Documento ayuda a que se lea mejor.'],
+      ['¿Qué hago con un recibo que se está borrando?', 'Escanéalo cuanto antes con el filtro Documento o B/N, que aumentan el contraste. Si ya no se lee, avisa a la empresa.'],
+      ['¿Mis recibos se suben a internet?', 'No. Todo se procesa en tu navegador y no sale de tu equipo hasta que lo envías.'],
+    ],
+  },
+  {
+    slug: 'soportes-de-la-hoja-de-vida-para-una-convocatoria',
+    updated: UPDATED,
+    title: 'Soportes de la hoja de vida en PDF | DocuSmart',
+    description:
+      'Escanea y organiza los certificados de estudio y laborales que respaldan tu hoja de vida para una convocatoria: un PDF por soporte, con buen nombre y liviano. Gratis.',
+    h1: 'Cómo preparar los soportes de la hoja de vida para una convocatoria',
+    lead: 'En las convocatorias de empleo, sobre todo las públicas, no basta con la hoja de vida: cada estudio y cada experiencia que pones ahí debe tener su soporte. Si falta uno o no se lee, ese punto no te cuenta. Así los dejas listos, ordenados y fáciles de cargar.',
+    minutes: 4,
+    icon: 'split',
+    tools: ['escanear-documento', 'dividir-pdf', 'renombrar-archivos'],
+    sections: [
+      {
+        h2: 'Qué es un soporte',
+        body: [
+          'Es el documento que prueba algo que escribiste en la hoja de vida: el diploma o el acta de grado de cada estudio, y el certificado laboral de cada trabajo, con las fechas de inicio y fin y las funciones. Casi siempre se pide también la cédula por ambas caras.',
+          { tip: 'Lee bien la convocatoria: muchas dicen exactamente qué debe tener un certificado laboral para que cuente, por ejemplo las fechas exactas o la jornada.' },
+        ],
+      },
+      {
+        h2: 'Paso 1: escanea lo que está en papel',
+        body: [
+          'Con [Escanear documento](/escanear-documento) toma la foto de cada diploma, acta o certificado y ajusta las esquinas. El filtro **Documento** deja el papel blanco y el texto nítido. Para la cédula, sigue la guía [Cómo poner la cédula por ambas caras en una sola hoja](/guias/cedula-por-ambas-caras-en-una-hoja).',
+        ],
+      },
+      {
+        h2: 'Paso 2: un PDF por soporte',
+        body: [
+          'Muchas plataformas piden cargar cada soporte por separado, en el lugar del estudio o del trabajo que respalda. Si escaneaste varios en un mismo PDF, sepáralos con [Dividir PDF](/dividir-pdf). Si la convocatoria pide un solo archivo con todo, haz lo contrario: júntalos con [Unir PDF](/unir-pdf) en el mismo orden de la hoja de vida.',
+        ],
+      },
+      {
+        h2: 'Paso 3: ponles un nombre claro',
+        body: [
+          'Un archivo llamado "IMG_2034.pdf" no dice nada. Con [Renombrar archivos](/renombrar-archivos) cámbiales el nombre a todos de una vez, por ejemplo "02 Certificado laboral - Empresa ABC.pdf". Así no subes uno en el lugar equivocado.',
+          { tip: 'Pon un número al principio del nombre: los archivos quedan en el mismo orden de tu hoja de vida.' },
+        ],
+      },
+      {
+        h2: 'Paso 4: revisa el peso de cada archivo',
+        body: [
+          'Las plataformas de convocatorias suelen tener un peso máximo por archivo. Si un soporte pasa del límite, redúcelo con [Comprimir PDF](/comprimir-pdf) y ábrelo para confirmar que las fechas y los sellos se siguen leyendo. Guarda también una copia de todos los soportes en una carpeta de tu equipo: te servirán para la próxima convocatoria y para la verificación de requisitos si pasas a la siguiente etapa.',
+        ],
+      },
+      {
+        h2: 'Tus documentos no se suben',
+        body: [
+          'Escanear, dividir, renombrar y comprimir se hace en tu navegador: tus certificados no se suben a ningún servidor y DocuSmart no los ve ni los guarda.',
+        ],
+      },
+    ],
+    steps: [
+      { name: 'Escanea', text: 'Toma la foto de cada diploma, acta y certificado.' },
+      { name: 'Separa o une', text: 'Un PDF por soporte con Dividir PDF, o uno solo con Unir PDF si así lo piden.' },
+      { name: 'Renombra', text: 'Ponle a cada archivo un nombre claro y numerado.' },
+      { name: 'Revisa el peso', text: 'Comprime los que pasen del límite de la plataforma.' },
+    ],
+    faq: [
+      ['¿Qué pasa si un soporte no se lee bien?', 'Ese estudio o esa experiencia puede no contarte. Escanéalo de nuevo con buena luz y el filtro Documento antes de cargarlo.'],
+      ['¿Cargo los soportes juntos o separados?', 'Como diga la convocatoria. Muchas plataformas piden uno por cada estudio o experiencia; otras, un solo PDF con todo.'],
+      ['¿Mis documentos se suben a internet?', 'No. Todo se procesa en tu navegador y no sale de tu equipo hasta que lo cargas en la convocatoria.'],
+    ],
+  },
+  {
+    slug: 'certificados-para-la-declaracion-de-renta-en-un-pdf',
+    updated: UPDATED,
+    title: 'Certificados para la declaración de renta en PDF | DocuSmart',
+    description:
+      'Reúne en un solo PDF los certificados de ingresos y retenciones, los bancarios y tus facturas electrónicas para hacer la declaración de renta o enviarlos al contador. Gratis.',
+    h1: 'Cómo reunir los certificados para la declaración de renta en un solo PDF',
+    lead: 'Para hacer la declaración de renta, tú o tu contador necesitan los certificados del año: el de ingresos y retenciones, los de los bancos y, muchas veces, facturas y otros soportes. Llegan por correo, se descargan de varias páginas y algunos están en papel. Así los juntas en un archivo ordenado, liviano y protegido.',
+    minutes: 4,
+    icon: 'merge',
+    tools: ['unir-pdf', 'descomprimir-archivos', 'proteger-pdf'],
+    sections: [
+      {
+        h2: 'Qué certificados suelen pedirse',
+        body: [
+          'Los más comunes son el certificado de ingresos y retenciones que entrega tu empleador, los certificados de los bancos con los saldos y los rendimientos del año, y los de los aportes a pensión voluntaria o a las cuentas AFC si los tienes. También pueden servir las facturas de gastos médicos o de intereses de vivienda. Cada caso es distinto: si tienes dudas sobre qué te sirve, pregúntale a tu contador o revisa la información oficial de la DIAN.',
+          { tip: 'Empieza a pedirlos con tiempo: algunos bancos y empresas tardan unos días en entregarlos.' },
+        ],
+      },
+      {
+        h2: 'Paso 1: abre las facturas que llegan en ZIP',
+        body: [
+          'Las facturas electrónicas suelen llegar por correo en un archivo ZIP que trae el PDF y un archivo XML. Con [Descomprimir archivos](/descomprimir-archivos) lo abres en el navegador y sacas el PDF. Guarda también el XML por si te lo piden.',
+        ],
+      },
+      {
+        h2: 'Paso 2: escanea lo que está en papel',
+        body: [
+          'Si algún certificado te lo entregaron impreso, tómale la foto con [Escanear documento](/escanear-documento). El filtro **Documento** deja el papel blanco y los valores legibles.',
+        ],
+      },
+      {
+        h2: 'Paso 3: únelos en un solo PDF',
+        body: [
+          'Con [Unir PDF](/unir-pdf) junta todos los certificados en el orden que prefieras, por ejemplo primero el de ingresos y retenciones, luego los bancarios y al final las facturas. Así tu contador lo revisa de una sola vez. Si el archivo quedó pesado para el correo, redúcelo con [Comprimir PDF](/comprimir-pdf).',
+          { tip: 'Ponle un nombre claro, por ejemplo "Certificados renta 2026 - tu nombre.pdf".' },
+        ],
+      },
+      {
+        h2: 'Paso 4: protégelo con contraseña antes de enviarlo',
+        body: [
+          'Estos documentos tienen tu número de identificación, tus ingresos y tus cuentas. Con [Proteger PDF](/proteger-pdf) le pones una contraseña y se la das a tu contador por otro medio, por ejemplo por llamada, no en el mismo correo. Guarda también una copia del PDF y de los archivos originales en una carpeta de tu equipo: si la DIAN o tu contador te piden un soporte más adelante, lo tendrás a la mano sin volver a pedirlo al banco o a la empresa.',
+        ],
+      },
+      {
+        h2: 'Tus documentos no se suben',
+        body: [
+          'Descomprimir, escanear, unir, comprimir y proteger se hace en tu navegador: tus certificados no se suben a ningún servidor y DocuSmart no los ve ni los guarda.',
+        ],
+      },
+    ],
+    steps: [
+      { name: 'Abre los ZIP', text: 'Saca el PDF de las facturas electrónicas.' },
+      { name: 'Escanea', text: 'Toma la foto de los certificados en papel.' },
+      { name: 'Une', text: 'Junta todo en un solo PDF, en orden.' },
+      { name: 'Protege', text: 'Ponle contraseña antes de enviarlo.' },
+    ],
+    faq: [
+      ['¿DocuSmart hace la declaración de renta?', 'No. DocuSmart te ayuda a reunir y ordenar los documentos; la declaración la haces tú en los servicios de la DIAN o con tu contador.'],
+      ['¿Qué hago con el archivo XML de la factura?', 'Guárdalo junto al PDF. El PDF es para leerla; el XML es la factura electrónica en sí y a veces te lo pueden pedir.'],
+      ['¿Mis certificados se suben a internet?', 'No. Todo se procesa en tu navegador y no sale de tu equipo hasta que tú lo envías.'],
+    ],
+  },
+  {
+    slug: 'documentos-para-una-solicitud-de-visa-en-pdf',
+    updated: UPDATED,
+    title: 'Documentos para la visa en PDF | DocuSmart',
+    description:
+      'Escanea y prepara el pasaporte, los extractos y las cartas para una solicitud de visa: un PDF claro por documento, liviano y listo para cargar. Gratis, sin subir tus archivos.',
+    h1: 'Cómo preparar en PDF los documentos para una solicitud de visa',
+    lead: 'Para pedir una visa casi siempre hay que cargar o enviar documentos: la hoja de datos del pasaporte, extractos bancarios, una carta laboral, reservas o cartas de invitación. Si un archivo no se lee o pesa demasiado, la solicitud se demora. Así los dejas listos antes de empezar el formulario.',
+    minutes: 4,
+    icon: 'camera',
+    tools: ['escanear-documento', 'comprimir-pdf', 'dividir-pdf'],
+    sections: [
+      {
+        h2: 'Primero, la lista oficial',
+        body: [
+          'Cada país, consulado y tipo de visa pide cosas distintas, y los requisitos cambian. Antes de escanear nada, revisa la página oficial de la embajada o del consulado y anota qué documentos piden, en qué formato (PDF o imagen) y si ponen un peso máximo por archivo.',
+          { tip: 'Desconfía de páginas que cobran por "agilizar" la visa: la información y el formulario oficiales siempre están en el sitio del gobierno del país que la otorga.' },
+        ],
+      },
+      {
+        h2: 'Paso 1: escanea el pasaporte y los papeles',
+        body: [
+          'Con [Escanear documento](/escanear-documento) toma la foto de la hoja de datos del pasaporte y de cada documento en papel, y ajusta las esquinas. El filtro **Documento** deja el texto nítido. Revisa que se lean bien el número del pasaporte y las fechas. Escanea cada documento completo, con todas sus páginas y sin cortar los bordes, sellos ni firmas. Si un extracto bancario tiene varias hojas, escanéalas todas en el mismo PDF y en orden: un documento incompleto es una de las razones más comunes para que pidan enviarlo de nuevo.',
+        ],
+      },
+      {
+        h2: 'Paso 2: separa o une según lo que pidan',
+        body: [
+          'Si el formulario tiene un espacio para cada documento, carga un PDF por cada uno; si escaneaste varios juntos, sepáralos con [Dividir PDF](/dividir-pdf). Si piden un solo archivo con todo, únelos con [Unir PDF](/unir-pdf) en el orden de la lista oficial.',
+        ],
+      },
+      {
+        h2: 'Paso 3: ajusta el peso o el formato',
+        body: [
+          'Si un archivo pasa del límite, redúcelo con [Comprimir PDF](/comprimir-pdf) y ábrelo para confirmar que todo se sigue leyendo. Si el formulario pide una imagen en vez de un PDF, conviértelo con [PDF a JPG](/pdf-a-jpg).',
+        ],
+      },
+      {
+        h2: 'Paso 4: ponles nombres claros',
+        body: [
+          'Con [Renombrar archivos](/renombrar-archivos) dales nombres como "Pasaporte - hoja de datos.pdf" o "Extracto bancario - marzo.pdf". Así no cargas uno en el lugar equivocado.',
+          { tip: 'Guarda una carpeta con todo lo que enviaste: te sirve si te piden algo más o para la próxima solicitud.' },
+        ],
+      },
+      {
+        h2: 'Tus documentos no se suben',
+        body: [
+          'Escanear, dividir, comprimir y renombrar se hace en tu navegador: tu pasaporte y tus extractos no se suben a ningún servidor y DocuSmart no los ve ni los guarda.',
+        ],
+      },
+    ],
+    steps: [
+      { name: 'Escanea', text: 'Toma la foto del pasaporte y de cada documento.' },
+      { name: 'Separa o une', text: 'Un PDF por documento, o uno solo si así lo piden.' },
+      { name: 'Ajusta', text: 'Comprime o convierte a imagen si el formulario lo exige.' },
+      { name: 'Renombra', text: 'Ponle a cada archivo un nombre claro.' },
+    ],
+    faq: [
+      ['¿DocuSmart dice qué documentos necesito para la visa?', 'No. Eso lo define cada consulado; revisa siempre su página oficial. DocuSmart te ayuda a dejar los archivos listos.'],
+      ['¿Qué hago si el formulario solo acepta JPG?', 'Convierte el PDF con PDF a JPG; cada página queda como una imagen.'],
+      ['¿Mi pasaporte se sube a internet?', 'No. Todo se procesa en tu navegador y no sale de tu equipo hasta que tú lo cargas en el formulario oficial.'],
+    ],
+  },
+  {
+    slug: 'enviar-una-incapacidad-medica-en-pdf',
+    updated: UPDATED,
+    title: 'Enviar una incapacidad médica en PDF | DocuSmart',
+    description:
+      'Escanea la incapacidad y sus soportes, únelos en un PDF legible y envíalo a tu empresa o a tu EPS sin que se pierda nada. Gratis y sin subir tus archivos.',
+    h1: 'Cómo enviar una incapacidad médica en PDF a tu empresa o a tu EPS',
+    lead: 'Cuando te dan una incapacidad, lo último que quieres es hacer filas. Muchas empresas y EPS reciben la incapacidad y sus soportes por correo o en una plataforma, pero si la foto sale torcida o falta una hoja, te la devuelven. Así la envías bien desde la primera vez, aunque estés en casa.',
+    minutes: 4,
+    icon: 'mail',
+    tools: ['escanear-documento', 'unir-pdf', 'censurar-pdf'],
+    sections: [
+      {
+        h2: 'Qué se suele enviar',
+        body: [
+          'Normalmente es el certificado de incapacidad que te dio el médico y, según el caso, la epicrisis o el resumen de la atención, la orden médica o los resultados que la respaldan. Cada empresa y cada EPS tiene su propio procedimiento y sus plazos: pregúntale a recursos humanos o revisa la página de tu EPS para saber qué piden, a dónde se envía y hasta cuándo.',
+          { tip: 'Envíala apenas puedas: si esperas a volver al trabajo, puede que ya haya pasado el plazo para tramitarla.' },
+        ],
+      },
+      {
+        h2: 'Paso 1: escanea la incapacidad y los soportes',
+        body: [
+          'Con [Escanear documento](/escanear-documento) toma la foto de cada hoja y ajusta las esquinas. El filtro **Documento** deja el papel blanco y el texto nítido. Revisa que se lean tu nombre, tu número de identificación, las fechas de inicio y fin, el diagnóstico o su código, y la firma y el registro del médico.',
+        ],
+      },
+      {
+        h2: 'Paso 2: únelo todo en un solo PDF',
+        body: [
+          'Con [Unir PDF](/unir-pdf) junta la incapacidad y sus soportes en un solo archivo, con la incapacidad primero. Así quien la recibe tiene todo junto y no se pierde ninguna hoja. Si el archivo quedó pesado para el correo, redúcelo con [Comprimir PDF](/comprimir-pdf).',
+          { tip: 'Ponle un nombre claro, por ejemplo "Incapacidad - tu nombre - fechas.pdf".' },
+        ],
+      },
+      {
+        h2: 'Paso 3: cuida lo que no necesitan ver',
+        body: [
+          'Una historia clínica puede tener información de salud que tu jefe no necesita conocer. Si te piden solo la incapacidad, envía solo eso. Si tienes que mandar un soporte con datos que no vienen al caso, tápalos de verdad con [Censurar PDF](/censurar-pdf) antes de enviarlo, solo si la empresa o la EPS acepta el documento así.',
+        ],
+      },
+      {
+        h2: 'Paso 4: envíalo y guarda la constancia',
+        body: [
+          'Envíalo por el medio que te indicaron y guarda el correo enviado o la constancia de la plataforma, junto con una copia del PDF. Si más adelante hay alguna duda con el pago de la incapacidad, tendrás cómo demostrar cuándo la enviaste.',
+        ],
+      },
+      {
+        h2: 'Tus documentos no se suben',
+        body: [
+          'Escanear, unir, comprimir y censurar se hace en tu navegador: tu incapacidad y tu historia clínica no se suben a ningún servidor y DocuSmart no los ve ni los guarda.',
+        ],
+      },
+    ],
+    steps: [
+      { name: 'Escanea', text: 'Toma la foto de la incapacidad y de cada soporte.' },
+      { name: 'Une', text: 'Júntalos en un solo PDF, con la incapacidad primero.' },
+      { name: 'Cuida tus datos', text: 'Envía solo lo que piden y censura lo que no viene al caso.' },
+      { name: 'Envía y guarda', text: 'Guarda la constancia del envío y una copia.' },
+    ],
+    faq: [
+      ['¿A quién le envío la incapacidad, a la empresa o a la EPS?', 'Depende de tu caso y del procedimiento de tu empresa. Pregúntale a recursos humanos; muchas veces la empresa hace el trámite con la EPS.'],
+      ['¿Tengo que enviar la historia clínica completa?', 'Solo si te la piden. Lo usual es la incapacidad y, si hace falta, un resumen de la atención.'],
+      ['¿Mi incapacidad se sube a internet?', 'No. Todo se procesa en tu navegador y no sale de tu equipo hasta que tú la envías.'],
+    ],
+  },
+  {
+    slug: 'documentos-para-la-matricula-en-pdf',
+    updated: UPDATED,
+    title: 'Documentos para la matrícula en PDF | DocuSmart',
+    description:
+      'Escanea y organiza los documentos para matricularte o matricular a tus hijos en el colegio o la universidad: PDF legibles, livianos y con buen nombre. Gratis.',
+    h1: 'Cómo preparar en PDF los documentos para una matrícula escolar o universitaria',
+    lead: 'Cada año, colegios y universidades piden documentos para la matrícula: el documento de identidad, el certificado de notas o el diploma del grado anterior, el carné de vacunas o el de salud, y a veces el comprobante de pago. Cada vez más se cargan en una plataforma o se envían por correo. Así los dejas listos sin ir a una papelería.',
+    minutes: 4,
+    icon: 'images',
+    tools: ['escanear-documento', 'imagen-a-pdf', 'comprimir-pdf'],
+    sections: [
+      {
+        h2: 'Primero, la lista de la institución',
+        body: [
+          'Cada colegio y cada universidad pide cosas distintas, y a veces cambian de un año a otro. Antes de escanear, revisa la circular, el correo o la página de admisiones y anota qué documentos piden, en qué formato y si hay un peso máximo por archivo.',
+          { tip: 'Si matriculas a varios hijos, prepara una carpeta por cada uno para no mezclar los documentos.' },
+        ],
+      },
+      {
+        h2: 'Paso 1: escanea los documentos en papel',
+        body: [
+          'Con [Escanear documento](/escanear-documento) toma la foto de cada documento y ajusta las esquinas. El filtro **Documento** deja el papel blanco y el texto nítido. En los certificados de notas y en el carné de vacunas, revisa que se lean bien los nombres, las fechas y los sellos. Si un documento tiene varias hojas, escanéalas todas en el mismo PDF y en orden.',
+        ],
+      },
+      {
+        h2: 'Paso 2: convierte las fotos que ya tienes',
+        body: [
+          'Si ya tomaste fotos con el celular, conviértelas con [Imagen a PDF](/imagen-a-pdf). Puedes poner varias fotos en un solo PDF, por ejemplo las dos caras del documento de identidad. Para la cédula, sigue la guía [Cómo poner la cédula por ambas caras en una sola hoja](/guias/cedula-por-ambas-caras-en-una-hoja).',
+        ],
+      },
+      {
+        h2: 'Paso 3: revisa el peso y une si lo piden',
+        body: [
+          'Si un archivo pasa del límite de la plataforma, redúcelo con [Comprimir PDF](/comprimir-pdf) y ábrelo para confirmar que todo se sigue leyendo. Si piden un solo archivo con todo, júntalos con [Unir PDF](/unir-pdf) en el orden de la lista.',
+        ],
+      },
+      {
+        h2: 'Paso 4: ponles nombres claros',
+        body: [
+          'Con [Renombrar archivos](/renombrar-archivos) dales nombres como "Certificado de notas - nombre del estudiante.pdf". Así quien los recibe sabe de quién es cada uno, y tú no cargas uno en el lugar equivocado. Guarda también una copia de todo en una carpeta de tu equipo con el año, por ejemplo "Matrícula 2027": muchos de estos documentos se vuelven a pedir el año siguiente o al cambiar de institución, y así no tendrás que buscarlos ni escanearlos otra vez.',
+        ],
+      },
+      {
+        h2: 'Tus documentos no se suben',
+        body: [
+          'Escanear, convertir, comprimir y renombrar se hace en tu navegador: los documentos de tu familia no se suben a ningún servidor y DocuSmart no los ve ni los guarda.',
+        ],
+      },
+    ],
+    steps: [
+      { name: 'Escanea', text: 'Toma la foto de cada documento en papel.' },
+      { name: 'Convierte', text: 'Pasa a PDF las fotos que ya tienes.' },
+      { name: 'Ajusta', text: 'Comprime los que pesen mucho y únelos si así lo piden.' },
+      { name: 'Renombra', text: 'Ponle a cada archivo el nombre del documento y del estudiante.' },
+    ],
+    faq: [
+      ['¿Qué documentos necesito para la matrícula?', 'Los define cada colegio o universidad; revisa su circular o su página de admisiones. DocuSmart te ayuda a dejar los archivos listos.'],
+      ['¿Puedo usar las fotos del celular?', 'Sí. Conviértelas en PDF con Imagen a PDF y revisa que se lean bien antes de enviarlas.'],
+      ['¿Los documentos de mis hijos se suben a internet?', 'No. Todo se procesa en tu navegador y no sale de tu equipo hasta que tú los envías.'],
+    ],
+  },
 ]
