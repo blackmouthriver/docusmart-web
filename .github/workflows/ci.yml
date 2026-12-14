@@ -310,10 +310,19 @@ jobs:
       # enlaces (Firebase pone uno vacío en su lugar). Falla el job para que se note de inmediato.
       - name: Comprobar en producción los archivos de .well-known
         if: env.HAS_FIREBASE_SA == 'true'
+        # La CDN puede tardar unos minutos en dejar de servir la versión anterior: reintenta hasta 5 min.
         run: |
-          curl -fsS --max-time 20 https://docusmart.online/.well-known/assetlinks.json -o "$RUNNER_TEMP/assetlinks.json"
-          node -e "const fs=require('fs');const a=JSON.parse(fs.readFileSync('dist/.well-known/assetlinks.json'));const b=JSON.parse(fs.readFileSync(process.argv[1]));if(JSON.stringify(a)!==JSON.stringify(b)){console.error('::error::docusmart.online sirve un assetlinks.json distinto del publicado');process.exit(1)}" "$RUNNER_TEMP/assetlinks.json"
-          curl -fsS --max-time 20 -o /dev/null https://docusmart.online/.well-known/security.txt
+          for intento in $(seq 1 10); do
+            if curl -fsS --max-time 20 https://docusmart.online/.well-known/assetlinks.json -o "$RUNNER_TEMP/assetlinks.json" \
+              && node -e "const fs=require('fs');const a=JSON.parse(fs.readFileSync('dist/.well-known/assetlinks.json'));const b=JSON.parse(fs.readFileSync(process.argv[1]));process.exit(JSON.stringify(a)===JSON.stringify(b)?0:1)" "$RUNNER_TEMP/assetlinks.json" \
+              && curl -fsS --max-time 20 -o /dev/null https://docusmart.online/.well-known/security.txt; then
+              echo "Producción sirve .well-known bien (intento $intento)."
+              exit 0
+            fi
+            sleep 30
+          done
+          echo "::error::docusmart.online no sirve el assetlinks.json o el security.txt publicados"
+          exit 1
 
       # Bing, Yandex y los demás buscadores de IndexNow se enteran al momento de lo nuevo. Nunca hace fallar el despliegue.
       - name: Avisar a IndexNow las páginas nuevas o cambiadas
