@@ -132,8 +132,8 @@
   "rows": {
     "es": {
       "base": 942,
-      "train": 378,
-      "eval": 63
+      "train": 523,
+      "eval": 84
     },
     "en": {
       "base": 935,
