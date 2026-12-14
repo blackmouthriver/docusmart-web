@@ -165,6 +165,7 @@ Acierto / equivocada de las dos capas juntas (las que usa el panel). «W-151.1»
 |---|---|---|---|---|---|---|
 | 2026-12-03 | 12 idiomas | 14555 | 128 | 93.2 % / 2.0 % | 63.6 % / 17.5 % | Versión publicada al crear el registro: Smarthy (identidad y fuera de tema, W-160) |
 | 2026-12-14 | 12 idiomas | 14701 | 128 | 93.4 % / 2.2 % | 64.3 % / 16.8 % | W-151.9: 176 variantes nuevas en es (2 por herramienta y por las respuestas generales más falladas); variantes apartadas es 66,7 % → 70,2 %, equivocadas 17,5 % → 11,9 %. Las 176 de en se probaron y no entraron: bajaban el control en |
+| 2026-12-14 | 12 idiomas | 14720 | 128 | 93.4 % / 2.0 % | 64.4 % / 16.5 % | W-151.9: 34 variantes nuevas en en para las respuestas generales más falladas (las de herramientas se probaron y no entraron); frente a la versión anterior, el total de W-151.1 sigue en 93,4 % con menos respuestas equivocadas (2,2 % → 2,0 %) |
 
 ## Medición del asistente (W-151.1)
 

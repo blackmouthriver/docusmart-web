@@ -40,11 +40,11 @@
   "en": {
    "n": 66,
    "top1": 62,
-   "wrong": 2
+   "wrong": 3
   },
   "variantes-en": {
-   "n": 66,
-   "top1": 40,
+   "n": 73,
+   "top1": 50,
    "wrong": 10
   },
   "control-errores-es": {
