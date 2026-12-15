@@ -12,6 +12,13 @@
   "background_color": "#F7F7F5",
   "theme_color": "#0B1020",
   "categories": ["productivity", "utilities", "education"],
+  "screenshots": [
+    { "src": "/img/store/inicio.png", "sizes": "1280x800", "type": "image/png", "form_factor": "wide", "label": "Inicio de DocuSmart Desktop con los accesos rápidos" },
+    { "src": "/img/store/pdf.png", "sizes": "1280x800", "type": "image/png", "form_factor": "wide", "label": "Herramientas PDF: unir, dividir, firmar y más" },
+    { "src": "/img/store/convertir.png", "sizes": "1280x800", "type": "image/png", "form_factor": "wide", "label": "Convertir PDF, Word, Excel, imágenes y más" },
+    { "src": "/img/store/qr.png", "sizes": "1280x800", "type": "image/png", "form_factor": "wide", "label": "Crear y leer códigos QR" },
+    { "src": "/img/store/estudio.png", "sizes": "1280x800", "type": "image/png", "form_factor": "wide", "label": "Modo Estudio: notas, tarjetas, citas y agenda" }
+  ],
   "icons": [
     { "src": "/img/pwa/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
     { "src": "/img/pwa/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
