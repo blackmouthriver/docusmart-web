@@ -367,6 +367,18 @@ describe('manifest', () => {
     const files = [...m.icons, ...m.shortcuts.flatMap((s: { icons: unknown[] }) => s.icons)].map((i: { src: string }) => i.src)
     for (const src of files) expect(existsSync(join(root, 'public', src)), src).toBe(true)
   })
+  it('capturas para la Microsoft Store (W-150.12): PNG de 1280 × 800 que existen, con su descripción', () => {
+    expect(m.screenshots.length).toBeGreaterThanOrEqual(1)
+    for (const s of m.screenshots as { src: string; sizes: string; type: string; form_factor: string; label: string }[]) {
+      expect(s.sizes, s.src).toBe('1280x800')
+      expect(s.type, s.src).toBe('image/png')
+      expect(s.form_factor, s.src).toBe('wide')
+      expect(s.label, s.src).toBeTruthy()
+      const png = readFileSync(join(root, 'public', s.src))
+      // Ancho y alto del encabezado IHDR del PNG.
+      expect([png.readUInt32BE(16), png.readUInt32BE(20)], s.src).toEqual([1280, 800])
+    }
+  })
   it('el service worker trae la marca de versión que reemplaza el build', () => {
     const sw = readFileSync(join(root, 'src', 'sw', 'sw.js'), 'utf-8')
     expect(sw).toContain("'__SW_VERSION__'")
