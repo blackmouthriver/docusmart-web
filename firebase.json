@@ -3,6 +3,11 @@
     "public": "dist",
     "ignore": ["firebase.json", "**/node_modules/**"],
     "cleanUrls": true,
+    "redirects": [
+      { "regex": "^/([a-z0-9-]{4,})/$", "destination": "/:1", "type": 301 },
+      { "regex": "^/([a-z0-9-]+)/([a-z0-9-]+)/$", "destination": "/:1/:2", "type": 301 },
+      { "regex": "^/([a-z0-9-]+)/([a-z0-9-]+)/([a-z0-9-]+)/$", "destination": "/:1/:2/:3", "type": 301 }
+    ],
     "headers": [
       {
         "source": "**",

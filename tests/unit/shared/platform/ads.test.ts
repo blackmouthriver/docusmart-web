@@ -2,7 +2,7 @@ import { readFileSync } from 'node:fs'
 import { resolve } from 'node:path'
 import { describe, expect, it } from 'vitest'
 import { AD_SLOTS, ADS_ORIGIN, ADS_SCRIPT, adsEnabled } from '../../../../src/shared/platform/adsConfig'
-import { adAllowed, adLabel, CONSENT_EVENT } from '../../../../src/shared/platform/adsPolicy'
+import { adAllowed, adLabel, adLangSupported, CONSENT_EVENT } from '../../../../src/shared/platform/adsPolicy'
 import { isAllowedScriptUrl, scriptOrigins } from '../../../../src/shared/platform/trustedTypes'
 import { LANGS } from '../../../../src/shared/i18n/languages'
 
@@ -31,6 +31,13 @@ describe('anuncios (W-90)', () => {
     expect(adAllowed('tool', 'denied', FILLED)).toBe(false)
     expect(adAllowed('tool', null, FILLED)).toBe(false)
     expect(adAllowed('hub', 'granted', FILLED)).toBe(false)
+  })
+
+  it('no hay anuncios en euskera, el único idioma del sitio que AdSense no admite', () => {
+    expect(LANGS.map((l) => l.code).filter((c) => !adLangSupported(c))).toEqual(['eu'])
+    expect(adLangSupported('eu-ES')).toBe(false)
+    expect(adLangSupported('pt-BR')).toBe(true)
+    expect(adLangSupported(null)).toBe(true)
   })
 
   it('el evento de consentimiento es el mismo que emite la analítica', () => {

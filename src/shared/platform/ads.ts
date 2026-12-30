@@ -2,6 +2,7 @@
  * Espacios de publicidad (W-90). Reglas:
  *  - Solo si hay ID para ese lugar (adsConfig.ts) y el visitante aceptó en el
  *    aviso de cookies. Sin las dos cosas no se descarga nada de Google.
+ *  - Nunca en páginas en euskera: AdSense no admite ese idioma (adLangSupported).
  *  - Nunca encima de la herramienta, del resultado ni del visor: en las páginas
  *    de herramientas y en las guías va antes de las preguntas frecuentes; en
  *    /herramientas, después de la tercera categoría. En la app web no hay anuncios.
@@ -10,7 +11,7 @@
  *  - Si el visitante retira el consentimiento, los espacios desaparecen.
  */
 import { AD_SLOTS, ADS_CLIENT, ADS_SCRIPT, type AdPlace } from './adsConfig'
-import { adAllowed, adLabel, CONSENT_EVENT } from './adsPolicy'
+import { adAllowed, adLabel, adLangSupported, CONSENT_EVENT } from './adsPolicy'
 import { adsHeld, HOLD_EVENT } from './adsHold'
 
 export { adAllowed, CONSENT_EVENT }
@@ -97,7 +98,7 @@ function anchorFor(place: AdPlace): { node: Element; before: boolean } | null {
 
 /** Páginas de herramientas, guías y /herramientas: coloca el espacio y lo sigue según el consentimiento. */
 export function mountPageAd(place: AdPlace) {
-  if (AD_SLOTS[place].trim() === '') return
+  if (AD_SLOTS[place].trim() === '' || !adLangSupported(document.documentElement.lang)) return
   const sync = () => {
     const current = document.querySelector(`.ad-slot[data-ad="${place}"]`)
     if (!adAllowed(place)) {
