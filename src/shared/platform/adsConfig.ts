@@ -12,18 +12,19 @@ export const ADS_ORIGIN = 'https://pagead2.googlesyndication.com'
 export const ADS_SCRIPT = `${ADS_ORIGIN}/pagead/js/adsbygoogle.js?client=${ADS_CLIENT}`
 
 /**
- * Dónde puede ir un anuncio: solo en páginas con contenido propio (W-154/AdSense, 2026-11-28). Nunca en la
- * portada, la política de privacidad ni la app web (sus pantallas son la herramienta, sin texto del editor).
+ * Dónde puede ir un anuncio: solo en páginas con contenido propio. Nunca en la portada, la política de
+ * privacidad ni la app web. Las páginas de herramientas y el listado quedan apagados desde el 2026-12-30:
+ * AdSense volvió a rechazar el sitio y son las páginas con menos texto propio (política «Valor del inventario»).
  */
 export type AdPlace = 'tool' | 'hub' | 'guide'
 
 /** `data-ad-slot` de cada bloque Display adaptable creado en AdSense. */
 export const AD_SLOTS: Record<AdPlace, string> = {
-  /** "Herramienta – entre pasos y preguntas" */
-  tool: '2392088871',
-  /** "Herramientas – entre categorías" */
-  hub: '5485156078',
-  /** Guías: antes de las preguntas frecuentes. Usa el mismo bloque que las herramientas hasta crear uno propio. */
+  /** Páginas de herramientas: apagado. Bloque de AdSense: 2392088871. */
+  tool: '',
+  /** /herramientas: apagado. Bloque de AdSense: 5485156078. */
+  hub: '',
+  /** Guías: antes de las preguntas frecuentes. Usa el bloque creado para las herramientas hasta tener uno propio. */
   guide: '2392088871',
 }
 

@@ -20,6 +20,11 @@ describe('anuncios (W-90)', () => {
     for (const id of Object.values(AD_SLOTS)) expect(id === '' || /^\d{10}$/.test(id)).toBe(true)
   })
 
+  it('solo las guías llevan anuncios: herramientas y listado tienen poco texto propio (AdSense, 2026-12-30)', () => {
+    const on = Object.entries(AD_SLOTS).filter(([, id]) => id !== '').map(([place]) => place)
+    expect(on).toEqual(['guide'])
+  })
+
   it('se activan solo cuando hay al menos un ID', () => {
     expect(adsEnabled(EMPTY)).toBe(false)
     expect(adsEnabled({ ...EMPTY, hub: '  ' })).toBe(false)
