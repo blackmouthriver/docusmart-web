@@ -298,7 +298,7 @@ jobs:
             echo "La clave de IndexNow aún no estaba publicada: se avisarán todas las URL."
           fi
 
-      - uses: FirebaseExtended/action-hosting-deploy@500ac625ca2dd40cbd15f7659af953801858032a # v0.11.0
+      - uses: FirebaseExtended/action-hosting-deploy@29553fc0f0df023a63adbadd02d89f8e4011932a # v0.12.0
         if: env.HAS_FIREBASE_SA == 'true'
         with:
           repoToken: ${{ secrets.GITHUB_TOKEN }}
