@@ -16,6 +16,13 @@ export function adLabel(lang: string | null | undefined): string {
   return LABELS[(lang ?? '').toLowerCase().split('-')[0]] ?? LABELS.es
 }
 
+/** Idiomas del sitio que AdSense no admite (support.google.com/adsense/answer/9727): ahí nunca se piden anuncios. */
+const UNSUPPORTED_LANGS = new Set(['eu'])
+
+export function adLangSupported(lang: string | null | undefined): boolean {
+  return !UNSUPPORTED_LANGS.has((lang ?? '').toLowerCase().split('-')[0])
+}
+
 export function adAllowed(place: AdPlace, consent = getConsent(), slots = AD_SLOTS): boolean {
   return slots[place].trim() !== '' && consent === 'granted'
 }
