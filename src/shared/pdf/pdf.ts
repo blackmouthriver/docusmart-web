@@ -5,7 +5,7 @@ import { linesToText, type TextLine } from './textLayout'
 
 // pdf.js (~130 KB gz) se descarga al abrir el primer PDF, no al cargar la página (W-169).
 let pdfjs: Promise<typeof import('pdfjs-dist')> | null = null
-const loadPdfjs = () =>
+export const loadPdfjs = () =>
   (pdfjs ??= import('pdfjs-dist').then((m) => {
     m.GlobalWorkerOptions.workerSrc = workerUrl
     return m

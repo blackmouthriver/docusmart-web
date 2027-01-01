@@ -1,6 +1,6 @@
 // Privacy policy in Simplified Chinese (W-156): same order as the segments of site/privacidad.html.
 export default {
-  source: '750a278b9b9e',
+  source: 'f9c207aa7ee3',
   slug: 'privacy',
   segments: [
     '隐私政策 — DocuSmart',
@@ -95,6 +95,7 @@ export default {
     '<code>ds-study-history</code>（本地存储）和 <code>docusmart-study</code> 数据库（IndexedDB）：你在学习模式中最近阅读的 10 个文档的列表及你读到的页码，以及最近 5 个文档的副本（每个不超过 30 MB），让你无需重新选择文件即可继续阅读。',
     '<code>ds-study-highlights</code>、<code>ds-study-stats</code> 和 <code>ds-study-voice</code>（本地存储）：你高亮的片段、你的学习统计（收听时间和完成的番茄钟），以及你选择的朗读语音。',
     '<code>ds-study-cards</code>（本地存储）：你在学习模式中的复习抽认卡卡组，包括你在每张卡片上写的内容以及何时需要复习。',
+    '<code>ds-viewer</code>（本地存储）：你在查看器中最近打开的 50 个文档的最后页码和书签，以及是否使用深色页面。不会保存文档本身、文件名或密码：只保存由名称和大小生成的指纹，以便再次打开时识别。',
     '<code>ds-qr-history</code>（本地存储）：你最近创建或读取的 50 个二维码及其内容，方便你再次使用。',
     '<code>ds-agenda</code> 和 <code>ds-agenda-fired</code>（本地存储）：你的日程中的事件，以及其中哪些已经提醒过你。',
     '<code>ds-cv-autosave-v1</code> 和 <code>ds-cv-autosave-off</code>（本地存储）：你的简历草稿，不含照片。它会在你输入时自动保存；如果你关闭自动保存，草稿会被删除。',
