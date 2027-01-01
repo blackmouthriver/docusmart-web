@@ -4,7 +4,7 @@
  */
 import { CATALOG, type CatalogTool } from './catalog'
 
-export type ResultKind = 'pdf' | 'image' | 'word' | 'excel' | 'other'
+export type ResultKind = 'pdf' | 'image' | 'word' | 'excel' | 'powerpoint' | 'other'
 
 /** Tipo del resultado, por su tipo MIME o, si falta, por la extensión. */
 export function resultKind(file: Pick<File, 'name' | 'type'>): ResultKind {
@@ -14,6 +14,7 @@ export function resultKind(file: Pick<File, 'name' | 'type'>): ResultKind {
   if (type.startsWith('image/') || /\.(png|jpe?g|webp|bmp|gif|avif|ico|tiff?|heic|heif)$/.test(name)) return 'image'
   if (name.endsWith('.docx')) return 'word'
   if (name.endsWith('.xlsx')) return 'excel'
+  if (name.endsWith('.pptx')) return 'powerpoint'
   return 'other'
 }
 
@@ -101,6 +102,7 @@ const OPEN_WITH: Record<ResultKind, string[]> = {
   image: ['convertir/img-pdf', 'imagen/comprimir', 'imagen/redimensionar', 'imagen/recortar', 'imagen/texto', 'imagen/fondo', 'imagen/rotar', 'imagen/marca', 'convertir/img-jpg', 'convertir/img-png'],
   word: ['convertir/word-pdf'],
   excel: ['convertir/excel-pdf', 'convertir/excel-csv'],
+  powerpoint: ['convertir/ppt-pdf'],
   other: [],
 }
 
@@ -114,4 +116,18 @@ export function openWithTools(files: ReadonlyArray<Pick<File, 'name' | 'type'>>,
   let keys = OPEN_WITH[kinds[0]]
   if (files.length > 1 && kinds[0] === 'pdf') keys = ['pdf/unir', ...keys.filter((k) => k !== 'pdf/unir')]
   return keys.map((key) => catalog.find((c) => c.key === key)).filter((c): c is CatalogTool => !!c)
+}
+
+/** Lo que más se hace con el documento que se está viendo (W-179): pocos botones; el resto, en «Abrir con». */
+const FROM_VIEWER: Partial<Record<ResultKind, string[]>> = {
+  pdf: ['pdf/firmar', 'pdf/editar', 'pdf/ocr', 'convertir/pdf-word'],
+  image: ['convertir/img-pdf', 'imagen/comprimir', 'imagen/recortar', 'imagen/texto'],
+}
+
+/** Herramientas para seguir con el archivo abierto en el Visor, y si hay más en «Abrir con». */
+export function viewerTools(file: Pick<File, 'name' | 'type'>, catalog: readonly CatalogTool[] = CATALOG): { tools: CatalogTool[]; more: boolean } {
+  const all = openWithTools([file], catalog)
+  const wanted = FROM_VIEWER[resultKind(file)]
+  const tools = wanted ? wanted.map((key) => catalog.find((c) => c.key === key)).filter((c): c is CatalogTool => !!c) : all
+  return { tools, more: all.length > tools.length }
 }

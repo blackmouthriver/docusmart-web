@@ -1,6 +1,6 @@
 // Política de privacidade em português (W-156): mesma ordem dos fragmentos de site/privacidad.html.
 export default {
-  source: '750a278b9b9e',
+  source: 'f9c207aa7ee3',
   slug: 'privacidade',
   segments: [
     'Política de privacidade — DocuSmart',
@@ -95,6 +95,7 @@ export default {
     '<code>ds-study-history</code> (armazenamento local) e o banco de dados <code>docusmart-study</code> (IndexedDB): a lista dos últimos 10 documentos que você leu no Modo Estudo, com a página em que estava, e uma cópia dos últimos 5 (de até 30 MB cada um) para que você possa retomar a leitura sem escolher o arquivo de novo.',
     '<code>ds-study-highlights</code>, <code>ds-study-stats</code> e <code>ds-study-voice</code> (armazenamento local): os trechos que você destacou, suas estatísticas de estudo (tempo de escuta e pomodoros concluídos) e a voz de leitura que escolheu.',
     '<code>ds-study-cards</code> (armazenamento local): seus baralhos de cartões de revisão do Modo Estudo, com o que você escreveu em cada cartão e quando é a hora de revisá-lo.',
+    '<code>ds-viewer</code> (armazenamento local): a última página e os marcadores dos últimos 50 documentos que você abriu no Visualizador, e se prefere as páginas escuras. Não guardamos o documento, o nome nem a senha dele: só uma impressão digital do nome e do tamanho, para reconhecê-lo quando você o abrir de novo.',
     '<code>ds-qr-history</code> (armazenamento local): os últimos 50 códigos QR que você criou ou leu, com o conteúdo deles, para que possa voltar a usá-los.',
     '<code>ds-agenda</code> e <code>ds-agenda-fired</code> (armazenamento local): os eventos da sua Agenda e quais deles já avisamos a você.',
     '<code>ds-cv-autosave-v1</code> e <code>ds-cv-autosave-off</code> (armazenamento local): o rascunho do seu currículo, sem a foto. Ele é salvo automaticamente enquanto você escreve; se você desligar o salvamento automático, ele é apagado.',

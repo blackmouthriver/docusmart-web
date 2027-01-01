@@ -1,6 +1,6 @@
 // Informativa sulla privacy in italiano (W-156): stesso ordine dei frammenti di site/privacidad.html.
 export default {
-  source: '750a278b9b9e',
+  source: 'f9c207aa7ee3',
   slug: 'privacy',
   segments: [
     'Informativa sulla privacy — DocuSmart',
@@ -95,6 +95,7 @@ export default {
     '<code>ds-study-history</code> (archiviazione locale) e il database <code>docusmart-study</code> (IndexedDB): l’elenco degli ultimi 10 documenti che hai letto nella Modalità studio, con la pagina a cui eri arrivato, e una copia degli ultimi 5 (fino a 30 MB ciascuno) per poter riprendere la lettura senza scegliere di nuovo il file.',
     '<code>ds-study-highlights</code>, <code>ds-study-stats</code> e <code>ds-study-voice</code> (archiviazione locale): i passaggi che hai evidenziato, le tue statistiche di studio (tempo di ascolto e pomodori completati) e la voce di lettura che hai scelto.',
     '<code>ds-study-cards</code> (archiviazione locale): i tuoi mazzi di flashcard della modalità Studio, con ciò che hai scritto su ogni flashcard e quando è ora di ripassarla.',
+    '<code>ds-viewer</code> (archiviazione locale): l\'ultima pagina e i segnalibri degli ultimi 50 documenti che hai aperto nel Visualizzatore, e se preferisci le pagine scure. Il documento, il suo nome e la sua password non vengono salvati: solo un\'impronta del nome e della dimensione, per riconoscerlo quando lo riapri.',
     '<code>ds-qr-history</code> (archiviazione locale): gli ultimi 50 codici QR che hai creato o letto, con il loro contenuto, per poterli usare di nuovo.',
     '<code>ds-agenda</code> e <code>ds-agenda-fired</code> (archiviazione locale): gli eventi della tua Agenda e quelli che ti abbiamo già ricordato.',
     '<code>ds-cv-autosave-v1</code> e <code>ds-cv-autosave-off</code> (archiviazione locale): la bozza del tuo curriculum, senza la foto. Viene salvata automaticamente mentre scrivi; se disattivi il salvataggio automatico, viene cancellata.',

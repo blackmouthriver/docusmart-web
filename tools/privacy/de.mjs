@@ -1,6 +1,6 @@
 // Datenschutzerklärung auf Deutsch (W-156): gleiche Reihenfolge wie die Segmente von site/privacidad.html.
 export default {
-  source: '750a278b9b9e',
+  source: 'f9c207aa7ee3',
   slug: 'datenschutz',
   segments: [
     'Datenschutzerklärung — DocuSmart',
@@ -95,6 +95,7 @@ export default {
     '<code>ds-study-history</code> (lokaler Speicher) und die Datenbank <code>docusmart-study</code> (IndexedDB): die Liste der letzten 10 Dokumente, die du im Lernmodus gelesen hast, mit der Seite, auf der du warst, und eine Kopie der letzten 5 (jeweils bis zu 30 MB), damit du weiterlesen kannst, ohne die Datei erneut auszuwählen.',
     '<code>ds-study-highlights</code>, <code>ds-study-stats</code> und <code>ds-study-voice</code> (lokaler Speicher): die Textstellen, die du markiert hast, deine Lernstatistik (Hörzeit und abgeschlossene Pomodoros) und die Vorlesestimme, die du gewählt hast.',
     '<code>ds-study-cards</code> (lokaler Speicher): deine Lernkartenstapel aus dem Lernmodus, mit dem, was du auf jede Karte geschrieben hast, und wann sie wiederholt werden soll.',
+    '<code>ds-viewer</code> (lokaler Speicher): die letzte Seite und die Lesezeichen der letzten 50 Dokumente, die du im Viewer geöffnet hast, und ob du dunkle Seiten bevorzugst. Das Dokument, sein Name und sein Passwort werden nicht gespeichert: nur ein Fingerabdruck aus Name und Größe, um es beim nächsten Öffnen wiederzuerkennen.',
     '<code>ds-qr-history</code> (lokaler Speicher): die letzten 50 QR-Codes, die du erstellt oder gelesen hast, mit ihrem Inhalt, damit du sie wieder verwenden kannst.',
     '<code>ds-agenda</code> und <code>ds-agenda-fired</code> (lokaler Speicher): die Termine deines Terminplaners und an welche wir dich bereits erinnert haben.',
     '<code>ds-cv-autosave-v1</code> und <code>ds-cv-autosave-off</code> (lokaler Speicher): der Entwurf deines Lebenslaufs, ohne das Foto. Er wird automatisch gespeichert, während du schreibst; wenn du das automatische Speichern ausschaltest, wird er gelöscht.',

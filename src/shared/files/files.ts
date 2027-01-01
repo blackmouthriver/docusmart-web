@@ -78,6 +78,9 @@ export function safeFilename(name: string): string {
   return (clean || 'archivo').slice(0, 180)
 }
 
+/** Foto de iPhone (HEIC/HEIF): casi ningún navegador la muestra sin decodificarla antes. */
+export const isHeicName = (file: { type: string; name: string }) => /^image\/hei[cf]\b/i.test(file.type) || /\.hei[cf]$/i.test(file.name)
+
 /** Imagen SVG (por tipo o extensión): puede traer scripts si se abre como página. */
 export const isSvgFile = (file: { type: string; name: string }) => /^image\/svg\+xml\b/i.test(file.type) || /\.svgz?$/i.test(file.name)
 

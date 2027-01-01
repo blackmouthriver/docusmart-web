@@ -52,7 +52,7 @@ Dependencias: `ui → core/infra`; `core` no usa React ni el DOM; `shared` no im
 
 ## Qué está construido
 
-- **Visor** (PDF, imágenes, texto) y **vista previa antes/después** en todas las herramientas, con
+- **Visor** (W-179: PDF, Word, Excel, PowerPoint, imágenes y texto; búsqueda, marcadores, última página en `ds-viewer`) y **vista previa antes/después** en todas las herramientas, con
   Descargar, Compartir (Web Share) y la sección "recomienda la app".
 - **Herramientas PDF:** unir, dividir, rotar, reordenar, numerar, marca de agua, recortar, firmar, censurar,
   comparar, extraer imágenes, editar, llenar formulario, escáner (foto → PDF), OCR (Tesseract, es/en),

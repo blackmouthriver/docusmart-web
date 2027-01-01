@@ -1,6 +1,6 @@
 // プライバシーポリシー（日本語、W-156）。順序は site/privacidad.html の断片と同じ。
 export default {
-  source: '750a278b9b9e',
+  source: 'f9c207aa7ee3',
   slug: 'privacy',
   segments: [
     'プライバシーポリシー — DocuSmart',
@@ -95,6 +95,7 @@ export default {
     '<code>ds-study-history</code>（ローカルストレージ）とデータベース <code>docusmart-study</code>（IndexedDB）：学習モードで読んだ直近 10 件の書類の一覧と読んでいたページ、および直近 5 件のコピー（1 件あたり最大 30 MB）。ファイルを選び直さずに続きから読めるようにするためのものです。',
     '<code>ds-study-highlights</code>、<code>ds-study-stats</code>、<code>ds-study-voice</code>（ローカルストレージ）：ハイライトした箇所、学習の統計（聞いた時間と完了したポモドーロ）、選んだ読み上げの音声。',
     '<code>ds-study-cards</code>（ローカルストレージ）：学習モードの単語カードのデッキ。各カードに書いた内容と、次に復習する時期が含まれます。',
+    '<code>ds-viewer</code>（ローカルストレージ）：ビューアーで開いた直近 50 件の文書の最後のページとしおり、およびページを暗くする設定。文書そのもの、ファイル名、パスワードは保存されません。次に開いたときに同じ文書と分かるよう、名前とサイズから作った識別値だけを保存します。',
     '<code>ds-qr-history</code>（ローカルストレージ）：作成または読み取った直近 50 件の QR コードとその内容。再び使えるようにするためのものです。',
     '<code>ds-agenda</code> と <code>ds-agenda-fired</code>（ローカルストレージ）：予定表の予定と、すでに通知した予定。',
     '<code>ds-cv-autosave-v1</code> と <code>ds-cv-autosave-off</code>（ローカルストレージ）：履歴書の下書き（写真を除く）。入力中に自動で保存されます。自動保存をオフにすると削除されます。',

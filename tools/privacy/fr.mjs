@@ -1,6 +1,6 @@
 // Politique de confidentialité en français (W-156) : même ordre que les fragments de site/privacidad.html.
 export default {
-  source: '750a278b9b9e',
+  source: 'f9c207aa7ee3',
   slug: 'confidentialite',
   segments: [
     'Politique de confidentialité — DocuSmart',
@@ -95,6 +95,7 @@ export default {
     '<code>ds-study-history</code> (stockage local) et la base de données <code>docusmart-study</code> (IndexedDB) : la liste des 10 derniers documents que vous avez lus dans le Mode Étude, avec la page où vous en étiez, et une copie des 5 derniers (jusqu’à 30 Mo chacun) pour que vous puissiez reprendre la lecture sans choisir à nouveau le fichier.',
     '<code>ds-study-highlights</code>, <code>ds-study-stats</code> et <code>ds-study-voice</code> (stockage local) : les passages que vous avez surlignés, vos statistiques d’étude (temps d’écoute et pomodoros terminés) et la voix de lecture que vous avez choisie.',
     '<code>ds-study-cards</code> (stockage local) : vos paquets de fiches de révision du mode Étude, avec ce que vous avez écrit sur chaque fiche et quand la réviser.',
+    '<code>ds-viewer</code> (stockage local) : la dernière page et les signets des 50 derniers documents que vous avez ouverts dans le Lecteur, et si vous préférez les pages sombres. Le document, son nom et son mot de passe ne sont pas enregistrés : seulement une empreinte du nom et de la taille, pour le reconnaître quand vous le rouvrez.',
     '<code>ds-qr-history</code> (stockage local) : les 50 derniers codes QR que vous avez créés ou lus, avec leur contenu, pour que vous puissiez les réutiliser.',
     '<code>ds-agenda</code> et <code>ds-agenda-fired</code> (stockage local) : les événements de votre Agenda et ceux que nous vous avons déjà rappelés.',
     '<code>ds-cv-autosave-v1</code> et <code>ds-cv-autosave-off</code> (stockage local) : le brouillon de votre CV, sans la photo. Il est enregistré automatiquement pendant que vous écrivez ; si vous désactivez l’enregistrement automatique, il est effacé.',

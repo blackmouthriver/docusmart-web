@@ -1,6 +1,6 @@
 // Privacy policy in Korean (W-156): same order as the segments of site/privacidad.html.
 export default {
-  source: '750a278b9b9e',
+  source: 'f9c207aa7ee3',
   slug: 'privacy',
   segments: [
     '개인정보 처리방침 — DocuSmart',
@@ -95,6 +95,7 @@ export default {
     '<code>ds-study-history</code>(로컬 저장소) 및 <code>docusmart-study</code> 데이터베이스(IndexedDB): 학습 모드에서 최근에 읽은 문서 10개의 목록과 읽던 페이지, 그리고 파일을 다시 선택하지 않고 이어 읽을 수 있도록 저장하는 최근 5개의 사본(각 최대 30MB).',
     '<code>ds-study-highlights</code>, <code>ds-study-stats</code> 및 <code>ds-study-voice</code>(로컬 저장소): 강조한 부분, 학습 통계(청취 시간과 완료한 뽀모도로), 선택한 낭독 음성.',
     '<code>ds-study-cards</code>(로컬 저장소): 학습 모드의 복습용 단어 카드 덱입니다. 각 카드에 쓴 내용과 다음 복습 시기가 들어 있습니다.',
+    '<code>ds-viewer</code>(로컬 저장소): 뷰어에서 연 최근 문서 50개의 마지막 페이지와 책갈피, 그리고 어두운 페이지 사용 여부. 문서 자체나 이름, 비밀번호는 저장되지 않습니다. 다시 열 때 알아볼 수 있도록 이름과 크기로 만든 식별값만 저장합니다.',
     '<code>ds-qr-history</code>(로컬 저장소): 다시 사용할 수 있도록 저장하는, 최근에 만들거나 읽은 QR 코드 50개와 그 내용.',
     '<code>ds-agenda</code> 및 <code>ds-agenda-fired</code>(로컬 저장소): 일정에 등록한 이벤트와 그중 이미 알린 이벤트.',
     '<code>ds-cv-autosave-v1</code> 및 <code>ds-cv-autosave-off</code>(로컬 저장소): 사진을 제외한 이력서 초안. 작성하는 동안 자동으로 저장되며, 자동 저장을 끄면 삭제됩니다.',

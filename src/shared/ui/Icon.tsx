@@ -88,6 +88,10 @@ const paths = {
   draw: 'M3 17c2.5-5 4.5-6 6-3s3.5 2 5-2 4-6 7-3',
   line: 'M5 19 19 5',
   arrow: 'M5 19 19 5M10 5h9v9',
+  minus: 'M5 12h14',
+  bookmark: 'M7 3h10a1 1 0 0 1 1 1v17l-6-4.5L6 21V4a1 1 0 0 1 1-1z',
+  moon: 'M20 14.5A8.5 8.5 0 1 1 9.5 4a7 7 0 0 0 10.5 10.5z',
+  expand: 'M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5',
 } as const
 
 export type IconName = keyof typeof paths

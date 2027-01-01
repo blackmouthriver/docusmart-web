@@ -4,7 +4,7 @@
  * el archivo pasa a esa herramienta como si el usuario lo hubiera elegido (W-110).
  */
 import { useEffect, useMemo, useState } from 'react'
-import { go } from '../../../app/state'
+import { go, useApp } from '../../../app/state'
 import { OPENED_FILES_EVENT, clearOpenedFiles, peekOpenedFiles, setChainedFiles } from '../../../shared/files/handoff'
 import { useT } from '../../../shared/i18n/I18n'
 import { track } from '../../../shared/platform/analytics'
@@ -12,9 +12,11 @@ import { FileRow, HeroCard, Notice } from '../../../shared/ui/ui'
 import { Icon } from '../../../shared/ui/Icon'
 import type { CatalogTool } from '../core/catalog'
 import { openWithTools, resultKind } from '../core/nextSteps'
+import { viewerKind } from '../../viewer/core/viewerKind'
 
 export function OpenWith() {
   const { t } = useT()
+  const { setOpenFile } = useApp()
   const [files, setFiles] = useState<File[]>(peekOpenedFiles)
   // Otro archivo abierto mientras esta pantalla ya estaba a la vista.
   useEffect(() => {
@@ -31,6 +33,14 @@ export function OpenWith() {
     go(tool.section, tool.sub)
   }
 
+  const canView = files.length === 1 && viewerKind(files[0]) !== 'other'
+  const view = () => {
+    track('document_opened', { document_type: viewerKind(files[0]) })
+    setOpenFile(files[0])
+    clearOpenedFiles()
+    go('ver')
+  }
+
   return (
     <div className="stack">
       <HeroCard title={t('open.title')} subtitle={t(files.length > 1 ? 'open.subtitleMany' : 'open.subtitle')} />
@@ -43,6 +53,13 @@ export function OpenWith() {
               <FileRow key={i} file={f} />
             ))}
           </ul>
+          {canView && (
+            <div className="row">
+              <button type="button" className="btn btn-primary" onClick={view}>
+                <Icon name="eye" /> {t('viewer.openHere')}
+              </button>
+            </div>
+          )}
           {tools.length ? (
             <div className="next-steps-list">
               {tools.map((tool) => (
@@ -53,7 +70,7 @@ export function OpenWith() {
               ))}
             </div>
           ) : (
-            <Notice kind="plain">{t('open.unsupported')}</Notice>
+            !canView && <Notice kind="plain">{t('open.unsupported')}</Notice>
           )}
         </div>
       )}

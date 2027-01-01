@@ -57,7 +57,7 @@ npm test          # pruebas (compatibilidad del QR protegido con la app)
 
 ## Funciones de la app web
 
-- **Visor:** PDF (pdf.js), imágenes y texto.
+- **Visor:** PDF (pdf.js, también con contraseña), Word, Excel, PowerPoint, imágenes (con HEIC) y texto; búsqueda, marcadores, índice, última página, páginas oscuras y pantalla completa.
 - **Convertidor:** Imagen → PDF/JPG/PNG/WebP/BMP, PDF → Imagen, PDF → TXT.
 - **Herramientas PDF:** unir, dividir, rotar, reordenar/eliminar páginas, numerar, marca de agua (pdf-lib).
 - **QR:** crear, leer con cámara o desde imagen, y QR protegido con contraseña **compatible con la app** (mismo formato que `QrCrypto.kt`: `PROTECTED:` + Base64(salt 16 + IV 12 + AES-256-GCM), PBKDF2-SHA256 100 000 iteraciones). La prueba `tests/unit/features/qr/core/qrCrypto.test.ts` descifra un payload generado con la misma lógica JVM de la app.
