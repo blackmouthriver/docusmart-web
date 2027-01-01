@@ -2,6 +2,8 @@
 
 > **Estado (2026-11-20): ACTIVADA.** IDs en `adsConfig.ts`, CSP abierta (incluye `trusted-types … goog#html 'allow-duplicates'` y `style-src 'unsafe-inline'`, que AdSense necesita: probado con las cabeceras de producción sin violaciones), aviso "Privacidad y cookies" que vuelve a preguntar a quien decidió antes de los anuncios (`ds-consent-scope`), política de privacidad actualizada y E2E en `tests/e2e/anuncios.spec.ts`. Los anuncios aparecen cuando AdSense marque el sitio como "Listo". Lo de abajo queda como referencia.
 
+> **Cambio (2026-12-30): anuncios solo en las guías.** AdSense volvió a rechazar el sitio el 2026-12-12, ya con la app web sin anuncios. Las páginas de herramientas (mediana de 179 palabras propias en español) y `/herramientas` (una lista de enlaces) son lo más cercano a «contenido de poco valor» ([política](https://support.google.com/publisherpolicies/answer/11112688?hl=es)). Para volver a encenderlas, pon su ID en `AD_SLOTS` (está en el comentario) y actualiza la política de privacidad y las pruebas.
+
 ## Cómo se activó
 
 La base ya está en el código y está **apagada**. Mientras `AD_SLOTS` (en
@@ -16,8 +18,8 @@ La base ya está en el código y está **apagada**. Mientras `AD_SLOTS` (en
 
 | Lugar | Dónde exactamente | Bloque en AdSense |
 |---|---|---|
-| Páginas de herramientas (`/unir-pdf`, `/en/merge-pdf`…) | Antes de las preguntas frecuentes, debajo de "Cómo… en 3 pasos" | Herramienta – entre pasos y preguntas |
-| `/herramientas` | Después de la tercera categoría | Herramientas – entre categorías |
+| Páginas de herramientas (`/unir-pdf`, `/en/merge-pdf`…) | **Apagado desde el 2026-12-30.** Iba antes de las preguntas frecuentes | Herramienta – entre pasos y preguntas (2392088871) |
+| `/herramientas` | **Apagado desde el 2026-12-30.** Iba después de la tercera categoría | Herramientas – entre categorías (5485156078) |
 | Guías (`/guias/<guía>`, `/en/guides/<guide>`…) | Antes de las preguntas frecuentes (el índice de guías no lleva) | Usa el bloque de herramientas hasta crear uno propio |
 
 La **app web** (`/app/`) ya no lleva anuncios desde el 2026-11-28: AdSense rechazó el sitio por «infracciones de las políticas» y sus pantallas son la herramienta sin contenido del editor (política «Valor del inventario»). El bloque «App web – pie de pantalla» queda sin usar.
@@ -49,4 +51,4 @@ Reglas del espacio:
 
 ### Texto para la política de privacidad (borrador)
 
-> **Publicidad (Google AdSense).** Las páginas de herramientas, el listado de herramientas y las guías muestran anuncios de Google AdSense, que mantienen DocuSmart gratis. Solo se cargan si aceptas en el aviso de cookies. En el Espacio Económico Europeo, el Reino Unido y Suiza, Google te pedirá además tu consentimiento con su propio mensaje. Google y sus socios pueden usar cookies e identificadores para mostrar y medir anuncios, según su política: https://policies.google.com/technologies/ads. Puedes cambiar tu decisión en cualquier momento desde "Preferencias de analítica" o configurar los anuncios personalizados en https://adssettings.google.com. **Tus archivos nunca salen de tu navegador:** ni Google ni DocuSmart ven los documentos que procesas.
+> **Publicidad (Google AdSense).** Solo las guías muestran anuncios de Google AdSense, que mantienen DocuSmart gratis. Solo se cargan si aceptas en el aviso de cookies. En el Espacio Económico Europeo, el Reino Unido y Suiza, Google te pedirá además tu consentimiento con su propio mensaje. Google y sus socios pueden usar cookies e identificadores para mostrar y medir anuncios, según su política: https://policies.google.com/technologies/ads. Puedes cambiar tu decisión en cualquier momento desde "Preferencias de analítica" o configurar los anuncios personalizados en https://adssettings.google.com. **Tus archivos nunca salen de tu navegador:** ni Google ni DocuSmart ven los documentos que procesas.
