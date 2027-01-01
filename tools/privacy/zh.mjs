@@ -1,6 +1,6 @@
 // Privacy policy in Simplified Chinese (W-156): same order as the segments of site/privacidad.html.
 export default {
-  source: '31e717741a21',
+  source: 'f9c207aa7ee3',
   slug: 'privacy',
   segments: [
     '隐私政策 — DocuSmart',
@@ -87,7 +87,7 @@ export default {
     '<strong>你的文件不会被上传：</strong>你打开、转换、合并或拆分的所有内容都在你的浏览器内处理。我们和 Google 都不会收到文件或其内容。',
     '<strong>在你的设备上运行的人工智能：</strong>去除照片背景、将音频转为文字或区分说话人所使用的模型只需从我们在 Cloudflare Pages 上的副本（若失败则从 docusmart.online；“音频转文字”的“更准确”选项所用模型仅从 Cloudflare）下载一次（每个 13 至 250 MB），并保存在你的浏览器中。是模型传到你的设备；你的照片和音频不会离开设备。',
     '<strong>只有经你许可才进行分析和展示广告：</strong>进入网站时，你会看到<em>隐私与 Cookie</em>提示，可接受或拒绝分析和广告。如果你接受，我们会使用 Google Analytics for Firebase 统计访问次数和所用功能（例如“将一张图片转换为 PDF”或“打开了问题部分”），IP 经过匿名化处理，不使用 Google Signals，也不进行广告个性化。绝不会发送文件名或文件内容。当您的浏览器因本网站的安全规则拦截某些内容时，也会发送一条技术通知：只包含是哪条规则，以及被拦截的内容来自哪个域名，绝不包含完整地址。这有助于我们发现故障。如果你拒绝，则不会加载任何 Google Analytics 内容。工具页面上的"最常用"列表来自所用工具的匿名汇总计数，仅来自同意分析的用户；其中从不包含文件名或文件内容。',
-    '<strong>广告（Google AdSense）：</strong>工具页面、工具列表和指南会展示 Google AdSense 广告，这些广告让网站保持免费。首页、本政策和网页应用（DocuSmart Web）中绝不会有广告，广告也绝不会遮挡工具或其结果。<strong>只有你在提示中接受后才会加载</strong>广告；如果你拒绝，则不会加载任何 Google AdSense 内容。在欧洲经济区、英国和瑞士，Google 还会用自己的消息征求你的同意。Google 及其合作伙伴可能会使用 Cookie 和标识符来展示广告、衡量广告效果，并在你允许的情况下根据你的兴趣对广告进行个性化；你可以在 <a href="https://adssettings.google.com" target="_blank" rel="noopener">Google 广告设置</a>中进行设置。<strong>你的文件绝不会与广告共享：</strong>Google 和 DocuSmart 都看不到你处理的文档。',
+    '<strong>广告（Google AdSense）：</strong>只有指南会展示 Google AdSense 广告，这些广告让网站保持免费。首页、工具页面、工具列表、本政策和网页应用（DocuSmart Web）中绝不会有广告。<strong>只有你在提示中接受后才会加载</strong>广告；如果你拒绝，则不会加载任何 Google AdSense 内容。在欧洲经济区、英国和瑞士，Google 还会用自己的消息征求你的同意。Google 及其合作伙伴可能会使用 Cookie 和标识符来展示广告、衡量广告效果，并在你允许的情况下根据你的兴趣对广告进行个性化；你可以在 <a href="https://adssettings.google.com" target="_blank" rel="noopener">Google 广告设置</a>中进行设置。<strong>你的文件绝不会与广告共享：</strong>Google 和 DocuSmart 都看不到你处理的文档。',
     '<strong>Cookie 和浏览器存储：</strong>',
     '<code>ds-consent</code> 和 <code>ds-consent-scope</code>（本地存储）：记住你接受还是拒绝了分析和广告，以及你是在提及广告的提示中作出的决定。',
     '<code>ds-lang</code>、<code>ds-appearance</code> 和 <code>ds-sidebar</code>（本地存储）：语言、外观（浅色或深色主题），以及你是否收起了侧边栏。',
@@ -95,6 +95,7 @@ export default {
     '<code>ds-study-history</code>（本地存储）和 <code>docusmart-study</code> 数据库（IndexedDB）：你在学习模式中最近阅读的 10 个文档的列表及你读到的页码，以及最近 5 个文档的副本（每个不超过 30 MB），让你无需重新选择文件即可继续阅读。',
     '<code>ds-study-highlights</code>、<code>ds-study-stats</code> 和 <code>ds-study-voice</code>（本地存储）：你高亮的片段、你的学习统计（收听时间和完成的番茄钟），以及你选择的朗读语音。',
     '<code>ds-study-cards</code>（本地存储）：你在学习模式中的复习抽认卡卡组，包括你在每张卡片上写的内容以及何时需要复习。',
+    '<code>ds-viewer</code>（本地存储）：你在查看器中最近打开的 50 个文档的最后页码和书签，以及是否使用深色页面。不会保存文档本身、文件名或密码：只保存由名称和大小生成的指纹，以便再次打开时识别。',
     '<code>ds-qr-history</code>（本地存储）：你最近创建或读取的 50 个二维码及其内容，方便你再次使用。',
     '<code>ds-agenda</code> 和 <code>ds-agenda-fired</code>（本地存储）：你的日程中的事件，以及其中哪些已经提醒过你。',
     '<code>ds-cv-autosave-v1</code> 和 <code>ds-cv-autosave-off</code>（本地存储）：你的简历草稿，不含照片。它会在你输入时自动保存；如果你关闭自动保存，草稿会被删除。',

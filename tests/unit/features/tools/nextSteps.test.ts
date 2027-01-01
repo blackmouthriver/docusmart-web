@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
 import { CATALOG } from '../../../../src/features/tools/core/catalog'
-import { resultKind, suggestNextSteps } from '../../../../src/features/tools/core/nextSteps'
+import { resultKind, suggestNextSteps, viewerTools } from '../../../../src/features/tools/core/nextSteps'
 
 const keys = (kind: Parameters<typeof suggestNextSteps>[0], tool: string) => suggestNextSteps(kind, tool).map((c) => c.key)
 const file = (name: string, type = '') => ({ name, type })
@@ -78,5 +78,21 @@ describe('suggestNextSteps', () => {
       expect(t, key).toBeDefined()
       expect(t!.section && t!.sub).toBeTruthy()
     }
+  })
+})
+
+describe('viewerTools (W-179)', () => {
+  const see = (name: string, type = '') => {
+    const { tools, more } = viewerTools({ name, type })
+    return { keys: tools.map((x) => x.key), more }
+  }
+  it('pocos accesos para PDF e imágenes, y el resto en «Abrir con»', () => {
+    expect(see('a.pdf')).toEqual({ keys: ['pdf/firmar', 'pdf/editar', 'pdf/ocr', 'convertir/pdf-word'], more: true })
+    expect(see('a.png', 'image/png')).toEqual({ keys: ['convertir/img-pdf', 'imagen/comprimir', 'imagen/recortar', 'imagen/texto'], more: true })
+  })
+  it('Office lleva al Convertidor; un texto no tiene herramientas', () => {
+    expect(see('a.docx')).toEqual({ keys: ['convertir/word-pdf'], more: false })
+    expect(see('a.pptx')).toEqual({ keys: ['convertir/ppt-pdf'], more: false })
+    expect(see('a.txt', 'text/plain')).toEqual({ keys: [], more: false })
   })
 })

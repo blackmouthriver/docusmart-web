@@ -4,7 +4,7 @@ import { go, useApp } from '../../../app/state'
 import { Icon, type IconName } from '../../../shared/ui/Icon'
 import { HeroCard } from '../../../shared/ui/ui'
 import { consentNeeded, track } from '../../../shared/platform/analytics'
-import { kindOf } from '../../../shared/files/files'
+import { VIEWER_ACCEPT, viewerKind } from '../../viewer/core/viewerKind'
 import { infoHref, privacyHref } from '../../../shared/platform/privacyPath'
 import { useT } from '../../../shared/i18n/I18n'
 import type { MessageKey } from '../../../shared/i18n/messages/es'
@@ -13,6 +13,7 @@ import { CATEGORIES, countByCategory } from '../../tools/core/catalog'
 const COUNTS = countByCategory()
 
 const QUICK: Array<{ id: string; icon: IconName; cls: string; to: [string, string?] }> = [
+  { id: 'viewer', icon: 'eye', cls: 'ico-blue', to: ['ver'] },
   { id: 'imgPdf', icon: 'image', cls: 'ico-violet', to: ['convertir', 'img-pdf'] },
   { id: 'merge', icon: 'merge', cls: 'ico-red', to: ['pdf', 'unir'] },
   { id: 'split', icon: 'split', cls: 'ico-red', to: ['pdf', 'dividir'] },
@@ -40,7 +41,7 @@ export function Home() {
 
   const open = (file: File | undefined) => {
     if (!file) return
-    const kind = kindOf(file)
+    const kind = viewerKind(file)
     if (kind === 'other') {
       toast(t('home.cantOpen'))
       return
@@ -65,7 +66,7 @@ export function Home() {
           ref={input}
           type="file"
           hidden
-          accept="application/pdf,image/*,text/plain,.txt,.csv,.md"
+          accept={VIEWER_ACCEPT}
           onChange={(e) => {
             open(e.target.files?.[0])
             e.target.value = ''

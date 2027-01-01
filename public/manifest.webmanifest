@@ -45,7 +45,8 @@
         "image/heic": [".heic", ".heif"],
         "image/avif": [".avif"],
         "application/vnd.openxmlformats-officedocument.wordprocessingml.document": [".docx"],
-        "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet": [".xlsx"]
+        "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet": [".xlsx"],
+        "application/vnd.openxmlformats-officedocument.presentationml.presentation": [".pptx"]
       },
       "launch_type": "single-client"
     }

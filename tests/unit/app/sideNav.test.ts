@@ -59,7 +59,7 @@ describe('SideNav', () => {
 
   it('Inicio y Todas las herramientas se marcan en sus pantallas', () => {
     expect(draw({ section: '' })).toMatch(/href="#\/" [^>]*aria-current="page"/)
-    expect(draw({ section: 'ver' })).toMatch(/href="#\/" [^>]*aria-current="page"/)
+    expect(draw({ section: 'ver' })).toMatch(/href="#\/ver" [^>]*aria-current="page"/)
     expect(draw({ section: 'herramientas' })).toMatch(/href="#\/herramientas" [^>]*aria-current="page"/)
     expect(draw({ section: 'herramientas', sub: 'imagen' })).not.toMatch(/href="#\/herramientas" [^>]*aria-current="page"/)
   })

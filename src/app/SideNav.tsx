@@ -109,9 +109,13 @@ export function SideNav({ route, collapsed, onExpand }: { route: Route; collapse
       {!searching && (
         <>
           {!collapsed && <p className="side-heading">{t('nav.general')}</p>}
-          <a className="nav-item" href="#/" data-tip={t('nav.home')} aria-label={collapsed ? t('nav.home') : undefined} aria-current={route.section === '' || route.section === 'ver' ? 'page' : undefined}>
+          <a className="nav-item" href="#/" data-tip={t('nav.home')} aria-label={collapsed ? t('nav.home') : undefined} aria-current={route.section === '' ? 'page' : undefined}>
             <Icon name="home" />
             <span className="nav-label">{t('nav.home')}</span>
+          </a>
+          <a className="nav-item" href="#/ver" data-tip={t('nav.viewer')} aria-label={collapsed ? t('nav.viewer') : undefined} aria-current={route.section === 'ver' ? 'page' : undefined}>
+            <Icon name="eye" />
+            <span className="nav-label">{t('nav.viewer')}</span>
           </a>
           <a className="nav-item" href="#/herramientas" data-tip={t('nav.tools')} aria-label={collapsed ? t('nav.tools') : undefined} aria-current={here('herramientas') ? 'page' : undefined}>
             <Icon name="grid" />
